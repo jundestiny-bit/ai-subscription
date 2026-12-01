@@ -96,6 +96,7 @@ flowchart LR
 | 文档 | 内容说明 | 适合场景 |
 | :--- | :--- | :--- |
 | **[docs/coding-plans.md](./docs/coding-plans.md)** | **9 家第三方 Coding Plan 详表 + 避坑警示区** | 查具体档位价格、5h/周/月上限、杠杆率、并发数与黑箱平台预警 |
+| **[docs/models-matrix.md](./docs/models-matrix.md)** | **主流 5 家全量模型价目与热门模型横向对照** | 一页对比 OpenDesign / OpenCode Go / CodingPass / Atlas Cloud / OpenKodo 模型额度与倍率 |
 | **[docs/ide-and-domestic.md](./docs/ide-and-domestic.md)** | **国际 IDE 编程工具 + 国内 Coding Plan + 免费额度速查** | 对比 Copilot、Cursor、Z.ai GLM、通义灵码、CodeBuddy、Trae 等 |
 | **[docs/deals-and-risks.md](./docs/deals-and-risks.md)** | **活动时间线 · 选型矩阵 · 话术避坑 · 待核清单 · 历史缩水记录** | 盯紧截止日期、年付前查平台缩水黑历史、识别虚假黑五话术 |
 | **[openkodo-models.md](./openkodo-models.md)** | **附录：OpenKodo 68 款全量模型价目表** | 查 OpenKodo 逐模型单价、cache 读写与 5h/月上限 |

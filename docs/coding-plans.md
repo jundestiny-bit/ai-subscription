@@ -3,7 +3,7 @@
 ![Last Reviewed](https://img.shields.io/badge/数据复核-2026--11--30-blue?style=flat-square)
 ![Scope](https://img.shields.io/badge/分类-高性价比主推%20vs%20避坑警示-orange?style=flat-square)
 
-> **快速跳转**：[↩ 返回首页](../README.md) · **高性价比主推**：[OpenDesign](#21-opendesignopen-designai设计-agent--编码混合-5) · [OpenCode Go](#22-opencode-console-goopencodeai最透明的额度矩阵-45) · [OpenKodo](#23-openkodoopenkododev全模型订阅按官方刊例价扣额度) · [CodingPass](#24-codingpasscodingpassaiclaude-旗舰中心) · [CommandCode](#25-commandcodecommandcodeai激进低价--充值结转-35) · [Atlas Cloud](#26-atlas-cloud-coding-planatlascloudai机制最像主打四家的竞品) · [FreeBuff](#27-freebufffreebuffcom广告补贴型按小时计量) · **⚠️ 避坑专区**：[Charm Hyper](#31-charm-hyperhypercharmland-1改版同价缩水-7-倍) · [DeepAI](#32-deepaideepaicom通用全家桶编程非核心) · [黑箱平台预警](#33-黑箱平台预警)
+> **快速跳转**：[↩ 返回首页](../README.md) · [📊 5家全量模型对照](./models-matrix.md) · **高性价比主推**：[OpenDesign](#21-opendesignopen-designai设计-agent--编码混合-5) · [OpenCode Go](#22-opencode-console-goopencodeai最透明的额度矩阵-45) · [OpenKodo](#23-openkodoopenkododev全模型订阅按官方刊例价扣额度) · [CodingPass](#24-codingpasscodingpassaiclaude-旗舰中心) · [CommandCode](#25-commandcodecommandcodeai激进低价--充值结转-35) · [Atlas Cloud](#26-atlas-cloud-coding-planatlascloudai机制最像主打四家的竞品) · [FreeBuff](#27-freebufffreebuffcom广告补贴型按小时计量) · **⚠️ 避坑专区**：[Charm Hyper](#31-charm-hyperhypercharmland-1改版同价缩水-7-倍) · [DeepAI](#32-deepaideepaicom通用全家桶编程非核心) · [黑箱平台预警](#33-黑箱平台预警)
 
 > 本页「订阅制」指按月/年付费换取固定额度池（美元 / credits / 小时），区别于按 token 后付费。评分（\*）为 [AIPlanHub](https://github.com/HsMirage/AIPlanHub) 维护者基于实测与社区反馈给出，非官方数据。
 

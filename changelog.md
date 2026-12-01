@@ -10,6 +10,7 @@
 | :--- | :--- | :--- | :--- |
 | **OpenKodo** | `2026-11-30T16:34:16Z`（`api.openkodo.dev/api/public/plans`） | **Pro 并发 `20 → 40`**（Go 保持 20；`requests_per_5h` Go 70k / Pro 140k、`RPM` 150 / 300）；`deepseek-v4.1-flash-1017` 于 `2026-11-30T15:17:28Z` 将 `offpeak_*` 归 `0`（仅 `V4 Pro 0813` 与 `V4.1 Flash Eco` 保留 50% offpeak） | Pro 重新获得 **2× 并发优势**；DeepSeek 1017 谷时半价字段已撤 |
 | **DeepAI / CodingPass / CommandCode** | `2026-12-01` 官网实时复核 | DeepAI `BLACKFRIDAY` `data-ends=2026-12-03T23:59:00Z` 仍在有效期内；CodingPass `Dec 25` 早鸟提示仍在；CommandCode 12.26 相关标识仍在 | 12 月在期活动确认有效 |
+| **全量模型对照表** | `2026-12-01`（官方页实时提取） | 新增 [docs/models-matrix.md](./docs/models-matrix.md)：补齐 **OpenCode Go（31款）**、**CodingPass（27款）**、**Atlas Cloud（17款倍率表）**、**OpenDesign（13款 Coding + 18款旗舰）** 全量模型表，并附热门模型跨 5 家横向对照表 | 与 `openkodo-models.md`（68款）形成 5 大主流平台完整对照 |
 | **专题建库** | `2026-12-01` | 从 [jundestiny-bit/ai_event](https://github.com/jundestiny-bit/ai_event) 提取订阅制专题：剔除大厂通用消费级订阅、纯按量 API 中转、GPU 算力云及语音/图像按量计费内容；重构为 `README.md` + `docs/coding-plans.md` + `docs/ide-and-domestic.md` + `docs/deals-and-risks.md` + `openkodo-models.md` | 聚焦高性价比订阅制与避坑 |
 
 ---
