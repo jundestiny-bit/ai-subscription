@@ -94,7 +94,7 @@
 ## 5. 历史缩水与变更记录（年付前必查）
 
 <details>
-<summary><b>🕒 展开查看：订阅制平台历史变动记录（10.11 – 11.30）</b></summary>
+<summary><b>🕒 展开查看：订阅制平台历史变动记录（10.11 – 12.01）</b></summary>
 
 | 日期 | 平台 | 变更 |
 | :---: | :--- | :--- |
@@ -139,6 +139,7 @@
 | 11.30 | CommandCode | GO $1 含 API access with credits；Provider API $15 公开页消失、MOAT $10/月·$60/年待核 |
 | 11.30 | OpenDesign | 官方 HTML 常量 `blackFridayEnd=2026-12-05T00:00:00+08:00`；可见文案待核 |
 | 11.30 | 智谱 / Z.ai | Coding Plan 季付 8 折 / 年付 7 折官方确认；GLM-5.4 向 Coding Plan 全量开放 |
+| 12.01 | OpenKodo | 接口 `2026-11-30T16:34:16Z`：Pro 并发 **20 → 40**（`requests_per_5h` 140k、`RPM` 300）；`deepseek-v4.1-flash-1017` `offpeak_*` 归 `0` |
 
 </details>
 

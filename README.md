@@ -1,7 +1,7 @@
 # ⚡ ai-subscription — 高性价比 AI 订阅制精选榜
 
-![Last Reviewed](https://img.shields.io/badge/数据复核-2026--11--30-blue?style=flat-square)
-![Synced](https://img.shields.io/badge/专题提取-2026--12--01-6366f1?style=flat-square)
+![Last Reviewed](https://img.shields.io/badge/数据复核-2026--12--01-blue?style=flat-square)
+![Synced](https://img.shields.io/badge/专题建库-2026--12--01-6366f1?style=flat-square)
 ![Focus](https://img.shields.io/badge/聚焦方向-高性价比订阅制%20%2F%20Coding%20Plan-10b981?style=flat-square)
 ![Avoid Pitfalls](https://img.shields.io/badge/避坑专栏-缩水与黑箱预警-ef4444?style=flat-square)
 
@@ -29,7 +29,7 @@
 | :---: | :--- | :--- | :--- |
 | 🥇 **S 级主推** | [**OpenDesign**](./docs/coding-plans.md#21-opendesignopen-designai设计-agent--编码混合-5) | Go `$10/月`（年付 `$7/月`） | 最高 `$220` Coding 额度（**22× 杠杆**），工作空间**不限成员数** ⭐ 5★ |
 | 🥇 **S 级主推** | [**OpenCode Go**](./docs/coding-plans.md#22-opencode-console-goopencodeai最透明的额度矩阵-45) | Go `$10/月` / Teams `$20/人` | 额度矩阵全公开，开源模型覆盖广，**限额后 4 款免费模型兜底** ⭐ 4.5★ |
-| 🥈 **A 级精选** | [**OpenKodo**](./docs/coding-plans.md#23-openkodoopenkododev全模型订阅按官方刊例价扣额度) | Go 年付 `$99` / Pro `$199` | **68 款全模型**按官方刊例价 1:1 扣费（无倍率），统一 20 并发（[全量价目](./openkodo-models.md)） |
+| 🥈 **A 级精选** | [**OpenKodo**](./docs/coding-plans.md#23-openkodoopenkododev全模型订阅按官方刊例价扣额度) | Go 年付 `$99` / Pro `$199` | **68 款全模型**按官方刊例价 1:1 扣费（无倍率），Go 20 / **Pro 40 并发**（[全量价目](./openkodo-models.md)） |
 | 🥈 **A 级精选** | [**CodingPass**](./docs/coding-plans.md#24-codingpasscodingpassaiclaude-旗舰中心) | Plus 早鸟 `$30/月` | 唯一主打 **Claude 旗舰**（Opus 5.5 `$200/月` 额度），12/25 早鸟截止 |
 | 🥈 **A 级精选** | [**CommandCode**](./docs/coding-plans.md#25-commandcodecommandcodeai激进低价--充值结转-35) | GO `$1` / GOAT `$10` / Pro `$20` | 充值**永不过期**、Pro 解锁全部旗舰，需留意高峰期延迟与账单核对 ⭐ 3.5★ |
 | 🥈 **A 级精选** | [**Atlas Cloud**](./docs/coding-plans.md#26-atlas-cloud-coding-planatlascloudai机制最像主打四家的竞品) | Lite `$20/月` | **全站唯一公开全部 token 倍率表**，支持 20+ 编程客户端，纯开源 17 款 |
@@ -75,4 +75,4 @@ flowchart TD
 
 - **聚焦范围**：本仓库仅维护**高性价比订阅制 Coding Plan、AI 编程工具订阅及配套活动/避坑**，不收录纯按量 API 中转、GPU 算力云或大厂通用消费级订阅。
 - **严谨口径**：严格区分「官方确认」与「待核 / 第三方宣传」；遇到页面 JS 空壳（如 OpenKodo、Charm Hyper）以官方公开接口为准；历史缩水记录独立留档，年付前务必先查。
-- **上游来源**：核心数据提取自 [jundestiny-bit/ai_event](https://github.com/jundestiny-bit/ai_event)（最后复核 `2026-11-30`），第三方评分参考 [AIPlanHub](https://github.com/HsMirage/AIPlanHub)。
+- **上游来源**：核心数据提取自 [jundestiny-bit/ai_event](https://github.com/jundestiny-bit/ai_event) 并于 `2026-12-01` 复核更新部分官方接口数据，第三方评分参考 [AIPlanHub](https://github.com/HsMirage/AIPlanHub)。

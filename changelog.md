@@ -4,12 +4,13 @@
 
 ---
 
-## 2026-12-01 专题建库
+## 2026-12-01 复核 & 专题建库
 
-- 从 [jundestiny-bit/ai_event](https://github.com/jundestiny-bit/ai_event)（`2026-11-30` 快照）完成订阅制专题提取与结构重构：
-  - 剔除大厂通用消费级订阅、纯按量 API 中转、GPU 算力云及语音/图像按量计费内容。
-  - 新增 `README.md` 高性价比红黑榜、12 月有效活动窗口及 Mermaid 10 秒选型决策树。
-  - 拆分 `docs/coding-plans.md`（主推 7 家 + 独立避坑警示专区）、`docs/ide-and-domestic.md`（国际 IDE + 国内 Coding Plan + 免费额度）、`docs/deals-and-risks.md`（活动时间线 + 选型 + 避坑 + 历史缩水），并保留 `openkodo-models.md` 附表。
+| 平台 / 模块 | 时间戳 / 来源 | 本轮真实变化 | 影响 |
+| :--- | :--- | :--- | :--- |
+| **OpenKodo** | `2026-11-30T16:34:16Z`（`api.openkodo.dev/api/public/plans`） | **Pro 并发 `20 → 40`**（Go 保持 20；`requests_per_5h` Go 70k / Pro 140k、`RPM` 150 / 300）；`deepseek-v4.1-flash-1017` 于 `2026-11-30T15:17:28Z` 将 `offpeak_*` 归 `0`（仅 `V4 Pro 0813` 与 `V4.1 Flash Eco` 保留 50% offpeak） | Pro 重新获得 **2× 并发优势**；DeepSeek 1017 谷时半价字段已撤 |
+| **DeepAI / CodingPass / CommandCode** | `2026-12-01` 官网实时复核 | DeepAI `BLACKFRIDAY` `data-ends=2026-12-03T23:59:00Z` 仍在有效期内；CodingPass `Dec 25` 早鸟提示仍在；CommandCode 12.26 相关标识仍在 | 12 月在期活动确认有效 |
+| **专题建库** | `2026-12-01` | 从 [jundestiny-bit/ai_event](https://github.com/jundestiny-bit/ai_event) 提取订阅制专题：剔除大厂通用消费级订阅、纯按量 API 中转、GPU 算力云及语音/图像按量计费内容；重构为 `README.md` + `docs/coding-plans.md` + `docs/ide-and-domestic.md` + `docs/deals-and-risks.md` + `openkodo-models.md` | 聚焦高性价比订阅制与避坑 |
 
 ---
 

@@ -1,7 +1,7 @@
 # 📋 附录 A：OpenKodo 全量模型价目
 
-![Snapshot](https://img.shields.io/badge/快照日期-2026--11--30-blue)
-![API Updated](https://img.shields.io/badge/接口更新-2026--11--30%2001:50Z-informational)
+![Snapshot](https://img.shields.io/badge/快照日期-2026--12--01-blue)
+![API Updated](https://img.shields.io/badge/接口更新-2026--11--30%2016:34Z-informational)
 ![Models](https://img.shields.io/badge/模型总数-68%20款-brightgreen)
 
 > **快速跳转**：[1. 聊天模型（29）](#1-聊天模型29-款) · [2. 图像模型（4）](#2-图像模型4-款) · [3. 视频模型（33）](#3-视频模型33-款) · [4. 嵌入模型（2）](#4-嵌入模型2-款) · [5. 更新与巡检提示](#5-更新与巡检提示) · [↩ 返回 OpenKodo 详表](./docs/coding-plans.md#23-openkodoopenkododev全模型订阅按官方刊例价扣额度) · [🏠 首页](./README.md)
@@ -10,7 +10,7 @@
 > **数据源与读法**
 > - **数据源**：`https://api.openkodo.dev/api/public/plans`（官网定价页自身调用的公开接口；页面表格为 JS 渲染、HTML 为空，一切数值以接口为准）。
 > - **价格口径**：表内聊天输入/输出与 cache 读/写取 API 基准字段（`*_price_micros_per_mtok`）；图像取 `per_image_micros` / `per_image_2k_micros` / `per_input_image_micros`，视频取 `per_second_micros` / `per_second_tiers`。`—` 表示接口值为 0 / 不单独收费。
-> - **峰时/谷时**：API 另返回 `offpeak_*` 字段：DeepSeek 三款为基准价的 50%（例：`deepseek-v4-pro-0813` offpeak 0.66 / 1.98、cache 读 0.022），`hy4-flash` 为 0.18 / 0.72、cache 读 0.004；其余聊天模型 `offpeak_*` 为 0，图像/视频的 offpeak 与基准一致，嵌入模型的 offpeak 为接口默认字段（0.18 / 0.72 / 0.004）。接口未返回峰谷时段定义；此前记录的工作日 UTC 01:00–04:00、06:00–10:00 本轮未能从接口复核，仅作历史参考。
+> - **峰时/谷时**：API 另返回 `offpeak_*` 字段：`deepseek-v4-pro-0813`（0.66 / 1.98、cache 读 0.022）与 `deepseek-v4.1-flash-economy`（0.12 / 0.48）为基准价 50%，`deepseek-v4.1-flash-1017` 的 `offpeak_*` 于 11-30 15:17Z 归 `0`，`hy4-flash` 为 0.18 / 0.72、cache 读 0.004；其余聊天模型 `offpeak_*` 为 0，图像/视频的 offpeak 与基准一致，嵌入模型的 offpeak 为接口默认字段（0.18 / 0.72 / 0.004）。接口未返回峰谷时段定义；此前记录的工作日 UTC 01:00–04:00、06:00–10:00 本轮未能从接口复核，仅作历史参考。
 > - **长上下文**：GPT 8 款 `high_rate_threshold_tokens` = 272,000，超过阈值按 `high_*` 字段计价，表内仍为基准价。
 > - **缓存与限额**：`月上限` / `5h 次` 均为 **Go** 档；Pro 档以 `model_limits_detail.pro` 为准：除 `hy4` 为 ×2.5（`$150` / `6,000`）外，其余均 ×2。计划级 Go $100 / Pro $250、5h $25 / $50、周 $50 / $100。
 > - **目录构成**：合计 **68 款** = 29 聊天 + 33 视频 + 4 图像 + 2 嵌入。
