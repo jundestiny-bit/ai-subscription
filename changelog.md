@@ -1,0 +1,36 @@
+# 📝 订阅制专题变更记录（Changelog）
+
+> 本页仅记录**订阅制 Coding Plan 与编程工具**在每期复核时真实发生变化的数据，并标注复核时间。历史完整变动见 [deals-and-risks.md](./docs/deals-and-risks.md#5-历史缩水与变更记录年付前必查)。
+
+---
+
+## 2026-12-01 专题建库
+
+- 从 [jundestiny-bit/ai_event](https://github.com/jundestiny-bit/ai_event)（`2026-11-30` 快照）完成订阅制专题提取与结构重构：
+  - 剔除大厂通用消费级订阅、纯按量 API 中转、GPU 算力云及语音/图像按量计费内容。
+  - 新增 `README.md` 高性价比红黑榜、12 月有效活动窗口及 Mermaid 10 秒选型决策树。
+  - 拆分 `docs/coding-plans.md`（主推 7 家 + 独立避坑警示专区）、`docs/ide-and-domestic.md`（国际 IDE + 国内 Coding Plan + 免费额度）、`docs/deals-and-risks.md`（活动时间线 + 选型 + 避坑 + 历史缩水），并保留 `openkodo-models.md` 附表。
+
+---
+
+## 2026-11-30 复核（同步自 ai_event）
+
+| 平台 | 本轮变化 | 影响 |
+| :--- | :--- | :--- |
+| **OpenKodo** | 快照 11-30、接口 `plans[].updated_at=2026-11-30T01:50:42Z`、模型最新 `2026-11-29T09:39:52Z`；目录 **71 → 68**（聊天 32 → **29**），下架 Fable 5.2 / Haiku 5.5 / Opus 5.5 / Sonnet 5.5，新增 `hy4-flash`（0.5/2、cache 0.02、Go 30/3,500）；`hy4` **0.834/2.501 → 6/18**、cache 读 0.042 → 0.3、Pro **$150/6,000（×2.5）**，其余 Pro ×2；DeepSeek 三款表内改 API 基准价 1.32/3.96、0.3/1.2、0.24/0.96（offpeak 为基准 50%） | 峰谷时段定义接口未返回，标历史参考/待核；计划金额未变 |
+| **OpenDesign** | 官方 HTML 常量 `blackFridayEnd=2026-12-05T00:00:00+08:00`，可见层仍未渲染；年付首年折扣矛盾仍在 | 12/05 由历史/第三方升为官方 HTML 证据，可见文案仍待核 |
+| **OpenCode / CommandCode / DeepAI / Atlas / FreeBuff** | OpenCode Go Gemini 4 Argon 50% off 官方 pricing 页无促销/日期 → 待核；CommandCode GO `$1` 官方含 API access with credits，独立 Provider API `$15` 页消失、现行 MOAT `$10/月·$60/年` 待核；DeepAI `BLACKFRIDAY` 官方 `data-ends=2026-12-03T23:59:00Z`（北京 12/04 07:59）；FreeBuff 补「11/3 前创建账号保留其他模型至下线」 | 价格 / 额度 / 并发无实质变化；DeepAI「无截止」口径作废 |
+| **智谱 / Z.ai & Continue.dev** | 智谱 Coding Plan 季付 8 折 / 年付 7 折官方确认（原待核 #4 解除），GLM-5.4 已向 Coding Plan 全量开放（1.5× GLM-5.3 额度）；Continue.dev 已被 Cursor 收购、开源 agent 仍免费 | 国内 Coding Plan 选型确定性提升 |
+
+---
+
+## 2026-11-29 复核（同步自 ai_event）
+
+| 平台 | 本轮变化 | 影响 |
+| :--- | :--- | :--- |
+| **OpenKodo** | **Pro 月度池 $200 → $250**（接口 `updated_at` = 11-28 07:48Z）；**聊天模型 40 → 32**、目录 **79 → 71**（下架 Fable 5.1、Haiku 4.5、Opus 4.6/4.7/4.8、Opus 5、Sonnet 4.6、Sonnet 5） | 价格 / 单模型月上限 / 并发不变；**Pro 的杠杆从 10.05× 升到 12.6×** |
+| **CommandCode** | 版本 v1.93.4 → **v1.93.5**（441 个版本） | 价格 / 额度不变 |
+| **CodingPass** | Claude 线旗舰估算改为双档：Studio **51,300 Opus / 30,500 Fable**、Ultra **103,000 / 61,000** | 早鸟价与 12/26 涨价不变 |
+| **DeepAI** | **新增黑五**：码 `BLACKFRIDAY` 30% off，首月 Pro $6.99 / Mega $20.99 / Giga $69.99 | — |
+| **FreeBuff** | 「Unlimited」区确认为 **5 款**：Beam 1.0 / Nemotron 3.5 Lightning / Glyph Cluster / Solar Pro 4 / Solar Mini 4 | 「疑为轮换」待核解除 |
+| **GitHub Copilot** | Fusion 模型费 30% off **延长至 12/31**（原记 11/30） | 决策窗口变宽 |

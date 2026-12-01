@@ -1,0 +1,151 @@
+# 🛡️ 订阅制活动时间线、选型指南与避坑档案
+
+![Last Reviewed](https://img.shields.io/badge/数据复核-2026--11--30-blue?style=flat-square)
+![Focus](https://img.shields.io/badge/专题-活动窗口%20%2F%20话术避坑%20%2F%20历史缩水-ef4444?style=flat-square)
+
+> **快速跳转**：[↩ 返回首页](../README.md) · [1. 订阅制活动时间线](#1-订阅制活动时间线) · [2. 按预算 / 场景横向选型](#2-按预算--场景横向选型) · [3. 易误读话术避坑表](#3-易误读话术避坑表) · [4. 订阅制待核清单](#4-订阅制待核清单) · [5. 历史缩水与变更记录](#5-历史缩水与变更记录年付前必查) · [6. 数据来源与验证](#6-数据来源与验证)
+
+---
+
+## 1. 订阅制活动时间线
+
+### 🟢 12 月仍有效 / 即将截止窗口
+
+| 日期（2026） | 平台 | 事件与条款 |
+| :--- | :--- | :--- |
+| **12/04 07:59（北京）** | **DeepAI** | `BLACKFRIDAY` 优惠码 **30% off** 截止（官方 HTML `data-ends=2026-12-03T23:59:00Z`）：首月 Pro $6.99 / 首年 $62.99 |
+| **12/05 00:00（北京）** | **OpenDesign** | 黑五加码结束（官方 HTML 常量 `blackFridayEnd=2026-12-05T00:00:00+08:00`，`/pricing` 可见文案仍待核；年付仅首年折扣） |
+| **12/25** | **CodingPass** | 早鸟价截止 |
+| **12/26** | **CodingPass** | 涨价生效：Go $10→$20、Plus $30→$40（+100%）、Studio $249→$299；此前订阅不中断即永久锁定 |
+| **12/31** | **GitHub Copilot** | 付费方案使用 **Copilot Fusion 模型费用 30% off** 结束（11/29 官方文档确认延长） |
+| **常年 / 待核** | **Z.ai GLM Coding Plan** | 季付 8 折 / 年付 7 折（11/30 官方确认）；GLM-5.4 已全量开放（1.5× GLM-5.3 额度） |
+| **常年** | **OpenKodo** | 年付「付 10 得 12」省 16.7%（Go $99 / Pro $199）；Pro 池 11/28 起已升至 $250 |
+| **待核** | **Atlas Cloud** | 「Get up to 20% extra credits when you top up」充值加赠，倒计时 `--d--h--m--s` 空占位、无日期 |
+
+<details>
+<summary><b>🕒 展开查看：11 月已结束或历史窗口对照</b></summary>
+
+| 日期（2026） | 事件 |
+| :--- | :--- |
+| **11/09** | 阿里云百炼 Token Plan 个人版调价 / 加量生效 |
+| **11/21 18:00** | OpenDesign 黑五加码开始 |
+| **11/27** | Black Friday；OpenKodo 复核无活动 |
+| **11/28** | OpenDesign `/pricing` 撤 BF 文案（HTML 常量仍保留 12/05）；Atlas BF 加赠仍无日期 |
+| **11/29** | OpenKodo Pro 池涨至 $250；CommandCode v1.93.5；DeepAI 上线黑五 30% off；Copilot Fusion 延长至 12/31 |
+| **11/30** | Cyber Monday：OpenCode Go Gemini 4 Argon 50% off（官方 pricing 页未见，标待核） |
+
+</details>
+
+---
+
+## 2. 按预算 / 场景横向选型
+
+| 你的场景 | 推荐方案 | 备注 |
+| :--- | :--- | :--- |
+| **日常编码、开源模型为主、追求高杠杆** | **OpenDesign Go**（$10→$220）或 **OpenCode Go**（$10→$60/月） | OpenDesign 不限成员数；OpenCode 矩阵全公开且有免费兜底 |
+| **便宜模型全家桶（DS/GLM/Kimi/Qwen/混元）** | **OpenKodo Go 年付 $99**（$8.25/月，20 并发、68 款） | 跑 DeepSeek Flash / GLM-5.3-Flash 优选；旗舰单模型月上限仅 $10–17，跑 GPT Astra 不划算 |
+| **重度依赖 Claude 旗舰** | **CodingPass Plus**（早鸟 $30，Opus 5.5 $200/月） | 只要 Claude 可看纯 Claude plans（$25 起）；12/25 早鸟截止 |
+| **需要全部旗舰 + 兼容 API 端点** | **CommandCode Pro**（$20）或 **OpenDesign Pro/Max** | CommandCode 充值永不过期，需留意下午延迟与账单核对 |
+| **多人团队共享** | **OpenDesign**（工作空间不限人数）· **OpenCode Go Teams**（$20/人）· **CommandCode Teams**（$40）· **CodingPass Team**（$200/5 席） | OpenDesign 按工作空间不收席位费 |
+| **想精确核算每 token 成本** | **Atlas Cloud**（Lite $20，倍率表全公开） | 支持 20+ 编程客户端，仅含 17 款开源模型 |
+| **国内工具 / GLM-5.4** | **Z.ai GLM Coding Plan**（年付 7 折）· **CodeBuddy** · **Trae** · **通义灵码** | Z.ai 谷时（非工作日 14:00–18:00 UTC+8）半价积分 |
+| **零预算 / 白嫖** | **FreeBuff Free**（30h/天）→ **文心快码 Comate**（标准版永久免费）→ **DeepAI Free**（250 Theos/天） | FreeBuff 含广告补贴，**严禁传敏感代码** |
+
+---
+
+## 3. 易误读话术避坑表
+
+> [!WARNING]
+> **订阅制 6 条核心防坑原则**
+> 1. **限时杠杆会到期**：OpenCode Step 5 Preview 4 倍用量一个月内回落（$60→$15）；Space Bunny 转付费后 13 天下架。**按活动价做长期预算不可靠**。
+> 2. **同价缩水真实发生过**：Charm Hyper 10.16 一夜缩水 7 倍；智谱 08.11 涨价 2.3 倍；Kimi 10.13 入门档砍掉 Kimi Code。**年付前先查第 5 节历史变动记录**。
+> 3. **账单与缓存核对**：CommandCode GOAT 有扣费与额度对不上的报告；OpenCode 有缓存命中被人为干预的实测。
+> 4. **看清续费价**：OpenDesign 年付仅为首年折扣，次年恢复原价（如 Go $84→次年 $120/年）。
+> 5. **国内厂商黑五基本无活动**：真正的低价窗口是年付/连续包月折扣，或双 11/双 12。
+> 6. **同名项目区分**：OpenKodo（`openkodo.dev`）与 `paxtone-studio/openkodo`（古道 CLI）是两个完全不同的项目。
+
+| 厂商 / 宣传话术 | 实际是什么 |
+| :--- | :--- |
+| **Kimi `campaign/black-friday/rules`** | 长期首月砍价，次月原价 $19/月；仅中国大陆以外地区 |
+| **Z.ai「首购 5 折」** | 可追溯到 GLM-4.6 时期（2025 旧活动）；当前官方常年折扣为季付 8 折 / 年付 7 折 |
+| **CostBench 的「Black Friday Deals」页** | SEO 模板套用到所有厂商，实为自动生成 |
+| **Atlas Cloud「BF 20% extra credits」** | 仅限充值加赠（top up），不是套餐折扣；倒计时空占位无日期 |
+| **GitHub Copilot / Cursor / Windsurf 网传优惠码** | 实测券站无可用官方黑五订阅码；Copilot 仅 Fusion 模型费 30% off 至 12/31 |
+| **Amazon Q 停售传闻** | 官方仍正常售卖（Pro $19/人/月），停售传闻未证实 |
+
+---
+
+## 4. 订阅制待核清单
+
+| # | 待核项 | 现状 |
+| :---: | :--- | :--- |
+| 1 | **OpenDesign 黑五可见文案 / 年付首年折扣矛盾** | 官方 HTML 常量 `blackFridayEnd=2026-12-05T00:00:00+08:00` 已确认；`/pricing` 可见层未渲染，年付首年折扣矛盾仍在 |
+| 2 | **OpenDesign 旗舰款数** | 18 / 20 / 24 口径反复；价格 / 额度 / 并发三轮一致 |
+| 3 | **Charm Hyper 四档实际价格与存续性** | 三个定价入口均 JS 空壳；App JS 现「Shred subscription is being deprecated」，Free 档存续性存疑 |
+| 4 | **Atlas Cloud BF 20% 加赠日期** | 倒计时空占位，以结账页为准 |
+| 5 | **Amazon Q 停售传闻** | 未证实，官方仍售卖 |
+| 6 | **Cursor / X Subscription 价格** | 待核 |
+| 7 | **OpenCode Go Gemini 4 Argon 50% off** | 官方 pricing 页无促销 / 日期，待核 |
+| 8 | **CommandCode Provider API** | $15 公开页已消失；现行 MOAT $10/月·$60/年，待核 |
+| 9 | **OpenKodo 峰谷时段定义** | 接口未返回；此前工作日 UTC 01:00–04:00、06:00–10:00 仅历史参考，勿据此自动切换 |
+
+---
+
+## 5. 历史缩水与变更记录（年付前必查）
+
+<details>
+<summary><b>🕒 展开查看：订阅制平台历史变动记录（10.11 – 11.30）</b></summary>
+
+| 日期 | 平台 | 变更 |
+| :---: | :--- | :--- |
+| 10.11 | OpenDesign | Design Plan 额度全线翻倍（价格不变） |
+| 10.16 | **Charm Hyper** | 旧 $20 档 250 积分/**日** → Shred Classic 250 积分/**周**，**同价缩水约 7 倍**；Bundle 砍 60–80%；新增限流与并发限制；评分 3.5★→1★ |
+| 10.20 | OpenDesign | Pro 档解锁 GPT-6 Astra / Opus 5.5 / Fable 5.1 / Gemini 3.8 Flash；团队版改工作空间制 |
+| 10.20 | OpenCode | Space Bunny 从目录移除（转付费后仅存活 13 天）；MiniMax M3.1 Flash Free 转付费 |
+| 10.20 | Charm Hyper | 模型目录 22→23 款 |
+| 10.20 | CommandCode | 新增 Provider API $15、Teams $40 |
+| 10.22 | OpenCode | Step 5 Preview「4 倍用量限时」结束，Go 档月额度 $60→$15 |
+| 10.30 | OpenCode | 新增 Go Teams 档 |
+| 11.09 | OpenDesign | Go 档月总额度 $120→**$220**（+83%）；新增 DS V4.1 Flash Eco |
+| 11.09 | OpenCode | DS-V4.1-Flash 请求数 34,670→43,330 / 5h |
+| 11.10 | OpenCode | LongCat 2.5 Free 回归限时免费 |
+| 11.20–11.21 | OpenDesign | 旗舰池 18→**20 款**（新增 Muse Ember、Gemini 4 Neon/Hydrogen） |
+| 11.21 | OpenDesign | 黑五 11/21 18:00 起生效 |
+| 11.21 | OpenCode | DS-V4.1-Flash 43,330→43,300；Hy4 flash 标 New |
+| 11.21 | Charm Hyper | 目录 23→**20 款**（7 款移除）；Prism 降价 in $3.27→$2.2 / out $16.33→$11 |
+| 11.22 | OpenDesign | 黑五模板出现 23 条 / 区块标题 18 款 / 主区 20 款三处口径不一 |
+| 11.23 | OpenCode | GLM-5.3 月额度 $500/$1,000 → **$200/$400** |
+| 11.24 | OpenDesign | 跨语言冲突修复（英文 Plus 卡四款旗舰改标 Not included） |
+| 11.24 | OpenCode | LongCat 2.5 转付费，免费 4→3 款 |
+| 11.24 | CodingPass | 新开 **Claude plans 四档**（$25 起） |
+| 11.25 | OpenDesign | 黑五模板 24 条；首次记录「年付首年折扣 + 次年原价」；Coding Plan 口径订正为 11 款 / 12 行 |
+| 11.25 | OpenCode | 新增 HungerG Free，免费 3→**4 款** |
+| 11.25 | FreeBuff | 促销行「Slow」→「Efficient」（51h） |
+| 11.26 | OpenKodo | 并发 Go 4 / Pro 8 → **20/20**；目录 82→**79 款**（下架 Fable 5 / Opus 4.5 / Sonnet 4.5） |
+| 11.27 | OpenKodo | 黑五当天复核：官网与接口均无活动 |
+| 11.28 | OpenDesign | `/pricing` 撤下 BF 文案；旗舰 20→**18 款**；Coding Plan 11 款 12 行→**13 款 14 行**（新增 Claude Haiku 5.5、GPT-6 Luna） |
+| 11.28 | CommandCode | v1.93.2 → **v1.93.4**；补录 MOAT 档 |
+| 11.28 | Charm Hyper | 目录 20→**19 款**（Inkling 移除） |
+| 11.28 | FreeBuff | 「Unlimited」区改列 Solar Pro 4 / Solar Mini 4 |
+| 11.28 | Atlas Cloud | BF 20% 充值加赠仍无日期 |
+| 11.28 | OpenKodo | Pro 月度池 $200 → **$250**；聊天模型 40 → **32**、目录 79 → **71**（下架 Fable 5.1、Haiku 4.5、Opus 4.6/4.7/4.8、Opus 5、Sonnet 4.6、Sonnet 5） |
+| 11.29 | CommandCode | v1.93.4 → **v1.93.5**（441 个版本） |
+| 11.29 | CodingPass | Claude 线旗舰估算改为双档：Studio 51,300 Opus / 30,500 Fable；Ultra 103,000 / 61,000 |
+| 11.29 | DeepAI | 上线黑五：`BLACKFRIDAY` 30% off（首月 Pro $6.99 / Mega $20.99 / Giga $69.99；首年 $62.99 / $188.99 / $629.99） |
+| 11.29 | FreeBuff | 「Unlimited」确认 5 款并集（Beam 1.0 / Nemotron 3.5 Lightning / Glyph Cluster / Solar Pro 4 / Solar Mini 4） |
+| 11.29 | GitHub Copilot | Fusion 模型费 30% off 由 11/30 **延长至 12/31** |
+| 11.30 | OpenKodo | 目录 71→68（聊天 32→29）；下架 Fable 5.2 / Haiku 5.5 / Opus 5.5 / Sonnet 5.5；新增 `hy4-flash`；`hy4` 0.834/2.501→6/18、cache 0.042→0.3、Pro 150/6,000（×2.5） |
+| 11.30 | DeepAI | `BLACKFRIDAY` 官方截止 `2026-12-03T23:59:00Z`（北京 12/04 07:59） |
+| 11.30 | CommandCode | GO $1 含 API access with credits；Provider API $15 公开页消失、MOAT $10/月·$60/年待核 |
+| 11.30 | OpenDesign | 官方 HTML 常量 `blackFridayEnd=2026-12-05T00:00:00+08:00`；可见文案待核 |
+| 11.30 | 智谱 / Z.ai | Coding Plan 季付 8 折 / 年付 7 折官方确认；GLM-5.4 向 Coding Plan 全量开放 |
+
+</details>
+
+---
+
+## 6. 数据来源与验证
+
+- **官方定价页**：`open-design.ai` · `opencode.ai/console/go` · `codingpass.ai`（含 `/claude`）· `commandcode.ai` · `atlascloud.ai/coding-plan` · `hyper.charm.land`（`/v1/models`）· `freebuff.com` · `deepai.com`（另核 `/chat/ai-code`）· `api.openkodo.dev/api/public/plans`（68 款快照）· `z.ai/subscribe` · `codebuddy.cn/docs/ide/Account/pricing` · `lingma.aliyun.com`
+- **第三方监测**：[AIPlanHub](https://ai.hsnb.fun/aiplanhub)（[GitHub](https://github.com/HsMirage/AIPlanHub)，MIT）· [PlanLimits](https://planlimits.app/) · [AI//COST](https://aicost.tools/subscriptions/best/coding/) · [Danube Labs](https://danubelabs.net/en/blog/ai-coding-subscriptions-compared)
+- **验证方法**：官方页抓取值与 AIPlanHub 巡检记录逐项比对；Charm Hyper / OpenKodo 因页面需 JS 渲染，分别以其 `/v1/models`、`api/public/plans` 接口为权威源。
