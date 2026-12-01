@@ -15,6 +15,7 @@
 | **Amazon Q Developer** | `2026-12-01` PR #3 同步 | 解除「停售传闻」待核：非整体停售，而是**分功能生命周期**——IDE 插件 `2026-05-15` 停新注册、`2027-04-30` 停支持；GitHub App `2026-11-18` 停新安装、`2027-01-30` 停支持 | 新团队勿再将 Amazon Q IDE 插件列为首选，编程助手首选调为 **Cline / Kiro** |
 | **OpenCode Go** | `2026-12-01` PR #3 + `12/02` 官网实测 | OpenCode Console 免费模型**仅限 OpenCode 客户端**（外部调用返回 `403`）；`opencode.ai/console/go` 仍未渲染 Gemini 4 Argon 50% off | 免费兜底不可当作通用 API 中转 |
 | **DeepAI / OpenDesign** | `2026-12-02` 官网实时核验 | `deepai.com/pricing` 仍保留 `BLACKFRIDAY`（`data-ends=2026-12-03T23:59:00Z`，北京 `12/04 07:59` 截止）；`open-design.ai/pricing` 仍保留 HTML 常量 `blackFridayEnd=2026-12-05T00:00:00+08:00` | 明日为 DeepAI 最后窗口；OpenDesign 可见文案仍待核 |
+| **全网增补 4 家新兴订阅** | `2026-12-02` 全网检索 + 官网核验 | 新增 **Synthetic**（Go `$9` / Standard `$30` 官网实采）、**Kilo Pass**（`$19/$49/$199`，续订最高赠 40–50%，收 5% 手续费）、**NanoGPT Pro**（`$12/月` 含 60M/周开源池）、**Chutes.ai**（Plus `$10` / Pro `$20` TEE 隐私推理） | 补齐海外隐私 / 无速限 / 周大流量开源订阅拼图 |
 
 ---
 

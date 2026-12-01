@@ -36,6 +36,8 @@
 | 🆓 **白嫖首选** | [**FreeBuff**](./docs/coding-plans.md#27-freebufffreebuffcom广告补贴型按小时计量) | Free `$0` | **30 小时/天**全场最慷慨免费层（⚠️ 含广告补贴，**严禁传敏感代码**） |
 | ⚠️ **避坑警示** | [**Charm Hyper**](./docs/coding-plans.md#31-charm-hyperhypercharmland-1改版同价缩水-7-倍) | Shred Diet `$10/周` | **10.16 改版同价缩水约 7 倍**（日刷→周刷），Shred 存续性待核 ⭐ 1★ |
 | ⚠️ **避坑警示** | [**DeepAI**](./docs/coding-plans.md#32-deepaideepaicom通用全家桶编程非核心) | Pro `$9.99/月`（黑五 `$6.99`） | 仅适合免费/Pro 轻度碰旗舰，**Mega/Giga 编程额度几乎不涨** |
+| 🆕 **隐私 / Agent** | [**Synthetic / Chutes**](./docs/coding-plans.md#四海外新兴高性价比-coding--agent-订阅4-家) | `$9/月` · `$10/月` | **Synthetic Go** 周再生+5×并发；**Chutes Plus** TEE 硬件级隐私推理 |
+| 🆕 **大流量 / 无速限** | [**NanoGPT / Kilo Pass**](./docs/coding-plans.md#四海外新兴高性价比-coding--agent-订阅4-家) | `$12/月` · `$19/月` | **NanoGPT Pro** 60M/周开源池；**Kilo Pass** 无速限+最高 40–50% 续订加赠 |
 
 ---
 
