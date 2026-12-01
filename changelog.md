@@ -4,6 +4,20 @@
 
 ---
 
+## 2026-12-02 复核
+
+> 覆盖：OpenKodo 接口 `2026-12-01T17:09:29Z` 目录精简实测 · 编程工具口径纠偏（PR #1~#3）· `12/02` 官网实时核验
+
+| 平台 / 模块 | 时间戳 / 来源 | 本轮真实变化 | 影响 |
+| :--- | :--- | :--- | :--- |
+| **OpenKodo（68 → 37 款，-31）** | `2026-12-01T17:09:29Z`（`api.openkodo.dev/api/public/plans`） | **在售总数 68 → 37**：聊天 `29 → 19`（下架全部 5 款 Qwen、全部 3 款 Kimi、`deepseek-v4.1-flash-economy`、`MiniMax-M3.1-Flash`）；图像 `4 → 0`、嵌入 `2 → 0`（全部下架）；视频 `33 → 18`（下架 Seedance 4 款、HappyHorse 7 款、MiniMax-H3 4 款）。`glm-5.3-flashx`（`16:06:10Z`）涨价至 **`0.3944 / 1.3803`**（cache 读 `0.1124`）；单模型月上限由 8 档缩为 6 档（取消 `$33 / $22` 档）；[官方新手指南](https://openkodo.dev/docs/getting-started)明确新账号不再赠送体验额度 | 不再适合 Qwen / Kimi / 图像 / 嵌入需求；无免费体验金；Go 20 / Pro 40 并发不变 |
+| **Grok Build（原 Cursor）** | `2026-11-30` 官宣（PR #3 同步） | 品牌统一为 **Grok Build**；**12/07 起** GitHub/Slack/Linear/Jira 等集成提及由 `@Cursor` 改用 `@Build`，CLI/API `agent` 保持可用 | 自动化流水线与 Bot 触发规则需在 12/07 前完成切换 |
+| **Amazon Q Developer** | `2026-12-01` PR #3 同步 | 解除「停售传闻」待核：非整体停售，而是**分功能生命周期**——IDE 插件 `2026-05-15` 停新注册、`2027-04-30` 停支持；GitHub App `2026-11-18` 停新安装、`2027-01-30` 停支持 | 新团队勿再将 Amazon Q IDE 插件列为首选，编程助手首选调为 **Cline / Kiro** |
+| **OpenCode Go** | `2026-12-01` PR #3 + `12/02` 官网实测 | OpenCode Console 免费模型**仅限 OpenCode 客户端**（外部调用返回 `403`）；`opencode.ai/console/go` 仍未渲染 Gemini 4 Argon 50% off | 免费兜底不可当作通用 API 中转 |
+| **DeepAI / OpenDesign** | `2026-12-02` 官网实时核验 | `deepai.com/pricing` 仍保留 `BLACKFRIDAY`（`data-ends=2026-12-03T23:59:00Z`，北京 `12/04 07:59` 截止）；`open-design.ai/pricing` 仍保留 HTML 常量 `blackFridayEnd=2026-12-05T00:00:00+08:00` | 明日为 DeepAI 最后窗口；OpenDesign 可见文案仍待核 |
+
+---
+
 ## 2026-12-01 复核 & 专题建库
 
 | 平台 / 模块 | 时间戳 / 来源 | 本轮真实变化 | 影响 |

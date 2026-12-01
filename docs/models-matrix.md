@@ -1,12 +1,12 @@
 # 📊 主流 Coding Plan 全量模型价目与额度对照表
 
-![Snapshot](https://img.shields.io/badge/实采复核-2026--12--01-blue?style=flat-square)
+![Snapshot](https://img.shields.io/badge/实采复核-2026--12--02-blue?style=flat-square)
 ![Coverage](https://img.shields.io/badge/对照平台-5%20大主流-10b981?style=flat-square)
 
-> **快速跳转**：[↩ 返回首页](../README.md) · [💎 套餐详表](./coding-plans.md) · [🔥 热门模型跨平台横向对照](#-热门模型跨-5-家平台横向对照表) · [1. OpenCode Go (31款)](#1-opencode-go31-款实采目录全量额度矩阵) · [2. CodingPass (27款)](#2-codingpass27-款全量额度与-5h-上限表) · [3. Atlas Cloud (17款)](#3-atlas-cloud17-款纯开源全量-token-倍率表) · [4. OpenDesign (31款)](#4-opendesign13-款-coding--18-款旗舰分档额度表) · [5. OpenKodo (68款)](../openkodo-models.md)
+> **快速跳转**：[↩ 返回首页](../README.md) · [💎 套餐详表](./coding-plans.md) · [🔥 热门模型跨平台横向对照](#-热门模型跨-5-家平台横向对照表) · [1. OpenCode Go (31款)](#1-opencode-go31-款实采目录全量额度矩阵) · [2. CodingPass (27款)](#2-codingpass27-款全量额度与-5h-上限表) · [3. Atlas Cloud (17款)](#3-atlas-cloud17-款纯开源全量-token-倍率表) · [4. OpenDesign (31款)](#4-opendesign13-款-coding--18-款旗舰分档额度表) · [5. OpenKodo (37款)](../openkodo-models.md)
 
 > [!NOTE]
-> 本页所有表格均于 **2026-12-01** 直采自各平台官方定价页 / 公开 API，与 [openkodo-models.md](../openkodo-models.md)（68 款）共同构成 5 大主流 Coding Plan 全量模型对照。
+> 本页所有表格均经 **2026-12-02** 实时复核，与 [openkodo-models.md](../openkodo-models.md)（12/02 精简至 **37 款**）共同构成 5 大主流 Coding Plan 全量模型对照。
 
 ---
 
@@ -20,8 +20,8 @@
 | **DeepSeek V4 Pro** | 次档 `$60` / `$80` | `$15` / `$60`（5h: `1,040` / `4,180`） | `$17` / `$34`（5h: `1,210` / `2,420`；`$1.32/$3.96`） | ❌ 未收录 | `2.180 / 6.530`（省 50%） | **OpenDesign**（`$60–80` 池最宽） |
 | **GLM-5.3** | ❌ 未收录（仅 Flash） | **`$200` / `$400`**（5h: `2,640` / `5,280`） | `$100` / `$200`（5h: `1,450` / `2,900`；`$1.4/$4.4`） | ❌ 未收录 | ❌ 仅至 GLM-5.2 | **OpenCode Go**（月池 `$200` 翻倍碾压） |
 | **GLM-5.3-Flash** | 次档 `$60` / `$80` | `$60` / `$180`（5h: `6,320` / `18,900`） | `$66` / `$132`（5h: `7,700` / `15,400`；`$0.15/$0.5`） | `$40` / `$125`（5h: `1,690` / `5,270`） | `0.400 / 3.960`（省 20%） | **OpenKodo / OpenDesign**（性价比接近） |
-| **Kimi K2.7 Code** | 次档 `$60` / `$80` | `$60` / `$180`（5h: `994` / `2,980`） | `$66` / `$132`（5h: `1,350` / `2,700`） | `$40` / `$125`（5h: `262` / `819`） | `1.720 / 7.260`（省 45%） | **OpenKodo / OpenDesign** |
-| **Kimi K3.1 Pro** | 旗舰池（Plus `$20` 起） | `$15` / `$60`（5h: `147` / `588`） | `$17` / `$34`（5h: `176` / `352`） | Plus `$125` / Pro `$300`（5h: `585` / `1,400`） | ❌ 未收录 | 轻度选 **OpenKodo/OpenCode**，重度选 **CodingPass** |
+| **Kimi K2.7 Code** | 次档 `$60` / `$80` | `$60` / `$180`（5h: `994` / `2,980`） | ❌ 12/01 已下架 | `$40` / `$125`（5h: `262` / `819`） | `1.720 / 7.260`（省 45%） | **OpenDesign / OpenCode Go** |
+| **Kimi K3.1 Pro** | 旗舰池（Plus `$20` 起） | `$15` / `$60`（5h: `147` / `588`） | ❌ 12/01 已下架 | Plus `$125` / Pro `$300`（5h: `585` / `1,400`） | ❌ 未收录 | 轻度选 **OpenCode Go**，重度选 **CodingPass** |
 | **Claude Opus 5.5** | 旗舰池（Plus `$20` / Pro `$120`） | ❌ 未收录 | ❌ 已于 11/30 下架 | **Plus `$200` / Pro `$500`**（5h: `570` / `1,420`） | ❌ 未收录 | **CodingPass Plus**（唯一大额 Claude 旗舰） |
 | **Claude Sonnet 5.5** | 旗舰池（Plus `$20` / Pro `$120`） | ❌ 未收录 | ❌ 已于 11/30 下架 | **Go `$60` / Plus `$200`**（5h: `342` / `1,140`） | ❌ 未收录 | **CodingPass** |
 | **Claude Haiku 5.5** | 小档 `$15` / `$20`（Go 可用） | `$15` / `$60`（5h: `3,850` / `15,400`） | ❌ 已于 11/30 下架 | Go `$60` / Plus `$200`（5h: `5,180` / `17,300`） | ❌ 未收录 | **CodingPass**（`$60` 池）· **OpenDesign Go** |

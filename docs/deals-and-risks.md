@@ -43,7 +43,7 @@
 | 你的场景 | 推荐方案 | 备注 |
 | :--- | :--- | :--- |
 | **日常编码、开源模型为主、追求高杠杆** | **OpenDesign Go**（$10→$220）或 **OpenCode Go**（$10→$60/月） | OpenDesign 不限成员数；OpenCode 矩阵全公开且有免费兜底 |
-| **便宜模型全家桶（DS/GLM/Kimi/Qwen/混元）** | **OpenKodo Go 年付 $99**（$8.25/月，20 并发、68 款） | 跑 DeepSeek Flash / GLM-5.3-Flash 优选；旗舰单模型月上限仅 $10–17，跑 GPT Astra 不划算 |
+| **便宜模型全家桶（DS/GLM/MiniMax/混元）** | **OpenKodo Go 年付 $99**（$8.25/月，20 并发、**37 款**） | 跑 DeepSeek Flash / GLM-5.3-Flash 优选；⚠️ 12/02 已下架 Qwen/Kimi/图像/嵌入，旗舰单模型月上限仅 $10–17 |
 | **重度依赖 Claude 旗舰** | **CodingPass Plus**（早鸟 $30，Opus 5.5 $200/月） | 只要 Claude 可看纯 Claude plans（$25 起）；12/25 早鸟截止 |
 | **需要全部旗舰 + 兼容 API 端点** | **CommandCode Pro**（$20）或 **OpenDesign Pro/Max** | CommandCode 充值永不过期，需留意下午延迟与账单核对 |
 | **多人团队共享** | **OpenDesign**（工作空间不限人数）· **OpenCode Go Teams**（$20/人）· **CommandCode Teams**（$40）· **CodingPass Team**（$200/5 席） | OpenDesign 按工作空间不收席位费 |
@@ -71,7 +71,7 @@
 | **CostBench 的「Black Friday Deals」页** | SEO 模板套用到所有厂商，实为自动生成 |
 | **Atlas Cloud「BF 20% extra credits」** | 仅限充值加赠（top up），不是套餐折扣；倒计时空占位无日期 |
 | **GitHub Copilot / Cursor / Windsurf 网传优惠码** | 实测券站无可用官方黑五订阅码；Copilot 仅 Fusion 模型费 30% off 至 12/31 |
-| **Amazon Q 停售传闻** | 官方仍正常售卖（Pro $19/人/月），停售传闻未证实 |
+| **Amazon Q 停售传闻** | **非整体停售，而是分功能生命周期**：IDE 插件 `2026-05-15` 停新注册、`2027-04-30` 停支持；GitHub App `2026-11-18` 停新安装、`2027-01-30` 停支持（编程助手首选已调为 **Cline / Kiro**） |
 
 ---
 
@@ -83,8 +83,8 @@
 | 2 | **OpenDesign 旗舰款数** | 18 / 20 / 24 口径反复；价格 / 额度 / 并发三轮一致 |
 | 3 | **Charm Hyper 四档实际价格与存续性** | 三个定价入口均 JS 空壳；App JS 现「Shred subscription is being deprecated」，Free 档存续性存疑 |
 | 4 | **Atlas Cloud BF 20% 加赠日期** | 倒计时空占位，以结账页为准 |
-| 5 | **Amazon Q 停售传闻** | 未证实，官方仍售卖 |
-| 6 | **Cursor / X Subscription 价格** | 待核 |
+| ~~5~~ | ~~Amazon Q 停售传闻~~ | **已解除**：非整体停售，而是分功能生命周期（IDE 插件 `2026-05-15` 停新注册、`2027-04-30` 停支持；GitHub App `2026-11-18` 停新安装、`2027-01-30` 停支持） |
+| 6 | **Grok Build（原 Cursor）/ X Subscription 价格** | 待核（11/30 已官宣更名为 Grok Build） |
 | 7 | **OpenCode Go Gemini 4 Argon 50% off** | 官方 pricing 页无促销 / 日期，待核 |
 | 8 | **CommandCode Provider API** | $15 公开页已消失；现行 MOAT $10/月·$60/年，待核 |
 | 9 | **OpenKodo 峰谷时段定义** | 接口未返回；此前工作日 UTC 01:00–04:00、06:00–10:00 仅历史参考，勿据此自动切换 |
@@ -140,6 +140,8 @@
 | 11.30 | OpenDesign | 官方 HTML 常量 `blackFridayEnd=2026-12-05T00:00:00+08:00`；可见文案待核 |
 | 11.30 | 智谱 / Z.ai | Coding Plan 季付 8 折 / 年付 7 折官方确认；GLM-5.4 向 Coding Plan 全量开放 |
 | 12.01 | OpenKodo | 接口 `2026-11-30T16:34:16Z`：Pro 并发 **20 → 40**（`requests_per_5h` 140k、`RPM` 300）；`deepseek-v4.1-flash-1017` `offpeak_*` 归 `0` |
+| 12.01 | Grok Build / Amazon Q | Cursor 更名为 **Grok Build**（12/07 起改 `@Build`）；Amazon Q 明确分功能生命周期停用 |
+| 12.02 | **OpenKodo** | 接口 `2026-12-01T17:09:29Z`：**在售 68 → 37 款（-31）**——下架全系 Qwen/Kimi、`V4.1 Flash Eco`、`M3.1-Flash` 及全部图像(4)/嵌入(2)与 15 款视频；`glm-5.3-flashx` 涨至 `0.3944 / 1.3803` |
 
 </details>
 
