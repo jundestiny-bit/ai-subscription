@@ -42,19 +42,51 @@
 ## 🧭 10 秒选型决策树
 
 ```mermaid
-flowchart TD
-    Start["你的核心诉求是什么？"] --> Q1{"预算范围？"}
-    Q1 -->|"$0 白嫖 / 零成本"| Free["FreeBuff Free (30h/天)<br/>或 OpenCode 4款免费兜底<br/>或 文心快码标准版"]
-    Q1 -->|"$10/月 极致性价比"| Low{"主要跑什么模型？"}
-    Low -->|"开源主力 + 团队共享"| OD["OpenDesign Go ($10→$220)<br/>工作空间不限人数"]
-    Low -->|"高透明 + 免费兜底 + GLM-5.3"| OC["OpenCode Go ($10→$60+)<br/>额度矩阵全公开"]
-    Low -->|"全模型统一 Key + 20并发"| OK["OpenKodo Go 年付 $99 ($8.25/月)<br/>68款无倍率扣费"]
-    Low -->|"极致试水 + 兼容端点"| CC["CommandCode GO $1 / GOAT $10"]
-    Q1 -->|"$20–$30/月 进阶/旗舰"| Mid{"需要 Claude/GPT 旗舰吗？"}
-    Mid -->|"重度 Claude Opus/Fable"| CP["CodingPass Plus ($30早鸟)<br/>12/25 前锁定价格"]
-    Mid -->|"GLM-5.4 / 国内生态工具"| ZAI["Z.ai GLM Coding Plan<br/>年付7折 (Lite ≈$12.6/月)"]
-    Mid -->|"20+ 客户端 + 精算倍率"| AC["Atlas Cloud Lite ($20)<br/>倍率表全公开"]
-    Q1 -->|"企业 / 原生 IDE 体验"| IDE["GitHub Copilot (Fusion 30% off)<br/>Cursor / Windsurf / CodeBuddy / Trae"]
+flowchart LR
+    Start(["🎯 10 秒选型入口"]) --> Q1{"💰 月度预算"}
+
+    Q1 -->|"$0 零成本"| Free["🆓 FreeBuff Free (30h/天)<br/>OpenCode 4款免费 · 文心快码"]
+    Q1 -->|"$10 极客性价比"| Low{"⚙️ 偏好方向"}
+    Q1 -->|"$20–$30 进阶旗舰"| Mid{"🚀 核心需求"}
+    Q1 -->|"IDE 原生 / 企业"| IDE["💻 Copilot (Fusion 30% off)<br/>Cursor · Windsurf · CodeBuddy · Trae"]
+
+    subgraph Tier10 ["💎 $10 档 · 高杠杆主力"]
+        direction TB
+        OD["🥇 OpenDesign Go<br/>$10→$220 · 不限团队人数"]
+        OC["🥇 OpenCode Go<br/>$10→$60+ · 矩阵全公开+兜底"]
+        OK["🥈 OpenKodo Go 年付<br/>$8.25/月 · 68款无倍率+20并发"]
+        CC["🥈 CommandCode<br/>GO $1试水 · GOAT $10结转"]
+    end
+
+    subgraph Tier20 ["🔥 $20–$30 档 · 旗舰与生态"]
+        direction TB
+        CP["🥈 CodingPass Plus<br/>$30早鸟 · Claude Opus 5.5 $200"]
+        ZAI["🥈 Z.ai GLM Plan<br/>年付7折 · GLM-5.4 1.5×额度"]
+        AC["🥈 Atlas Cloud Lite<br/>$20 · 倍率全公开+20+客户端"]
+    end
+
+    Low -->|"开源主力 + 团队共享"| OD
+    Low -->|"高透明 + 免费兜底"| OC
+    Low -->|"全模型 + 统一Key"| OK
+    Low -->|"低价试水 + API端点"| CC
+
+    Mid -->|"重度 Claude 旗舰"| CP
+    Mid -->|"GLM-5.4 / 国内工具"| ZAI
+    Mid -->|"精算倍率 + 多客户端"| AC
+
+    classDef entry fill:#4f46e5,stroke:#4338ca,color:#ffffff,stroke-width:2px,rx:12,ry:12;
+    classDef gate fill:#f8fafc,stroke:#64748b,color:#0f172a,stroke-width:1.5px;
+    classDef free fill:#ecfdf5,stroke:#10b981,color:#065f46,stroke-width:1.5px;
+    classDef gold fill:#eef2ff,stroke:#6366f1,color:#1e1b4b,stroke-width:1.5px;
+    classDef silver fill:#f0f9ff,stroke:#0ea5e9,color:#0c4a6e,stroke-width:1.5px;
+    classDef ide fill:#fef3c7,stroke:#f59e0b,color:#78350f,stroke-width:1.5px;
+
+    class Start entry;
+    class Q1,Low,Mid gate;
+    class Free free;
+    class OD,OC gold;
+    class OK,CC,CP,ZAI,AC silver;
+    class IDE ide;
 ```
 
 ---
