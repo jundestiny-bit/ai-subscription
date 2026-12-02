@@ -17,6 +17,7 @@
 | **DeepAI / OpenDesign** | `2026-12-02` 官网实时核验 | `deepai.com/pricing` 仍保留 `BLACKFRIDAY`（`data-ends=2026-12-03T23:59:00Z`，北京 `12/04 07:59` 截止）；`open-design.ai/pricing` 仍保留 HTML 常量 `blackFridayEnd=2026-12-05T00:00:00+08:00` | 明日为 DeepAI 最后窗口；OpenDesign 可见文案仍待核 |
 | **评分体系与决策树升级** | `2026-12-02`（自研 5 维度评分） | 建立 5 维度 100 分制评分体系（杠杆性价比 30% / 透明度 20% / 稳定性 20% / 模型覆盖 15% / 生态隐私 15%），完成全部 13 家订阅服务商定级（S/A/B/白嫖/避坑）；同步更新 10 秒决策树，纳入 Synthetic/Chutes/NanoGPT/Kilo Pass 并修正 OpenKodo 37 款与 OpenCode 客户端限制口径 | 评分与选型链路完整覆盖全库 13 家订阅方案 |
 | **全网增补 4 家新兴订阅** | `2026-12-02` 全网检索 + 官网核验 | 新增 **Synthetic**（Go `$9` / Standard `$30` 官网实采）、**Kilo Pass**（`$19/$49/$199`，续订最高赠 40–50%，收 5% 手续费）、**NanoGPT Pro**（`$12/月` 含 60M/周开源池）、**Chutes.ai**（Plus `$10` / Pro `$20` TEE 隐私推理） | 补齐海外隐私 / 无速限 / 周大流量开源订阅拼图 |
+| **与主库 ai_event 双向对齐** | `2026-12-02`（[ai_event](https://github.com/jundestiny-bit/ai_event) 回写） | 主库已同步接入本库 5 维度 100 分制评分体系、13 家订阅与 10 秒决策树；本库同步回写 **AWS Kiro**（50 credits 免费 + Pro `$20`–Power `$200` + 首升 Pro 赠当月剩余免费与 500 trial credits）、**TypingMind**（BYOK 买断 50% off / `BLACKFRIDAY2026` 6 折约 `$79`）、**OpenDesign Go** 5h/7d 用量窗口（PR #7）及 OpenKodo `2026-12-01T23:15:44Z` 时间戳 | 两库数据、评分体系与选型结论保持 100% 一致 |
 
 ---
 

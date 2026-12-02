@@ -1,6 +1,6 @@
 # 💻 编程工具 / 国内 Coding Plan & 免费额度速查
 
-![Last Reviewed](https://img.shields.io/badge/数据复核-2026--11--30-blue?style=flat-square)
+![Last Reviewed](https://img.shields.io/badge/数据复核-2026--12--02-blue?style=flat-square)
 ![Scope](https://img.shields.io/badge/覆盖范围-国际IDE%20%2B%20国内Coding%20Plan%20%2B%20免费额度-10b981?style=flat-square)
 
 > **快速跳转**：[↩ 返回首页](../README.md) · [1. 国际编程工具 / IDE 订阅](#1-国际编程工具--ide-订阅) · [2. 国内 Coding Plan 订阅](#2-国内-coding-plan-订阅) · [3. 订阅制免费额度速查](#3-订阅制免费额度速查)
@@ -9,7 +9,7 @@
 
 ## 1. 国际编程工具 / IDE 订阅
 
-**复核 2026-12-02 ｜ Cursor 已官宣更名为 Grok Build；Amazon Q 停售传闻解除（分功能生命周期停用）**
+**复核 2026-12-02 ｜ Cursor 已官宣更名为 Grok Build；Amazon Q 停售传闻解除（分功能生命周期停用）；新增 AWS Kiro 与 TypingMind**
 
 | 平台 | 价格 / 活动 | 备注 |
 | :--- | :--- | :--- |
@@ -18,6 +18,8 @@
 | **Windsurf / Codeium** | Free $0；Pro $20；Max $200；Teams $80 + $40/席 | 券站称 5 折未验证 |
 | **JetBrains** | 券站称 25% / 20% off | 官方无 2026 黑五公告 |
 | **Amazon Q Developer** | Free：50 agentic requests/月 + 1,000 行 Java 转换；Pro **$19/用户/月**，4,000 行/月 | **非整体停售，而是分功能生命周期**：IDE 插件 `2026-05-15` 停新注册、`2027-04-30` 停支持；GitHub App `2026-11-18` 停新安装、`2027-01-30` 停支持；新团队勿列为首选 |
+| **AWS Kiro** | Free **$0**（**50 credits/月**，免绑卡）；Pro **$20**/月（1,000 credits）；Pro+ **$40**（2,000）；Pro Max **$100**（5,000）；Power **$200**（10,000）；Teams **$20/席·月**（2 席起共享池，500 credits/席，加购 `$0.04/credit`）；**首升 Pro 送当月剩余免费 + 500 trial credits**（12 个月内有效） | [kiro.dev/pricing](https://kiro.dev/pricing/) 12/02 复核；支持按秒折算升级；含开源权重模型与限量 Claude Sonnet；AWS 官方建议 Amazon Q IDE 新用户看此工具 |
+| **TypingMind（BYOK 客户端）** | 官网当前标 **Lifetime 买断 50% off**；Cyber Week 码 `BLACKFRIDAY2026` 曾享 6 折（原 $198 → 约 **$79**，截止以结账页为准） | 纯 BYOK 多模型前端（支持 GPT / Claude / Gemini / DeepSeek + MCP / Artifacts / Canvas + 本地缓存省 90%），**不含 API token 额度** |
 | **Tabnine** | 未公开 | 定价页已跳转 Tricentis，需联系销售；不训练、不保留代码 |
 | **Cline** | **开源免费**，只付推理 credits | Enterprise 定制；BYOK，ZDR 取决于上游 |
 | **Sourcegraph Cody / Amp** | Enterprise 最低 $16K/年 | Amp Enterprise 强制 ZDR/MDR |
@@ -49,6 +51,7 @@
 | **CommandCode** | Glyph Cluster / Flint，各 up to 1,000 req/天 | 另设 $1 GO 试水档 |
 | **Charm Hyper** | 100 credits/月（注册赠 ≈$5） | ⚠️ **存续性待核**（docs Plans 表已不列 Free 档） |
 | **GitHub Copilot** | Free 2,000 次补全/月 | 常驻免费层 |
+| **AWS Kiro** | **50 credits/月**永久免费（免绑卡）+ **首升 Pro 赠当月剩余免费与 500 trial credits**（12 个月内有效） | 含开源权重与限量 Claude Sonnet |
 | **通义灵码** | 体验版 300 credits/月 | 常驻免费层 |
 | **文心快码 Comate** | 标准版永久免费 | 常驻免费层 |
 | **OpenKodo** | **无免费层 / 无体验额度**（官方新手指南明确新账号不再赠送体验额度） | API 需订阅 Go/Pro；37 款价目见 [openkodo-models.md](../openkodo-models.md) |

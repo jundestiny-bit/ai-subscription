@@ -18,6 +18,7 @@
 > - **OpenDesign 黑五加码**｜官方 HTML 常量 `blackFridayEnd=2026-12-05T00:00:00+08:00`（**北京时间 12/05 00:00 截止**，`/pricing` 可见文案仍待核）：Go/Plus 2 倍用量、Pro/Max 10 倍用量，Claude/GPT 低至 8 折（⚠️ 年付仅首年折扣，次年原价）。
 > - **CodingPass 早鸟锁定**｜**2026-12-25 截止**：12/26 起 Go `$10 → $20`、Plus `$30 → $40`、Studio `$249 → $299`；早鸟订阅不中断即永久锁定。
 > - **GitHub Copilot Fusion**｜付费方案使用 Fusion 模型费用 **30% off**，已延长至 **2026-12-31**。
+> - **AWS Kiro 首升 Pro 试用**｜永久免费 **50 credits/月**（免绑卡），首升 Pro 赠当月剩余免费 + **500 trial credits**（12 个月内有效，官网 12/02 复核）。
 > - **Z.ai GLM Coding Plan**｜官方确认常年折扣：**季付 8 折 / 年付 7 折**（Lite 年付 ≈ `$12.60/月`），**GLM-5.4 已全量开放**（1.5× GLM-5.3 额度）。
 > - **OpenKodo 年付「付 10 得 12」**｜常年省 16.7%：Go `$99/年`（`$8.25/月`）、Pro `$199/年`（`$16.58/月`，Pro 40 并发；⚠️ **12/02 最新：在售目录精简为 37 款，已下架 Qwen/Kimi/图像/嵌入**）。
 
@@ -63,10 +64,10 @@
 flowchart LR
     Start(["🎯 10 秒选型入口"]) --> Q1{"💰 月度预算"}
 
-    Q1 -->|"$0 零成本"| Free["🆓 FreeBuff Free (30h/天)<br/>OpenCode 免费(限客户端) · 文心快码"]
+    Q1 -->|"$0 零成本"| Free["🆓 FreeBuff Free (30h/天)<br/>OpenCode 免费(限客户端) · 文心快码 · AWS Kiro Free"]
     Q1 -->|"$9–$12 入门高性价比"| Low{"⚙️ 核心偏好"}
     Q1 -->|"$19–$30 进阶与旗舰"| Mid{"🚀 主要需求"}
-    Q1 -->|"IDE 原生 / 企业"| IDE["💻 Copilot (Fusion 30% off)<br/>Grok Build(原Cursor) · Windsurf · CodeBuddy · Trae"]
+    Q1 -->|"IDE 原生 / 企业"| IDE["💻 Copilot (Fusion 30% off) · AWS Kiro<br/>Grok Build(原Cursor) · Windsurf · CodeBuddy · Trae"]
 
     subgraph Tier10 ["💎 $9–$12 档 · 极客主力"]
         direction TB
@@ -121,7 +122,7 @@ flowchart LR
 
 | 文档 | 内容说明 | 适合场景 |
 | :--- | :--- | :--- |
-| **[docs/coding-plans.md](./docs/coding-plans.md)** | **9 家第三方 Coding Plan 详表 + 避坑警示区** | 查具体档位价格、5h/周/月上限、杠杆率、并发数与黑箱平台预警 |
+| **[docs/coding-plans.md](./docs/coding-plans.md)** | **13 家第三方 Coding Plan 详表 + 避坑警示区** | 查具体档位价格、5h/周/月上限、杠杆率、并发数与黑箱平台预警 |
 | **[docs/models-matrix.md](./docs/models-matrix.md)** | **主流 5 家全量模型价目与热门模型横向对照** | 一页对比 OpenDesign / OpenCode Go / CodingPass / Atlas Cloud / OpenKodo 模型额度与倍率 |
 | **[docs/ide-and-domestic.md](./docs/ide-and-domestic.md)** | **国际 IDE 编程工具 + 国内 Coding Plan + 免费额度速查** | 对比 Copilot、Cursor、Z.ai GLM、通义灵码、CodeBuddy、Trae 等 |
 | **[docs/deals-and-risks.md](./docs/deals-and-risks.md)** | **活动时间线 · 选型矩阵 · 话术避坑 · 待核清单 · 历史缩水记录** | 盯紧截止日期、年付前查平台缩水黑历史、识别虚假黑五话术 |
