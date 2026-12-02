@@ -23,21 +23,37 @@
 
 ---
 
-## 🏆 红黑榜速览
+## 🏆 红黑榜与自研评分体系
 
-| 梯队 | 平台 | 推荐档位 & 价格 | 核心亮点 / 警示 |
-| :---: | :--- | :--- | :--- |
-| 🥇 **S 级主推** | [**OpenDesign**](./docs/coding-plans.md#21-opendesignopen-designai设计-agent--编码混合-5) | Go `$10/月`（年付 `$7/月`） | 最高 `$220` Coding 额度（**22× 杠杆**），工作空间**不限成员数** ⭐ 5★ |
-| 🥇 **S 级主推** | [**OpenCode Go**](./docs/coding-plans.md#22-opencode-console-goopencodeai最透明的额度矩阵-45) | Go `$10/月` / Teams `$20/人` | 额度矩阵全公开，开源模型覆盖广，**限额后 4 款免费模型兜底** ⭐ 4.5★ |
-| 🥈 **A 级精选** | [**OpenKodo**](./docs/coding-plans.md#23-openkodoopenkododev全模型订阅按官方刊例价扣额度) | Go 年付 `$99` / Pro `$199` | **37 款精选模型**（12/02 精简，已下架 Qwen/Kimi）按刊例价 1:1 扣费，Go 20 / **Pro 40 并发**（[全量价目](./openkodo-models.md)） |
-| 🥈 **A 级精选** | [**CodingPass**](./docs/coding-plans.md#24-codingpasscodingpassaiclaude-旗舰中心) | Plus 早鸟 `$30/月` | 唯一主打 **Claude 旗舰**（Opus 5.5 `$200/月` 额度），12/25 早鸟截止 |
-| 🥈 **A 级精选** | [**CommandCode**](./docs/coding-plans.md#25-commandcodecommandcodeai激进低价--充值结转-35) | GO `$1` / GOAT `$10` / Pro `$20` | 充值**永不过期**、Pro 解锁全部旗舰，需留意高峰期延迟与账单核对 ⭐ 3.5★ |
-| 🥈 **A 级精选** | [**Atlas Cloud**](./docs/coding-plans.md#26-atlas-cloud-coding-planatlascloudai机制最像主打四家的竞品) | Lite `$20/月` | **全站唯一公开全部 token 倍率表**，支持 20+ 编程客户端，纯开源 17 款 |
-| 🆓 **白嫖首选** | [**FreeBuff**](./docs/coding-plans.md#27-freebufffreebuffcom广告补贴型按小时计量) | Free `$0` | **30 小时/天**全场最慷慨免费层（⚠️ 含广告补贴，**严禁传敏感代码**） |
-| ⚠️ **避坑警示** | [**Charm Hyper**](./docs/coding-plans.md#31-charm-hyperhypercharmland-1改版同价缩水-7-倍) | Shred Diet `$10/周` | **10.16 改版同价缩水约 7 倍**（日刷→周刷），Shred 存续性待核 ⭐ 1★ |
-| ⚠️ **避坑警示** | [**DeepAI**](./docs/coding-plans.md#32-deepaideepaicom通用全家桶编程非核心) | Pro `$9.99/月`（黑五 `$6.99`） | 仅适合免费/Pro 轻度碰旗舰，**Mega/Giga 编程额度几乎不涨** |
-| 🆕 **隐私 / Agent** | [**Synthetic / Chutes**](./docs/coding-plans.md#四海外新兴高性价比-coding--agent-订阅4-家) | `$9/月` · `$10/月` | **Synthetic Go** 周再生+5×并发；**Chutes Plus** TEE 硬件级隐私推理 |
-| 🆕 **大流量 / 无速限** | [**NanoGPT / Kilo Pass**](./docs/coding-plans.md#四海外新兴高性价比-coding--agent-订阅4-家) | `$12/月` · `$19/月` | **NanoGPT Pro** 60M/周开源池；**Kilo Pass** 无速限+最高 40–50% 续订加赠 |
+<details>
+<summary><b>📐 展开查看：5 维度客观评分体系（满分 100 分，折算 1★–5★）</b></summary>
+
+不盲从外部单一榜单，本仓库按 **2026-12-02 实测口径** 从以下 5 个维度独立评分（外部 [AIPlanHub](https://github.com/HsMirage/AIPlanHub) 星级仅作旁注参考）：
+1. **杠杆与性价比（30 分）**：月费换算等效额度倍数或周/日流量体量。
+2. **透明度与可预期性（20 分）**：倍率/额度矩阵是否全公开、页面与接口是否自洽。
+3. **稳定性与履约口碑（20 分）**：历史缩水/下架频率、延迟表现与账单一致性。
+4. **模型覆盖与旗舰能力（15 分）**：开源主力（DS/GLM/Kimi/Qwen）及 Claude/GPT 旗舰覆盖度。
+5. **生态兼容与隐私安全（15 分）**：多客户端支持、并发上限、ZDR/TEE 隐私或无速限特性。
+
+- **S 级（90–100 / 4.5★–5★）** · **A 级（80–89 / 4.0★–4.4★）** · **B 级（70–79 / 3.5★–3.9★）** · **C 级/观察（60–69 / 3.0★–3.4★）** · **⚠️ 避坑（<60 / ≤2.5★）**
+
+</details>
+
+| 梯队 | 平台 | 综合评分 | 推荐档位 & 价格 | 核心亮点 / 实测扣分项 |
+| :---: | :--- | :---: | :--- | :--- |
+| 🥇 **S 级** | [**OpenDesign**](./docs/coding-plans.md#21-opendesignopen-designai设计-agent--编码混合-5) | **92 / 4.6★**<br/><sub>(外部 5★)</sub> | Go `$10/月`（年付 `$7/月`） | 最高 `$220` Coding 额度（**22× 杠杆**）、不限成员数；扣分项：年付次年原价矛盾、BF 可见文案未渲染 |
+| 🥇 **S 级** | [**OpenCode Go**](./docs/coding-plans.md#22-opencode-console-goopencodeai最透明的额度矩阵-45) | **90 / 4.5★**<br/><sub>(外部 4.5★)</sub> | Go `$10/月` / Teams `$20/人` | 额度矩阵全公开、GLM-5.3 `$200` 超大池；扣分项：免费兜底限 OpenCode 客户端、有缓存干预实测 |
+| 🥈 **A 级** | [**CodingPass**](./docs/coding-plans.md#24-codingpasscodingpassaiclaude-旗舰中心) | **87 / 4.4★** | Plus 早鸟 `$30/月` | 唯一主打 **Claude 旗舰**（Opus 5.5 `$200/月`）、支持 5% 内全退；12/25 早鸟截止后将涨价 |
+| 🥈 **A 级** | [**Synthetic**](./docs/coding-plans.md#四海外新兴高性价比-coding--agent-订阅4-家) | **85 / 4.3★** | Go `$9/月` / Standard `$30/月` | 周再生额度 + 5× 并发 Infinite 模式 + 隐私托管；扣分项：无 Claude/GPT 闭源旗舰 |
+| 🥈 **A 级** | [**Atlas Cloud**](./docs/coding-plans.md#26-atlas-cloud-coding-planatlascloudai机制最像主打四家的竞品) | **83 / 4.2★** | Lite `$20/月` | **全站唯一公开全部 token 倍率表**、支持 20+ 客户端；扣分项：仅 17 款纯开源模型 |
+| 🥈 **A 级** | [**NanoGPT Pro**](./docs/coding-plans.md#四海外新兴高性价比-coding--agent-订阅4-家) | **82 / 4.1★** | Pro `$12/月` | **60M/周**开源超大输入池 + 100 图/天；扣分项：闭源旗舰需另走 PAYG 余额 |
+| 🥈 **A 级** | [**OpenKodo**](./docs/coding-plans.md#23-openkodoopenkododev全模型订阅按官方刊例价扣额度) | **80 / 4.0★** | Go 年付 `$99` / Pro `$199` | 1:1 刊例价无倍率、Pro **40 并发**；扣分项：12/02 砍至 37 款（下架 Qwen/Kimi）、取消新手体验金 |
+| 🥉 **B 级** | [**Kilo Pass**](./docs/coding-plans.md#四海外新兴高性价比-coding--agent-订阅4-家) | **78 / 3.9★** | Starter `$19/月` | **无速率限制** + 续订最高赠 40–50% bonus、通吃 500+ 模型；扣分项：无高倍杠杆，充值收 5% 手续费 |
+| 🥉 **B 级** | [**Chutes.ai**](./docs/coding-plans.md#四海外新兴高性价比-coding--agent-订阅4-家) | **77 / 3.9★** | Plus `$10/月` / Pro `$20/月` | **TEE 硬件级隐私**开源推理 + 超额 6%–10% 折扣；扣分项：控制台日配额透明度待核 |
+| 🥉 **B 级** | [**CommandCode**](./docs/coding-plans.md#25-commandcodecommandcodeai激进低价--充值结转-35) | **74 / 3.7★**<br/><sub>(外部 3.5★)</sub> | GO `$1` / GOAT `$10` / Pro `$20` | 充值永不过期 + Pro 解锁全部旗舰；扣分项：下午延迟 10–40s、账单核对异常、Provider 页消失 |
+| 🆓 **白嫖** | [**FreeBuff**](./docs/coding-plans.md#27-freebufffreebuffcom广告补贴型按小时计量) | **72 / 3.6★** | Free `$0` | **30 小时/天**全场最慷慨免费层；扣分项：广告补贴模式，**ZDR 极高风险严禁传敏感代码** |
+| ⚠️ **避坑** | [**DeepAI**](./docs/coding-plans.md#32-deepaideepaicom通用全家桶编程非核心) | **55 / 2.8★** | Pro `$9.99/月`（黑五 `$6.99`） | 仅适合免费/Pro 轻度碰旗舰；**Mega/Giga 编程额度几乎不涨**，买高档位纯属溢价 |
+| ⚠️ **避坑** | [**Charm Hyper**](./docs/coding-plans.md#31-charm-hyperhypercharmland-1改版同价缩水-7-倍) | **30 / 1.5★**<br/><sub>(外部 1★)</sub> | Shred Diet `$10/周` | **10.16 改版同价缩水约 7 倍**（日刷→周刷）、定价页 JS 空壳、Shred 存续性存疑 |
 
 ---
 
@@ -47,47 +63,55 @@
 flowchart LR
     Start(["🎯 10 秒选型入口"]) --> Q1{"💰 月度预算"}
 
-    Q1 -->|"$0 零成本"| Free["🆓 FreeBuff Free (30h/天)<br/>OpenCode 4款免费 · 文心快码"]
-    Q1 -->|"$10 极客性价比"| Low{"⚙️ 偏好方向"}
-    Q1 -->|"$20–$30 进阶旗舰"| Mid{"🚀 核心需求"}
+    Q1 -->|"$0 零成本"| Free["🆓 FreeBuff Free (30h/天)<br/>OpenCode 免费(限客户端) · 文心快码"]
+    Q1 -->|"$9–$12 入门高性价比"| Low{"⚙️ 核心偏好"}
+    Q1 -->|"$19–$30 进阶与旗舰"| Mid{"🚀 主要需求"}
     Q1 -->|"IDE 原生 / 企业"| IDE["💻 Copilot (Fusion 30% off)<br/>Grok Build(原Cursor) · Windsurf · CodeBuddy · Trae"]
 
-    subgraph Tier10 ["💎 $10 档 · 高杠杆主力"]
+    subgraph Tier10 ["💎 $9–$12 档 · 极客主力"]
         direction TB
-        OD["🥇 OpenDesign Go<br/>$10→$220 · 不限团队人数"]
-        OC["🥇 OpenCode Go<br/>$10→$60+ · 矩阵全公开+兜底"]
-        OK["🥈 OpenKodo Go 年付<br/>$8.25/月 · 37款无倍率+20并发"]
-        CC["🥈 CommandCode<br/>GO $1试水 · GOAT $10结转"]
+        OD["🥇 OpenDesign Go · 4.6★<br/>$10→$220 · 不限团队人数"]
+        OC["🥇 OpenCode Go · 4.5★<br/>$10→$60+ · 矩阵透明/GLM-5.3"]
+        SYN["🥈 Synthetic / Chutes · 4.3★/3.9★<br/>$9周再生5×并发 / $10 TEE隐私"]
+        NANO["🥈 NanoGPT Pro · 4.1★<br/>$12/月 · 60M/周开源大流量"]
+        OK["🥈 OpenKodo Go 年付 · 4.0★<br/>$8.25/月 · 37款DS/GLM/GPT"]
+        CC["🥉 CommandCode · 3.7★<br/>GO $1试水 · GOAT $10结转"]
     end
 
-    subgraph Tier20 ["🔥 $20–$30 档 · 旗舰与生态"]
+    subgraph Tier20 ["🔥 $19–$30 档 · 旗舰与生态"]
         direction TB
-        CP["🥈 CodingPass Plus<br/>$30早鸟 · Claude Opus 5.5 $200"]
+        CP["🥈 CodingPass Plus · 4.4★<br/>$30早鸟 · Claude Opus 5.5 $200"]
         ZAI["🥈 Z.ai GLM Plan<br/>年付7折 · GLM-5.4 1.5×额度"]
-        AC["🥈 Atlas Cloud Lite<br/>$20 · 倍率全公开+20+客户端"]
+        AC["🥈 Atlas Cloud Lite · 4.2★<br/>$20 · 倍率全公开+20+客户端"]
+        KILO["🥉 Kilo Pass Starter · 3.9★<br/>$19 · 无速限+最高50%续订加赠"]
     end
 
-    Low -->|"开源主力 + 团队共享"| OD
-    Low -->|"高透明 + 免费兜底"| OC
-    Low -->|"全模型 + 统一Key"| OK
-    Low -->|"低价试水 + API端点"| CC
+    Low -->|"最高杠杆 + 团队共享"| OD
+    Low -->|"透明矩阵 + GLM-5.3"| OC
+    Low -->|"ZDR隐私 / TEE硬件隔离"| SYN
+    Low -->|"60M/周开源大流量"| NANO
+    Low -->|"DS/GLM/GPT + Pro 40并发"| OK
+    Low -->|"$1试水 + 充值永不过期"| CC
 
     Mid -->|"重度 Claude 旗舰"| CP
-    Mid -->|"GLM-5.4 / 国内工具"| ZAI
-    Mid -->|"精算倍率 + 多客户端"| AC
+    Mid -->|"GLM-5.4 / 国内生态"| ZAI
+    Mid -->|"精算倍率 + 20+客户端"| AC
+    Mid -->|"无速限 + 500+模型加赠"| KILO
 
     classDef entry fill:#4f46e5,stroke:#4338ca,color:#ffffff,stroke-width:2px,rx:12,ry:12;
     classDef gate fill:#f8fafc,stroke:#64748b,color:#0f172a,stroke-width:1.5px;
     classDef free fill:#ecfdf5,stroke:#10b981,color:#065f46,stroke-width:1.5px;
     classDef gold fill:#eef2ff,stroke:#6366f1,color:#1e1b4b,stroke-width:1.5px;
     classDef silver fill:#f0f9ff,stroke:#0ea5e9,color:#0c4a6e,stroke-width:1.5px;
+    classDef bronze fill:#f8fafc,stroke:#94a3b8,color:#334155,stroke-width:1.5px;
     classDef ide fill:#fef3c7,stroke:#f59e0b,color:#78350f,stroke-width:1.5px;
 
     class Start entry;
     class Q1,Low,Mid gate;
     class Free free;
     class OD,OC gold;
-    class OK,CC,CP,ZAI,AC silver;
+    class SYN,NANO,OK,CP,ZAI,AC silver;
+    class CC,KILO bronze;
     class IDE ide;
 ```
 

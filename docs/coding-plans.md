@@ -273,9 +273,9 @@
 
 > **复核 2026-12-02（全网检索增补）**：以下 4 家为海外开发者社区（Cline / Roo Code / OpenCode 生态）高频使用的高性价比订阅制服务商，主打**隐私零留存、每周大流量开源池或无速率限制加赠**，与前文 9 家形成互补。
 
-| 平台 | 核心档位与价格 | 计费与额度机制 | 核心优势 | 注意事项 / 边界 |
-| :--- | :--- | :--- | :--- | :--- |
-| **[Synthetic](https://synthetic.new/pricing)** | **Go `$9/月`** · **Standard `$30/月`**（官网 12/02 实采） | 额度**按周再生** + 折扣模型费率；超额支持按 API 价继续用 | 专为编程 Agent 优化；含 Web Search API、Fast/Infinite 模式（5× 并发）与隐私托管 | 仅覆盖开源/托管模型，无 Claude/GPT 旗舰 |
-| **[Kilo Pass](https://kilo.ai/pricing)** | **Starter `$19/月`** · **Pro `$49/月`** · **Expert `$199/月`** | 1:1 转为付费 credits + **连续订阅额外赠最高 40%–50% bonus**（如 `$19` 最高可用 `~$26.60`） | **无日/周/月速率限制**；通吃 Kilo IDE/CLI/Gateway 500+ 模型按官方刊例扣 | 官网明确对信用购买收 **5% 手续费**（如 `$20` 实付 `$21`） |
-| **[NanoGPT Pro](https://nano-gpt.com/subscription)** | **Pro `$12/月`**（原 `$8/月` 已调价） | 每周 **60M 输入 token** 开源模型池 + 每日 100 张图 + 其它文本模型 5% 折扣 | 周配额极大，适合高频重度跑开源代码模型 | Claude/GPT/Gemini 闭源旗舰仍按 PAYG 余额扣费，不在 60M 池内 |
-| **[Chutes.ai](https://chutes.ai/pricing)** | **Plus `$10/月`** · **Pro `$20/月`** | 捆绑每日请求配额 + 超额 PAYG 享 **6% / 10% 折扣** | **硬件级 TEE 隐私推理**（DeepSeek V4.1 Flash / GLM-5.3 / Qwen3.8 / Kimi K3 等） | 主打开源无审查/TEE，具体每日配额细节需登录后在控制台核对 |
+| 平台 | 综合评分 | 核心档位与价格 | 计费与额度机制 | 核心优势 | 注意事项 / 边界 |
+| :--- | :---: | :--- | :--- | :--- | :--- |
+| **[Synthetic](https://synthetic.new/pricing)** | **85 / 4.3★** | **Go `$9/月`** · **Standard `$30/月`**（官网 12/02 实采） | 额度**按周再生** + 折扣模型费率；超额支持按 API 价继续用 | 专为编程 Agent 优化；含 Web Search API、Fast/Infinite 模式（5× 并发）与隐私托管 | 仅覆盖开源/托管模型，无 Claude/GPT 旗舰 |
+| **[Kilo Pass](https://kilo.ai/pricing)** | **78 / 3.9★** | **Starter `$19/月`** · **Pro `$49/月`** · **Expert `$199/月`** | 1:1 转为付费 credits + **连续订阅额外赠最高 40%–50% bonus**（如 `$19` 最高可用 `~$26.60`） | **无日/周/月速率限制**；通吃 Kilo IDE/CLI/Gateway 500+ 模型按官方刊例扣 | 官网明确对信用购买收 **5% 手续费**（如 `$20` 实付 `$21`） |
+| **[NanoGPT Pro](https://nano-gpt.com/subscription)** | **82 / 4.1★** | **Pro `$12/月`**（原 `$8/月` 已调价） | 每周 **60M 输入 token** 开源模型池 + 每日 100 张图 + 其它文本模型 5% 折扣 | 周配额极大，适合高频重度跑开源代码模型 | Claude/GPT/Gemini 闭源旗舰仍按 PAYG 余额扣费，不在 60M 池内 |
+| **[Chutes.ai](https://chutes.ai/pricing)** | **77 / 3.9★** | **Plus `$10/月`** · **Pro `$20/月`** | 捆绑每日请求配额 + 超额 PAYG 享 **6% / 10% 折扣** | **硬件级 TEE 隐私推理**（DeepSeek V4.1 Flash / GLM-5.3 / Qwen3.8 / Kimi K3 等） | 主打开源无审查/TEE，具体每日配额细节需登录后在控制台核对 |
