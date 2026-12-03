@@ -45,10 +45,10 @@
 | 🥇 **S 级** | [**OpenDesign**](./docs/coding-plans.md#21-opendesignopen-designai设计-agent--编码混合-5) | **92 / 4.6★**<br/><sub>(外部 5★)</sub> | Go `$10/月`（年付 `$7/月`） | 最高 `$220` Coding 额度（**22× 杠杆**）、不限成员数；扣分项：年付次年原价矛盾、BF 可见文案未渲染 |
 | 🥇 **S 级** | [**OpenCode Go**](./docs/coding-plans.md#22-opencode-console-goopencodeai最透明的额度矩阵-45) | **90 / 4.5★**<br/><sub>(外部 4.5★)</sub> | Go `$10/月` / Teams `$20/人` | 额度矩阵全公开、GLM-5.3 `$200` 超大池；扣分项：免费兜底限 OpenCode 客户端、有缓存干预实测 |
 | 🥈 **A 级** | [**CodingPass**](./docs/coding-plans.md#24-codingpasscodingpassaiclaude-旗舰中心) | **87 / 4.4★** | Plus 早鸟 `$30/月` | 唯一主打 **Claude 旗舰**（Opus 5.5 `$200/月`）、支持 5% 内全退；12/25 早鸟截止后将涨价 |
+| 🥈 **A 级** | [**OpenKodo**](./docs/coding-plans.md#23-openkodoopenkododev全模型订阅按官方刊例价扣额度) | **86 / 4.3★** | Go 年付 `$99` / Pro `$199` / Max `$99/月` | **12/03 重磅升级**：**取消单模型上限**（全池共享）、回归 Claude 3 剑客、Pro 40 并发（共 36 款，GPT/混元降价） |
 | 🥈 **A 级** | [**Synthetic**](./docs/coding-plans.md#四海外新兴高性价比-coding--agent-订阅4-家) | **85 / 4.3★** | Go `$9/月` / Standard `$30/月` | 周再生额度 + 5× 并发 Infinite 模式 + 隐私托管；扣分项：无 Claude/GPT 闭源旗舰 |
 | 🥈 **A 级** | [**Atlas Cloud**](./docs/coding-plans.md#26-atlas-cloud-coding-planatlascloudai机制最像主打四家的竞品) | **83 / 4.2★** | Lite `$20/月` | **全站唯一公开全部 token 倍率表**、支持 20+ 客户端；扣分项：仅 17 款纯开源模型 |
 | 🥈 **A 级** | [**NanoGPT Pro**](./docs/coding-plans.md#四海外新兴高性价比-coding--agent-订阅4-家) | **82 / 4.1★** | Pro `$12/月` | **60M/周**开源超大输入池 + 100 图/天；扣分项：闭源旗舰需另走 PAYG 余额 |
-| 🥈 **A 级** | [**OpenKodo**](./docs/coding-plans.md#23-openkodoopenkododev全模型订阅按官方刊例价扣额度) | **86 / 4.3★** | Go 年付 `$99` / Pro `$199` / Max `$99/月` | **12/03 重磅升级**：**取消单模型上限**（全池共享）、回归 Claude 3 剑客、Pro 40 并发（共 36 款，GPT/混元降价） |
 | 🥉 **B 级** | [**Kilo Pass**](./docs/coding-plans.md#四海外新兴高性价比-coding--agent-订阅4-家) | **78 / 3.9★** | Starter `$19/月` | **无速率限制** + 续订最高赠 40–50% bonus、通吃 500+ 模型；扣分项：无高倍杠杆，充值收 5% 手续费 |
 | 🥉 **B 级** | [**Chutes.ai**](./docs/coding-plans.md#四海外新兴高性价比-coding--agent-订阅4-家) | **77 / 3.9★** | Plus `$10/月` / Pro `$20/月` | **TEE 硬件级隐私**开源推理 + 超额 6%–10% 折扣；扣分项：控制台日配额透明度待核 |
 | 🥉 **B 级** | [**CommandCode**](./docs/coding-plans.md#25-commandcodecommandcodeai激进低价--充值结转-35) | **74 / 3.7★**<br/><sub>(外部 3.5★)</sub> | GO `$1` / GOAT `$10` / Pro `$20` | 充值永不过期 + Pro 解锁全部旗舰；扣分项：下午延迟 10–40s、账单核对异常、Provider 页消失 |
@@ -73,9 +73,9 @@ flowchart LR
         direction TB
         OD["🥇 OpenDesign Go · 4.6★<br/>$10→$220 · 不限团队人数"]
         OC["🥇 OpenCode Go · 4.5★<br/>$10→$60+ · 矩阵透明/GLM-5.3"]
+        OK["🥈 OpenKodo Go 年付 · 4.3★<br/>$8.25/月 · 无单模型上限/36款"]
         SYN["🥈 Synthetic / Chutes · 4.3★/3.9★<br/>$9周再生5×并发 / $10 TEE隐私"]
         NANO["🥈 NanoGPT Pro · 4.1★<br/>$12/月 · 60M/周开源大流量"]
-        OK["🥈 OpenKodo Go 年付 · 4.3★<br/>$8.25/月 · 无单模型上限/36款"]
         CC["🥉 CommandCode · 3.7★<br/>GO $1试水 · GOAT $10结转"]
     end
 
@@ -89,9 +89,9 @@ flowchart LR
 
     Low -->|"最高杠杆 + 团队共享"| OD
     Low -->|"透明矩阵 + GLM-5.3"| OC
+    Low -->|"Claude/GPT/DS + 无单模型上限"| OK
     Low -->|"ZDR隐私 / TEE硬件隔离"| SYN
     Low -->|"60M/周开源大流量"| NANO
-    Low -->|"DS/GLM/GPT + Pro 40并发"| OK
     Low -->|"$1试水 + 充值永不过期"| CC
 
     Mid -->|"重度 Claude 旗舰"| CP
