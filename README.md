@@ -1,7 +1,7 @@
 # ⚡ ai-subscription — 高性价比 AI 订阅制精选榜
 
-![Last Reviewed](https://img.shields.io/badge/数据复核-2026--12--02-blue?style=flat-square)
-![Synced](https://img.shields.io/badge/专题同步-2026--12--02-6366f1?style=flat-square)
+![Last Reviewed](https://img.shields.io/badge/数据复核-2026--12--03-blue?style=flat-square)
+![Synced](https://img.shields.io/badge/专题同步-2026--12--03-6366f1?style=flat-square)
 ![Focus](https://img.shields.io/badge/聚焦方向-高性价比订阅制%20%2F%20Coding%20Plan-10b981?style=flat-square)
 ![Avoid Pitfalls](https://img.shields.io/badge/避坑专栏-缩水与黑箱预警-ef4444?style=flat-square)
 
@@ -10,17 +10,17 @@
 
 ---
 
-## 🔥 近期仍有效的订阅制活动窗口（截至 2026-12-02）
+## 🔥 近期仍有效的订阅制活动窗口（截至 2026-12-03）
 
 > [!IMPORTANT]
 > **12 月正在进行 / 即将截止的高性价比机会（按截止时间排序）**
-> - **DeepAI `BLACKFRIDAY`（30% off）**｜官方 HTML 明确 `data-ends=2026-12-03T23:59:00Z`（**北京时间 12/04 07:59 截止，明日最后窗口**）：Pro 首月 `$6.99` / 首年 `$62.99`（仅建议用于轻度碰顶级旗舰，编程额度各档几乎不涨）。
-> - **OpenDesign 黑五加码**｜官方 HTML 常量 `blackFridayEnd=2026-12-05T00:00:00+08:00`（**北京时间 12/05 00:00 截止**，`/pricing` 可见文案仍待核）：Go/Plus 2 倍用量、Pro/Max 10 倍用量，Claude/GPT 低至 8 折（⚠️ 年付仅首年折扣，次年原价）。
+> - **DeepAI `BLACKFRIDAY`（30% off）**｜官方 HTML 明确 `data-ends=2026-12-03T23:59:00Z`（**北京时间 12/04 07:59 截止，最后 24 小时**）：Pro 首月 `$6.99` / 首年 `$62.99`（仅建议用于轻度碰顶级旗舰，编程额度各档几乎不涨）。
+> - **OpenDesign 黑五加码**｜官方 HTML 常量 `blackFridayEnd=2026-12-05T00:00:00+08:00`（**北京时间 12/05 00:00 截止**，`/pricing` 可见文案仍待核）：Go/Plus 2 倍用量、Pro/Max 10 倍用量，Claude/GPT 低至 8 折（⚠️ 年付仅首年折扣，次年原价；Go 另受 `5h` 与 `7d` 窗口限制）。
 > - **CodingPass 早鸟锁定**｜**2026-12-25 截止**：12/26 起 Go `$10 → $20`、Plus `$30 → $40`、Studio `$249 → $299`；早鸟订阅不中断即永久锁定。
 > - **GitHub Copilot Fusion**｜付费方案使用 Fusion 模型费用 **30% off**，已延长至 **2026-12-31**。
 > - **AWS Kiro 首升 Pro 试用**｜永久免费 **50 credits/月**（免绑卡），首升 Pro 赠当月剩余免费 + **500 trial credits**（12 个月内有效，官网 12/02 复核）。
 > - **Z.ai GLM Coding Plan**｜官方确认常年折扣：**季付 8 折 / 年付 7 折**（Lite 年付 ≈ `$12.60/月`），**GLM-5.4 已全量开放**（1.5× GLM-5.3 额度）。
-> - **OpenKodo 年付「付 10 得 12」**｜常年省 16.7%：Go `$99/年`（`$8.25/月`）、Pro `$199/年`（`$16.58/月`，Pro 40 并发；⚠️ **12/02 最新：在售目录精简为 37 款，已下架 Qwen/Kimi/图像/嵌入**）。
+> - **OpenKodo（12/03 接口大调）**｜在售 **36 款**（18 聊天 + 18 视频）：**Claude Fable 5.2 / Opus 5.5 / Sonnet 5.5 与 V4.1 Flash Eco 回归**，GPT 精简为 3 款且大幅降价，`model_limits` 已清空为 `{}`；Go `$99/年`（20 并发）、Pro `$199/年`（40 并发）。
 
 ---
 
@@ -48,7 +48,7 @@
 | 🥈 **A 级** | [**Synthetic**](./docs/coding-plans.md#四海外新兴高性价比-coding--agent-订阅4-家) | **85 / 4.3★** | Go `$9/月` / Standard `$30/月` | 周再生额度 + 5× 并发 Infinite 模式 + 隐私托管；扣分项：无 Claude/GPT 闭源旗舰 |
 | 🥈 **A 级** | [**Atlas Cloud**](./docs/coding-plans.md#26-atlas-cloud-coding-planatlascloudai机制最像主打四家的竞品) | **83 / 4.2★** | Lite `$20/月` | **全站唯一公开全部 token 倍率表**、支持 20+ 客户端；扣分项：仅 17 款纯开源模型 |
 | 🥈 **A 级** | [**NanoGPT Pro**](./docs/coding-plans.md#四海外新兴高性价比-coding--agent-订阅4-家) | **82 / 4.1★** | Pro `$12/月` | **60M/周**开源超大输入池 + 100 图/天；扣分项：闭源旗舰需另走 PAYG 余额 |
-| 🥈 **A 级** | [**OpenKodo**](./docs/coding-plans.md#23-openkodoopenkododev全模型订阅按官方刊例价扣额度) | **80 / 4.0★** | Go 年付 `$99` / Pro `$199` | 1:1 刊例价无倍率、Pro **40 并发**；扣分项：12/02 砍至 37 款（下架 Qwen/Kimi）、取消新手体验金 |
+| 🥈 **A 级** | [**OpenKodo**](./docs/coding-plans.md#23-openkodoopenkododev全模型订阅按官方刊例价扣额度) | **80 / 4.0★** | Go 年付 `$99` / Pro `$199` | 1:1 扣费、Pro **40 并发**；12/03 回归 **Claude 3 剑客与 Flash Eco**（共 36 款，GPT/混元降价，`model_limits` 清空待核） |
 | 🥉 **B 级** | [**Kilo Pass**](./docs/coding-plans.md#四海外新兴高性价比-coding--agent-订阅4-家) | **78 / 3.9★** | Starter `$19/月` | **无速率限制** + 续订最高赠 40–50% bonus、通吃 500+ 模型；扣分项：无高倍杠杆，充值收 5% 手续费 |
 | 🥉 **B 级** | [**Chutes.ai**](./docs/coding-plans.md#四海外新兴高性价比-coding--agent-订阅4-家) | **77 / 3.9★** | Plus `$10/月` / Pro `$20/月` | **TEE 硬件级隐私**开源推理 + 超额 6%–10% 折扣；扣分项：控制台日配额透明度待核 |
 | 🥉 **B 级** | [**CommandCode**](./docs/coding-plans.md#25-commandcodecommandcodeai激进低价--充值结转-35) | **74 / 3.7★**<br/><sub>(外部 3.5★)</sub> | GO `$1` / GOAT `$10` / Pro `$20` | 充值永不过期 + Pro 解锁全部旗舰；扣分项：下午延迟 10–40s、账单核对异常、Provider 页消失 |
@@ -75,7 +75,7 @@ flowchart LR
         OC["🥇 OpenCode Go · 4.5★<br/>$10→$60+ · 矩阵透明/GLM-5.3"]
         SYN["🥈 Synthetic / Chutes · 4.3★/3.9★<br/>$9周再生5×并发 / $10 TEE隐私"]
         NANO["🥈 NanoGPT Pro · 4.1★<br/>$12/月 · 60M/周开源大流量"]
-        OK["🥈 OpenKodo Go 年付 · 4.0★<br/>$8.25/月 · 37款DS/GLM/GPT"]
+        OK["🥈 OpenKodo Go 年付 · 4.0★<br/>$8.25/月 · 36款含Claude/GPT/DS"]
         CC["🥉 CommandCode · 3.7★<br/>GO $1试水 · GOAT $10结转"]
     end
 

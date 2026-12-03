@@ -4,16 +4,16 @@
 
 **基于 `openkodo.dev` 公开接口 `api/public/plans` 的全量模型定价、限额与倍率快照**
 
-[![Snapshot](https://img.shields.io/badge/快照日期-2026--12--02-2563eb?style=flat-square)](./openkodo-models.md)
-[![API Updated](https://img.shields.io/badge/接口更新-2026--12--01%2023%3A15Z-0891b2?style=flat-square)](https://api.openkodo.dev/api/public/plans)
-[![Models](https://img.shields.io/badge/在售模型-37%20款-16a34a?style=flat-square)](#1-聊天模型19-款)
+[![Snapshot](https://img.shields.io/badge/快照日期-2026--12--03-2563eb?style=flat-square)](./openkodo-models.md)
+[![API Updated](https://img.shields.io/badge/接口更新-2026--12--03%2000%3A13Z-0891b2?style=flat-square)](https://api.openkodo.dev/api/public/plans)
+[![Models](https://img.shields.io/badge/在售模型-36%20款-16a34a?style=flat-square)](#1-聊天模型18-款)
 [![Concurrency](https://img.shields.io/badge/并发配额-Go%2020%20%2F%20Pro%2040-7c3aed?style=flat-square)](#5-更新与巡检提示)
 
 [🏠 仓库首页](./README.md) · [📊 5家全量模型对照](./docs/models-matrix.md) · [📝 变更记录](./changelog.md) · [↩️ 返回 OpenKodo 详表](./docs/coding-plans.md#23-openkodoopenkododev全模型订阅按官方刊例价扣额度)
 
 ---
 
-**本页目录**：[1. 聊天模型（19）](#1-聊天模型19-款) · [2. 图像模型（0）](#2-图像模型0-款1201-已全部下架) · [3. 视频模型（18）](#3-视频模型18-款) · [4. 嵌入模型（0）](#4-嵌入模型0-款1201-已全部下架) · [5. 更新与巡检提示](#5-更新与巡检提示)
+**本页目录**：[1. 聊天模型（18）](#1-聊天模型18-款) · [2. 图像模型（0）](#2-图像模型0-款1201-已全部下架) · [3. 视频模型（18）](#3-视频模型18-款) · [4. 嵌入模型（0）](#4-嵌入模型0-款1201-已全部下架) · [5. 更新与巡检提示](#5-更新与巡检提示)
 
 </div>
 
@@ -25,35 +25,34 @@
 > - **峰谷价字段（12-01 / 12-02 复核）**：当前聊天模型仅 `deepseek-v4-pro-0813`（`0.66 / 1.98`，cache 读 `0.022`）与 `hy4-flash`（`0.18 / 0.72`，cache 读 `0.004`）保留非零 `offpeak_*` 字段（`deepseek-v4.1-flash-1017` 的 `offpeak_*` 已于 11-30 15:17Z 清零，`deepseek-v4.1-flash-economy` 已下架）。接口仍未返回峰谷时段定义（此前工作日 `UTC 01:00–04:00`、`06:00–10:00` 仅作历史参考 / 🔍 待核）。
 > - **长上下文**：GPT 8 款模型的 `high_rate_threshold_tokens` 为 `272,000`，超过阈值按 `high_*` 字段计价，下表展示基准价。
 > - **单模型限额**：`Go 月上限` / `Go 5h 次` 均为 **Go** 档配额；Pro 档以 `model_limits_detail.pro` 为准——除 `hy4` 为 **×2.5**（`$150` / `6,000 次`）外，其余模型均为 **×2**。
-> - **目录构成（`2026-12-02` 快照）**：共计 **37 款** = `19` 聊天 + `18` 视频（原 4 款图像与 2 款嵌入模型已于 `2026-12-01` 接口更新中全部下架）。
+> - **目录构成（`2026-12-03` 快照）**：共计 **36 款** = `18` 聊天 + `18` 视频（`12/03 00:13Z` 接口更新：`Claude Fable 5.2 / Opus 5.5 / Sonnet 5.5` 与 `deepseek-v4.1-flash-economy` 回归，GPT 精简为 3 款且与混元 4 系列大幅降价；`model_limits` 与 `model_limits_detail` 已清空为 `{}`）。
 
 ---
 
-## 1. 聊天模型（19 款）
+## 1. 聊天模型（18 款）
 
-| 模型 ID | 厂商 | 输入 / 输出 ($/M) | cache 读 | cache 写 | 上下文 | Go 月上限 ($) | Go 5h 次 |
-| :--- | :--- | ---: | ---: | ---: | ---: | ---: | ---: |
-| `deepseek-v4-pro-0813` | DeepSeek | `1.32 / 3.96` | 0.044 | — | 1,000,000 | 17 | 1,210 |
-| `deepseek-v4.1-flash-1017` | DeepSeek | `0.30 / 1.20` | 0.006 | — | 1,000,000 | 100 | 56,400 |
-| `glm-5.2` | GLM | `1.40 / 4.40` | 0.26 | — | 1,000,000 | 66 | 957 |
-| `glm-5.3` | GLM | `1.40 / 4.40` | 0.26 | — | 1,000,000 | 100 | 1,450 |
-| `glm-5.3-flash` | GLM | `0.15 / 0.50` | 0.03 | — | 1,000,000 | 66 | 7,700 |
-| `glm-5.3-flashx` | GLM | `0.3944 / 1.3803` | 0.1124 | — | 131,072 | 66 | 7,700 |
-| `gpt-5.6-sol` | GPT | `4.00 / 20.00` | 0.40 | 5.00 | 1,052,672 | 17 | 900 |
-| `gpt-5.6-terra` | GPT | `2.00 / 12.00` | 0.20 | 2.50 | 1,052,672 | 17 | 1,200 |
-| `gpt-6-astra` | GPT | `10.00 / 50.00` | 1.00 | 12.50 | 1,052,672 | 10 | 700 |
-| `gpt-6-sol` | GPT | `2.00 / 10.00` | 0.20 | 2.50 | 1,052,672 | 17 | 1,200 |
-| `gpt-6.1-sol` | GPT | `2.00 / 10.00` | 0.10 | 2.50 | 1,052,672 | 17 | 1,200 |
-| `gpt-6.1-terra` | GPT | `1.00 / 5.00` | 0.05 | 1.25 | 1,050,000 | 17 | 1,200 |
-| `gpt-6.2-astra` | GPT | `8.00 / 40.00` | 0.40 | 10.00 | 1,052,672 | 10 | 700 |
-| `gpt-6.2-sol` | GPT | `2.00 / 10.00` | 0.10 | 2.50 | 1,052,672 | 17 | 1,200 |
-| `hy4` | Hunyuan | `6.00 / 18.00` | 0.30 | — | 262,144 | 60 | 2,400 |
-| `hy4-flash` | Hunyuan | `0.50 / 2.00` | 0.02 | — | 1,000,000 | 30 | 3,500 |
-| `MiniMax-M2.7` | MiniMax | `0.30 / 1.20` | 0.06 | — | 1,000,000 | 17 | 726 |
-| `MiniMax-M2.7-highspeed` | MiniMax | `0.60 / 2.40` | 0.06 | — | 1,000,000 | 17 | 363 |
-| `MiniMax-M3` | MiniMax | `0.60 / 2.40` | 0.12 | — | 1,000,000 | 66 | 3,850 |
+| 模型 ID | 厂商 | 输入 / 输出 ($/M) | cache 写 ($/M) | 12/03 状态 |
+| :--- | :--- | ---: | ---: | :--- |
+| `claude-fable-5-2` | Anthropic | `8.0000 / 40.0000` | 10.0000 | 🆕 12/03 回归 |
+| `claude-opus-5-5` | Anthropic | `4.0000 / 20.0000` | 5.0000 | 🆕 12/03 回归 |
+| `claude-sonnet-5-5` | Anthropic | `2.0000 / 10.0000` | 2.5000 | 🆕 12/03 回归 |
+| `deepseek-v4-pro-0813` | DeepSeek | `1.3200 / 3.9600` | — | 在售 |
+| `deepseek-v4.1-flash-1017` | DeepSeek | `0.3000 / 1.2000` | — | 在售 |
+| `deepseek-v4.1-flash-economy` | DeepSeek | `0.2400 / 0.9600` | — | 🆕 12/03 回归 |
+| `glm-5.2` | GLM | `1.4000 / 4.4000` | — | 在售 |
+| `glm-5.3` | GLM | `1.4000 / 4.4000` | — | 在售 |
+| `glm-5.3-flash` | GLM | `0.1500 / 0.5000` | — | 在售 |
+| `glm-5.3-flashx` | GLM | `0.3944 / 1.3803` | — | 在售 |
+| `gpt-6.1-terra` | GPT | `0.1389 / 0.6944` | 0.0434 | ⬇️ 降价 |
+| `gpt-6.2-astra` | GPT | `1.1111 / 5.5556` | 0.3472 | ⬇️ 降价 |
+| `gpt-6.2-sol` | GPT | `0.2778 / 1.3889` | 0.0868 | ⬇️ 降价 |
+| `hy4` | Hunyuan | `0.8333 / 2.5000` | — | ⬇️ 降价 |
+| `hy4-flash` | Hunyuan | `0.0694 / 0.2778` | — | ⬇️ 降价 |
+| `MiniMax-M2.7` | MiniMax | `0.3000 / 1.2000` | — | 在售 |
+| `MiniMax-M2.7-highspeed` | MiniMax | `0.6000 / 2.4000` | — | 在售 |
+| `MiniMax-M3` | MiniMax | `0.6000 / 2.4000` | — | 在售 |
 
-> **厂商分布**：GPT `8` / GLM `4` / MiniMax `3` / DeepSeek `2` / Hunyuan `2`（合计 **19** 款；原 Qwen `5` 款、Kimi `3` 款、`deepseek-v4.1-flash-economy`、`MiniMax-M3.1-Flash` 已于 `12-01` 下架）。注：`glm-5.3-flashx` 接口精确值为 `394,366 / 1,380,280` micros（cache 读 `112,394` micros）。
+> **厂商分布（18 款）**：GLM `4` / Anthropic `3` / DeepSeek `3` / GPT `3` / MiniMax `3` / Hunyuan `2`。注：当前接口 `model_limits` 与 `model_limits_detail` 均为 `{}`，单模型独立限额待官方恢复返回后补充。
 
 ---
 

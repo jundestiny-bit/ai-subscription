@@ -9,7 +9,7 @@
 
 ## 1. 国际编程工具 / IDE 订阅
 
-**复核 2026-12-02 ｜ Cursor 已官宣更名为 Grok Build；Amazon Q 停售传闻解除（分功能生命周期停用）；新增 AWS Kiro 与 TypingMind**
+**复核 2026-12-03 ｜ Cursor 已官宣更名为 Grok Build；Amazon Q 停售传闻解除（分功能生命周期停用）；已收录 AWS Kiro 与 TypingMind**
 
 | 平台 | 价格 / 活动 | 备注 |
 | :--- | :--- | :--- |
@@ -50,6 +50,7 @@
 | **OpenCode** | 4 款不限量免费模型（Beam / HungerG / Hy4 flash / Iceman） | ⚠️ **仅限 OpenCode 客户端**（外部调用返回 `403`） |
 | **CommandCode** | Glyph Cluster / Flint，各 up to 1,000 req/天 | 另设 $1 GO 试水档 |
 | **Charm Hyper** | 100 credits/月（注册赠 ≈$5） | ⚠️ **存续性待核**（docs Plans 表已不列 Free 档） |
+| **AWS Kiro** | **50 credits/月（永久免费，免绑卡）** | 首升 Pro 再赠 500 trial credits |
 | **GitHub Copilot** | Free 2,000 次补全/月 | 常驻免费层 |
 | **AWS Kiro** | **50 credits/月**永久免费（免绑卡）+ **首升 Pro 赠当月剩余免费与 500 trial credits**（12 个月内有效） | 含开源权重与限量 Claude Sonnet |
 | **通义灵码** | 体验版 300 credits/月 | 常驻免费层 |
