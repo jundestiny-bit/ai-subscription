@@ -58,7 +58,7 @@
 | :---: | :--- | :---: | :--- | :--- |
 | 🥇 **S 级** | [**OpenDesign**](./docs/coding-plans.md#21-opendesignopen-designai设计-agent--编码混合-5) | **92 / 4.6★**<br/><sub>(外部 5★)</sub> | Go `$10/月`（年付 `$7/月`） | 最高 `$220` Coding 额度（**22× 杠杆**）、不限成员数；扣分项：年付次年原价矛盾、BF 可见文案未渲染 |
 | 🥇 **S 级** | [**OpenCode Go**](./docs/coding-plans.md#22-opencode-console-goopencodeai最透明的额度矩阵-45) | **90 / 4.5★**<br/><sub>(外部 4.5★)</sub> | Go `$10/月` / Teams `$20/人` | 额度矩阵全公开、GLM-5.3 `$200` 超大池；扣分项：免费兜底限 OpenCode 客户端、有缓存干预实测 |
-| 🥈 **A 级** | [**OpenKodo**](./docs/coding-plans.md#23-openkodoopenkododev无单模型上限共享池含暗倍率) | **89 / 4.5★** | Go `$9.9` / Pro **`$19.9`** / Max `$99` | **12/03 取消单模型上限** + Pro **40 并发**；⚠️ **近期调整频繁、存在暗倍率且数据可能不准，订阅前请在官网核实最新数据** |
+| ⏸️ **观察** | [**OpenKodo**](./docs/coding-plans.md#23-openkodoopenkododev无单模型上限共享池含暗倍率) | ~~89 / 4.5★~~<br/><sub>(暂不参与评分)</sub> | Go `$9.9` / Pro **`$19.9`** / Max `$99` | **12/03 取消单模型上限** + Pro **40 并发**；⚠️ **近期调整频繁、存在暗倍率且数据可能不准，暂画中线不参与评分，请在官网核实最新数据** |
 | 🥈 **A 级** | [**Synthetic**](./docs/coding-plans.md#四海外新兴高性价比-coding--agent-订阅4-家) | **85 / 4.3★** | Go `$9/月` / Standard `$30/月` | 周再生额度 + 5× 并发 Infinite 模式 + 隐私托管；扣分项：无 Claude/GPT 闭源旗舰 |
 | 🥈 **A 级** | [**CodingPass**](./docs/coding-plans.md#24-codingpasscodingpassaiclaude-旗舰中心) | **83 / 4.2★** | Plus 早鸟 `$30/月` | 含 **Gemini 4 / Grok 4.7 / Kimi K3** 且目录稳定；**12/03 下调**：Go/Plus 仅 `2–4` 并发、5h 限 `16.7%` 无兜底，杠杆与并发被 OpenKodo Pro 全面反超，12/26 还将涨价 |
 | 🥈 **A 级** | [**Atlas Cloud**](./docs/coding-plans.md#26-atlas-cloud-coding-planatlascloudai机制最像主打四家的竞品) | **83 / 4.2★** | Lite `$20/月` | **全站唯一公开全部 token 倍率表**、支持 20+ 客户端；扣分项：仅 17 款纯开源模型 |
@@ -87,7 +87,7 @@ flowchart LR
         direction TB
         OD["🥇 OpenDesign Go · 4.6★<br/>$10→$220 · 不限团队人数"]
         OC["🥇 OpenCode Go · 4.5★<br/>$10→$60+ · 矩阵透明/GLM-5.3"]
-        OK["🥈 OpenKodo Go 年付 · 4.5★<br/>$8.25/月 · 无单模型上限/20并发"]
+        OK["⏸️ OpenKodo Go · 暂不评分<br/>$8.25/月 · 频繁调整请核实官网"]
         SYN["🥈 Synthetic / Chutes · 4.3★/3.9★<br/>$9周再生5×并发 / $10 TEE隐私"]
         NANO["🥈 NanoGPT Pro · 4.1★<br/>$12/月 · 60M/周开源大流量"]
         CC["🥉 CommandCode · 3.7★<br/>GO $1试水 · GOAT $10结转"]
@@ -95,7 +95,7 @@ flowchart LR
 
     subgraph Tier20 ["🔥 $19–$30 档 · 旗舰与生态"]
         direction TB
-        OKPRO["🥈 OpenKodo Pro · 4.5★<br/>$19.9→$250 · 40并发+Claude/GPT"]
+        OKPRO["⏸️ OpenKodo Pro · 暂不评分<br/>$19.9→$250 · 频繁调整请核实官网"]
         ZAI["🥈 Z.ai GLM Plan<br/>年付7折 · GLM-5.4 1.5×额度"]
         CP["🥈 CodingPass Plus · 4.2★<br/>$30早鸟 · Gemini4/Grok4.7补全"]
         AC["🥈 Atlas Cloud Lite · 4.2★<br/>$20 · 倍率全公开+20+客户端"]
