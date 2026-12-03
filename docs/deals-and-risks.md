@@ -1,9 +1,29 @@
+<div align="center">
+
 # 🛡️ 订阅制活动时间线、选型指南与避坑档案
 
-![Last Reviewed](https://img.shields.io/badge/数据复核-2026--11--30-blue?style=flat-square)
-![Focus](https://img.shields.io/badge/专题-活动窗口%20%2F%20话术避坑%20%2F%20历史缩水-ef4444?style=flat-square)
+[![Last Reviewed](https://img.shields.io/badge/数据复核-2026--12--03-2563eb?style=for-the-badge)](../changelog.md#2026-12-03-复核)
+[![Focus](https://img.shields.io/badge/专题-活动窗口%20%2F%20话术避坑%20%2F%20历史缩水-dc2626?style=for-the-badge)](#3-易误读话术避坑表)
 
-> **快速跳转**：[↩ 返回首页](../README.md) · [1. 订阅制活动时间线](#1-订阅制活动时间线) · [2. 按预算 / 场景横向选型](#2-按预算--场景横向选型) · [3. 易误读话术避坑表](#3-易误读话术避坑表) · [4. 订阅制待核清单](#4-订阅制待核清单) · [5. 历史缩水与变更记录](#5-历史缩水与变更记录年付前必查) · [6. 数据来源与验证](#6-数据来源与验证)
+[↩ 返回首页](../README.md) · [1. 活动时间线](#1-订阅制活动时间线) · [2. 横向选型](#2-按预算--场景横向选型) · [3. 话术避坑](#3-易误读话术避坑表) · [4. 待核清单](#4-订阅制待核清单) · [5. 历史缩水](#5-历史缩水与变更记录年付前必查)
+
+</div>
+
+> [!IMPORTANT]
+> **12 月窗口与风控核心速报（截至 2026-12-03）**
+> - 🔴 **48 小时内截止**：**DeepAI** `BLACKFRIDAY` 30% off（`12/04 07:59` 北京）· **OpenDesign** 黑五（`12/05 00:00` 北京，可见文案待核，年付仅首年折扣）。
+> - 🟢 **中下旬仍有效**：**CodingPass** 早鸟（`12/25` 截止）· **Copilot Fusion** 30% off（`12/31`）· **Z.ai GLM** 季付 8 折 / 年付 7 折（常年确认）· **AWS Kiro** 首升 Pro 赠 `500 trial credits`。
+> - ⚠️ **高频避坑提醒**：年付前必查第 5 节历史缩水（Charm Hyper 一夜缩水 7 倍）；OpenKodo 存在 `1×–4.3×` 暗倍率；OpenCode 免费模型限客户端（外部 `403`）。
+
+<details>
+<summary><b>🔎 展开查看：已过期窗口归档与风控核验边界</b></summary>
+
+- **已截止勿按旧价预算**：OpenCode Gemini 4 Argon 50% off（11/30 结束 / 官方未见）；Swarms Cloud（`12/02 PT`）；AppSumo（北京 `12/02 02:00`）。
+- **已解除待核**：Amazon Q 停售传闻已明确为分功能生命周期停用（IDE 插件 `2026-05-15` 停新注册），新用户承接方案为 **AWS Kiro / Cline**。
+
+</details>
+
+![13 家 Coding Plan 5 维度评分与价格象限](../assets/coding-plan-scores.svg)
 
 ---
 

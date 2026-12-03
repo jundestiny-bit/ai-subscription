@@ -1,11 +1,30 @@
-# 💎 第三方订阅制 Coding Plan 详表（9 家 + 避坑专区）
+<div align="center">
 
-![Last Reviewed](https://img.shields.io/badge/数据复核-2026--11--30-blue?style=flat-square)
-![Scope](https://img.shields.io/badge/分类-高性价比主推%20vs%20避坑警示-orange?style=flat-square)
+# 💎 第三方订阅制 Coding Plan 详表（13 家 + 避坑专区）
 
-> **快速跳转**：[↩ 返回首页](../README.md) · [📊 5家全量模型对照](./models-matrix.md) · **高性价比主推**：[OpenDesign](#21-opendesignopen-designai设计-agent--编码混合-5) · [OpenCode Go](#22-opencode-console-goopencodeai最透明的额度矩阵-45) · [OpenKodo](#23-openkodoopenkododev全模型订阅按官方刊例价扣额度) · [CodingPass](#24-codingpasscodingpassaiclaude-旗舰中心) · [CommandCode](#25-commandcodecommandcodeai激进低价--充值结转-35) · [Atlas Cloud](#26-atlas-cloud-coding-planatlascloudai机制最像主打四家的竞品) · [FreeBuff](#27-freebufffreebuffcom广告补贴型按小时计量) · **🆕 [全网增补 4 家](#四海外新兴高性价比-coding--agent-订阅4-家)** · **⚠️ 避坑专区**：[Charm Hyper](#31-charm-hyperhypercharmland-1改版同价缩水-7-倍) · [DeepAI](#32-deepaideepaicom通用全家桶编程非核心) · [黑箱平台预警](#33-黑箱平台预警)
+[![Last Reviewed](https://img.shields.io/badge/数据复核-2026--12--03-2563eb?style=for-the-badge)](../changelog.md#2026-12-03-复核)
+[![Scope](https://img.shields.io/badge/分类-高性价比主推%20vs%20避坑警示-ea580c?style=for-the-badge)](#-避坑--缩水--低性价比警示专区)
 
-> 本页「订阅制」指按月/年付费换取固定额度池（美元 / credits / 小时），区别于按 token 后付费。评分（\*）为 [AIPlanHub](https://github.com/HsMirage/AIPlanHub) 维护者基于实测与社区反馈给出，非官方数据。
+[↩ 返回首页](../README.md) · [📊 5 家全量模型对照](./models-matrix.md) · [OpenDesign](#21-opendesignopen-designai设计-agent--编码混合-5) · [OpenCode Go](#22-opencode-console-goopencodeai最透明的额度矩阵-45) · [OpenKodo](#23-openkodoopenkododev无单模型上限共享池含暗倍率) · [CodingPass](#24-codingpasscodingpassaiclaude-旗舰中心) · [🆕 海外增补 4 家](#四海外新兴高性价比-coding--agent-订阅4-家) · [⚠️ 避坑专区](#三-避坑--缩水--低性价比警示专区)
+
+</div>
+
+> [!IMPORTANT]
+> **12/03 选型核心速报**
+> - **第一梯队排序**：`OpenDesign (92)` > `OpenCode Go (90)` > `OpenKodo (89)` > `Synthetic (85)` > `CodingPass (83)` = `Atlas Cloud (83)` > `NanoGPT Pro (82)`。
+> - **OpenKodo 重大反转**：已取消单模型上限 + 回归 Claude 3 剑客 + Pro `40` 并发，但源码存在 **`1.0×–4.3×` 隐藏 `credit_multiplier` 暗倍率**（`Flash Eco` `3.2×` 反而比 `1017` 贵）。
+> - **CodingPass 性价比承压**：并发仅 `2–4` 路、5h 限 `16.7%` 无兜底，12/26 还将涨价；当前仅推荐刚需 **Gemini 4 / Grok 4.7 / Kimi K3** 的用户。
+
+<details>
+<summary><b>🔎 展开查看：计量口径、OpenKodo 03:05Z 差异与评分说明</b></summary>
+
+- 本页「订阅制」指按月/年付费换取固定额度池（美元 / credits / 小时），区别于按 token 后付费。外部星级（\*）来自 [AIPlanHub](https://github.com/HsMirage/AIPlanHub)，综合得分按本库 [5 维度评分体系](../README.md#-红黑榜与自研评分体系) 独立评定。
+- **OpenKodo 03:05Z 口径差异**：`ai_event` 于 `12/03 02:44Z/03:05Z` 读取接口为 `32` 款（14 chat + 18 video），官网 `/models` 为 `36` 行（官网多出 `glm-5.2` 与 3 款 `MiniMax`），仅记录差异不推断下线；`Max $99` 仅官网列出。
+- **OpenDesign Go 窗口**：受 `5h` 与 `7d` 双窗口限制（Flash 1017 `$10/5h`·`$30/7d`；Flash Eco `$18/5h`·`$55/7d`），站内与 API 共用额度。
+
+</details>
+
+![13 家 Coding Plan 5 维度评分与价格象限](../assets/coding-plan-scores.svg)
 
 ---
 

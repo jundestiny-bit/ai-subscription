@@ -1,26 +1,40 @@
+<div align="center">
+
 # ⚡ ai-subscription — 高性价比 AI 订阅制精选榜
 
-![Last Reviewed](https://img.shields.io/badge/数据复核-2026--12--03-blue?style=flat-square)
-![Synced](https://img.shields.io/badge/专题同步-2026--12--03-6366f1?style=flat-square)
-![Focus](https://img.shields.io/badge/聚焦方向-高性价比订阅制%20%2F%20Coding%20Plan-10b981?style=flat-square)
-![Avoid Pitfalls](https://img.shields.io/badge/避坑专栏-缩水与黑箱预警-ef4444?style=flat-square)
+**专注追踪高性价比第三方 Coding Plan、AI 编程工具订阅、5 维度客观评分与避坑红黑榜**
 
-> 专注追踪 **高性价比第三方 Coding Plan、AI 编程工具订阅、限时活动与避坑红黑榜**。  
-> 不收录大厂官方通用聊天订阅及纯按量付费 API/GPU 算力；所有数据提取并精炼自 [ai_event](https://github.com/jundestiny-bit/ai_event)（源仓库保持原样）。
+[![Last Reviewed](https://img.shields.io/badge/数据复核-2026--12--03-2563eb?style=for-the-badge)](./changelog.md#2026-12-03-复核)
+[![Synced](https://img.shields.io/badge/专题同步-2026--12--03-6366f1?style=for-the-badge)](./changelog.md)
+[![Focus](https://img.shields.io/badge/聚焦方向-Coding%20Plan%20%2F%20订阅制-10b981?style=for-the-badge)](#-红黑榜与自研评分体系)
+[![Avoid Pitfalls](https://img.shields.io/badge/避坑专栏-缩水与暗倍率预警-dc2626?style=for-the-badge)](./docs/coding-plans.md#三-避坑--缩水--低性价比警示专区)
+
+[💎 13 家套餐详表](./docs/coding-plans.md) · [📊 5 家全量模型对照](./docs/models-matrix.md) · [💻 IDE 与国内方案](./docs/ide-and-domestic.md) · [🛡️ 活动与避坑](./docs/deals-and-risks.md) · [📋 OpenKodo 价目](./openkodo-models.md) · [📝 变更记录](./changelog.md)
+
+</div>
+
+> [!IMPORTANT]
+> **2026-12-03 核心速报**（详情见 [changelog.md](./changelog.md#2026-12-03-复核)）
+> - 🔴 **本周紧迫截止**：**DeepAI** `BLACKFRIDAY` 30% off（`12/04 07:59` 北京，仅轻度碰旗舰）· **OpenDesign** 黑五（`12/05 00:00` 北京，可见文案待核，Go 受 `5h`/`7d` 双窗口限制）。
+> - ⚠️ **OpenKodo 重磅调整与暗倍率**：**取消单模型上限** + 回归 **Claude 3 剑客** + Pro **40 并发** + 官网列 Max `$99`；但源码实锤存在 **`1.0×–4.3×` 隐藏 `credit_multiplier` 暗倍率**（`Flash Eco` `3.2×` 反比 `1017` 更贵），且 `03:05Z` API 实测 32 款 vs 官网 36 行存在差异。
+> - 🆕 **OpenCode & AWS Kiro**：**OpenCode Go** 现显示 `29` 款（移除 `GLM-5.2`/`Kimi K2.7 Code`），`Gemini 4 Argon` 限额调为 `$15/$60`，免费模型限客户端（外部 `403`）；**AWS Kiro** 永久免费 `50 credits/月` + 首升 Pro 赠 `500 trial credits`（承接 Amazon Q IDE 新用户）。
+> - 🟢 **12 月仍活跃窗口**：**CodingPass** 早鸟（`12/25`，Plus `$30→$40`）· **Copilot Fusion** 30% off（`12/31`）· **Z.ai GLM** 季付 8 折 / 年付 7 折（常年官方确认）。
+
+<details>
+<summary><b>🔎 展开查看：12/03 接口核验技术细节 &amp; 已截止归档（OpenKodo / OpenCode / 已过期窗口）</b></summary>
+
+- **OpenKodo（`12/03 00:13Z` &amp; `03:05Z` 双轮复核）**：`00:13Z` 接口快照曾为 36 款（18 聊天 + 18 视频）；`ai_event` 于 `02:44:52–02:44:54 UTC` 与 `03:05:06 UTC` 读取接口为 **32 款**（14 chat + 18 video），官网 `/models` 为 **36 行**（官网有而 API 暂缺：`glm-5.2`、`MiniMax-M2.7`、`MiniMax-M2.7-highspeed`、`MiniMax-M3`，仅记录差异不推断下线）。`Max $99/月`（1,250 credits）仅官网列出、API `plans` 未返回；前端 JS（`index-DucM56XJ.js`）可见 `Math.round(cost × credit_multiplier)` 公式，钱包超额是否套倍率 🔍 待核。
+- **OpenCode Go（`12/03 03:05:04Z` 复核）**：当前 29 款，仅用 `Gemini 4 Argon` 时 Go/Go Plus 月上限 `$15/$60`、5h 估算 `142/566`；`Beam` 标 `Contributor New`，`Iceman` 标 `Contributor Free`；免费模型仅限 OpenCode 客户端使用。
+- **OpenDesign Go 窗口补充**：官方计费页明确 Go 同时有 `5h` 与 `7d` 窗口（Flash 1017 最高 `$10/5h`、`$30/7d`；Flash Eco 最高 `$18/5h`、`$55/7d`），站内与 API 共用额度。
+- **已截止归档（勿再按促销价预算）**：OpenCode Gemini 4 Argon 50% off（11/30 结束 / 官方未见）；Swarms Cloud（`12/02 PT`）；AppSumo（北京 `12/02 02:00`）。
+
+</details>
 
 ---
 
-## 🔥 近期仍有效的订阅制活动窗口（截至 2026-12-03）
+### 🏆 13 家 Coding Plan 5 维度评分 & 价格象限
 
-> [!IMPORTANT]
-> **12 月正在进行 / 即将截止的高性价比机会（按截止时间排序）**
-> - **DeepAI `BLACKFRIDAY`（30% off）**｜官方 HTML 明确 `data-ends=2026-12-03T23:59:00Z`（**北京时间 12/04 07:59 截止，最后 24 小时**）：Pro 首月 `$6.99` / 首年 `$62.99`（仅建议用于轻度碰顶级旗舰，编程额度各档几乎不涨）。
-> - **OpenDesign 黑五加码**｜官方 HTML 常量 `blackFridayEnd=2026-12-05T00:00:00+08:00`（**北京时间 12/05 00:00 截止**，`/pricing` 可见文案仍待核）：Go/Plus 2 倍用量、Pro/Max 10 倍用量，Claude/GPT 低至 8 折（⚠️ 年付仅首年折扣，次年原价；Go 另受 `5h` 与 `7d` 窗口限制）。
-> - **CodingPass 早鸟锁定**｜**2026-12-25 截止**：12/26 起 Go `$10 → $20`、Plus `$30 → $40`、Studio `$249 → $299`；早鸟订阅不中断即永久锁定。
-> - **GitHub Copilot Fusion**｜付费方案使用 Fusion 模型费用 **30% off**，已延长至 **2026-12-31**。
-> - **AWS Kiro 首升 Pro 试用**｜永久免费 **50 credits/月**（免绑卡），首升 Pro 赠当月剩余免费 + **500 trial credits**（12 个月内有效，官网 12/02 复核）。
-> - **Z.ai GLM Coding Plan**｜官方确认常年折扣：**季付 8 折 / 年付 7 折**（Lite 年付 ≈ `$12.60/月`），**GLM-5.4 已全量开放**（1.5× GLM-5.3 额度）。
-> - **OpenKodo（12/03 接口大调）**｜在售 **36 款**（18 聊天 + 18 视频）：**Claude Fable 5.2 / Opus 5.5 / Sonnet 5.5 与 V4.1 Flash Eco 回归**，GPT 精简为 3 款且大幅降价，`model_limits` 已清空为 `{}`；Go `$99/年`（20 并发）、Pro `$199/年`（40 并发）。
+![13 家 Coding Plan 5 维度评分与价格象限](./assets/coding-plan-scores.svg)
 
 ---
 
@@ -29,14 +43,14 @@
 <details>
 <summary><b>📐 展开查看：5 维度客观评分体系（满分 100 分，折算 1★–5★）</b></summary>
 
-不盲从外部单一榜单，本仓库按 **2026-12-02 实测口径** 从以下 5 个维度独立评分（外部 [AIPlanHub](https://github.com/HsMirage/AIPlanHub) 星级仅作旁注参考）：
+不盲从外部单一榜单，本仓库按 **2026-12-03 实测口径** 从以下 5 个维度独立评分（外部 [AIPlanHub](https://github.com/HsMirage/AIPlanHub) 星级仅作旁注参考）：
 1. **杠杆与性价比（30 分）**：月费换算等效额度倍数或周/日流量体量。
 2. **透明度与可预期性（20 分）**：倍率/额度矩阵是否全公开、页面与接口是否自洽。
 3. **稳定性与履约口碑（20 分）**：历史缩水/下架频率、延迟表现与账单一致性。
 4. **模型覆盖与旗舰能力（15 分）**：开源主力（DS/GLM/Kimi/Qwen）及 Claude/GPT 旗舰覆盖度。
 5. **生态兼容与隐私安全（15 分）**：多客户端支持、并发上限、ZDR/TEE 隐私或无速限特性。
 
-- **S 级（90–100 / 4.5★–5★）** · **A 级（80–89 / 4.0★–4.4★）** · **B 级（70–79 / 3.5★–3.9★）** · **C 级/观察（60–69 / 3.0★–3.4★）** · **⚠️ 避坑（<60 / ≤2.5★）**
+- **S 级（90–100 / 4.5★–5★）** · **A 级（80–89 / 4.0★–4.4★）** · **B 级（70–79 / 3.5★–3.9★）** · **⚠️ 避坑（<60 / ≤2.8★）**
 
 </details>
 
@@ -44,7 +58,7 @@
 | :---: | :--- | :---: | :--- | :--- |
 | 🥇 **S 级** | [**OpenDesign**](./docs/coding-plans.md#21-opendesignopen-designai设计-agent--编码混合-5) | **92 / 4.6★**<br/><sub>(外部 5★)</sub> | Go `$10/月`（年付 `$7/月`） | 最高 `$220` Coding 额度（**22× 杠杆**）、不限成员数；扣分项：年付次年原价矛盾、BF 可见文案未渲染 |
 | 🥇 **S 级** | [**OpenCode Go**](./docs/coding-plans.md#22-opencode-console-goopencodeai最透明的额度矩阵-45) | **90 / 4.5★**<br/><sub>(外部 4.5★)</sub> | Go `$10/月` / Teams `$20/人` | 额度矩阵全公开、GLM-5.3 `$200` 超大池；扣分项：免费兜底限 OpenCode 客户端、有缓存干预实测 |
-| 🥈 **A 级** | [**OpenKodo**](./docs/coding-plans.md#23-openkodoopenkododev全模型订阅按官方刊例价扣额度) | **89 / 4.5★** | Go `$9.9` / Pro **`$19.9`** / Max `$99` | **12/03 取消单模型上限** + 回归 Claude 3 剑客 + Pro **40 并发** + `$250` 池；扣分项：存在 **`1×–4.3×` 隐藏 `credit_multiplier` 暗倍率**且近期改版频繁 |
+| 🥈 **A 级** | [**OpenKodo**](./docs/coding-plans.md#23-openkodoopenkododev无单模型上限共享池含暗倍率) | **89 / 4.5★** | Go `$9.9` / Pro **`$19.9`** / Max `$99` | **12/03 取消单模型上限** + 回归 Claude 3 剑客 + Pro **40 并发** + `$250` 池；扣分项：存在 **`1×–4.3×` 隐藏 `credit_multiplier` 暗倍率**且近期改版频繁 |
 | 🥈 **A 级** | [**Synthetic**](./docs/coding-plans.md#四海外新兴高性价比-coding--agent-订阅4-家) | **85 / 4.3★** | Go `$9/月` / Standard `$30/月` | 周再生额度 + 5× 并发 Infinite 模式 + 隐私托管；扣分项：无 Claude/GPT 闭源旗舰 |
 | 🥈 **A 级** | [**CodingPass**](./docs/coding-plans.md#24-codingpasscodingpassaiclaude-旗舰中心) | **83 / 4.2★** | Plus 早鸟 `$30/月` | 含 **Gemini 4 / Grok 4.7 / Kimi K3** 且目录稳定；**12/03 下调**：Go/Plus 仅 `2–4` 并发、5h 限 `16.7%` 无兜底，杠杆与并发被 OpenKodo Pro 全面反超，12/26 还将涨价 |
 | 🥈 **A 级** | [**Atlas Cloud**](./docs/coding-plans.md#26-atlas-cloud-coding-planatlascloudai机制最像主打四家的竞品) | **83 / 4.2★** | Lite `$20/月` | **全站唯一公开全部 token 倍率表**、支持 20+ 客户端；扣分项：仅 17 款纯开源模型 |
@@ -124,11 +138,11 @@ flowchart LR
 
 | 文档 | 内容说明 | 适合场景 |
 | :--- | :--- | :--- |
-| **[docs/coding-plans.md](./docs/coding-plans.md)** | **13 家第三方 Coding Plan 详表 + 避坑警示区** | 查具体档位价格、5h/周/月上限、杠杆率、并发数与黑箱平台预警 |
+| **[docs/coding-plans.md](./docs/coding-plans.md)** | **13 家第三方 Coding Plan 详表 + 避坑警示区** | 查具体档位价格、5h/周/月上限、杠杆率、暗倍率预警与黑箱平台避坑 |
 | **[docs/models-matrix.md](./docs/models-matrix.md)** | **主流 5 家全量模型价目与热门模型横向对照** | 一页对比 OpenDesign / OpenCode Go / CodingPass / Atlas Cloud / OpenKodo 模型额度与倍率 |
-| **[docs/ide-and-domestic.md](./docs/ide-and-domestic.md)** | **国际 IDE 编程工具 + 国内 Coding Plan + 免费额度速查** | 对比 Copilot、Cursor、Z.ai GLM、通义灵码、CodeBuddy、Trae 等 |
+| **[docs/ide-and-domestic.md](./docs/ide-and-domestic.md)** | **国际 IDE 编程工具 + 国内 Coding Plan + 免费额度速查** | 对比 AWS Kiro、Copilot、Grok Build、Z.ai GLM、通义灵码、CodeBuddy、Trae 等 |
 | **[docs/deals-and-risks.md](./docs/deals-and-risks.md)** | **活动时间线 · 选型矩阵 · 话术避坑 · 待核清单 · 历史缩水记录** | 盯紧截止日期、年付前查平台缩水黑历史、识别虚假黑五话术 |
-| **[openkodo-models.md](./openkodo-models.md)** | **附录：OpenKodo 37 款全量模型价目表** | 查 OpenKodo 逐模型单价、cache 读写与 5h/月上限（12/02 精简更新） |
+| **[openkodo-models.md](./openkodo-models.md)** | **附录：OpenKodo 全量模型价目与暗倍率对照表** | 查 OpenKodo 逐模型基准价、`credit_multiplier` 暗倍率与有效单价 |
 | **[changelog.md](./changelog.md)** | **订阅制专题变更记录** | 只看每轮复核真实发生了哪些价格、额度或目录变动 |
 
 ---
@@ -136,5 +150,5 @@ flowchart LR
 ## 🔄 维护与口径说明
 
 - **聚焦范围**：本仓库仅维护**高性价比订阅制 Coding Plan、AI 编程工具订阅及配套活动/避坑**，不收录纯按量 API 中转、GPU 算力云或大厂通用消费级订阅。
-- **严谨口径**：严格区分「官方确认」与「待核 / 第三方宣传」；遇到页面 JS 空壳（如 OpenKodo、Charm Hyper）以官方公开接口为准；历史缩水记录独立留档，年付前务必先查。
-- **上游来源**：核心数据提取自 [jundestiny-bit/ai_event](https://github.com/jundestiny-bit/ai_event) 并于 `2026-12-02` 完成官方接口与官网实时复核，第三方评分参考 [AIPlanHub](https://github.com/HsMirage/AIPlanHub)。
+- **严谨口径**：严格区分「官方确认」与「待核 / 第三方宣传」；遇到页面 JS 空壳（如 OpenKodo、Charm Hyper）以官方公开接口与前端源码为准；历史缩水记录独立留档，年付前务必先查。
+- **上游来源**：核心数据提取自 [jundestiny-bit/ai_event](https://github.com/jundestiny-bit/ai_event) 并于 `2026-12-03` 完成官方接口与官网实时复核，外部评分参考 [AIPlanHub](https://github.com/HsMirage/AIPlanHub)。
