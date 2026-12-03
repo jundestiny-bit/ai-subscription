@@ -10,8 +10,8 @@
 
 | 平台 / 模块 | 时间戳 / 来源 | 本轮真实变化 | 影响 |
 | :--- | :--- | :--- | :--- |
-| **OpenKodo（37 → 36 款）** | `2026-12-03T00:13:21Z`（`api.openkodo.dev/api/public/plans`） | **Claude Fable 5.2（`$8/$40`）、Opus 5.5（`$4/$20`）、Sonnet 5.5（`$2/$10`）与 `deepseek-v4.1-flash-economy`（`$0.24/$0.96`）回归**；GPT 8→3 款且大幅降价（`gpt-6.2-astra` `$1.11/$5.56`、`gpt-6.2-sol` `$0.28/$1.39`、`gpt-6.1-terra` `$0.14/$0.69`）；`hy4` 降为 `$0.8333/$2.50`、`hy4-flash` 降为 `$0.0694/$0.2778`；接口 `model_limits` 与 `model_limits_detail` 清空为 `{}` | 旗舰 Claude 重新回归且 GPT/混元 token 单价显著下降，单模型独立限额待官方恢复返回 |
-| **OpenCode Go（31 → 29 款）** | `2026-12-03` 官网实采（`opencode.ai/console/go`） | 在售列表移除 `GLM-5.2` 与 `Kimi K2.7 Code`；`Beam` 改为 `Contributor New · Limited regions · Limited time` | 仍保留 `GLM-5.3` `$200/$400` 主力与 `Kimi K3 / K3.1 Pro` |
+| **OpenKodo（37 → 36 款 + 取消单模型上限）** | `2026-12-03T00:13:21Z`（接口 + `openkodo.dev/pricing`） | **正式取消单模型上限**（`with no per-model ceiling`，所有模型共享总池）并新增 **Max `$99/月`（1,250 credits）**；**Claude Fable 5.2（`$8/$40`）、Opus 5.5（`$4/$20`）、Sonnet 5.5（`$2/$10`）与 `deepseek-v4.1-flash-economy`（`$0.24/$0.96`）回归**；GPT 8→3 款且大幅降价（`gpt-6.2-astra` `$1.11/$5.56`、`gpt-6.2-sol` `$0.28/$1.39`、`gpt-6.1-terra` `$0.14/$0.69`）；`hy4` 降为 `$0.8333/$2.50`、`hy4-flash` 降为 `$0.0694/$0.2778` | 旗舰 Claude/GPT 不再被 `$10/$17` 卡死，OpenKodo 综合评分升至 **86 / 4.3★** |
+| **OpenCode Go（31 → 29 款）** | `2026-12-03` 官网实采（`opencode.ai/console/go`） | 在售列表移除 `GLM-5.2` 与 `Kimi K2.7 Code`；`Gemini 4 Argon` 限额由 `$30/$120` 下调为 **`$15/$60`**（5h `142`/`566`）；`Beam` 改为 `Contributor New` | **仍有单模型上限**；仍保留 `GLM-5.3` `$200/$400` 主力与 `Kimi K3 / K3.1 Pro` |
 | **OpenDesign Go & AWS Kiro** | `2026-12-02` `ai_event` PR #8 同步 | OpenDesign Go 明确受 **5 小时与 7 天**双窗口限制（Flash 1017 最高 `$10/5h`、`$30/7d`；Flash Eco `$18/5h`、`$55/7d`）；**AWS Kiro** 补录永久免费 `50 credits/月` 及首升 Pro 赠 `500 trial credits` | 短时高并发需留意 OpenDesign Go 5h 上限；AWS Kiro 成为 Amazon Q IDE 停新注册后明确承接方案 |
 
 ---

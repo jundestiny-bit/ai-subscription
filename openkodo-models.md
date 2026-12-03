@@ -52,7 +52,7 @@
 | `MiniMax-M2.7-highspeed` | MiniMax | `0.6000 / 2.4000` | — | 在售 |
 | `MiniMax-M3` | MiniMax | `0.6000 / 2.4000` | — | 在售 |
 
-> **厂商分布（18 款）**：GLM `4` / Anthropic `3` / DeepSeek `3` / GPT `3` / MiniMax `3` / Hunyuan `2`。注：当前接口 `model_limits` 与 `model_limits_detail` 均为 `{}`，单模型独立限额待官方恢复返回后补充。
+> **厂商分布（18 款）**：GLM `4` / Anthropic `3` / DeepSeek `3` / GPT `3` / MiniMax `3` / Hunyuan `2`。注：官网 `openkodo.dev/pricing` 已于 `12/03` 明确 **取消单模型上限（with no per-model ceiling）**，所有模型共享总池（Go `$100` / Pro `$250` / 新增 Max `$99/月` `$1,250`）。
 
 ---
 
