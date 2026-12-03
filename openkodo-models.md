@@ -17,6 +17,9 @@
 
 </div>
 
+> [!CAUTION]
+> **高频变动预警**：OpenKodo **近期调整极其频繁**（目录、套餐权限与暗倍率一日多变），**本表数据可能已滞后或不准，使用前请务必在官网 [`openkodo.dev/models`](https://openkodo.dev/models) 与 [`openkodo.dev/pricing`](https://openkodo.dev/pricing) 核实最新数据**！
+
 > [!NOTE]
 > **数据源与口径说明**
 > - **数据来源**：[`https://api.openkodo.dev/api/public/plans`](https://api.openkodo.dev/api/public/plans)（官网定价页直连的公开接口；页面表格为 JS 渲染，数值一律以接口为准）。

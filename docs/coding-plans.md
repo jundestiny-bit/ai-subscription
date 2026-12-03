@@ -82,6 +82,9 @@
 
 ### 2.3 OpenKodo（openkodo.dev）—「无单模型上限共享池（含暗倍率）」
 
+> [!CAUTION]
+> **高频变动预警**：OpenKodo **近期调整极其频繁**（目录、套餐权限与计价倍率一日多变），**本页收录数据可能滞后或不准，订阅与调用前请务必在官网 [`openkodo.dev/pricing`](https://openkodo.dev/pricing) 核实最新数据**！
+
 **复核 2026-12-03** ｜ 数据源：`api.openkodo.dev/api/public/plans`（接口 `Go updated_at` = **2026-12-03T00:13:21Z**、`Pro updated_at` = **2026-11-30T16:34:16Z**，模型最新 = **2026-12-02T15:00:59Z**）及前端计价 JS（`index-DucM56XJ.js`）。页面表格为 JS 渲染、HTML 为空，**一切数值以接口与 JS 源码为准**。
 
 **计量**：套餐内额度按 `round(单次基准费用 × credit_multiplier)` 扣减；套餐额度不结转，耗尽自动无缝切至 `1:1` 钱包（永不过期、不限月上限，但钱包超额时是否乘 `credit_multiplier` 待核），两者皆空才 `402`。

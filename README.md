@@ -16,7 +16,7 @@
 > [!IMPORTANT]
 > **2026-12-03 核心速报**（详情见 [changelog.md](./changelog.md#2026-12-03-复核)）
 > - 🔴 **本周紧迫截止**：**DeepAI** `BLACKFRIDAY` 30% off（`12/04 07:59` 北京，仅轻度碰旗舰）· **OpenDesign** 黑五（`12/05 00:00` 北京，可见文案待核，Go 受 `5h`/`7d` 双窗口限制）。
-> - ⚠️ **OpenKodo 重磅调整与暗倍率**：**取消单模型上限** + 回归 **Claude 3 剑客** + Pro **40 并发** + 官网列 Max `$99`；但源码实锤存在 **`1.0×–4.3×` 隐藏 `credit_multiplier` 暗倍率**（`Flash Eco` `3.2×` 反比 `1017` 更贵），且 `03:05Z` API 实测 32 款 vs 官网 36 行存在差异。
+> - ⚠️ **OpenKodo 重磅调整与暗倍率**：**取消单模型上限** + 回归 **Claude 3 剑客** + Pro **40 并发** + 官网列 Max `$99`；但源码实锤存在 **`1.0×–4.3×` 隐藏 `credit_multiplier` 暗倍率**（`Flash Eco` `3.2×` 反比 `1017` 更贵）。⚠️ **近期调整极其频繁，数据可能不准，请在官网 `openkodo.dev` 核实最新数据**。
 > - 🆕 **OpenCode & AWS Kiro**：**OpenCode Go** 现显示 `29` 款（移除 `GLM-5.2`/`Kimi K2.7 Code`），`Gemini 4 Argon` 限额调为 `$15/$60`，免费模型限客户端（外部 `403`）；**AWS Kiro** 永久免费 `50 credits/月` + 首升 Pro 赠 `500 trial credits`（承接 Amazon Q IDE 新用户）。
 > - 🟢 **12 月仍活跃窗口**：**CodingPass** 早鸟（`12/25`，Plus `$30→$40`）· **Copilot Fusion** 30% off（`12/31`）· **Z.ai GLM** 季付 8 折 / 年付 7 折（常年官方确认）。
 
@@ -58,7 +58,7 @@
 | :---: | :--- | :---: | :--- | :--- |
 | 🥇 **S 级** | [**OpenDesign**](./docs/coding-plans.md#21-opendesignopen-designai设计-agent--编码混合-5) | **92 / 4.6★**<br/><sub>(外部 5★)</sub> | Go `$10/月`（年付 `$7/月`） | 最高 `$220` Coding 额度（**22× 杠杆**）、不限成员数；扣分项：年付次年原价矛盾、BF 可见文案未渲染 |
 | 🥇 **S 级** | [**OpenCode Go**](./docs/coding-plans.md#22-opencode-console-goopencodeai最透明的额度矩阵-45) | **90 / 4.5★**<br/><sub>(外部 4.5★)</sub> | Go `$10/月` / Teams `$20/人` | 额度矩阵全公开、GLM-5.3 `$200` 超大池；扣分项：免费兜底限 OpenCode 客户端、有缓存干预实测 |
-| 🥈 **A 级** | [**OpenKodo**](./docs/coding-plans.md#23-openkodoopenkododev无单模型上限共享池含暗倍率) | **89 / 4.5★** | Go `$9.9` / Pro **`$19.9`** / Max `$99` | **12/03 取消单模型上限** + 回归 Claude 3 剑客 + Pro **40 并发** + `$250` 池；扣分项：存在 **`1×–4.3×` 隐藏 `credit_multiplier` 暗倍率**且近期改版频繁 |
+| 🥈 **A 级** | [**OpenKodo**](./docs/coding-plans.md#23-openkodoopenkododev无单模型上限共享池含暗倍率) | **89 / 4.5★** | Go `$9.9` / Pro **`$19.9`** / Max `$99` | **12/03 取消单模型上限** + Pro **40 并发**；⚠️ **近期调整频繁、存在暗倍率且数据可能不准，订阅前请在官网核实最新数据** |
 | 🥈 **A 级** | [**Synthetic**](./docs/coding-plans.md#四海外新兴高性价比-coding--agent-订阅4-家) | **85 / 4.3★** | Go `$9/月` / Standard `$30/月` | 周再生额度 + 5× 并发 Infinite 模式 + 隐私托管；扣分项：无 Claude/GPT 闭源旗舰 |
 | 🥈 **A 级** | [**CodingPass**](./docs/coding-plans.md#24-codingpasscodingpassaiclaude-旗舰中心) | **83 / 4.2★** | Plus 早鸟 `$30/月` | 含 **Gemini 4 / Grok 4.7 / Kimi K3** 且目录稳定；**12/03 下调**：Go/Plus 仅 `2–4` 并发、5h 限 `16.7%` 无兜底，杠杆与并发被 OpenKodo Pro 全面反超，12/26 还将涨价 |
 | 🥈 **A 级** | [**Atlas Cloud**](./docs/coding-plans.md#26-atlas-cloud-coding-planatlascloudai机制最像主打四家的竞品) | **83 / 4.2★** | Lite `$20/月` | **全站唯一公开全部 token 倍率表**、支持 20+ 客户端；扣分项：仅 17 款纯开源模型 |
