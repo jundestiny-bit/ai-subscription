@@ -11,7 +11,7 @@
 
 > [!IMPORTANT]
 > **12/03 选型核心速报**
-> - **第一梯队排序**：`OpenDesign (92)` > `OpenCode Go (90)` > `OpenKodo (89)` > `Synthetic (85)` > `CodingPass (83)` = `Atlas Cloud (83)` > `NanoGPT Pro (82)`。
+> - **第一梯队排序（6 维 100 分制）**：`OpenCode Go (88)` > `OpenDesign (87)` > `Synthetic (83)` > `Atlas Cloud (82)` = `Kilo Pass (82)` > `NanoGPT Pro (81)`（OpenKodo 暂画中线不参与评分）。
 > - **OpenKodo 重大反转**：已取消单模型上限 + 回归 Claude 3 剑客 + Pro `40` 并发，但源码存在 **`1.0×–4.3×` 隐藏 `credit_multiplier` 暗倍率**（`Flash Eco` `3.2×` 反而比 `1017` 贵）。
 > - **CodingPass 性价比承压**：并发仅 `2–4` 路、5h 限 `16.7%` 无兜底，12/26 还将涨价；当前仅推荐刚需 **Gemini 4 / Grok 4.7 / Kimi K3** 的用户。
 
@@ -268,9 +268,9 @@
 
 | 平台 | 综合评分 | 核心档位与价格 | 计费与额度机制 | 核心优势 | 注意事项 / 边界 |
 | :--- | :---: | :--- | :--- | :--- | :--- |
-| **[Synthetic](https://synthetic.new/pricing)** | **85 / 4.3★** | **Go `$9/月`** · **Standard `$30/月`**（官网 12/02 实采） | 额度**按周再生** + 折扣模型费率；超额支持按 API 价继续用 | 专为编程 Agent 优化；含 Web Search API、Fast/Infinite 模式（5× 并发）与隐私托管 | 仅覆盖开源/托管模型，无 Claude/GPT 旗舰 |
-| **[Kilo Pass](https://kilo.ai/pricing)** | **78 / 3.9★** | **Starter `$19/月`** · **Pro `$49/月`** · **Expert `$199/月`** | 1:1 转为付费 credits + **连续订阅额外赠最高 40%–50% bonus**（如 `$19` 最高可用 `~$26.60`） | **无日/周/月速率限制**；通吃 Kilo IDE/CLI/Gateway 500+ 模型按官方刊例扣 | 官网明确对信用购买收 **5% 手续费**（如 `$20` 实付 `$21`） |
-| **[NanoGPT Pro](https://nano-gpt.com/subscription)** | **82 / 4.1★** | **Pro `$12/月`**（原 `$8/月` 已调价） | 每周 **60M 输入 token** 开源模型池 + 每日 100 张图 + 其它文本模型 5% 折扣 | 周配额极大，适合高频重度跑开源代码模型 | Claude/GPT/Gemini 闭源旗舰仍按 PAYG 余额扣费，不在 60M 池内 |
+| **[Synthetic](https://synthetic.new/pricing)** | **83 / 4.2★** | **Go `$9/月`** · **Standard `$30/月`**（官网 12/02 实采） | 额度**按周再生** + 折扣模型费率；超额支持按 API 价继续用 | 专为编程 Agent 优化；含 Web Search API、Fast/Infinite 模式（5× 并发）与隐私托管 | 仅覆盖开源/托管模型，无 Claude/GPT 旗舰 |
+| **[Kilo Pass](https://kilo.ai/pricing)** | **82 / 4.1★** | **Starter `$19/月`** · **Pro `$49/月`** · **Expert `$199/月`** | 1:1 转为付费 credits + **连续订阅额外赠最高 40%–50% bonus**（如 `$19` 最高可用 `~$26.60`） | **无日/周/月速率限制**；通吃 Kilo IDE/CLI/Gateway 500+ 模型按官方刊例扣 | 官网明确对信用购买收 **5% 手续费**（如 `$20` 实付 `$21`） |
+| **[NanoGPT Pro](https://nano-gpt.com/subscription)** | **81 / 4.1★** | **Pro `$12/月`**（原 `$8/月` 已调价） | 每周 **60M 输入 token** 开源模型池 + 每日 100 张图 + 其它文本模型 5% 折扣 | 周配额极大，适合高频重度跑开源代码模型 | Claude/GPT/Gemini 闭源旗舰仍按 PAYG 余额扣费，不在 60M 池内 |
 | **[Chutes.ai](https://chutes.ai/pricing)** | **75 / 3.8★** | **Plus `$10/月`** · **Pro `$20/月`** | 捆绑每日请求配额 + 超额 PAYG 享 **6% / 10% 折扣** | **硬件级 TEE 隐私推理**（DeepSeek V4.1 Flash / GLM-5.3 / Qwen3.8 / Kimi K3 等） | 主打开源无审查/TEE，具体每日配额细节需登录后在控制台核对 |
 
 ---
