@@ -2,7 +2,7 @@
 
 # 🛡️ 订阅制活动时间线、选型指南与避坑档案
 
-[![Last Reviewed](https://img.shields.io/badge/数据复核-2026--12--03-2563eb?style=for-the-badge)](../changelog.md#2026-12-03-复核)
+[![Last Reviewed](https://img.shields.io/badge/数据复核-2026--12--04-2563eb?style=for-the-badge)](../changelog.md#2026-12-04-复核)
 [![Focus](https://img.shields.io/badge/专题-活动窗口%20%2F%20话术避坑%20%2F%20历史缩水-dc2626?style=for-the-badge)](#3-易误读话术避坑表)
 
 [↩ 返回首页](../README.md) · [1. 活动时间线](#1-订阅制活动时间线) · [2. 横向选型](#2-按预算--场景横向选型) · [3. 话术避坑](#3-易误读话术避坑表) · [4. 待核清单](#4-订阅制待核清单) · [5. 历史缩水](#5-历史缩水与变更记录年付前必查)
@@ -33,7 +33,6 @@
 
 | 日期（2026） | 平台 | 事件与条款 |
 | :--- | :--- | :--- |
-| **12/04 07:59（北京）** | **DeepAI** | `BLACKFRIDAY` 优惠码 **30% off** 截止（官方 HTML `data-ends=2026-12-03T23:59:00Z`）：首月 Pro $6.99 / 首年 $62.99 |
 | **12/05 00:00（北京）** | **OpenDesign** | 黑五加码结束（官方 HTML 常量 `blackFridayEnd=2026-12-05T00:00:00+08:00`，`/pricing` 可见文案仍待核；年付仅首年折扣） |
 | **12/25** | **CodingPass** | 早鸟价截止 |
 | **12/26** | **CodingPass** | 涨价生效：Go $10→$20、Plus $30→$40（+100%）、Studio $249→$299；此前订阅不中断即永久锁定 |

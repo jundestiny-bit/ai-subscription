@@ -4,8 +4,8 @@
 
 **专注追踪高性价比第三方 Coding Plan、AI 编程工具订阅、5 维度客观评分与避坑红黑榜**
 
-[![Last Reviewed](https://img.shields.io/badge/数据复核-2026--12--03-2563eb?style=for-the-badge)](./changelog.md#2026-12-03-复核)
-[![Synced](https://img.shields.io/badge/专题同步-2026--12--03-6366f1?style=for-the-badge)](./changelog.md)
+[![Last Reviewed](https://img.shields.io/badge/数据复核-2026--12--04-2563eb?style=for-the-badge)](./changelog.md#2026-12-04-复核)
+[![Synced](https://img.shields.io/badge/专题同步-2026--12--04-6366f1?style=for-the-badge)](./changelog.md)
 [![Focus](https://img.shields.io/badge/聚焦方向-Coding%20Plan%20%2F%20订阅制-10b981?style=for-the-badge)](#-红黑榜与自研评分体系)
 [![Avoid Pitfalls](https://img.shields.io/badge/避坑专栏-缩水与暗倍率预警-dc2626?style=for-the-badge)](./docs/coding-plans.md#三-避坑--缩水--低性价比警示专区)
 
@@ -14,10 +14,10 @@
 </div>
 
 > [!IMPORTANT]
-> **2026-12-03 核心速报**（详情见 [changelog.md](./changelog.md#2026-12-03-复核)）
-> - 🔴 **本周紧迫截止**：**DeepAI** `BLACKFRIDAY` 30% off（`12/04 07:59` 北京，仅轻度碰旗舰）· **OpenDesign** 黑五（`12/05 00:00` 北京，可见文案待核，Go 受 `5h`/`7d` 双窗口限制）。
-> - ⚠️ **OpenKodo 重磅调整与暗倍率**：**取消单模型上限** + 回归 **Claude 3 剑客** + Pro **40 并发** + 官网列 Max `$99`；但源码实锤存在 **`1.0×–4.3×` 隐藏 `credit_multiplier` 暗倍率**（`Flash Eco` `3.2×` 反比 `1017` 更贵）。⚠️ **近期调整极其频繁，数据可能不准，请在官网 `openkodo.dev` 核实最新数据**。
-> - 🆕 **OpenCode & AWS Kiro**：**OpenCode Go** 现显示 `29` 款（移除 `GLM-5.2`/`Kimi K2.7 Code`），`Gemini 4 Argon` 限额调为 `$15/$60`，免费模型限客户端（外部 `403`）；**AWS Kiro** 永久免费 `50 credits/月` + 首升 Pro 赠 `500 trial credits`（承接 Amazon Q IDE 新用户）。
+> **2026-12-04 核心速报**（详情见 [changelog.md](./changelog.md#2026-12-04-复核)）
+> - 🔴 **紧迫截止 & 已收官**：**OpenDesign** 黑五（`12/05 00:00` 北京，**明日零点截止**，可见文案待核，Go 受 `5h`/`7d` 双窗口限制）；**DeepAI** `BLACKFRIDAY`（`12/04 07:59` 北京）**已到期**。
+> - ⚠️ **OpenKodo（12/04 00:12Z 再变 `32 → 39` 款）**：新增 **`MiniMax-M4`**（`$0.80/$3.10`）与 `Seedance 2.5` / `MiniMax-H3` / `HappyHorse 1.1` 视频，**下架 `claude-fable-5-2`**（仅剩 `Opus/Sonnet 5.5` 且锁死 Pro/Max 可用）。⚠️ **近期调整极其频繁，暂画中线不参与评分，请在官网 `openkodo.dev` 核实最新数据**。
+> - 🆕 **OpenCode Go & AWS Kiro**：**OpenCode Go** 目录回升至 **`32` 款**（免费模型限客户端，外部 `403`）；**AWS Kiro** 永久免费 `50 credits/月` + 首升 Pro 赠 `500 trial credits`。
 > - 🟢 **12 月仍活跃窗口**：**CodingPass** 早鸟（`12/25`，Plus `$30→$40`）· **Copilot Fusion** 30% off（`12/31`）· **Z.ai GLM** 季付 8 折 / 年付 7 折（常年官方确认）。
 
 <details>

@@ -4,6 +4,18 @@
 
 ---
 
+## 2026-12-04 复核
+
+> 覆盖：OpenKodo 接口 `12/04 00:12Z` 调回 `39` 款（新增 `MiniMax-M4` / 下架 `Fable 5.2`）· OpenCode Go 回升 `32` 款 · DeepAI 黑五到期结转
+
+| 平台 / 模块 | 时间戳 / 来源 | 本轮真实变化 | 影响 |
+| :--- | :--- | :--- | :--- |
+| **OpenKodo（32 → 39 款）** | `2026-12-04T00:12:47Z`（`api.openkodo.dev/api/public/plans`） | 新增 **`MiniMax-M4`**（聊天，`$0.80/$3.10`）、`dreamina-seedance-2-5-260628` 与 `MiniMax-H3`（3 款）/ `happyhorse-1.1`（3 款）视频模型；**下架 `claude-fable-5-2`**（Claude 仅剩 `Opus 5.5` / `Sonnet 5.5` 且仍限 `pro`/`max`） | 高频变动延续，维持**画中线暂不参与评分**与官网核实警示 |
+| **OpenCode Go（29 → 32 款）** | `2026-12-04` 官网实采（`opencode.ai/console/go`） | 官网目录回升至 **32 款** | 仍为透明开源主力之一 |
+| **DeepAI** | `2026-12-04 07:59`（北京） | `BLACKFRIDAY` 30% off 窗口（`2026-12-03T23:59:00Z`）已到期 | 移出活跃优惠窗口 |
+
+---
+
 ## 2026-12-03 复核
 
 > 覆盖：OpenKodo 接口 `12/03 00:13Z` 大幅调价与 Claude 回归 · OpenCode Go `12/03` 目录 `31 → 29` · 同步 `ai_event` PR #8（AWS Kiro / OpenDesign Go 5h/7d 窗口）
