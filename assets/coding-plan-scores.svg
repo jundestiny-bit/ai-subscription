@@ -34,7 +34,7 @@
 <rect x="331.0" y="158" width="42.0" height="15" fill="#f59e0b"/>
 <rect x="373.0" y="158" width="27.0" height="15" fill="#ec4899"/>
 <rect x="400.0" y="158" width="36.0" height="15" fill="#8b5cf6"/>
-<text x="444.0" y="170" font-size="12.5" font-weight="700" fill="#0f172a" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">87 · 4.4★</text>
+<text x="444.0" y="170" font-size="12.5" font-weight="700" fill="#0f172a" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">87 · 4.3★</text>
 <text x="34" y="203" font-size="12.5" font-weight="700" fill="#0284c7">A</text>
 <text x="60" y="203" font-size="13" font-weight="700" fill="#0f172a">Synthetic</text>
 <rect x="175.0" y="191" width="60.0" height="15" fill="#4f46e5"/>
@@ -158,30 +158,30 @@
 <text x="718" y="252.0" font-size="11" fill="#64748b" text-anchor="end">80</text>
 <line x1="725" y1="198.0" x2="1220" y2="198.0" stroke="#e2e8f0" stroke-dasharray="4,4"/>
 <text x="718" y="202.0" font-size="11" fill="#64748b" text-anchor="end">90</text>
-<circle cx="863.6" cy="208.0" r="6" fill="#4f46e5" stroke="#ffffff" stroke-width="2"/>
-<text x="872.6" y="212.0" font-size="11" font-weight="600" fill="#1e293b" text-anchor="start">OpenCode Go (88)</text>
-<circle cx="863.6" cy="228.0" r="6" fill="#0284c7" stroke="#ffffff" stroke-width="2"/>
-<text x="872.6" y="232.0" font-size="11" font-weight="600" fill="#1e293b" text-anchor="start">OpenDesign (84)</text>
-<circle cx="849.7" cy="233.0" r="6" fill="#0284c7" stroke="#ffffff" stroke-width="2"/>
-<text x="858.7" y="237.0" font-size="11" font-weight="600" fill="#1e293b" text-anchor="start">Synthetic (83)</text>
-<circle cx="1002.1" cy="238.0" r="6" fill="#0284c7" stroke="#ffffff" stroke-width="2"/>
-<text x="993.1" y="242.0" font-size="11" font-weight="600" fill="#1e293b" text-anchor="end">Atlas Cloud (82)</text>
-<circle cx="988.3" cy="238.0" r="6" fill="#0284c7" stroke="#ffffff" stroke-width="2"/>
-<text x="979.3" y="242.0" font-size="11" font-weight="600" fill="#1e293b" text-anchor="end">Kilo Pass (82)</text>
-<circle cx="891.3" cy="243.0" r="6" fill="#0284c7" stroke="#ffffff" stroke-width="2"/>
-<text x="900.3" y="247.0" font-size="11" font-weight="600" fill="#1e293b" text-anchor="start">NanoGPT Pro (81)</text>
-<circle cx="1140.7" cy="273.0" r="6" fill="#64748b" stroke="#ffffff" stroke-width="2"/>
-<text x="1131.7" y="277.0" font-size="11" font-weight="600" fill="#1e293b" text-anchor="end">CodingPass (75)</text>
-<circle cx="863.6" cy="273.0" r="6" fill="#64748b" stroke="#ffffff" stroke-width="2"/>
-<text x="872.6" y="277.0" font-size="11" font-weight="600" fill="#1e293b" text-anchor="start">Chutes.ai (75)</text>
-<circle cx="863.6" cy="288.0" r="6" fill="#64748b" stroke="#ffffff" stroke-width="2"/>
-<text x="872.6" y="292.0" font-size="11" font-weight="600" fill="#1e293b" text-anchor="start">CommandCode (72)</text>
-<circle cx="725.0" cy="308.0" r="6" fill="#d97706" stroke="#ffffff" stroke-width="2"/>
-<text x="734.0" y="312.0" font-size="11" font-weight="600" fill="#1e293b" text-anchor="start">FreeBuff (68)</text>
-<circle cx="863.4" cy="328.0" r="6" fill="#d97706" stroke="#ffffff" stroke-width="2"/>
-<text x="872.4" y="332.0" font-size="11" font-weight="600" fill="#1e293b" text-anchor="start">DeepAI (64)</text>
-<circle cx="863.6" cy="463.0" r="6" fill="#dc2626" stroke="#ffffff" stroke-width="2"/>
-<text x="872.6" y="467.0" font-size="11" font-weight="600" fill="#1e293b" text-anchor="start">Charm Hyper (37)</text>
-<circle cx="1000.8" cy="333.0" r="6" fill="#94a3b8" stroke="#ffffff" stroke-width="2" opacity="0.45"/>
-<text x="991.8" y="337.0" font-size="11" font-weight="600" fill="#64748b" text-anchor="end"><tspan text-decoration="line-through">OpenKodo</tspan> (暂不评分)</text>
+<circle cx="863.6" cy="208.0" r="5.5" fill="#4f46e5" stroke="#ffffff" stroke-width="2"/>
+<text x="872.6" y="202.0" font-size="10.5" font-weight="600" fill="#1e293b" text-anchor="start">OpenCode Go (88)</text>
+<circle cx="863.6" cy="213.0" r="5.5" fill="#0284c7" stroke="#ffffff" stroke-width="2"/>
+<text x="854.6" y="217.0" font-size="10.5" font-weight="600" fill="#1e293b" text-anchor="end">OpenDesign (87)</text>
+<circle cx="849.7" cy="233.0" r="5.5" fill="#0284c7" stroke="#ffffff" stroke-width="2"/>
+<text x="840.7" y="247.0" font-size="10.5" font-weight="600" fill="#1e293b" text-anchor="end">Synthetic (83)</text>
+<circle cx="1002.1" cy="238.0" r="5.5" fill="#0284c7" stroke="#ffffff" stroke-width="2"/>
+<text x="1011.1" y="233.0" font-size="10.5" font-weight="600" fill="#1e293b" text-anchor="start">Atlas Cloud (82)</text>
+<circle cx="988.3" cy="238.0" r="5.5" fill="#0284c7" stroke="#ffffff" stroke-width="2"/>
+<text x="979.3" y="242.0" font-size="10.5" font-weight="600" fill="#1e293b" text-anchor="end">Kilo Pass (82)</text>
+<circle cx="891.3" cy="243.0" r="5.5" fill="#0284c7" stroke="#ffffff" stroke-width="2"/>
+<text x="900.3" y="255.0" font-size="10.5" font-weight="600" fill="#1e293b" text-anchor="start">NanoGPT Pro (81)</text>
+<circle cx="1140.7" cy="273.0" r="5.5" fill="#64748b" stroke="#ffffff" stroke-width="2"/>
+<text x="1131.7" y="277.0" font-size="10.5" font-weight="600" fill="#1e293b" text-anchor="end">CodingPass (75)</text>
+<circle cx="863.6" cy="273.0" r="5.5" fill="#64748b" stroke="#ffffff" stroke-width="2"/>
+<text x="872.6" y="269.0" font-size="10.5" font-weight="600" fill="#1e293b" text-anchor="start">Chutes.ai (75)</text>
+<circle cx="863.6" cy="288.0" r="5.5" fill="#64748b" stroke="#ffffff" stroke-width="2"/>
+<text x="872.6" y="299.0" font-size="10.5" font-weight="600" fill="#1e293b" text-anchor="start">CommandCode (72)</text>
+<circle cx="725.0" cy="308.0" r="5.5" fill="#d97706" stroke="#ffffff" stroke-width="2"/>
+<text x="734.0" y="312.0" font-size="10.5" font-weight="600" fill="#1e293b" text-anchor="start">FreeBuff (68)</text>
+<circle cx="863.4" cy="328.0" r="5.5" fill="#d97706" stroke="#ffffff" stroke-width="2"/>
+<text x="872.4" y="332.0" font-size="10.5" font-weight="600" fill="#1e293b" text-anchor="start">DeepAI (64)</text>
+<circle cx="863.6" cy="463.0" r="5.5" fill="#dc2626" stroke="#ffffff" stroke-width="2"/>
+<text x="872.6" y="467.0" font-size="10.5" font-weight="600" fill="#1e293b" text-anchor="start">Charm Hyper (37)</text>
+<circle cx="1000.8" cy="333.0" r="5.5" fill="#94a3b8" stroke="#ffffff" stroke-width="2" opacity="0.45"/>
+<text x="1009.8" y="347.0" font-size="10.5" font-weight="600" fill="#64748b" text-anchor="start"><tspan text-decoration="line-through">OpenKodo</tspan> (暂不评分)</text>
 </svg>

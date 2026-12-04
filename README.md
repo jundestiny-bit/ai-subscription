@@ -86,35 +86,35 @@ flowchart LR
 
     subgraph Tier10 ["💎 $9–$12 档 · 极客主力"]
         direction TB
-        OD["🥇 OpenDesign Go · 4.6★<br/>$10→$220 · 不限团队人数"]
-        OC["🥇 OpenCode Go · 4.5★<br/>$10→$60+ · 矩阵透明/GLM-5.3"]
-        OK["⏸️ OpenKodo Go · 暂不评分<br/>$8.25/月 · 频繁调整请核实官网"]
-        SYN["🥈 Synthetic / Chutes · 4.3★/3.9★<br/>$9周再生5×并发 / $10 TEE隐私"]
+        OC["🥇 OpenCode Go · 4.4★<br/>$10→$60+ · 明确美国实体/GLM-5.3"]
+        OD["🥈 OpenDesign Go · 4.4★<br/>$10→$220 · 上海VC实体/不限人数"]
+        SYN["🥈 Synthetic / Chutes · 4.2★/3.8★<br/>$9周再生5×并发 / $10 TEE隐私"]
         NANO["🥈 NanoGPT Pro · 4.1★<br/>$12/月 · 60M/周开源大流量"]
-        CC["🥉 CommandCode · 3.7★<br/>GO $1试水 · GOAT $10结转"]
+        OK["⏸️ OpenKodo Go · 暂不评分<br/>$8.25/月 · 频繁调整请核实官网"]
+        CC["🥉 CommandCode · 3.6★<br/>GO $1试水 · GOAT $10结转"]
     end
 
     subgraph Tier20 ["🔥 $19–$30 档 · 旗舰与生态"]
         direction TB
-        OKPRO["⏸️ OpenKodo Pro · 暂不评分<br/>$19.9→$250 · 频繁调整请核实官网"]
+        AC["🥈 Atlas Cloud Lite · 4.1★<br/>$20 · 纽约实体/倍率全公开"]
+        KILO["🥈 Kilo Pass Starter · 4.1★<br/>$19 · 无速限+最高50%续订加赠"]
         ZAI["🥈 Z.ai GLM Plan<br/>年付7折 · GLM-5.4 1.5×额度"]
-        CP["🥈 CodingPass Plus · 4.2★<br/>$30早鸟 · Gemini4/Grok4.7补全"]
-        AC["🥈 Atlas Cloud Lite · 4.2★<br/>$20 · 倍率全公开+20+客户端"]
-        KILO["🥉 Kilo Pass Starter · 3.9★<br/>$19 · 无速限+最高50%续订加赠"]
+        CP["🥉 CodingPass Plus · 3.8★<br/>$30早鸟 · Gemini4/Grok4.7补全"]
+        OKPRO["⏸️ OpenKodo Pro · 暂不评分<br/>$19.9→$250 · 频繁调整请核实官网"]
     end
 
+    Low -->|"透明矩阵 + 明确美国实体"| OC
     Low -->|"最高杠杆 + 团队共享"| OD
-    Low -->|"透明矩阵 + GLM-5.3"| OC
-    Low -->|"Claude/GPT + 无单模型上限"| OK
     Low -->|"ZDR隐私 / TEE硬件隔离"| SYN
     Low -->|"60M/周开源大流量"| NANO
+    Low -->|"GPT-6.2 + 无单模型上限"| OK
     Low -->|"$1试水 + 充值永不过期"| CC
 
-    Mid -->|"Claude/GPT主力 + 40并发"| OKPRO
-    Mid -->|"GLM-5.4 / 国内生态"| ZAI
-    Mid -->|"要Gemini4/Grok/目录稳定"| CP
     Mid -->|"精算倍率 + 20+客户端"| AC
     Mid -->|"无速限 + 500+模型加赠"| KILO
+    Mid -->|"GLM-5.4 / 国内生态"| ZAI
+    Mid -->|"要Gemini4/Grok/目录稳定"| CP
+    Mid -->|"Claude/GPT + 40并发"| OKPRO
 
     classDef entry fill:#4f46e5,stroke:#4338ca,color:#ffffff,stroke-width:2px,rx:12,ry:12;
     classDef gate fill:#f8fafc,stroke:#64748b,color:#0f172a,stroke-width:1.5px;
