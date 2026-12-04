@@ -34,7 +34,7 @@
 <rect x="331.0" y="158" width="42.0" height="15" fill="#f59e0b"/>
 <rect x="373.0" y="158" width="27.0" height="15" fill="#ec4899"/>
 <rect x="400.0" y="158" width="36.0" height="15" fill="#8b5cf6"/>
-<text x="444.0" y="170" font-size="12.5" font-weight="700" fill="#0f172a" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">87 · 4.3★</text>
+<text x="444.0" y="170" font-size="12.5" font-weight="700" fill="#0f172a" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">87 · 4.4★</text>
 <text x="34" y="203" font-size="12.5" font-weight="700" fill="#0284c7">A</text>
 <text x="60" y="203" font-size="13" font-weight="700" fill="#0f172a">Synthetic</text>
 <rect x="175.0" y="191" width="60.0" height="15" fill="#4f46e5"/>
@@ -72,7 +72,7 @@
 <rect x="325.0" y="290" width="30.0" height="15" fill="#f59e0b"/>
 <rect x="355.0" y="290" width="24.0" height="15" fill="#ec4899"/>
 <rect x="379.0" y="290" width="39.0" height="15" fill="#8b5cf6"/>
-<text x="426.0" y="302" font-size="12.5" font-weight="700" fill="#0f172a" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">81 · 4.0★</text>
+<text x="426.0" y="302" font-size="12.5" font-weight="700" fill="#0f172a" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">81 · 4.1★</text>
 <text x="34" y="335" font-size="12.5" font-weight="700" fill="#64748b">B</text>
 <text x="60" y="335" font-size="13" font-weight="700" fill="#0f172a">CodingPass</text>
 <rect x="175.0" y="323" width="48.0" height="15" fill="#4f46e5"/>
@@ -138,7 +138,7 @@
 <rect x="283.0" y="521" width="39.0" height="15" fill="#f59e0b" opacity="0.35"/>
 <rect x="322.0" y="521" width="27.0" height="15" fill="#ec4899" opacity="0.35"/>
 <rect x="349.0" y="521" width="15.0" height="15" fill="#8b5cf6" opacity="0.35"/>
-<text x="372.0" y="533" font-size="12" font-weight="700" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace"><tspan text-decoration="line-through">63 · 3.1★</tspan> (暂不评分)</text>
+<text x="372.0" y="533" font-size="12" font-weight="700" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace"><tspan text-decoration="line-through">89 · 4.5★</tspan> (暂不评分)</text>
 <line x1="28" y1="529" x2="625" y2="529" stroke="#dc2626" stroke-width="1.8" stroke-dasharray="6,3" opacity="0.8"/>
 <rect x="680" y="125" width="565" height="405" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
 <text x="696" y="151" font-size="14" font-weight="700" fill="#0f172a">📈 价格 vs 6 维度综合得分象限（越靠左上越香）</text>
