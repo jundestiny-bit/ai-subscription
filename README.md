@@ -38,37 +38,38 @@
 
 ---
 
-## 🏆 红黑榜与自研评分体系
+## 🏆 红黑榜与 6 维度评分体系
 
 <details>
-<summary><b>📐 展开查看：5 维度客观评分体系（满分 100 分，折算 1★–5★）</b></summary>
+<summary><b>📐 展开查看：6 维度客观评分体系（满分 100 分，折算 1★–5★）</b></summary>
 
-不盲从外部单一榜单，本仓库按 **2026-12-03 实测口径** 从以下 5 个维度独立评分（外部 [AIPlanHub](https://github.com/HsMirage/AIPlanHub) 星级仅作旁注参考）：
-1. **杠杆与性价比（30 分）**：月费换算等效额度倍数或周/日流量体量。
+不盲从外部单一榜单，本仓库按 **2026-12-04 实测口径** 从以下 6 个维度独立评分（外部 [AIPlanHub](https://github.com/HsMirage/AIPlanHub) 星级仅作旁注参考）：
+1. **杠杆与性价比（25 分）**：月费换算等效额度倍数或周/日流量体量。
 2. **透明度与可预期性（20 分）**：倍率/额度矩阵是否全公开、页面与接口是否自洽。
-3. **稳定性与履约口碑（20 分）**：历史缩水/下架频率、延迟表现与账单一致性。
+3. **稳定性与履约口碑（15 分）**：历史缩水/下架频率、延迟表现与账单一致性。
 4. **模型覆盖与旗舰能力（15 分）**：开源主力（DS/GLM/Kimi/Qwen）及 Claude/GPT 旗舰覆盖度。
-5. **生态兼容与隐私安全（15 分）**：多客户端支持、并发上限、ZDR/TEE 隐私或无速限特性。
+5. **生态兼容与并发（10 分）**：多客户端支持、并发上限、无速限特性。
+6. **🆕 主体合规与数据安全（15 分）**：海外有实体 `13–15` > 国人出海有实体 `10–12` > 海外无实体 `7–9` > 国人无实体 `3–6`（结合 ZDR/TEE/广告风险微调）。
 
-- **S 级（90–100 / 4.5★–5★）** · **A 级（80–89 / 4.0★–4.4★）** · **B 级（70–79 / 3.5★–3.9★）** · **⚠️ 避坑（<60 / ≤2.8★）**
+- **S 级（88–100 / 4.4★–5★）** · **A 级（80–87 / 4.0★–4.3★）** · **B 级（70–79 / 3.5★–3.9★）** · **C 级/观察（60–69 / 3.0★–3.4★）** · **⚠️ 避坑（<60 / ≤2.9★）**
 
 </details>
 
-| 梯队 | 平台 | 综合评分 | 推荐档位 & 价格 | 核心亮点 / 实测扣分项 |
-| :---: | :--- | :---: | :--- | :--- |
-| 🥇 **S 级** | [**OpenDesign**](./docs/coding-plans.md#21-opendesignopen-designai设计-agent--编码混合-5) | **92 / 4.6★**<br/><sub>(外部 5★)</sub> | Go `$10/月`（年付 `$7/月`） | 最高 `$220` Coding 额度（**22× 杠杆**）、不限成员数；扣分项：年付次年原价矛盾、BF 可见文案未渲染 |
-| 🥇 **S 级** | [**OpenCode Go**](./docs/coding-plans.md#22-opencode-console-goopencodeai最透明的额度矩阵-45) | **90 / 4.5★**<br/><sub>(外部 4.5★)</sub> | Go `$10/月` / Teams `$20/人` | 额度矩阵全公开、GLM-5.3 `$200` 超大池；扣分项：免费兜底限 OpenCode 客户端、有缓存干预实测 |
-| ⏸️ **观察** | [**OpenKodo**](./docs/coding-plans.md#23-openkodoopenkododev无单模型上限共享池含暗倍率) | ~~89 / 4.5★~~<br/><sub>(暂不参与评分)</sub> | Go `$9.9` / Pro **`$19.9`** / Max `$99` | **12/03 取消单模型上限** + Pro **40 并发**；⚠️ **近期调整频繁、存在暗倍率且数据可能不准，暂画中线不参与评分，请在官网核实最新数据** |
-| 🥈 **A 级** | [**Synthetic**](./docs/coding-plans.md#四海外新兴高性价比-coding--agent-订阅4-家) | **85 / 4.3★** | Go `$9/月` / Standard `$30/月` | 周再生额度 + 5× 并发 Infinite 模式 + 隐私托管；扣分项：无 Claude/GPT 闭源旗舰 |
-| 🥈 **A 级** | [**CodingPass**](./docs/coding-plans.md#24-codingpasscodingpassaiclaude-旗舰中心) | **83 / 4.2★** | Plus 早鸟 `$30/月` | 含 **Gemini 4 / Grok 4.7 / Kimi K3** 且目录稳定；**12/03 下调**：Go/Plus 仅 `2–4` 并发、5h 限 `16.7%` 无兜底，杠杆与并发被 OpenKodo Pro 全面反超，12/26 还将涨价 |
-| 🥈 **A 级** | [**Atlas Cloud**](./docs/coding-plans.md#26-atlas-cloud-coding-planatlascloudai机制最像主打四家的竞品) | **83 / 4.2★** | Lite `$20/月` | **全站唯一公开全部 token 倍率表**、支持 20+ 客户端；扣分项：仅 17 款纯开源模型 |
-| 🥈 **A 级** | [**NanoGPT Pro**](./docs/coding-plans.md#四海外新兴高性价比-coding--agent-订阅4-家) | **82 / 4.1★** | Pro `$12/月` | **60M/周**开源超大输入池 + 100 图/天；扣分项：闭源旗舰需另走 PAYG 余额 |
-| 🥉 **B 级** | [**Kilo Pass**](./docs/coding-plans.md#四海外新兴高性价比-coding--agent-订阅4-家) | **78 / 3.9★** | Starter `$19/月` | **无速率限制** + 续订最高赠 40–50% bonus、通吃 500+ 模型；扣分项：无高倍杠杆，充值收 5% 手续费 |
-| 🥉 **B 级** | [**Chutes.ai**](./docs/coding-plans.md#四海外新兴高性价比-coding--agent-订阅4-家) | **77 / 3.9★** | Plus `$10/月` / Pro `$20/月` | **TEE 硬件级隐私**开源推理 + 超额 6%–10% 折扣；扣分项：控制台日配额透明度待核 |
-| 🥉 **B 级** | [**CommandCode**](./docs/coding-plans.md#25-commandcodecommandcodeai激进低价--充值结转-35) | **74 / 3.7★**<br/><sub>(外部 3.5★)</sub> | GO `$1` / GOAT `$10` / Pro `$20` | 充值永不过期 + Pro 解锁全部旗舰；扣分项：下午延迟 10–40s、账单核对异常、Provider 页消失 |
-| 🆓 **白嫖** | [**FreeBuff**](./docs/coding-plans.md#27-freebufffreebuffcom广告补贴型按小时计量) | **72 / 3.6★** | Free `$0` | **30 小时/天**全场最慷慨免费层；扣分项：广告补贴模式，**ZDR 极高风险严禁传敏感代码** |
-| ⚠️ **避坑** | [**DeepAI**](./docs/coding-plans.md#32-deepaideepaicom通用全家桶编程非核心) | **55 / 2.8★** | Pro `$9.99/月`（黑五 `$6.99`） | 仅适合免费/Pro 轻度碰旗舰；**Mega/Giga 编程额度几乎不涨**，买高档位纯属溢价 |
-| ⚠️ **避坑** | [**Charm Hyper**](./docs/coding-plans.md#31-charm-hyperhypercharmland-1改版同价缩水-7-倍) | **30 / 1.5★**<br/><sub>(外部 1★)</sub> | Shred Diet `$10/周` | **10.16 改版同价缩水约 7 倍**（日刷→周刷）、定价页 JS 空壳、Shred 存续性存疑 |
+| 梯队 | 平台 | 6 维评分 | 主体 / 阵营 | 推荐档位 & 价格 | 核心亮点 / 实测扣分项 |
+| :---: | :--- | :---: | :--- | :--- | :--- |
+| 🥇 **S 级** | [**OpenCode Go**](./docs/coding-plans.md#22-opencode-console-goopencodeai最透明的额度矩阵-45) | **88 / 4.4★**<br/><sub>(外部 4.5★)</sub> | `Anomaly Innovations, Inc.`<br/><sub>海外开源生态</sub> | Go `$10/月` / Teams `$20/人` | 明确美国实体 + 矩阵全公开 + GLM-5.3 `$200` 池；免费限客户端 |
+| 🥈 **A 级** | [**OpenDesign**](./docs/coding-plans.md#21-opendesignopen-designai设计-agent--编码混合-5) | **84 / 4.2★**<br/><sub>(外部 5★)</sub> | 未公开独立实体<br/><sub>海外社区生态</sub> | Go `$10/月`（年付 `$7/月`） | `22×` 杠杆最高 + 不限人数；扣分：**独立 Terms 实体未公开**、年付矛盾 |
+| 🥈 **A 级** | [**Synthetic**](./docs/coding-plans.md#四海外新兴高性价比-coding--agent-订阅4-家) | **83 / 4.2★** | 实体未披露（JS）<br/><sub>海外独立团队</sub> | Go `$9/月` / Standard `$30/月` | 周再生额度 + 5× 并发 + **ZDR 零留存**；无闭源旗舰 |
+| 🥈 **A 级** | [**Atlas Cloud**](./docs/coding-plans.md#26-atlas-cloud-coding-planatlascloudai机制最像主打四家的竞品) | **82 / 4.1★** | `Atlas Cloud AI Inc.`<br/><sub>华人出海/纽约实体</sub> | Lite `$20/月` | **全站唯一公开全部 token 倍率表**、20+ 客户端；仅 17 款纯开源 |
+| 🥈 **A 级** | [**Kilo Pass**](./docs/coding-plans.md#四海外新兴高性价比-coding--agent-订阅4-家) | **82 / 4.1★** | `Kilo Code Inc.`<br/><sub>海外商业实体</sub> | Starter `$19/月` | **无速率限制** + 最高 40–50% 续订加赠 + 500+ 模型；充值收 5% 手续费 |
+| 🥈 **A 级** | [**NanoGPT Pro**](./docs/coding-plans.md#四海外新兴高性价比-coding--agent-订阅4-家) | **81 / 4.1★** | `NanoGPT LLC`<br/><sub>海外商业实体</sub> | Pro `$12/月` | **60M/周**开源超大输入池 + 100 图/天；闭源旗舰走 PAYG |
+| 🥉 **B 级** | [**CodingPass**](./docs/coding-plans.md#24-codingpasscodingpassaiclaude-旗舰中心) | **75 / 3.8★** | 未公开实体<br/><sub>海外第三方转售</sub> | Plus 早鸟 `$30/月` | 含 **Gemini 4 / Grok 4.7 / Kimi K3**；并发仅 `2–4` 路、实体未公开、12/26 涨价 |
+| 🥉 **B 级** | [**Chutes.ai**](./docs/coding-plans.md#四海外新兴高性价比-coding--agent-订阅4-家) | **75 / 3.8★** | `Chutes Global Corp.`<br/><sub>海外商业实体</sub> | Plus `$10/月` / Pro `$20/月` | **TEE 硬件级隐私**开源推理 + 超额 6%–10% 折扣；日配额透明度待核 |
+| 🥉 **B 级** | [**CommandCode**](./docs/coding-plans.md#25-commandcodecommandcodeai激进低价--充值结转-35) | **72 / 3.6★**<br/><sub>(外部 3.5★)</sub> | `Langbase, Inc.`<br/><sub>海外创业公司</sub> | GO `$1` / GOAT `$10` / Pro `$20` | 充值永不过期 + 解锁旗舰；下午延迟 10–40s、账单异常反馈 |
+| 🟡 **C 级** | [**FreeBuff**](./docs/coding-plans.md#27-freebufffreebuffcom广告补贴型按小时计量) | **68 / 3.4★** | `Freebuff, Inc.`<br/><sub>海外 YC 团队</sub> | Free `$0` | **30 小时/天**慷慨免费层；⚠️ **广告补贴 ZDR 极高风险严禁传敏感代码** |
+| 🟡 **C 级** | [**DeepAI**](./docs/coding-plans.md#32-deepaideepaicom通用全家桶编程非核心) | **64 / 3.2★** | `Deep AI, Inc.`<br/><sub>海外老牌实体</sub> | Pro `$9.99/月` | 仅适合免费/Pro 轻度碰旗舰；高档位编程额度不涨且不退款 |
+| ⚠️ **避坑** | [**Charm Hyper**](./docs/coding-plans.md#31-charm-hyperhypercharmland-1改版同价缩水-7-倍) | **37 / 1.9★**<br/><sub>(外部 1★)</sub> | `Charmbracelet, Inc.`<br/><sub>海外开源厂商</sub> | Shred Diet `$10/周` | **10.16 改版缩水约 7 倍**、JS 空壳、Shred 存续性存疑 |
+| ⏸️ **观察** | [**OpenKodo**](./docs/coding-plans.md#23-openkodoopenkododev无单模型上限共享池含暗倍率) | ~~89 / 4.5★~~<br/><sub>(暂不参与评分)</sub> | 未公开注册实体<br/><sub>待核</sub> | Go `$9.9` / Pro `$19.9` / Max `$99` | ⚠️ **近期调整极其频繁、实体未公开且存在暗倍率，暂画中线不参与评分，请在官网核实** |
 
 ---
 
