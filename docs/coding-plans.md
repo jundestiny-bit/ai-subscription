@@ -282,7 +282,7 @@
 | 平台 | 归属阵营 | 注册主体（官网/考证） | 上游资源渠道 | 运行合规与数据安全 |
 | :--- | :--- | :--- | :--- | :--- |
 | **OpenCode Go** | 海外开源生态（原 SST） | **`Anomaly Innovations, Inc.`**（美国特拉华/旧金山） | 官方 API + 主流开源推理云直连 | Stripe 合规收款；条款完善；⚠️ 免费兜底限客户端，有缓存干预实测 |
-| **OpenDesign** | 海外社区生态（关联 OpenCode） | **未公开独立实体**（`legal/terms` 404，待核） | 多模型聚合路由 | 无正式 ZDR 披露；页面存在年付/BF 文案矛盾 |
+| **OpenDesign** | 国人出海（上海 VC 背书） | **`Powerformer, Inc.`**（创始人黄巍 Tom Huang，前飞书团队；同系 Refly.ai，获金沙江/高瓴投资） | 多模型聚合路由 | 提供完整简体中文站与跨境收款；客户端开源，有明确 VC 与实体背书 |
 | **Synthetic** | 海外独立团队 | **未公开具体实体**（Terms 页 JS 渲染，待核） | 私有托管 + 开源模型推理集群 | **主打隐私零留存（ZDR）与不训练**，专为 Agent 设计 |
 | **Atlas Cloud** | 华人出海 / 海外实体 | **`Atlas Cloud AI Inc.`**（美国纽约 `1540 Broadway`） | 自建 / 合作开源推理云（17 款） | 倍率表与条款全公开，透明度极高 |
 | **Kilo Pass** | 海外商业实体 | **`Kilo Code Inc.`**（美国） | 60+ 官方与推理提供商（500+ 模型） | Stripe 合规收款；按刊例价 1:1 扣费（充值收 5% 手续费） |
@@ -293,4 +293,28 @@
 | **FreeBuff** | 海外创业公司（YC 孵化） | **`Freebuff, Inc.`**（美国，Codebuff 团队） | 广告补贴 + 推理网关 | ⚠️ **ZDR 极高风险**：广告补贴模式，**严禁传敏感代码** |
 | **DeepAI** | 海外老牌商业实体 | **`Deep AI, Inc.`**（美国，2016 年创立） | 自研 + 第三方旗舰 API | 合规成熟，但**严格不退款**且强制个体仲裁 |
 | **Charm Hyper** | 海外知名开源厂商 | **`Charmbracelet, Inc.`**（美国） | 自研路由 Prism + 开源推理 | 实体正规，但 10.16 缩水 7 倍且 Shred 存续性待核 |
-| **OpenKodo** | 未公开 / 待核 | **未公开注册实体**（`legal/terms` 未列公司主体） | 多模型混合路由（含微信/USDT/卡付） | ⚠️ **高风险**：隐藏暗倍率、频改规则与权限，**暂不评分** |
+| **OpenKodo** | 华人团队（未披露实体） | **未公开注册实体**（V2EX `@yunna11` 认领开发；`legal/terms` 未列公司主体） | 火山引擎 / 腾讯云 / AWS | ⚠️ **高风险**：接入微信支付/Waffo，隐藏暗倍率、频改规则与权限，**暂不评分** |
+
+---
+
+## 六、扩展生态：API 网关与去中心化算力背景核查（9 家参考）
+
+> 以下 9 家以按量 API 网关 / 算力撮合为主（非月付 Coding Plan 订阅），但常作为订阅制之外的 **ZDR 备用底座或本地客户端（BYOK）** 使用，特附背景与风控核查：
+
+| 平台 | 归属阵营 | 注册主体 / 创始人 | 核心供应链 / 社区特征 |
+| :--- | :--- | :--- | :--- |
+| **Cindy** (`cindy.app`) | 100% 上海团队 | **上海心动公司**（XD Inc.，港股 `02400`，CEO 黄一孟），海外 `XD Entertainment Pte. Ltd.` | `makecindy/cindy` 开源，原生集成微信/飞书/钉钉/企微；桌面端支持纯本地 BYOK |
+| **OpenGateway** (`opengateway.ai`) | 纯海外（韩国） | **Sionic AI**（韩国首尔企业级 AI 初创，CEO Koh Seok-hyun） | 主打底层推理内核加速，海外合规主体 + 严格 ZDR 首选之一 |
+| **Infron AI** (`infron.ai`) | 华人联创（美国实体） | 美国注册公司，联创 **Lawrence Xu** & **Andrew Zheng** | 阿里云国际站公开客户案例，独立第三方 ZDR 审计清晰 |
+| **OpenScale** | 纯海外（印尼） | **Gery Nugraha**（YC S22 校友，Latent Space 联创） | 印尼及东南亚开发者背景，海外合规主体透明 |
+| **Token Harbor** (`tokenharbor.ai`) | 新加坡新设壳（疑似出海） | **`TH TECHNOLOGY PTE. LTD.`**（新加坡 UEN `202630148W`，2026 年新注册） | 同时运营 `rudder.chat`，走新加坡 PayPal 结算，未披露自然人创始人 |
+| **DeepRelay** (`deeprelay.ai`) | 仅披露空壳主体（偏中文圈） | 特拉华州 **`Deeprelay, Inc.`**（无自然人创始人信息） | 在 Linux.do 等中文社区推广活跃 |
+| **MartLLM**（原 UberLLM） | 纯海外（美国） | 特拉华州 **`MartLLM, Inc.`** | 北美 C2C/B2C 算力撮合市场 |
+| **Numes AI** (`numes.ai`) | 纯海外（美国） | **`Floating Point Systems, Inc.`** | 支持比特币闪电网络（Lightning）结算的去中心化撮合市场 |
+| **Fortytwo** | 纯海外（东欧/北美） | Co-founder & CEO **Ivan Nikitin** | 主打多小模型共识推理（Swarm Inference） |
+
+> [!TIP]
+> **风控 3 条直接启示**：
+> 1. **有实体背书的国内大厂/VC 团队**（如 `OpenDesign / Powerformer`、`Cindy / 心动网络`）跑路风险极低；
+> 2. **未披露实体的个人/小团队中转站**（如 `OpenKodo`、`CodingPass`）绝不适合大额预充钱包，也严禁传 `.env` 密钥或核心涉密代码；
+> 3. **需要海外合规主体 + 严格 ZDR 时**，优先选择 `OpenGateway`（韩国 Sionic AI）、`OpenScale`（YC 背景）或 `Infron AI`（美国实体）。

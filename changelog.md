@@ -10,7 +10,7 @@
 
 | 平台 / 模块 | 时间戳 / 来源 | 本轮真实变化 | 影响 |
 | :--- | :--- | :--- | :--- |
-| **升级为 6 维度评分 & 补充主体合规档案** | `2026-12-04 11:55` | 评分体系正式由 5 维扩充为 **6 维（新增「主体合规与数据安全 15 分」）**，按海外有实体 > 国人出海有实体 > 海外无实体 > 国人无实体重算 13 家得分并升级 `assets/coding-plan-scores.svg`（`OpenCode Go 88` 跃居第一，OpenKodo 维持画中线暂不评分）；在 `docs/coding-plans.md` 新增「13 家归属阵营、注册主体、上游渠道与合规安全档案表」 | 实体透明与数据安全正式纳入量化评级，选型更稳健 |
+| **全景背景核查补充 & OpenDesign 实体确认** | `2026-12-04 12:00` | 核实并补充 **OpenDesign** 主体为 `Powerformer, Inc.`（上海团队，创始人黄巍 Tom Huang，金沙江/高瓴投资，同系 Refly.ai），6 维得分由 `84` 升至 **`87 / 4.4★`**；补充 **OpenKodo** V2EX `@yunna11` 认领及火山引擎/AWS 渠道；在 `docs/coding-plans.md` 新增第六节 **9 家扩展生态 API 网关与算力背景核查总表**（Cindy、OpenGateway、Infron AI、OpenScale、Token Harbor、DeepRelay、MartLLM、Numes AI、Fortytwo）与风控 3 条启示 | 实体背书与风控边界进一步明晰 |
 | **OpenKodo（32 → 39 款）** | `2026-12-04T00:12:47Z`（`api.openkodo.dev/api/public/plans`） | 新增 **`MiniMax-M4`**（聊天，`$0.80/$3.10`）、`dreamina-seedance-2-5-260628` 与 `MiniMax-H3`（3 款）/ `happyhorse-1.1`（3 款）视频模型；**下架 `claude-fable-5-2`**（Claude 仅剩 `Opus 5.5` / `Sonnet 5.5` 且仍限 `pro`/`max`） | 高频变动延续，维持**画中线暂不参与评分**与官网核实警示 |
 | **OpenCode Go（29 → 32 款）** | `2026-12-04` 官网实采（`opencode.ai/console/go`） | 官网目录回升至 **32 款** | 仍为透明开源主力之一 |
 | **DeepAI** | `2026-12-04 07:59`（北京） | `BLACKFRIDAY` 30% off 窗口（`2026-12-03T23:59:00Z`）已到期 | 移出活跃优惠窗口 |
