@@ -69,7 +69,7 @@
 | 🟡 **C 级** | [**FreeBuff**](./docs/coding-plans.md#27-freebufffreebuffcom广告补贴型按小时计量) | **68 / 3.4★** | `Freebuff, Inc.`<br/><sub>海外 YC 团队</sub> | Free `$0` | **30 小时/天**慷慨免费层；⚠️ **广告补贴 ZDR 极高风险严禁传敏感代码** |
 | 🟡 **C 级** | [**DeepAI**](./docs/coding-plans.md#32-deepaideepaicom通用全家桶编程非核心) | **64 / 3.2★** | `Deep AI, Inc.`<br/><sub>海外老牌实体</sub> | Pro `$9.99/月` | 仅适合免费/Pro 轻度碰旗舰；高档位编程额度不涨且不退款 |
 | ⚠️ **避坑** | [**Charm Hyper**](./docs/coding-plans.md#31-charm-hyperhypercharmland-1改版同价缩水-7-倍) | **37 / 1.9★**<br/><sub>(外部 1★)</sub> | `Charmbracelet, Inc.`<br/><sub>海外开源厂商</sub> | Shred Diet `$10/周` | **10.16 改版缩水约 7 倍**、JS 空壳、Shred 存续性存疑 |
-| ⏸️ **观察** | [**OpenKodo**](./docs/coding-plans.md#23-openkodoopenkododev无单模型上限共享池含暗倍率) | ~~89 / 4.5★~~<br/><sub>(暂不参与评分)</sub> | 未公开注册实体<br/><sub>待核</sub> | Go `$9.9` / Pro `$19.9` / Max `$99` | ⚠️ **近期调整极其频繁、实体未公开且存在暗倍率，暂画中线不参与评分，请在官网核实** |
+| ⏸️ **观察** | [**OpenKodo**](./docs/coding-plans.md#23-openkodoopenkododev无单模型上限共享池含暗倍率) | ~~89 / 4.5★~~<br/><sub>(暂不参与评分)</sub> | 未公开注册实体<br/><sub>疑似华人团队（`@yunna11` 认领）</sub> | Go `$9.9` / Pro `$19.9` / Max `$99` | ⚠️ **近期调整极其频繁、实体未公开且存在暗倍率，暂画中线不参与评分，请在官网核实** |
 
 ---
 
