@@ -50,22 +50,23 @@
 | 主力 | DeepSeek V4.1 Flash | $120 / $160 / $360 / $600（谷价最高 291,200 次 / 7 天） |
 | 次档 | V4 Pro、Kimi K2.7 Code、GLM-5.3 Flash、MiniMax M3.1 Flash、Hy4 Preview、DS V4 Flash、V4 Flash Vision Exp | $60 / $80 / $180 / $300 |
 | 小档 | MiMo V2.6 Pro / Flash、新增 Claude Haiku 5.5、新增 GPT-6 Luna | $15 / $20 / $45 / $75 |
+| 新增 | **MiniMax M4**（12/05 新增） | $60 / $80 / $180 / $300 |
 | Eco | DeepSeek V4.1 Flash Eco | $220 / $290 / **$660** / **$1,110** |
 | 活动 | DS V4.1 Flash Off-peak promo（每周，不叠共享额度） | $60 / $80 / $180 / $300 |
 
-**旗舰 18 款**（「View all 18+」口径）：GPT-6 Astra、Claude Fable 5.2/5.1、Opus 5.5、GPT-6 Sol、GPT-6.1 Terra、Kimi K3.1 Pro、Muse Ember、Muse Spark 1.3、Gemini 4 Neon/Hydrogen/Argon、Kimi K3、Grok 4.7、Gemini 3.8 Flash、Claude Sonnet 5.5、Muse Wonder、Claude Haiku 5.5、GPT-6 Luna、GLM-5.3 Flash-X。
+**旗舰 22 款**（「View all 22」口径，12/05 实采）：GPT-6 Astra、Claude Fable 5.2/5.1、Opus 5.5、GPT-6 Sol、GPT-6.1 Terra、**GPT-6.2 Astra / GPT-6.2 Sol**（12/05 新增）、Kimi K3.1 Pro、Muse Ember、Muse Spark 1.3、Gemini 4 Neon/Hydrogen/Argon/Carbon、Kimi K3、Grok 4.7、Gemini 3.8 Flash、Claude Sonnet 5.5、Muse Wonder、Claude Haiku 5.5、GPT-6 Luna、GLM-5.3 Flash-X、**Hunyuan 4 Flash**（12/05 新增）。
 
 > [!WARNING]
 > - 旗舰款数在 **18 / 20 / 24** 之间反复（11.25 标准页 20 款、黑五模板 24 条；11.28 回 18 款），但**价格 / 额度 / 并发三轮完全一致**，按款数做决策不可靠。
 > - **年付是首年折扣、次年原价**（Go $84→次年 $120/年、Plus $168→$240、Pro $720→$1,200、Max $1,200→$2,400），与卡面 $840/$1,680 并存属页面矛盾。
-> - **黑五截止升级**：官方 HTML 常量 `blackFridayEnd=2026-12-05T00:00:00+08:00`，但 `/pricing` 可见层仍未渲染截止文案；12/05 由历史/第三方升为官方 HTML 证据，**可见文案仍待核**，年付首年折扣矛盾不变。
+> - **黑五窗口正式结束（12/05 实采）**：官方 HTML 常量已清空为 `blackFridayEnd=""`（`start=2026-11-21T18:00+08:00` 保留），黑五倒计时与 30% 年付折扣均已下线；年付首年折扣矛盾不变。
 > - **Go 窗口口径修正（12/02 官方计费说明）**：Go 同时受 **5 小时与 7 天**用量窗口限制，常规 Flash 1017 最高 `$10 / 5h`、`$30 / 7d`，Flash Eco 最高 `$18 / 5h`、`$55 / 7d`；站内与 API 共用额度，不额外增加月额度。
 
 ---
 
 ### 2.2 OpenCode Console Go（opencode.ai）—「最透明的额度矩阵」⭐ 4.5★
 
-**复核 2026-11-30** ｜ 计量：每模型双轨「请求数 / 5 小时 + 月度美元上限」；5h = 月 20%、周 = 月 50%；超额可充值 + Extra Usage；限额后仍可用免费模型兜底。客户端支持 OpenCode / Claude Code / Codex / Pi / Hermes。
+**复核 2026-12-05** ｜ 计量：每模型双轨「请求数 / 5 小时 + 月度美元上限」；5h = 月 20%、周 = 月 50%；超额可充值 + Extra Usage；限额后仍可用免费模型兜底。客户端支持 OpenCode / Claude Code / Codex / Pi / Hermes。
 
 | 档位 | 月价 | 说明 |
 | :--- | ---: | :--- |
@@ -73,8 +74,8 @@
 | **Go Plus** | $40 | 价格 4 倍；各模型额度 2–4 倍不等（17 行≈4×、6 行≈3×、5 行=2×） |
 | **Go Teams** | $20/人（2 席起） | 每成员各享 Go 限额，各模型月额度比 Go 高 $5 |
 
-- **关键额度（Go / Plus）**：DS-V4.1-Flash 43,300 次 / 5h（Plus 86,700）、月额度 **$100/$200**；Kimi K3 $15/$60；Qwen4 Max $15/$60；GLM-5.3 **$200/$400**；MiMo-V2.6-Flash 30,100 次 / 5h；LongCat 2.5（已转付费）5h 11,400/45,700、月 $60/$240。
-- **目录（12/03 实采 29 款）**：已移除 `GLM-5.2` 与 `Kimi K2.7 Code`；⚠️ **PR #3 官方边界**：OpenCode Console 免费模型（`Beam` / `Iceman`）**仅限 OpenCode 客户端**（其他客户端调用返回 `403`），不可当作通用 API 中转。
+- **关键额度（Go / Plus）**：DS-V4.1-Flash 43,300 次 / 5h（Plus 86,700）、月额度 **$100/$200**；GLM-5.4 $15/$60；MiniMax M4 $15/$60；Kimi K3 $15/$60；Kimi K3.1 Pro **$60/$120**（5h 588/1,180）；Qwen4 Max $15/$60；GLM-5.3 **$200/$400**；MiMo-V2.6-Flash 30,100 次 / 5h；LongCat 2.5（已转付费）5h 11,400/45,700、月 $60/$240。
+- **目录（12/05 实采 31 款）**：新增 **`GLM-5.4`** 与 **`MiniMax M4`**（均标 `New`）；已移除 `GLM-5.2` 与 `Kimi K2.7 Code`；⚠️ **PR #3 官方边界**：OpenCode Console 免费模型（`Beam` / `Iceman`）**仅限 OpenCode 客户端**（其他客户端调用返回 `403`），不可当作通用 API 中转。
 - ⚠️ 维护者实测：**有人发现缓存命中被人为干预**，重度依赖 Prompt Caching 的实际成本高于宣传价。
 - ⚠️ Gemini 4 Argon 50% off（11/30 口径）在官方 pricing 页未见促销或日期，标**待核**；不要按已确认折扣预算。
 
@@ -114,13 +115,13 @@
 
 ### 2.4 CodingPass（codingpass.ai）—「Claude 旗舰中心」
 
-**复核 2026-11-30** ｜ 计量：所有模型共用一份月度美元额度（按官方 API 价计），叠加 5 小时 / 周限额；不结转、无超额扣费（429 + 重置时间）；用量 ≤5% 可全额退款；年付 = 10 倍月价（送 2 个月）。
+**复核 2026-12-05** ｜ 计量：所有模型共用一份月度美元额度（按官方 API 价计），叠加 5 小时 / 周限额；不结转、无超额扣费（429 + 重置时间）；用量 ≤5% 可全额退款；年付 = 10 倍月价（送 2 个月）。
 
 | 档位 | 早鸟月付 | 12.26 后 | 旗舰主打 | 旗舰月额度 | 模型数 | 并发 |
 | :--- | ---: | ---: | :--- | ---: | ---: | ---: |
-| **Go** | $10 | **$20** | Claude Sonnet 5.5 | $60（≈2,050 次） | 14 | 2 |
-| **Plus（推荐）** | $30 | **$40** | Claude Opus 5.5 | $200（≈3,420 次） | 23 | 4 |
-| **Pro** | $100 | $100 | Claude Fable 5.2 | $500（≈5,090 次） | 27 | 10 |
+| **Go** | $10 | **$20** | Claude Sonnet 5.5 | $60（≈2,050 次） | 11 | 2 |
+| **Plus（推荐）** | $30 | **$40** | Claude Opus 5.5 | $200（≈3,420 次） | 20 | 4 |
+| **Pro** | $100 | $100 | Claude Fable 5.2 | $500（≈5,090 次） | 24 | 10 |
 | **Team** | $200 | — | 5 席共享 $800，**无 5 小时上限** | — | — | — |
 | **Business** | $500 | — | 10 席共享 $2,000 | — | — | — |
 
@@ -237,7 +238,7 @@
 
 ### 3.2 DeepAI（deepai.com）—「通用全家桶，编程非核心」
 
-**复核 2026-11-30** ｜ 计量：Theos 每 24h 刷新，不结转；按次扣费（GPT-6.2 Astra ≈50 Theos/次、Claude Opus 5.5 ≈15 Theos/次）；超额走预付钱包；承诺「价格永不上涨」，Pro 不可退款。
+**复核 2026-12-05** ｜ 计量：Theos 每 24h 刷新，不结转；按次扣费（GPT-6.2 Astra ≈50 Theos/次、Claude Opus 5.5 ≈15 Theos/次）；超额走预付钱包；承诺「价格永不上涨」，Pro 不可退款。
 
 | 套餐 | 月付 | 年付 | DeepAI Code 每日 Theos |
 | :--- | ---: | ---: | ---: |
@@ -247,7 +248,7 @@
 | **Giga** | $99.99 | $899.99 | 500 |
 
 - **定位提醒**：优势在于全场唯一免费档可碰顶级旗舰（250 Theos/天 ≈ 5 次 Astra 或 16 次 Opus）+ 多媒体全家桶；但**档位间编程额度几乎不涨（450→475→500）**，Mega/Giga 溢价买的是多媒体额度，**纯编程切勿买高档位**。
-- **黑五活动（12/04 07:59 北京截止）**：优惠码 `BLACKFRIDAY` 享 **30% off** —— 首月 Pro **$6.99** / Mega **$20.99** / Giga **$69.99**；首年 Pro **$62.99** / Mega **$188.99** / Giga **$629.99**。官方 HTML `data-ends=2026-12-03T23:59:00Z`。
+- **黑五活动已结束（12/05 实采）**：`BLACKFRIDAY` 码已从 pricing 页下线（`data-ends` 字段消失）；回归标准年付口径（Pro `$7.5/月`·年付 `$89.99`、Mega `$22.5/月`·年付 `$269.99`、Giga `$75/月`·年付 `$899.99`）。
 
 ---
 
@@ -257,6 +258,8 @@
 > 以下平台因社区差评或稳定性极差，建议远离：
 > - **xKiro（2★）**：被指存在降智 / 暗中路由问题。
 > - **OpenStarry（1★）**：套餐结构两周内翻改三次，社区反馈「模型造假、额度缩水」。
+> - **Wilco（wilco.run，`$59`/`$199` 每 30 天）**：「One coding agent. Three model families. One subscription.」——**单一共享周额度**的 Claude / GPT / Grok 转售代理（非订阅制额度矩阵，无公开倍率表、无开源生态），Starter `$59`（≈1,540 次 Opus/月）、Max `$199`；实体仅 `support@wilco.run`、未披露公司主体。**不在 13 家订阅制评分口径内**，仅作 Claude/GPT 转售代理黑箱预警。
+> - **OpusClaude（opusclaude.com，Basic `$68` / Pro `$136` / Flagship `$211`）**：Claude Max/Ultra 的**按人头转售代理**（Max `$100`/Ultra `$200` 官方价转售，年付折合 `$61`/`$122`/`$190`），非订阅额度池、无倍率透明表，实体未披露。**不在 13 家订阅制评分口径内**，仅作 Claude 转售代理黑箱预警。
 
 ---
 

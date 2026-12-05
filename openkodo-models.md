@@ -6,14 +6,14 @@
 
 [![Snapshot](https://img.shields.io/badge/快照日期-2026--12--05-2563eb?style=flat-square)](./openkodo-models.md)
 [![API Updated](https://img.shields.io/badge/接口更新-2026--12--04%2016%3A54Z-0891b2?style=flat-square)](https://api.openkodo.dev/api/public/plans)
-[![Models](https://img.shields.io/badge/在售模型-38%20款-16a34a?style=flat-square)](#1-聊天模型14-款含-1205-实测倍率与真实单价对照)
+[![Models](https://img.shields.io/badge/在售模型-40%20款-16a34a?style=flat-square)](#1-聊天模型16-款含-1205-实测倍率与真实单价对照)
 [![Concurrency](https://img.shields.io/badge/并发配额-Go%2020%20%2F%20Pro%2040-7c3aed?style=flat-square)](#5-更新与巡检提示)
 
 [🏠 仓库首页](./README.md) · [📊 5家全量模型对照](./docs/models-matrix.md) · [📝 变更记录](./changelog.md) · [↩️ 返回 OpenKodo 详表](./docs/coding-plans.md#23-openkodoopenkododev全模型订阅按官方刊例价扣额度)
 
 ---
 
-**本页目录**：[1. 聊天模型（18）](#1-聊天模型18-款) · [2. 图像模型（0）](#2-图像模型0-款1201-已全部下架) · [3. 视频模型（18）](#3-视频模型18-款) · [4. 嵌入模型（0）](#4-嵌入模型0-款1201-已全部下架) · [5. 更新与巡检提示](#5-更新与巡检提示)
+**本页目录**：[1. 聊天模型（16）](#1-聊天模型16-款) · [2. 图像模型（0）](#2-图像模型0-款1201-已全部下架) · [3. 视频模型（24）](#3-视频模型24-款) · [4. 嵌入模型（0）](#4-嵌入模型0-款1201-已全部下架) · [5. 更新与巡检提示](#5-更新与巡检提示)
 
 </div>
 
@@ -27,16 +27,18 @@
 > - **⚠️ 隐藏暗倍率与 `12/05` 实测（重要）**：公开接口虽已隐藏 `credit_multiplier` 字段，但 `12/05 09:48` 实测响应头 `X-OpenKodo-Credits-Used-Micros` 与 `Remaining-Micros` 扣减差额已一致（`1.00×`），且实测后端仍在执行暗倍率：`GPT-6.2/6.1` 为 **`3.28×–3.33×`**（较 `12/03` 的 `4.3×` 下调，折算后约常规价 4.6 折）、`DeepSeek V4.1 Flash Eco` 为 **`2.38×`**（仍比 `1017` 贵 4 倍）、`GLM-5.3-FlashX` 为 **`1.23×`**、`MiniMax-M4` 为 **`~0.92×`**、`GLM-5.3-Flash` 约 **`1.00×`**。
 > - **峰谷价字段**：`12/05 09:48`（`01:48 UTC`）实测 `deepseek-v4.1-flash-1017`（`0.48×`）与 `hy4-flash`（`0.55×`）均触发了谷时半价；`claude-opus-5-5` 与 `claude-sonnet-5-5` 在 Go 档返回 `HTTP 403 model_not_in_plan`（限 `Pro / Max`）。
 > - **长上下文**：GPT 3 款模型的 `high_rate_threshold_tokens` 为 `272,000`，超过阈值按 `high_*` 字段计价，下表展示基准价与实测有效价。
-> - **目录构成（`2026-12-05` 快照）**：共计 **38 款** = `14` 聊天（新增 `MiniMax-M4`，下架 `claude-fable-5-2`）+ `24` 视频（含 `Seedance 2.5`、`MiniMax-H3`、`HappyHorse 1.1`）。
+> - **目录构成（`2026-12-05` 快照）**：共计 **40 款** = `16` 聊天（回归 `claude-haiku-5-5`、新增 `gpt-6-luna` 与 `MiniMax-M4`，下架 `claude-fable-5-2`）+ `24` 视频（新增 `HappyHorse 1.1` ×3、`MiniMax-H3` ×3）。
 
 ---
 
-## 1. 聊天模型（14 款，含 `12/05` 实测倍率与真实单价对照）
+## 1. 聊天模型（16 款，含 `12/05` 实测倍率与真实单价对照）
 
 > **读法**：**真实扣费单价 = 接口标价 × 实测倍率**。注意 `deepseek-v4.1-flash-economy` 标价看似最低，但实测 `2.38×` 后真实单价为 **`$0.57 / $2.29`**，仍比 `1017` 贵约 4 倍！
 
 | 模型 ID | 厂商 | 接口标价 ($/M) | `12/05` 实测倍率 | 真实扣费单价 ($/M) | 权限 / 状态 |
 | :--- | :--- | ---: | :---: | ---: | :--- |
+| `claude-haiku-5-5` | Anthropic | `0.1000 / 0.5000` | *(回归待测)* | *(待测)* | 🆕 全档可用（回归） |
+| `gpt-6-luna` | GPT | `0.0139 / 0.0694` | *(待测)* | *(待测)* | 🆕 全档可用 |
 | `MiniMax-M4` | MiniMax | `0.8000 / 3.1000` | **`~0.92×`** | **`~$0.74 / $2.85`** | 🆕 全档可用 |
 | `claude-opus-5-5` | Anthropic | `4.0000 / 20.0000` | *(12/03 曾为 1.2×)* | *(约 `4.80 / 24.00`)* | 🔒 限 `Pro / Max`（Go 403） |
 | `claude-sonnet-5-5` | Anthropic | `2.0000 / 10.0000` | *(12/03 曾为 1.2×)* | *(约 `2.40 / 12.00`)* | 🔒 限 `Pro / Max`（Go 403） |
@@ -52,7 +54,7 @@
 | `hy4` | Hunyuan | `0.8333 / 2.5000` | *(控制台关闭待测)* | *(待测)* | 全档可用 |
 | `hy4-flash` | Hunyuan | `0.0694 / 0.2778` | **`0.55×`** *(谷时)* | **`~$0.04 / $0.15`** *(谷时)* | 全档可用 |
 
-> **厂商分布（14 款聊天）**：DeepSeek `3` / GLM `3` / GPT `3` / Anthropic `2` / Hunyuan `2` / MiniMax `1`。官网已取消单模型上限（Go `$100` / Pro `$250` / Max `$1,250`）。
+> **厂商分布（16 款聊天）**：DeepSeek `3` / GLM `3` / GPT `4` / Anthropic `3` / Hunyuan `2` / MiniMax `1`（回归 `claude-haiku-5-5`、新增 `gpt-6-luna`）。官网已取消单模型上限（Go `$100` / Pro `$250` / Max `$1,250`）。
 
 ---
 
@@ -62,12 +64,12 @@
 
 ---
 
-## 3. 视频模型（18 款）
+## 3. 视频模型（24 款）
 
 > 美元 / 秒（USD/s）；`分档` 为对应分辨率单价；`soundExtra` 为加音效附加费。
 
 <details open>
-<summary><b>🎬 展开 / 收起：18 款视频模型明细表（Vidu 10 · Kling 6 · Alibaba 2）</b></summary>
+<summary><b>🎬 展开 / 收起：24 款视频模型明细表（Vidu 10 · Kling 6 · Alibaba 2 · HappyHorse 3 · MiniMax-H3 3）</b></summary>
 
 | 模型 ID | 厂商 | 基准 ($/s) | 分档 ($/s) |
 | :--- | :--- | ---: | :--- |
@@ -89,10 +91,16 @@
 | `viduq3-turbo-i2v` | Vidu | 0.034 | `1080P` 0.037 · `540P` 0.020 · `720P` 0.034 |
 | `viduq3-turbo-r2v` | Vidu | 0.028 | `1080P` 0.037 · `540P` 0.011 · `720P` 0.028 |
 | `viduq3-turbo-start-end` | Vidu | 0.034 | `1080P` 0.037 · `540P` 0.020 · `720P` 0.034 |
+| `happyhorse-1.1-t2v` | HappyHorse | 0.180 | `1080P` 0.720 · `720P` 0.180 |
+| `happyhorse-1.1-i2v` | HappyHorse | 0.180 | `1080P` 0.720 · `720P` 0.180 |
+| `happyhorse-1.1-r2v` | HappyHorse | 0.180 | `1080P` 0.720 · `720P` 0.180 |
+| `MiniMax-H3` | MiniMax | 0.180 | `1080P` 0.720 · `720P` 0.180 |
+| `MiniMax-H3-Highspeed` | MiniMax | 0.180 | `1080P` 0.720 · `720P` 0.180 |
+| `MiniMax-H3-Max` | MiniMax | 0.180 | `1080P` 0.720 · `720P` 0.180 |
 
 </details>
 
-> **厂商分布**：Vidu `10` / Kling `6` / Alibaba `2`（合计 **18** 款；原 Seedance `4` 款、HappyHorse `7` 款、MiniMax-H3 `4` 款共 15 款已于 `12-01` 下架）。
+> **厂商分布**：Vidu `10` / Kling `6` / Alibaba `2` / HappyHorse `3` / MiniMax-H3 `3`（合计 **24** 款；原 Seedance `4` 款已于 `12-01` 下架；HappyHorse 与 MiniMax-H3 于 `12/05` 回归）。
 
 ---
 

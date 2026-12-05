@@ -10,8 +10,8 @@
 </div>
 
 > [!IMPORTANT]
-> **12 月窗口与风控核心速报（截至 2026-12-03）**
-> - 🔴 **48 小时内截止**：**DeepAI** `BLACKFRIDAY` 30% off（`12/04 07:59` 北京）· **OpenDesign** 黑五（`12/05 00:00` 北京，可见文案待核，年付仅首年折扣）。
+> **12 月窗口与风控核心速报（截至 2026-12-05）**
+> - ⚫ **黑五窗口已全部收官（12/05 确认）**：**OpenDesign** 黑五已结束（`blackFridayEnd=""`）· **DeepAI** `BLACKFRIDAY` 已于 `12/04 07:59` 到期并下线码。
 > - 🟢 **中下旬仍有效**：**CodingPass** 早鸟（`12/25` 截止）· **Copilot Fusion** 30% off（`12/31`）· **Z.ai GLM** 季付 8 折 / 年付 7 折（常年确认）· **AWS Kiro** 首升 Pro 赠 `500 trial credits`。
 > - ⚠️ **高频避坑提醒**：年付前必查第 5 节历史缩水（Charm Hyper 一夜缩水 7 倍）；OpenKodo 存在 `1×–4.3×` 暗倍率；OpenCode 免费模型限客户端（外部 `403`）。
 
@@ -61,7 +61,7 @@
 | 你的场景 | 推荐方案 | 备注 |
 | :--- | :--- | :--- |
 | **日常编码、开源模型为主、追求高杠杆** | **OpenDesign Go**（$10→$220）或 **OpenCode Go**（$10→$60/月） | OpenDesign 不限成员数；OpenCode 矩阵全公开且有免费兜底 |
-| **全模型共享池（Claude/GPT/DS/GLM/MiniMax/混元）** | **OpenKodo Go 年付 $99**（$8.25/月，20 并发、**36 款**） | **12/03 已取消单模型上限**，Claude 3 剑客回归且 GPT/混元大幅降价；另有 Max `$99/月`（1,250 credits） |
+| **全模型共享池（Claude/GPT/DS/GLM/MiniMax/混元）** | **OpenKodo Go 年付 $99**（$8.25/月，20 并发、**40 款**） | **已取消单模型上限**，12/05 回归 `claude-haiku-5-5`、新增 `gpt-6-luna`/`HappyHorse`/`MiniMax-H3`；另有 Max `$99/月`（1,250 credits） |
 | **重度依赖 Claude 旗舰** | **CodingPass Plus**（早鸟 $30，Opus 5.5 $200/月） | 只要 Claude 可看纯 Claude plans（$25 起）；12/25 早鸟截止 |
 | **需要全部旗舰 + 兼容 API 端点** | **CommandCode Pro**（$20）或 **OpenDesign Pro/Max** | CommandCode 充值永不过期，需留意下午延迟与账单核对 |
 | **多人团队共享** | **OpenDesign**（工作空间不限人数）· **OpenCode Go Teams**（$20/人）· **CommandCode Teams**（$40）· **CodingPass Team**（$200/5 席） | OpenDesign 按工作空间不收席位费 |

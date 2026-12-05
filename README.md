@@ -17,8 +17,10 @@
 > **2026-12-05 核心速报**（详情见 [changelog.md](./changelog.md#2026-12-05-复核)）
 > - ⚫ **黑五窗口收官**：**OpenDesign** 黑五（`12/05 00:00` 北京）已结束（官网 `blackFridayEnd=""` 已清空）；**DeepAI** `BLACKFRIDAY` 已于 `12/04 07:59` 到期。
 > - 🔬 **OpenKodo `12/05` 真实倍率实测**：修复「阴阳账单」（`Used == 实扣` `1.00×`），但后台仍执行分组暗倍率——**GPT-6.2/6.1 实测 `3.28×–3.33×`**（真实 `$3.70/$18.50`·`$0.93/$4.63`，约 4.6 折）、**`Flash Eco` 实测 `2.38×`**（仍比 `1017` 贵 4 倍）、`GLM-5.3-FlashX` **`1.23×`**、`MiniMax-M4` **`~0.92×`**；Go 档仍锁死 Claude。⚠️ **近期调整频繁，维持画中线暂不评分**。
-> - 🆕 **OpenCode Go & AWS Kiro**：**OpenCode Go** 维持 `32` 款（免费模型限客户端）；**AWS Kiro** 永久免费 `50 credits/月` + 首升 Pro 赠 `500 trial credits`。
+> - 🆕 **OpenCode Go & AWS Kiro**：**OpenCode Go** 实采 `31` 款（免费模型限客户端）；**AWS Kiro** 永久免费 `50 credits/月` + 首升 Pro 赠 `500 trial credits`。
 > - 🟢 **12 月仍活跃窗口**：**CodingPass** 早鸟（`12/25`，Plus `$30→$40`）· **Copilot Fusion** 30% off（`12/31`）· **Z.ai GLM** 季付 8 折 / 年付 7 折（常年确认）。
+> - 🟢 **12 月仍活跃窗口**：**CodingPass** 早鸟（`12/25`，Plus `$30→$40`）· **Copilot Fusion** 30% off（`12/31`）· **Z.ai GLM** 季付 8 折 / 年付 7 折（常年确认）。
+> - 🔁 **12/05 全网增量同步**：**OpenKodo** `38→40` 款（回归 `claude-haiku-5-5`、新增 `gpt-6-luna`/`HappyHorse 1.1`/`MiniMax-H3`）· **OpenCode Go** 实采 `31` 款（新增 `GLM-5.4`/`MiniMax M4`，`Kimi K3.1 Pro` 额度上调）· **CodingPass** `27→24` 款（移除 3 款 Gemini，`DS 1017` Plus 额度翻倍）· **Atlas Cloud** `qwen3.8-max` 涨价 · **OpenDesign** 旗舰池 `18→22` 款 · **DeepAI** 黑五码下线。
 
 <details>
 <summary><b>🔎 展开查看：12/03 接口核验技术细节 &amp; 已截止归档（OpenKodo / OpenCode / 已过期窗口）</b></summary>
