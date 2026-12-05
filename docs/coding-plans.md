@@ -2,7 +2,7 @@
 
 # 💎 第三方订阅制 Coding Plan 详表（13 家 + 避坑专区）
 
-[![Last Reviewed](https://img.shields.io/badge/数据复核-2026--12--04-2563eb?style=for-the-badge)](../changelog.md#2026-12-04-复核)
+[![Last Reviewed](https://img.shields.io/badge/数据复核-2026--12--05-2563eb?style=for-the-badge)](../changelog.md#2026-12-05-复核)
 [![Scope](https://img.shields.io/badge/分类-高性价比主推%20vs%20避坑警示-ea580c?style=for-the-badge)](#-避坑--缩水--低性价比警示专区)
 
 [↩ 返回首页](../README.md) · [📊 5 家全量模型对照](./models-matrix.md) · [OpenDesign](#21-opendesignopen-designai设计-agent--编码混合-5) · [OpenCode Go](#22-opencode-console-goopencodeai最透明的额度矩阵-45) · [OpenKodo](#23-openkodoopenkododev无单模型上限共享池含暗倍率) · [CodingPass](#24-codingpasscodingpassaiclaude-旗舰中心) · [🆕 海外增补 4 家](#四海外新兴高性价比-coding--agent-订阅4-家) · [⚠️ 避坑专区](#三-避坑--缩水--低性价比警示专区)
@@ -98,14 +98,12 @@
 - 年付 = **付 10 得 12**（省 16.7%）；邀请码首月 Go **$4.90**（仅月付）；[官方新手指南](https://openkodo.dev/docs/getting-started)写明**新账号不再赠送体验额度**（无长期免费层，API 需订阅 Go/Pro/Max）。Pro 独有 2× 并发（`40` 路 / `300 RPM`）、优先路由、6 Key、365 天分析。
 
 > [!WARNING]
-> **⚠️ 格外注意：OpenKodo 隐藏的 `credit_multiplier` 暗倍率（2026-12-03 源码实锤）**
-> 官网宣传「1 credit = $1」但实际前端计价公式为 `Math.round(base_cost × credit_multiplier)`，各模型倍率差异巨大：
-> - **`1.0×`**：`MiniMax-M2.7 / M2.7-highspeed / M3`
-> - **`1.2×`**：**Claude 三剑客**（`Fable 5.2 / Opus 5.5 / Sonnet 5.5`）→ **Pro `250` 积分 ≈ `$208.33` 基准额度（5h `$50` 爆发上限 ≈ `$41.67`）**
-> - **`1.4×`**：`DeepSeek V4 Pro`、`DeepSeek V4.1 Flash 1017`（有效 `$0.42/$1.68`）、`GLM-5.2`
-> - **`1.5×`**：`GLM-5.3 / Flash / FlashX`、`Hunyuan 4 / Flash`（注意混元基准价已按 `1/7.2` 换算）
-> - **`3.2×`**：`DeepSeek V4.1 Flash Eco`（⚠️ 标价 `$0.24/$0.96` 看似更便宜，乘 `3.2×` 后有效单价 **`$0.768/$3.072`**，反而是 `1017` 的近 **1.8 倍**！）
-> - **`4.3×`**：`GPT-6.2 Astra / Sol`、`GPT-6.1 Terra`（基准价已按 `1/7.2` 调低，乘 `4.3×` 后综合约合旧刊例价的 `0.597×`，如 `GPT-6.2 Astra` 有效 `$4.78/$23.89`）
+> **⚠️ 格外注意：OpenKodo 隐藏暗倍率与 `2026-12-05` 实测真实单价**
+> 官网虽于 `12/03` 下午从公开接口与前端 JS 移除 `credit_multiplier` 字段，但 **`12/05 09:48` 真实 API 扣费实测（`Used` 响应头已与 `Remaining` 实扣 1:1 一致）** 证实服务端仍在按分组倍率扣费：
+> - **`GPT-6.2 / 6.1`**：实测 **`3.28×–3.33×`**（较 `12/03` `4.3×` 下调；配合 `/7.2` 标价，`GPT-6.2 Astra` 真实 **`$3.70/$18.50`**、`Sol` **`$0.93/$4.63`**，约常规刊例 4.6 折）。
+> - **`DeepSeek V4.1 Flash Eco`**：实测 **`2.38×`**（真实 **`$0.57/$2.29`**，仍比 `1017` 贵约 4 倍，避坑！）。
+> - **`GLM-5.3-FlashX`**：实测 **`1.23×`**（真实 `$0.49/$1.70`）；`GLM-5.3-Flash` 约 **`1.00×`**；`MiniMax-M4` 约 **`0.92×`**；`DS 1017`（`0.48×`）与 `hy4-flash`（`0.55×`）实测触发谷时半价。
+> - **Go 档权限锁死**：`claude-opus-5-5` / `sonnet-5-5` 在 Go 档实测返回 `HTTP 403 model_not_in_plan`（仅限 `Pro / Max`）。
 
 - **12-03 接口与官网重大更新（37 → 36 款：18 聊天 + 18 视频）**：
   - **取消单模型上限**：[openkodo.dev/pricing](https://openkodo.dev/pricing) 明确 *"with no per-model ceiling"*，原 `$10/$17/$60/$66/$100` 单模型上限全部取消（`model_limits` 已清空为 `{}`），Claude/GPT 旗舰可直接共享总池；并新增 **Max `$99/月`（1,250 credits）**。
