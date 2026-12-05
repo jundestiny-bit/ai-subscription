@@ -2,7 +2,7 @@
 
 # 💎 第三方订阅制 Coding Plan 详表（13 家 + 避坑专区）
 
-[![Last Reviewed](https://img.shields.io/badge/数据复核-2026--12--05-2563eb?style=for-the-badge)](../changelog.md#2026-12-05-复核)
+[![Last Reviewed](https://img.shields.io/badge/重点复核-2026--12--06-2563eb?style=for-the-badge)](../changelog.md#2026-12-06-复核)
 [![Scope](https://img.shields.io/badge/分类-高性价比主推%20vs%20避坑警示-ea580c?style=for-the-badge)](#-避坑--缩水--低性价比警示专区)
 
 [↩ 返回首页](../README.md) · [📊 5 家全量模型对照](./models-matrix.md) · [OpenDesign](#21-opendesignopen-designai设计-agent--编码混合-5) · [OpenCode Go](#22-opencode-console-goopencodeai最透明的额度矩阵-45) · [OpenKodo](#23-openkodoopenkododev无单模型上限共享池含暗倍率) · [CodingPass](#24-codingpasscodingpassaiclaude-旗舰中心) · [🆕 海外增补 4 家](#四海外新兴高性价比-coding--agent-订阅4-家) · [⚠️ 避坑专区](#三-避坑--缩水--低性价比警示专区)
@@ -18,13 +18,13 @@
 <details>
 <summary><b>🔎 展开查看：计量口径、OpenKodo 03:05Z 差异与评分说明</b></summary>
 
-- 本页「订阅制」指按月/年付费换取固定额度池（美元 / credits / 小时），区别于按 token 后付费。外部星级（\*）来自 [AIPlanHub](https://github.com/HsMirage/AIPlanHub)，综合得分按本库 [5 维度评分体系](../README.md#-红黑榜与自研评分体系) 独立评定。
+- 本页「订阅制」指按月/年付费换取固定额度池（美元 / credits / 小时），区别于按 token 后付费。外部星级（\*）来自 [AIPlanHub](https://github.com/HsMirage/AIPlanHub)，综合得分按本库 [6 维度评分体系](../README.md#-红黑榜与自研评分体系) 独立评定。
 - **OpenKodo 03:05Z 口径差异**：`ai_event` 于 `12/03 02:44Z/03:05Z` 读取接口为 `32` 款（14 chat + 18 video），官网 `/models` 为 `36` 行（官网多出 `glm-5.2` 与 3 款 `MiniMax`），仅记录差异不推断下线；`Max $99` 仅官网列出。
 - **OpenDesign Go 窗口**：受 `5h` 与 `7d` 双窗口限制（Flash 1017 `$10/5h`·`$30/7d`；Flash Eco `$18/5h`·`$55/7d`），站内与 API 共用额度。
 
 </details>
 
-![13 家 Coding Plan 5 维度评分与价格象限](../assets/coding-plan-scores.svg)
+![13 家 Coding Plan 6 维度评分与价格象限](../assets/coding-plan-scores.svg)
 
 ---
 
@@ -32,7 +32,7 @@
 
 ### 2.1 OpenDesign（open-design.ai）—「设计 Agent + 编码混合」⭐ 5★
 
-**复核 2026-12-02** ｜ 计量：每月模型用量额度池，Go 同时受 5 小时 / 7 天窗口限制，不结转；以工作空间订阅，**不限成员数、不收席位费**；仅支持升档 / 月转年，不可降档。官方页档位名义为 Go / **Go Plus** / **Go Pro** / **Go Max**（下文简写 Plus / Pro / Max）。
+**官网复核 2026-12-06** ｜ 计量：每月模型用量额度池，Go 同时受 5 小时 / 7 天窗口限制，不结转；以工作空间订阅，**不限成员数、不收席位费**；仅支持升档 / 月转年，不可降档。官方页档位名义为 Go / **Go Plus** / **Go Pro** / **Go Max**（下文简写 Plus / Pro / Max）。
 
 - **Coding Plan 使用窗口**（[官方计费说明](https://open-design.ai/help/billing/) · [额度与重置规则](https://open-design.ai/model-credits/)）：Go 的常规 **DeepSeek V4.1 Flash 1017** 最高 **$10 / 5h、$30 / 7d**；**Flash Eco** 最高 **$18 / 5h、$55 / 7d**。两者是共享池内按模型折算的用量上限，不是可叠加的赠金；OpenDesign 站内与 API 共用额度和窗口。新订阅的 7 天窗口从订阅时刻起算。Plus / Pro / Max 的 Coding Plan 仅有 7 天窗口，Top Model Credits 不受这两个窗口限制。
 
@@ -43,23 +43,23 @@
 | **Pro（最受欢迎）** | $100 | $80 | $840（$70/月） | $780 | Coding $660 + 旗舰 $120 | 30 |
 | **Max** | $200 | $160 | $1,680（$140/月） | $1,410 | Coding $1,110 + 旗舰 $300 | 50 |
 
-**Coding Plan（13 款 / 14 行，Go / Plus / Pro / Max）**：
+**Coding Plan（14 款 / 15 行，含 1 条活动，Go / Plus / Pro / Max）**：
 
 | 档级 | 代表模型 | 额度（四档） |
 | :--- | :--- | :--- |
-| 主力 | DeepSeek V4.1 Flash | $120 / $160 / $360 / $600（谷价最高 291,200 次 / 7 天） |
+| 主力 | DeepSeek V4.1 Flash | $120 / $160 / $360 / $600（常规 Go 145,600 次 / 7 天；活动 291,200 次） |
 | 次档 | V4 Pro、Kimi K2.7 Code、GLM-5.3 Flash、MiniMax M3.1 Flash、Hy4 Preview、DS V4 Flash、V4 Flash Vision Exp | $60 / $80 / $180 / $300 |
 | 小档 | MiMo V2.6 Pro / Flash、新增 Claude Haiku 5.5、新增 GPT-6 Luna | $15 / $20 / $45 / $75 |
 | 新增 | **MiniMax M4**（12/05 新增） | $60 / $80 / $180 / $300 |
 | Eco | DeepSeek V4.1 Flash Eco | $220 / $290 / **$660** / **$1,110** |
-| 活动 | DS V4.1 Flash Off-peak promo（每周，不叠共享额度） | $60 / $80 / $180 / $300 |
+| 活动 | DS V4.1 Flash Off-peak promo（Motion Week，全日谷价一周，具体起止待核；不叠共享额度） | $60 / $80 / $180 / $300 每周等效 |
 
-**旗舰 22 款**（「View all 22」口径，12/05 实采）：GPT-6 Astra、Claude Fable 5.2/5.1、Opus 5.5、GPT-6 Sol、GPT-6.1 Terra、**GPT-6.2 Astra / GPT-6.2 Sol**（12/05 新增）、Kimi K3.1 Pro、Muse Ember、Muse Spark 1.3、Gemini 4 Neon/Hydrogen/Argon/Carbon、Kimi K3、Grok 4.7、Gemini 3.8 Flash、Claude Sonnet 5.5、Muse Wonder、Claude Haiku 5.5、GPT-6 Luna、GLM-5.3 Flash-X、**Hunyuan 4 Flash**（12/05 新增）。
+**旗舰 22 款**（「View all 22」口径，12/05 实采）：GPT-6 Astra、Claude Fable 5.2/5.1、Opus 5.5、GPT-6 Sol、GPT-6.1 Terra、**GPT-6.2 Astra / GPT-6.2 Sol**（12/05 新增）、Kimi K3.1 Pro、Muse Ember、Muse Spark 1.3、Gemini 4 Neon/Hydrogen/Argon/Carbon、Kimi K3、Grok 4.7、Gemini 3.8 Flash、Claude Sonnet 5.5、Muse Wonder、GLM-5.3 Flash-X、**Hunyuan 4 Flash**（12/05 新增）。
 
 > [!WARNING]
 > - 旗舰款数在 **18 / 20 / 24** 之间反复（11.25 标准页 20 款、黑五模板 24 条；11.28 回 18 款），但**价格 / 额度 / 并发三轮完全一致**，按款数做决策不可靠。
-> - **年付是首年折扣、次年原价**（Go $84→次年 $120/年、Plus $168→$240、Pro $720→$1,200、Max $1,200→$2,400），与卡面 $840/$1,680 并存属页面矛盾。
-> - **黑五窗口正式结束（12/05 实采）**：官方 HTML 常量已清空为 `blackFridayEnd=""`（`start=2026-11-21T18:00+08:00` 保留），黑五倒计时与 30% 年付折扣均已下线；年付首年折扣矛盾不变。
+> - **年付续费价格待核**：12/06 卡面显示 $84/$168/$840/$1,680（7 折），FAQ 仅说明按年续费，未确认下一年折扣；历史首年/续费文案冲突，付款前确认。
+> - **黑五窗口正式结束（12/05 实采）**：官方 HTML 常量已清空为 `blackFridayEnd=""`（`start=2026-11-21T18:00+08:00` 保留），黑五倒计时已下线；12/06 卡面仍显示 30% 年付折扣及新月订首月 20% off，不能视为黑五延续。
 > - **Go 窗口口径修正（12/02 官方计费说明）**：Go 同时受 **5 小时与 7 天**用量窗口限制，常规 Flash 1017 最高 `$10 / 5h`、`$30 / 7d`，Flash Eco 最高 `$18 / 5h`、`$55 / 7d`；站内与 API 共用额度，不额外增加月额度。
 
 ---
@@ -81,22 +81,22 @@
 
 ---
 
-### 2.3 OpenKodo（openkodo.dev）—「无单模型上限共享池（含暗倍率）」
+### 2.3 OpenKodo（openkodo.dev）—「共享额度池（历史暗倍率实测）」
 
 > [!CAUTION]
 > **高频变动预警**：OpenKodo **近期调整极其频繁**（目录、套餐权限与计价倍率一日多变），**本页收录数据可能滞后或不准，订阅与调用前请务必在官网 [`openkodo.dev/pricing`](https://openkodo.dev/pricing) 核实最新数据**！
 
-**复核 2026-12-03** ｜ 数据源：`api.openkodo.dev/api/public/plans`（接口 `Go updated_at` = **2026-12-03T00:13:21Z**、`Pro updated_at` = **2026-11-30T16:34:16Z**，模型最新 = **2026-12-02T15:00:59Z**）及前端计价 JS（`index-DucM56XJ.js`）。页面表格为 JS 渲染、HTML 为空，**一切数值以接口与 JS 源码为准**。
+**12/03 历史接口记录** ｜ 数据源：`api.openkodo.dev/api/public/plans`（接口 `Go updated_at` = **2026-12-03T00:13:21Z**、`Pro updated_at` = **2026-11-30T16:34:16Z**，模型最新 = **2026-12-02T15:00:59Z**）及前端计价 JS（`index-DucM56XJ.js`）。页面表格为 JS 渲染、HTML 为空，以下接口及 JS 记录仅为历史快照；12/06 官网可见层另行复核，公开接口未能重新读取。
 
-**计量**：套餐内额度按 `round(单次基准费用 × credit_multiplier)` 扣减；套餐额度不结转，耗尽自动无缝切至 `1:1` 钱包（永不过期、不限月上限，但钱包超额时是否乘 `credit_multiplier` 待核），两者皆空才 `402`。
+**历史计量（12/03–05 实测/源码记录）**：套餐内额度按 `round(单次基准费用 × credit_multiplier)` 扣减；套餐额度不结转，耗尽自动无缝切至 `1:1` 钱包（永不过期、不限月上限，但钱包超额时是否乘 `credit_multiplier` 待核），两者皆空才 `402`。
 
-| 套餐 | 月付 | 年付 | 月度池 | 5h 上限 | 周上限 | Key | 并发 | 单模型月上限 |
+| 套餐 | 月付 | 年付 | 月度池 | 5h 上限 | 周上限 | Key | 并发 | 模型限制（12/06 官网） |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | :--- |
-| **Go** | $9.9 | **$99**（$8.25/月） | $100 | **$25**（25%，70k req） | $50 | 3 | **20** | **已取消**（全模型共享总池） |
-| **Pro** | $19.9 | **$199**（$16.58/月） | **$250** | **$50**（20%，140k req） | $100 | 6 | **40** | **已取消**（全模型共享总池） |
-| **Max**（新增） | **$99** | — | **$1,250** | — | — | — | — | **已取消**（`openkodo.dev/pricing` 官网确认） |
+| **Go** | $9.9 | **$99**（$8.25/月） | $100 | **$25**（25%，70k req） | $50 | 3 | **20** | 11 款展示；各模型列美元额度，实际限制待测 |
+| **Pro** | $19.9 | **$199**（$16.58/月） | **$250** | **$50**（20%，140k req） | $100 | 20 | **40** | 全目录（含 Claude），共享池 |
+| **Max**（即将推出） | **$99** | $990（Billing 文档） | **$1,250** | $250 | $500 | 20 | 100 | 官网 Coming soon，尚未确认可购买 |
 
-- 年付 = **付 10 得 12**（省 16.7%）；邀请码首月 Go **$4.90**（仅月付）；[官方新手指南](https://openkodo.dev/docs/getting-started)写明**新账号不再赠送体验额度**（无长期免费层，API 需订阅 Go/Pro/Max）。Pro 独有 2× 并发（`40` 路 / `300 RPM`）、优先路由、6 Key、365 天分析。
+- 年付 = **付 10 得 12**（省 16.7%）；邀请码首月 Go **$4.90**（仅月付）；[官方新手指南](https://openkodo.dev/docs/getting-started)写明新账号无促销用量且需有效订阅；[Billing](https://openkodo.dev/docs/billing) 却列最高 $10 欢迎额度，规则冲突，实际领取待核。Pro 独有 2× 并发（`40` 路 / `300 RPM`）、优先路由、20 Key（12/06 官网）；365 天分析为旧记录。
 
 > [!WARNING]
 > **⚠️ 格外注意：OpenKodo 隐藏暗倍率与 `2026-12-05` 实测真实单价**
@@ -106,10 +106,12 @@
 > - **`GLM-5.3-FlashX`**：实测 **`1.23×`**（真实 `$0.49/$1.70`）；`GLM-5.3-Flash` 约 **`1.00×`**；`MiniMax-M4` 约 **`0.92×`**；`DS 1017`（`0.48×`）与 `hy4-flash`（`0.55×`）实测触发谷时半价。
 > - **Go 档权限锁死**：`claude-opus-5-5` / `sonnet-5-5` 在 Go 档实测返回 `HTTP 403 model_not_in_plan`（仅限 `Pro / Max`）。
 
-- **12-03 接口与官网重大更新（37 → 36 款：18 聊天 + 18 视频）**：
+- **12/06 官方口径**：[Pricing](https://openkodo.dev/pricing) Go 列 11 款，Haiku 标 soon；[Billing](https://openkodo.dev/docs/billing) 称 Haiku 已包含。Go 的 GLM/混元 $70、DS Pro $80、Flash 1017/Eco $100、Luna/Haiku $20；M4 定价页 $15、Billing $10。共享池仍在，但每模型展示额度是否硬限制及实际倍率待测；不再宣称无单模型上限。官网文档称钱包按标价 1:1 扣费，实际未测。
+
+- **12-03 历史接口与官网重大更新（37 → 36 款：18 聊天 + 18 视频）**：
   - **取消单模型上限**：[openkodo.dev/pricing](https://openkodo.dev/pricing) 明确 *"with no per-model ceiling"*，原 `$10/$17/$60/$66/$100` 单模型上限全部取消（`model_limits` 已清空为 `{}`），Claude/GPT 旗舰可直接共享总池；并新增 **Max `$99/月`（1,250 credits）**。
   - **目录变动**：`claude-fable-5-2`、`claude-opus-5-5`、`claude-sonnet-5-5` 与 `deepseek-v4.1-flash-economy` 回归；GPT 精简为 3 款且与混元 4 一起调低基准价。
-  - **36 款全量有效单价与倍率对照**见 👉 **[附录：openkodo-models.md](../openkodo-models.md)**。
+  - **12/05 40 款历史接口价格与实测倍率对照**见 👉 **[附录：openkodo-models.md](../openkodo-models.md)**。
 
 ---
 
@@ -119,8 +121,8 @@
 
 | 档位 | 早鸟月付 | 12.26 后 | 旗舰主打 | 旗舰月额度 | 模型数 | 并发 |
 | :--- | ---: | ---: | :--- | ---: | ---: | ---: |
-| **Go** | $10 | **$20** | Claude Sonnet 5.5 | $60（≈2,050 次） | 11 | 2 |
-| **Plus（推荐）** | $30 | **$40** | Claude Opus 5.5 | $200（≈3,420 次） | 20 | 4 |
+| **Go** | $10 | **$20** | Claude Sonnet 5.5 | $60（≈2,050 次） | 12 | 2 |
+| **Plus（推荐）** | $30 | **$40** | Claude Opus 5.5 | $200（≈3,420 次） | 19 | 4 |
 | **Pro** | $100 | $100 | Claude Fable 5.2 | $500（≈5,090 次） | 24 | 10 |
 | **Team** | $200 | — | 5 席共享 $800，**无 5 小时上限** | — | — | — |
 | **Business** | $500 | — | 10 席共享 $2,000 | — | — | — |
@@ -137,14 +139,14 @@
 可与 Go/Plus/Pro 互转；另设 Enterprise（Custom/Invoiced，未标价）。
 
 > [!WARNING]
-> **早鸟价 2026-12-25 截止**，12.26 起 Go → $20、Plus → $40（+100%）、Studio → $299；早鸟订阅不中断即永久锁定。
+> **早鸟价 2026-12-25 截止**，12.26 起 Go → $20、Plus → $40（+33.3%）、Studio → $299；早鸟订阅不中断即永久锁定。
 
 > [!IMPORTANT]
 > **12/03 横向硬核对比（vs OpenKodo Pro `$19.9`）**：
-> 1. **杠杆与价格全面落后**：Plus `$30`（涨价后 `$40`）仅给 `$200` 池（`6.67×` → `5×`），OpenKodo Pro `$19.9` 给 `250` 积分（跑 Claude `1.2×` 倍率仍合 `$208.33` 基准额度，且包含 `Fable 5.2`）；Go `$10` 档直接锁死 `Opus 5.5` 与 `GPT-6.2 Sol` 不可用。
+> 1. **杠杆与价格全面落后**：Plus `$30`（涨价后 `$40`）仅给 `$200` 池（`6.67×` → `5×`），OpenKodo Pro `$19.9` 给 `250` 积分（Claude `1.2×` 为 12/03 历史值，当前扣费待测；12/05 目录不含 Fable 5.2）；Go `$10` 档直接锁死 `Opus 5.5` 与 `GPT-6.2 Sol` 不可用。
 > 2. **并发瓶颈明显**：Go 仅 `2` 路、Plus 仅 `4` 路，多 Agent / 子任务并发极易排队（对比 OpenKodo Go `20` / Pro `40` 路）。
 > 3. **5h 窗口抠门且无防断流**：5h 上限仅占月额 `16.7%`（Go `$10/5h`、Plus `$33.33/5h`），触顶即 `429` 断流，只能买重置卡或等重置。
-> 4. **开源模型性价比偏弱**：开源走 `$40/$125` 池按 `1:1` 官价扣费，对比 OpenGateway Eco（`$0.03/$0.0006/$0.12`）实付贵 `2.4–3.3×`（高缓存工况可达 `5–8×`）。目前主要适合**刚需 Gemini 4 / Grok 4.7 / Kimi K3 补全**或看重目录稳定性的用户。
+> 4. **开源模型性价比偏弱**：开源走 `$40/$125` 池按 `1:1` 官价扣费，对比 OpenGateway Eco（`$0.03/$0.0006/$0.12`）实付贵 `2.4–3.3×`（高缓存工况可达 `5–8×`）。目前主要适合**刚需现存 Gemini 4 Hydrogen/Neon / Grok 4.7 / Kimi K3 补全**或看重目录稳定性的用户。
 
 ---
 

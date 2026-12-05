@@ -4,6 +4,20 @@
 
 ---
 
+## 2026-12-06 复核
+
+> 本轮为重点官网可见数据增量复核，不是全库重新实测。OpenKodo 公开接口读取失败，12/05 真实扣费与价目快照继续保留。
+
+| 平台 | 来源 | 本轮新增或纠偏 | 影响 |
+| :--- | :--- | :--- | :--- |
+| OpenKodo | [Pricing](https://openkodo.dev/pricing) · [Billing](https://openkodo.dev/docs/billing) · [Models](https://openkodo.dev/models) · [Getting started](https://openkodo.dev/docs/getting-started) | Pro API Key 公开规格 20（旧 6）；Max $99/月仍标 Coming soon，公开规格 20 Key/100 并发/5h $250/周 $500，Billing 年付 $990。Go 目录展示 11 款，Haiku 5.5 在 Pricing 标 soon、Billing 称包含；M4 展示 $15/$10 冲突。总目录 40（16 chat+24 video）；欢迎额度文档亦冲突 | 不再断言取消单模型硬上限；实际权限、倍率、体验金及 Max 结账待核；维持暂不评分 |
+| OpenDesign | [Pricing](https://open-design.ai/pricing/) | Motion Week：DS Flash 1017 全日谷价一周，四档每周等效 $60/$80/$180/$300，不是额外赠金；起止未见。Coding 表 14 款加一活动行、旗舰页 22+；首月 8 折、年付卡面 7 折（$84/$168/$840/$1680），续费价待核 | 区分黑五结束与当前活动；保留共享额度及窗口 |
+| CodingPass | [Pricing](https://codingpass.ai/pricing) · [Models](https://codingpass.ai/models) | 官网 Go/Plus/Pro 12/19/24 款，价格及 2/4/10 并发不变；12/25 前持续订阅锁定早鸟价，12/26 新用户 Go $20、Plus $40，Plus 涨幅 33.3% | 修正套餐款数及涨幅；目录总数仍 24 |
+| OpenCode Go / Atlas Cloud | [OpenCode](https://opencode.ai/console/go) · [Atlas](https://www.atlascloud.ai/coding-plan) | 官网仍列 31/17 款；OpenCode $10/$40、Atlas Starter/Lite $10/$20、Qwen3.8 Max 3.960/11.880 保持 | 未发现所核字段有新变动 |
+| DeepAI | [Pricing](https://deepai.com/pricing) | 标准年付省 25%（75 折），Pro $89.99/年、Mega $269.99、Giga $899.99，黑五码未展示 | 修正旧 8 折说法，价格不变 |
+
+---
+
 ## 2026-12-05 复核
 
 > 覆盖：OpenKodo `12/05 09:48` 真实 API 扣费倍率与真实单价实测 · OpenDesign 黑五窗口结束确认 · OpenCode Go 32 款保持 · **`12/05` 全网增量复核（OpenKodo 38→40 · OpenCode 31 · CodingPass 27→24 · Atlas qwen 调价）**

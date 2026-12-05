@@ -2,7 +2,7 @@
 
 # 🛡️ 订阅制活动时间线、选型指南与避坑档案
 
-[![Last Reviewed](https://img.shields.io/badge/数据复核-2026--12--05-2563eb?style=for-the-badge)](../changelog.md#2026-12-05-复核)
+[![Last Reviewed](https://img.shields.io/badge/重点复核-2026--12--06-2563eb?style=for-the-badge)](../changelog.md#2026-12-06-复核)
 [![Focus](https://img.shields.io/badge/专题-活动窗口%20%2F%20话术避坑%20%2F%20历史缩水-dc2626?style=for-the-badge)](#3-易误读话术避坑表)
 
 [↩ 返回首页](../README.md) · [1. 活动时间线](#1-订阅制活动时间线) · [2. 横向选型](#2-按预算--场景横向选型) · [3. 话术避坑](#3-易误读话术避坑表) · [4. 待核清单](#4-订阅制待核清单) · [5. 历史缩水](#5-历史缩水与变更记录年付前必查)
@@ -33,8 +33,9 @@
 
 | 日期（2026） | 平台 | 事件与条款 |
 | :--- | :--- | :--- |
+| **一周，起止待核** | **OpenDesign Motion Week** | [官网](https://open-design.ai/pricing/) DS V4.1 Flash 1017 全日谷价；四档每周等效 $60/$80/$180/$300，不另赠额度 |
 | **12/25** | **CodingPass** | 早鸟价截止 |
-| **12/26** | **CodingPass** | 涨价生效：Go $10→$20、Plus $30→$40（+100%）、Studio $249→$299；此前订阅不中断即永久锁定 |
+| **12/26** | **CodingPass** | 涨价生效：Go $10→$20、Plus $30→$40（+33.3%）、Studio $249→$299；此前订阅不中断即永久锁定 |
 | **12/31** | **GitHub Copilot** | 付费方案使用 **Copilot Fusion 模型费用 30% off** 结束（11/29 官方文档确认延长） |
 | **常年 / 待核** | **Z.ai GLM Coding Plan** | 季付 8 折 / 年付 7 折（11/30 官方确认）；GLM-5.4 已全量开放（1.5× GLM-5.3 额度） |
 | **常年** | **OpenKodo** | 年付「付 10 得 12」省 16.7%（Go $99 / Pro $199）；Pro 池 11/28 起已升至 $250 |
@@ -61,7 +62,7 @@
 | 你的场景 | 推荐方案 | 备注 |
 | :--- | :--- | :--- |
 | **日常编码、开源模型为主、追求高杠杆** | **OpenDesign Go**（$10→$220）或 **OpenCode Go**（$10→$60/月） | OpenDesign 不限成员数；OpenCode 矩阵全公开且有免费兜底 |
-| **全模型共享池（Claude/GPT/DS/GLM/MiniMax/混元）** | **OpenKodo Go 年付 $99**（$8.25/月，20 并发、**40 款**） | **已取消单模型上限**，12/05 回归 `claude-haiku-5-5`、新增 `gpt-6-luna`/`HappyHorse`/`MiniMax-H3`；另有 Max `$99/月`（1,250 credits） |
+| **共享池（GPT/开源；Claude 旗舰需 Pro）** | **OpenKodo Go $9.9/月 / Pro $19.9/月**（20/40 并发） | 12/06 官网总目录 40 款但 Go 仅展示 11 款；Haiku 权限、模型限额与暗倍率待测；Max 尚未开放，不建议按历史倍率年付 |
 | **重度依赖 Claude 旗舰** | **CodingPass Plus**（早鸟 $30，Opus 5.5 $200/月） | 只要 Claude 可看纯 Claude plans（$25 起）；12/25 早鸟截止 |
 | **需要全部旗舰 + 兼容 API 端点** | **CommandCode Pro**（$20）或 **OpenDesign Pro/Max** | CommandCode 充值永不过期，需留意下午延迟与账单核对 |
 | **多人团队共享** | **OpenDesign**（工作空间不限人数）· **OpenCode Go Teams**（$20/人）· **CommandCode Teams**（$40）· **CodingPass Team**（$200/5 席） | OpenDesign 按工作空间不收席位费 |
@@ -80,7 +81,7 @@
 > 1. **限时杠杆会到期**：OpenCode Step 5 Preview 4 倍用量一个月内回落（$60→$15）；Space Bunny 转付费后 13 天下架。**按活动价做长期预算不可靠**。
 > 2. **同价缩水真实发生过**：Charm Hyper 10.16 一夜缩水 7 倍；智谱 08.11 涨价 2.3 倍；Kimi 10.13 入门档砍掉 Kimi Code。**年付前先查第 5 节历史变动记录**。
 > 3. **账单与缓存核对**：CommandCode GOAT 有扣费与额度对不上的报告；OpenCode 有缓存命中被人为干预的实测。
-> 4. **看清续费价**：OpenDesign 年付仅为首年折扣，次年恢复原价（如 Go $84→次年 $120/年）。
+> 4. **看清续费价**：OpenDesign 年付卡面 7 折；历史续费文案矛盾，12/06 FAQ 未明确次年金额，结账前核实。
 > 5. **国内厂商黑五基本无活动**：真正的低价窗口是年付/连续包月折扣，或双 11/双 12。
 > 6. **同名项目区分**：OpenKodo（`openkodo.dev`）与 `paxtone-studio/openkodo`（古道 CLI）是两个完全不同的项目。
 
@@ -99,7 +100,7 @@
 
 | # | 待核项 | 现状 |
 | :---: | :--- | :--- |
-| 1 | **OpenDesign 黑五可见文案 / 年付首年折扣矛盾** | 官方 HTML 常量 `blackFridayEnd=2026-12-05T00:00:00+08:00` 已确认；`/pricing` 可见层未渲染，年付首年折扣矛盾仍在 |
+| 1 | **OpenDesign 年付续费 / Motion Week 截止** | 黑五已结束；12/06 官网显示首月 8 折、年付卡面 7 折；Motion Week 一周但起止待核，续费金额待确认 |
 | 2 | **OpenDesign 旗舰款数** | 18 / 20 / 24 口径反复；价格 / 额度 / 并发三轮一致 |
 | 3 | **Charm Hyper 四档实际价格与存续性** | 三个定价入口均 JS 空壳；App JS 现「Shred subscription is being deprecated」，Free 档存续性存疑 |
 | 4 | **Atlas Cloud BF 20% 加赠日期** | 倒计时空占位，以结账页为准 |
