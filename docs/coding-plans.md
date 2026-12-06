@@ -2,23 +2,23 @@
 
 # 💎 第三方订阅制 Coding Plan 详表（13 家 + 避坑专区）
 
-[![Last Reviewed](https://img.shields.io/badge/重点复核-2026--12--06-2563eb?style=for-the-badge)](../changelog.md#2026-12-06-复核)
+[![Last Reviewed](https://img.shields.io/badge/数据复核-2026--12--06-2563eb?style=for-the-badge)](../changelog.md#2026-12-06-复核)
 [![Scope](https://img.shields.io/badge/分类-高性价比主推%20vs%20避坑警示-ea580c?style=for-the-badge)](#-避坑--缩水--低性价比警示专区)
 
-[↩ 返回首页](../README.md) · [📊 5 家全量模型对照](./models-matrix.md) · [OpenDesign](#21-opendesignopen-designai设计-agent--编码混合-5) · [OpenCode Go](#22-opencode-console-goopencodeai最透明的额度矩阵-45) · [OpenKodo](#23-openkodoopenkododev无单模型上限共享池含暗倍率) · [CodingPass](#24-codingpasscodingpassaiclaude-旗舰中心) · [🆕 海外增补 4 家](#四海外新兴高性价比-coding--agent-订阅4-家) · [⚠️ 避坑专区](#三-避坑--缩水--低性价比警示专区)
+[↩ 返回首页](../README.md) · [📊 5 家全量模型对照](./models-matrix.md) · [OpenDesign](#21-opendesignopen-designai设计-agent--编码混合-5) · [OpenCode Go](#22-opencode-console-goopencodeai最透明的额度矩阵-45) · [OpenKodo](#23-openkodoopenkododev共享额度池历史暗倍率实测) · [CodingPass](#24-codingpasscodingpassaiclaude-旗舰中心) · [🆕 海外增补 4 家](#四海外新兴高性价比-coding--agent-订阅4-家) · [⚠️ 避坑专区](#三-避坑--缩水--低性价比警示专区)
 
 </div>
 
 > [!IMPORTANT]
-> **12/03 选型核心速报**
+> **12/06 选型核心速报**
 > - **第一梯队排序（6 维 100 分制）**：`OpenCode Go (88)` > `OpenDesign (87)` > `Synthetic (83)` > `Atlas Cloud (82)` = `Kilo Pass (82)` > `NanoGPT Pro (81)`（OpenKodo 暂画中线不参与评分）。
-> - **OpenKodo 重大反转**：已取消单模型上限 + 回归 Claude 3 剑客 + Pro `40` 并发，但源码存在 **`1.0×–4.3×` 隐藏 `credit_multiplier` 暗倍率**（`Flash Eco` `3.2×` 反而比 `1017` 贵）。
-> - **CodingPass 性价比承压**：并发仅 `2–4` 路、5h 限 `16.7%` 无兜底，12/26 还将涨价；当前仅推荐刚需 **Gemini 4 / Grok 4.7 / Kimi K3** 的用户。
+> - **OpenKodo `12/06` 实测刷新**：目录 `40 → 38` 款（移出 `Haiku 5.5` 与 `GPT-6 Luna`，API `404` 与官网文案冲突）；`Flash Eco` 已修复为 **`1.00×`** 峰/`0.46×` 谷、`GPT-6.2` **`2.67×–2.89×`**、`gpt-6.1-terra` 注入 `~5,225` 系统 token、`MiniMax-M4` 实测 `503`。
+> - **OpenDesign / CodingPass 动态**：**OpenDesign** 黑五已结束，当前转为 `Motion Week`（DS 1017 全日谷价一周）与首月 8 折 / 年付卡面 7 折；**CodingPass** 目录 `27→24` 款、早鸟 `12/25` 截止（`12/26` Plus 涨 `33.3%`）。
 
 <details>
 <summary><b>🔎 展开查看：计量口径、OpenKodo 03:05Z 差异与评分说明</b></summary>
 
-- 本页「订阅制」指按月/年付费换取固定额度池（美元 / credits / 小时），区别于按 token 后付费。外部星级（\*）来自 [AIPlanHub](https://github.com/HsMirage/AIPlanHub)，综合得分按本库 [6 维度评分体系](../README.md#-红黑榜与自研评分体系) 独立评定。
+- 本页「订阅制」指按月/年付费换取固定额度池（美元 / credits / 小时），区别于按 token 后付费。外部星级（\*）来自 [AIPlanHub](https://github.com/HsMirage/AIPlanHub)，综合得分按本库 [6 维度评分体系](../README.md#-红黑榜与-6-维度评分体系) 独立评定。
 - **OpenKodo 03:05Z 口径差异**：`ai_event` 于 `12/03 02:44Z/03:05Z` 读取接口为 `32` 款（14 chat + 18 video），官网 `/models` 为 `36` 行（官网多出 `glm-5.2` 与 3 款 `MiniMax`），仅记录差异不推断下线；`Max $99` 仅官网列出。
 - **OpenDesign Go 窗口**：受 `5h` 与 `7d` 双窗口限制（Flash 1017 `$10/5h`·`$30/7d`；Flash Eco `$18/5h`·`$55/7d`），站内与 API 共用额度。
 
@@ -86,32 +86,28 @@
 > [!CAUTION]
 > **高频变动预警**：OpenKodo **近期调整极其频繁**（目录、套餐权限与计价倍率一日多变），**本页收录数据可能滞后或不准，订阅与调用前请务必在官网 [`openkodo.dev/pricing`](https://openkodo.dev/pricing) 核实最新数据**！
 
-**12/03 历史接口记录** ｜ 数据源：`api.openkodo.dev/api/public/plans`（接口 `Go updated_at` = **2026-12-03T00:13:21Z**、`Pro updated_at` = **2026-11-30T16:34:16Z**，模型最新 = **2026-12-02T15:00:59Z**）及前端计价 JS（`index-DucM56XJ.js`）。页面表格为 JS 渲染、HTML 为空，以下接口及 JS 记录仅为历史快照；12/06 官网可见层另行复核，公开接口未能重新读取。
+**复核 2026-12-06 09:56** ｜ 数据源：`api.openkodo.dev/api/public/plans`（`12/06 09:53` 实时拉取；计划 `updated_at` = `2026-12-03T08:46:03Z / 07:23:50Z / 10:27:25Z`，最新模型 `2026-12-05T09:04:25Z`）及 `openkodo.dev/pricing` / `docs/billing` 页面。
 
-**历史计量（12/03–05 实测/源码记录）**：套餐内额度按 `round(单次基准费用 × credit_multiplier)` 扣减；套餐额度不结转，耗尽自动无缝切至 `1:1` 钱包（永不过期、不限月上限，但钱包超额时是否乘 `credit_multiplier` 待核），两者皆空才 `402`。
+**计量**：套餐内按共享月度美元池 + 分组隐含倍率扣减（`round(单次基准费用 × 倍率)`，`model_limits` 为 `{}`，但接口新增 `model_allowances` 折算参考额度）；额度不结转，耗尽切至 `1:1` 钱包（永不过期），两者皆空才 `402`。
 
-| 套餐 | 月付 | 年付 | 月度池 | 5h 上限 | 周上限 | Key | 并发 | 模型限制（12/06 官网） |
+| 套餐 | 月付 | 年付 | 月度池 | 5h 上限 | 周上限 | Key | 并发 | 模型限制（`12/06` 接口 + 官网） |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | :--- |
-| **Go** | $9.9 | **$99**（$8.25/月） | $100 | **$25**（25%，70k req） | $50 | 3 | **20** | 11 款展示；各模型列美元额度，实际限制待测 |
-| **Pro** | $19.9 | **$199**（$16.58/月） | **$250** | **$50**（20%，140k req） | $100 | 20 | **40** | 全目录（含 Claude），共享池 |
-| **Max**（即将推出） | **$99** | $990（Billing 文档） | **$1,250** | $250 | $500 | 20 | 100 | 官网 Coming soon，尚未确认可购买 |
+| **Go** | $9.9 | **$99**（$8.25/月） | $100 | **$25**（25%，70k req） | $50 | 3 | **20** | 共享池 + `model_allowances` 折算参考（Claude Opus/Sonnet `403`） |
+| **Pro** | $19.9 | **$199**（$16.58/月） | **$250** | **$50**（20%，140k req） | $100 | **20** | **40** | 全目录（含 Claude Opus/Sonnet），共享池 |
+| **Max**（`coming_soon`） | **$99** | $990（Billing 文档） | **$1,250** | $250 | $500 | 20 | 100 | 接口 `coming_soon: true`，官网尚未确认可购买 |
 
-- 年付 = **付 10 得 12**（省 16.7%）；邀请码首月 Go **$4.90**（仅月付）；[官方新手指南](https://openkodo.dev/docs/getting-started)写明新账号无促销用量且需有效订阅；[Billing](https://openkodo.dev/docs/billing) 却列最高 $10 欢迎额度，规则冲突，实际领取待核。Pro 独有 2× 并发（`40` 路 / `300 RPM`）、优先路由、20 Key（12/06 官网）；365 天分析为旧记录。
+- 年付 = **付 10 得 12**（省 16.7%）；邀请码首月 Go **$4.90**（仅月付）；[官方新手指南](https://openkodo.dev/docs/getting-started)写明新账号无促销用量且需有效订阅，而 [Billing](https://openkodo.dev/docs/billing) 却列最高 `$10` 欢迎额度（`$2` 绑卡+`$8` 付费），规则冲突待核。Pro 独有 2× 并发（`40` 路 / `300 RPM`）、优先路由、**20 Key**（API 与官网均已对齐）。
 
 > [!WARNING]
-> **⚠️ 格外注意：OpenKodo 隐藏暗倍率与 `2026-12-05` 实测真实单价**
-> 官网虽于 `12/03` 下午从公开接口与前端 JS 移除 `credit_multiplier` 字段，但 **`12/05 09:48` 真实 API 扣费实测（`Used` 响应头已与 `Remaining` 实扣 1:1 一致）** 证实服务端仍在按分组倍率扣费：
-> - **`GPT-6.2 / 6.1`**：实测 **`3.28×–3.33×`**（较 `12/03` `4.3×` 下调；配合 `/7.2` 标价，`GPT-6.2 Astra` 真实 **`$3.70/$18.50`**、`Sol` **`$0.93/$4.63`**，约常规刊例 4.6 折）。
-> - **`DeepSeek V4.1 Flash Eco`**：实测 **`2.38×`**（真实 **`$0.57/$2.29`**，仍比 `1017` 贵约 4 倍，避坑！）。
-> - **`GLM-5.3-FlashX`**：实测 **`1.23×`**（真实 `$0.49/$1.70`）；`GLM-5.3-Flash` 约 **`1.00×`**；`MiniMax-M4` 约 **`0.92×`**；`DS 1017`（`0.48×`）与 `hy4-flash`（`0.55×`）实测触发谷时半价。
-> - **Go 档权限锁死**：`claude-opus-5-5` / `sonnet-5-5` 在 Go 档实测返回 `HTTP 403 model_not_in_plan`（仅限 `Pro / Max`）。
+> **⚠️ 格外注意：OpenKodo 隐藏暗倍率与 `2026-12-06 09:56` 实测真实单价**
+> 官网虽从公开接口移除 `credit_multiplier` 字段，但 **`12/05 17:46` 与 `12/06 09:56` 真实 API 扣费实测**（`Used` 响应头与 `Remaining` 实扣 `1:1` 一致）证实：
+> - **`GPT-6.2 Astra / Sol`**：`12/06` 实测降至 **`2.80×–2.89×` / `2.67×–2.84×`**（`12/05` 曾为 `3.25×/3.16×`；配合 `/7.2` 标价，`Astra` 真实 **`$3.11–$3.21 / $15.56–$16.06`**、`Sol` **`$0.74–$0.79 / $3.71–$3.94`**，约常规刊例 4 折）。
+> - **`gpt-6.1-terra` 隐藏提示词坑**：`12/06` 两次短请求均在服务端被注入 **`~5,225` 个系统提示 token**（按含缓存口径约 **`1.63×`**），导致一句 `"hi"` 反扣 **`843` micros**（高于 `Astra` 的 `109` micros）。
+> - **`DeepSeek V4.1 Flash Eco`**：`12/05 09:48` 曾实测 `2.38×` 高倍率坑——**`12/05 17:08` 起已修复为峰时 `1.00×`**（真实 `$0.24/$0.96`），`12/06` 与 `DS 1017` 同触发谷时半价（**`0.46×` / `0.47×`**）。
+> - **`MiniMax-M4` & 其他开源**：`MiniMax-M4` 于 `12/05` 涨价至 **`$1.05/$4.05`**（+31%）且 **`12/06` 两次实测 `HTTP 503 upstream_unavailable`**；`GLM-5.3-Flash` **`1.31×`**（`$0.20/$0.66`）、`FlashX` **`1.33×`**（`$0.52/$1.83`）、`hy4-flash` 峰时 **`1.05×`**。
+> - **目录/权限冲突（`40 → 38` 款）**：`12/05` 刚上架但连续 `503` 的 **`claude-haiku-5-5` 与 `gpt-6-luna` 已于 `12/06` 从接口下架（实测 `404`）**，但官网 Pricing（`soon`）与 Billing（称已包含）仍未撤下；`MiniMax-M4` 参考额度亦出现 API `$100` / Pricing `$15` / Billing `$10` 三方冲突；`deepseek-v4-pro-0813` / `glm-5.3` / `hy4` 实测 `403 model_disabled`；`opus-5-5` / `sonnet-5-5` 在 Go 档 `403`（限 `Pro / Max`）。
 
-- **12/06 官方口径**：[Pricing](https://openkodo.dev/pricing) Go 列 11 款，Haiku 标 soon；[Billing](https://openkodo.dev/docs/billing) 称 Haiku 已包含。Go 的 GLM/混元 $70、DS Pro $80、Flash 1017/Eco $100、Luna/Haiku $20；M4 定价页 $15、Billing $10。共享池仍在，但每模型展示额度是否硬限制及实际倍率待测；不再宣称无单模型上限。官网文档称钱包按标价 1:1 扣费，实际未测。
-
-- **12-03 历史接口与官网重大更新（37 → 36 款：18 聊天 + 18 视频）**：
-  - **取消单模型上限**：[openkodo.dev/pricing](https://openkodo.dev/pricing) 明确 *"with no per-model ceiling"*，原 `$10/$17/$60/$66/$100` 单模型上限全部取消（`model_limits` 已清空为 `{}`），Claude/GPT 旗舰可直接共享总池；并新增 **Max `$99/月`（1,250 credits）**。
-  - **目录变动**：`claude-fable-5-2`、`claude-opus-5-5`、`claude-sonnet-5-5` 与 `deepseek-v4.1-flash-economy` 回归；GPT 精简为 3 款且与混元 4 一起调低基准价。
-  - **12/05 40 款历史接口价格与实测倍率对照**见 👉 **[附录：openkodo-models.md](../openkodo-models.md)**。
+- **全量 `38` 款有效单价、实测倍率与 `24` 款视频明细**见 👉 **[附录：openkodo-models.md](../openkodo-models.md)**。
 
 ---
 
@@ -296,7 +292,7 @@
 | **FreeBuff** | 海外创业公司（YC 孵化） | **`Freebuff, Inc.`**（美国，Codebuff 团队） | 广告补贴 + 推理网关 | ⚠️ **ZDR 极高风险**：广告补贴模式，**严禁传敏感代码** |
 | **DeepAI** | 海外老牌商业实体 | **`Deep AI, Inc.`**（美国，2016 年创立） | 自研 + 第三方旗舰 API | 合规成熟，但**严格不退款**且强制个体仲裁 |
 | **Charm Hyper** | 海外知名开源厂商 | **`Charmbracelet, Inc.`**（美国） | 自研路由 Prism + 开源推理 | 实体正规，但 10.16 缩水 7 倍且 Shred 存续性待核 |
-| **OpenKodo** | 疑似华人团队（`@yunna11` 认领，未披露实体） | **未公开注册实体**（V2EX `@yunna11` 认领开发；`legal/terms` 未列公司主体） | 火山引擎 / 腾讯云 / AWS | ⚠️ **高风险**：接入微信支付/Waffo，隐藏暗倍率、频改规则与权限，**暂不评分** |
+| **OpenKodo** | 疑似华人团队（`@yunna11` 认领，未披露实体） | **未公开注册实体**（V2EX `@yunna11` 认领开发；`legal/terms` 未列公司主体） | 火山引擎 / 腾讯云 / AWS | ⚠️ **高风险**：接入微信支付/Waffo，隐藏暗倍率、频改规则与目录（`40→38`），**暂不评分** |
 
 ---
 

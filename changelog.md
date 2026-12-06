@@ -6,32 +6,32 @@
 
 ## 2026-12-06 复核
 
-> 本轮为重点官网可见数据增量复核，不是全库重新实测。OpenKodo 公开接口读取失败，12/05 真实扣费与价目快照继续保留。
+> 覆盖：OpenKodo `12/06 09:56` 实时接口与实测倍率核验 · OpenDesign / CodingPass / DeepAI / OpenCode Go / Atlas Cloud `12/06` 官网核查 · 同步 `ai_event` PR #12（腾讯云 12 月个人 Token Plan 活动）
 
-| 平台 | 来源 | 本轮新增或纠偏 | 影响 |
+| 平台 / 模块 | 时间戳 / 来源 | 本轮真实变化 | 影响 |
 | :--- | :--- | :--- | :--- |
-| OpenKodo | [Pricing](https://openkodo.dev/pricing) · [Billing](https://openkodo.dev/docs/billing) · [Models](https://openkodo.dev/models) · [Getting started](https://openkodo.dev/docs/getting-started) | Pro API Key 公开规格 20（旧 6）；Max $99/月仍标 Coming soon，公开规格 20 Key/100 并发/5h $250/周 $500，Billing 年付 $990。Go 目录展示 11 款，Haiku 5.5 在 Pricing 标 soon、Billing 称包含；M4 展示 $15/$10 冲突。总目录 40（16 chat+24 video）；欢迎额度文档亦冲突 | 不再断言取消单模型硬上限；实际权限、倍率、体验金及 Max 结账待核；维持暂不评分 |
-| OpenDesign | [Pricing](https://open-design.ai/pricing/) | Motion Week：DS Flash 1017 全日谷价一周，四档每周等效 $60/$80/$180/$300，不是额外赠金；起止未见。Coding 表 14 款加一活动行、旗舰页 22+；首月 8 折、年付卡面 7 折（$84/$168/$840/$1680），续费价待核 | 区分黑五结束与当前活动；保留共享额度及窗口 |
-| CodingPass | [Pricing](https://codingpass.ai/pricing) · [Models](https://codingpass.ai/models) | 官网 Go/Plus/Pro 12/19/24 款，价格及 2/4/10 并发不变；12/25 前持续订阅锁定早鸟价，12/26 新用户 Go $20、Plus $40，Plus 涨幅 33.3% | 修正套餐款数及涨幅；目录总数仍 24 |
-| OpenCode Go / Atlas Cloud | [OpenCode](https://opencode.ai/console/go) · [Atlas](https://www.atlascloud.ai/coding-plan) | 官网仍列 31/17 款；OpenCode $10/$40、Atlas Starter/Lite $10/$20、Qwen3.8 Max 3.960/11.880 保持 | 未发现所核字段有新变动 |
-| DeepAI | [Pricing](https://deepai.com/pricing) | 标准年付省 25%（75 折），Pro $89.99/年、Mega $269.99、Giga $899.99，黑五码未展示 | 修正旧 8 折说法，价格不变 |
+| **OpenKodo（`40 → 38` 款 & 实测）** | `2026-12-06 09:56`（API 实测 + [Plans 接口](https://api.openkodo.dev/api/public/plans) + [Pricing](https://openkodo.dev/pricing) / [Billing](https://openkodo.dev/docs/billing)） | **实时接口移除 `claude-haiku-5-5` 与 `gpt-6-luna`（实测 `HTTP 404 model_not_found`，总目录 `40 → 38` 款）**，但官网 Pricing（标 `soon`）与 Billing（称已包含）仍未删净；**`GPT-6.2 Astra / Sol` 实测降至 `2.80×–2.89×` / `2.67×–2.84×`**（`Astra $3.11–$3.21 / $15.56–$16.06`、`Sol $0.74–$0.79 / $3.71–$3.94`，约常规 4 折）；**`gpt-6.1-terra` 实测注入 `~5,225` 系统 token**（含缓存 `1.63×`，短请求反扣 `843` micros 高于 `Astra`）；`DS Eco`/`1017` 触发谷时 `0.46×`/`0.47×`、`GLM-5.3-Flash/FlashX` `1.31×/1.33×`、`hy4-flash` 峰时 `1.05×`、`MiniMax-M4` 两次 `HTTP 503 upstream_unavailable`；Pro 接口同步 **`20` API Key**，`Max` 仍 `coming_soon: true`（年付 `$990`），`model_allowances`（`$100/$80/$70/$30`）与 `M4` 文案（API `$100` vs 官网 `$15` vs 文档 `$10`）及欢迎额度（无 vs `$10`）存在多处冲突 | `Haiku/Luna` 下架且文档冲突；`Terra` 隐藏系统提示明显拉高短请求实费；`Eco` 谷时半价可用；维持画中线暂不评分 |
+| **OpenDesign（Motion Week & 折扣）** | `2026-12-06` [Pricing](https://open-design.ai/pricing/) 实采 | 黑五正式结束后，当前转为 **`Motion Week`**（`DS Flash 1017` 全日谷价一周，Go/Plus/Pro/Max 每周等效 `$60/$80/$180/$300`，不叠共享额度，起止未标）；页面展示新月订首月 **8 折**、年付卡面 **7 折**（`$84/$168/$840/$1,680`），续费价仍待核 | 区分黑五结束与 `Motion Week`；共享额度与窗口不变 |
+| **CodingPass（款数与涨幅纠偏）** | `2026-12-06` [Pricing](https://codingpass.ai/pricing) · [Models](https://codingpass.ai/models) | 官网确认 **Go/Plus/Pro 各 `12 / 19 / 24` 款**，价格及 `2 / 4 / 10` 并发不变；`12/25` 前持续订阅锁早鸟价，`12/26` 新用户 Go `$20`、Plus `$40`（Plus 涨幅 **`33.3%`**，修正此前 `+100%` 笔误） | 修正套餐款数与 Plus 涨幅；目录总数仍 `24` 款 |
+| **OpenCode Go / Atlas Cloud** | `2026-12-06` [OpenCode](https://opencode.ai/console/go) · [Atlas](https://www.atlascloud.ai/coding-plan) | 官网仍列 **`31 / 17` 款**；OpenCode `$10/$40`、Atlas Starter/Lite `$10/$20`、`qwen3.8-max` `3.960/11.880` 保持 | 所核字段无新变动 |
+| **DeepAI（年付折扣纠偏）** | `2026-12-06` [Pricing](https://deepai.com/pricing) | 标准年付实为**省 `25%`（75 折）**——Pro `$89.99/年`、Mega `$269.99/年`、Giga `$899.99/年`；黑五码已撤 | 修正旧 `8 折` 口径笔误，价格不变 |
+| **腾讯云个人 Token Plan & 下线** | `2026-12-06` 同步 [ai_event PR #12](https://github.com/jundestiny-bit/ai_event/pull/12) | 补录**个人 Token Plan 12 月活动**（`12/04 00:00–12/15 12:00` 北京：通用/Hy 版 Hy4 `5 折`、Hy4 Flash `8.8 折`；通用版托管 `DS V4.1 Flash 1017` `3 折`、`Kimi K3.1 Pro` `6.5 折`、`Step 5` `5.5 折`；原厂直供 `1017` 不参与）；同步 **TokenHub / CloudBase** 旧版 4 个 DS Flash ID `12/10 00:00` 下线 | 明确国内套餐积分折扣窗口与 `12/10` 迁移期限 |
 
 ---
 
 ## 2026-12-05 复核
 
-> 覆盖：OpenKodo `12/05 09:48` 真实 API 扣费倍率与真实单价实测 · OpenDesign 黑五窗口结束确认 · OpenCode Go 32 款保持 · **`12/05` 全网增量复核（OpenKodo 38→40 · OpenCode 31 · CodingPass 27→24 · Atlas qwen 调价）**
+> 覆盖：OpenKodo `12/05 09:48` 与 `17:08 / 17:46` 实测（`Flash Eco` 修复 `1.00×`、`MiniMax-M4` 涨价、`GPT-6.2` `3.25×`）· OpenDesign 黑五收官 · **`12/05` 全网增量复核（OpenKodo 38→40 · OpenCode 31 · CodingPass 27→24 · Atlas 调价）**
 
 | 平台 / 模块 | 时间戳 / 来源 | 本轮真实变化 | 影响 |
 | :--- | :--- | :--- | :--- |
-| **OpenKodo 真实倍率实测** | `2026-12-05 09:48`（API 实测 + `12/04 16:54Z` 接口 `38` 款） | **修复「阴阳账单」**（`X-OpenKodo-Credits-Used-Micros` 与 `Remaining-Micros` 实扣差额 `1.00×` 一致）；实测服务端最新分组倍率：**GPT-6.2/6.1 `3.28×–3.33×`**（真实 `Astra $3.70/$18.50`、`Sol $0.93/$4.63`，约常规 4.6 折）、**`Flash Eco` `2.38×`**（真实 `$0.57/$2.29`）、`GLM-5.3-FlashX` **`1.23×`**、`GLM-5.3-Flash` `~1.00×`、`MiniMax-M4` **`~0.92×`**；`DS 1017`（`0.48×`）与 `hy4-flash`（`0.55×`）实测触发谷时半价；Go 档仍返回 `HTTP 403` 锁死 Claude | 真实计费链路透明化，GPT-6.2 实际约 4.6 折；`Flash Eco` 仍比 `1017` 贵 4 倍；维持画中线暂不评分 |
-| **OpenDesign / OpenCode Go** | `2026-12-05` 官网实采 | OpenDesign `blackFridayEnd` 已清空为 `""`（黑五窗口正式结束）；OpenCode Go 保持 `32` 款 | 移出 OpenDesign 黑五倒计时 |
-| **OpenKodo（38 → 40 款）** | `2026-12-05` `api.openkodo.dev/api/public/plans` 重新拉取 | **回归 `claude-haiku-5-5`（`$0.1/$0.5`）**、**新增 `gpt-6-luna`（`$0.0139/$0.0694`）** → 聊天 `14 → 16` 款；**新增视频 `HappyHorse 1.1`（i2v/r2v/t2v 各 `$0.18/$0.72`）与 `MiniMax-H3`（`Highspeed`/`Max`）共 6 款** → 视频 `18 → 24` 款；总目录 `38 → 40` | 聊天覆盖更全（含 Haiku + Luna）；高频变动延续，维持画中线暂不参与评分 |
-| **OpenCode Go（实采 31 款）** | `2026-12-05` `opencode.ai/console/go` 实采 | 目录现 **31 款**：**新增 `GLM-5.4`**（`New`，Go `$15/$60`、5h `198/792`）与 **`MiniMax M4`**（`New`，`790/3,160`）；**`Kimi K3.1 Pro` 月额度由 `$15/$60` 修正为 `$60/$120`**（5h `147/588 → 588/1,180`） | 主力 GLM 系列补齐 5.4；K3.1 Pro 额度口径修正 |
-| **CodingPass（27 → 24 款）** | `2026-12-05` `codingpass.ai/models` 实采 | **`Gemini 3.8 Flash` / `Gemini 4 Argon` / `Gemini 4 Carbon` 三款已下架**；**`DeepSeek V4.1 Flash 1017` Plus 月额度由 `$125 (7,060/5h)` 上调为 `$125 (17,700/5h)`**；Go/Plus/Pro 价格（早鸟 `12/25` 截止）与并发（2/4/10）不变 | Gemini 线收缩；DS 1017 Plus 额度翻倍 |
-| **Atlas Cloud（qwen3.8-max 调价）** | `2026-12-05` `atlascloud.ai/coding-plan` 实采 | **`qwen/qwen3.8-max` 由 `1.19/5.94`（省 40%）调为 `3.96/11.88`**（cache 写 `4.95`/读 `0.5`，省 40% 不变）；`Doubao Seed 2.1 Turbo` 补录 `1.19/5.94`；其余 15 款倍率不变；套餐 Starter `$10`/Lite `$20` 不变 | Qwen 主力档价格上调，杠杆下降 |
-| **OpenDesign（编码模型扩充）** | `2026-12-05` `open-design.ai/pricing` 实采 | 编码计划新增 **`MiniMax M4`**（`$60/$80/$180/$300`）与 **`Hunyuan 4 Flash`**；旗舰池新增 **`GPT-6.2 Astra`/`GPT-6.2 Sol`**、**`Gemini 4 Carbon`**、**`Hunyuan 4 Flash`** → 旗舰池 `18 → 22` 款；年付 `Go $7/Plus $14/Pro $70/Max $140`（首年 8 折、次年原价）不变 | 旗舰 Claude/GPT/Gemini 覆盖更全；黑五已结束 |
-| **DeepAI 黑五下线 & 定价** | `2026-12-05` `deepai.com/pricing` 实采 | `BLACKFRIDAY` 码已下线（`data-ends` 字段消失）；Pro **月付 `$9.99` / 年付 `$7.50`（年付 `$89.99`）**、Mega 月付 `$29.99`（年付 `$22.50`）、Giga 月付 `$99.99`（年付 `$75`） | 黑五结束后回归标准年付 8 折口径 |
+| **OpenKodo `09:48` 首次实测** | `2026-12-05 09:48`（API 实测 + `12/04` 接口 `38` 款） | **修复「阴阳账单」**（`Used` 响应头与 `Remaining` 实扣 `1.00×` 一致）；实测 **`GPT-6.2/6.1` `3.28×–3.33×`**（约 4.6 折）、**`Flash Eco` 曾高达 `2.38×`**（`$0.57/$2.29`）、`GLM-5.3-FlashX` `1.23×`、`MiniMax-M4` `~0.92×`；`DS 1017`（`0.48×`）与 `hy4-flash`（`0.55×`）触发谷时半价；Go 档 `HTTP 403` 锁死 Claude | 计费链路透明化；当时 `Flash Eco` 比 `1017` 贵 4 倍 |
+| **OpenKodo（`38 → 40` 款 & `17:08/17:46` 复测）** | `2026-12-05 17:04Z–17:46`（接口 + API 实测 11 款） | **目录曾短暂扩至 `40` 款（`16 chat + 24 video`）**：新增 `claude-haiku-5-5` 与 `gpt-6-luna`（均实测 **`HTTP 503 provider_not_configured`**）；新增 `HappyHorse 1.1` ×3（`$0.067/s`，`1080P $0.090`）与 `MiniMax-H3` ×3（`$0.060–$0.075/s`），均为 **`wallet_only` 仅钱包计费**；**`Flash Eco` 修复为峰时 `1.00×` / 谷时 `0.46×`**（真实 `$0.24/$0.96`）；**`MiniMax-M4` 标价由 `$0.80/$3.10` 上调至 `$1.05/$4.05`**（峰时 `~1.00×`）；`gpt-6.2-astra` 实测 `3.25×`、`Sol` `3.16×`、`Terra` `2.84×`、`GLM-5.3-Flash/X` `1.31×/1.33×` | `Flash Eco` 高倍率坑填平；`M4` 变相涨价约 31%；修复先前误记视频 `$0.18/$0.72` 错误 |
+| **OpenDesign（黑五收官 & 旗舰扩充）** | `2026-12-05` [Pricing](https://open-design.ai/pricing/) 实采 | `blackFridayEnd` 清空为 `""`（黑五正式结束）；编码新增 **`MiniMax M4`** 与 **`Hunyuan 4 Flash`**（`$60/$80/$180/$300`）；旗舰池 **`18 → 22` 款**（新增 `GPT-6.2 Astra/Sol`、`Gemini 4 Carbon`、`Hunyuan 4 Flash`） | 旗舰覆盖更全；移除黑五倒计时 |
+| **OpenCode Go（实采 `31` 款）** | `2026-12-05` [OpenCode Go](https://opencode.ai/console/go) 实采 | 目录现 **`31` 款**：新增 **`GLM-5.4`**（Go `$15/$60`、5h `198/792`）与 **`MiniMax M4`**（`790/3,160`）；**`Kimi K3.1 Pro` 月额度由 `$15/$60` 修正为 `$60/$120`**（5h `588/1,180`） | 主力 GLM 补齐 5.4；K3.1 Pro 额度口径修正 |
+| **CodingPass（`27 → 24` 款）** | `2026-12-05` [CodingPass Models](https://codingpass.ai/models) 实采 | 下架 `Gemini 3.8 Flash` / `Gemini 4 Argon` / `Gemini 4 Carbon` 三款；**`DS V4.1 Flash 1017` Plus 月额度翻倍为 `$125`（5h `7,060 → 17,700`）** | Gemini 线收缩；DS 1017 Plus 5h 请求翻倍 |
+| **Atlas Cloud（`qwen3.8-max` 调价）** | `2026-12-05` [Atlas Cloud](https://www.atlascloud.ai/coding-plan) 实采 | **`qwen/qwen3.8-max` 由 `1.19/5.94` 调为 `3.96/11.88`**（cache 写 `4.95`/读 `0.5`，省 `40%` 不变）；`Doubao Seed 2.1 Turbo` 补录 `1.19/5.94` | Qwen 主力档倍率上调 |
+| **DeepAI 黑五下线 & 黑箱预警** | `2026-12-05` 官网核查 | DeepAI `BLACKFRIDAY` 下线；`docs/coding-plans.md` 避坑区新增 **Wilco（`$59/$199`）** 与 **OpusClaude（`$68–$211`）** Claude/GPT 转售代理黑箱预警（不进 13 家评分） | 黑箱转售代理预警补齐 |
 
 ---
 

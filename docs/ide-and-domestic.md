@@ -1,6 +1,6 @@
 # 💻 编程工具 / 国内 Coding Plan & 免费额度速查
 
-![Last Reviewed](https://img.shields.io/badge/数据复核-2026--12--02-blue?style=flat-square)
+![Last Reviewed](https://img.shields.io/badge/数据复核-2026--12--06-blue?style=flat-square)
 ![Scope](https://img.shields.io/badge/覆盖范围-国际IDE%20%2B%20国内Coding%20Plan%20%2B%20免费额度-10b981?style=flat-square)
 
 > **快速跳转**：[↩ 返回首页](../README.md) · [1. 国际编程工具 / IDE 订阅](#1-国际编程工具--ide-订阅) · [2. 国内 Coding Plan 订阅](#2-国内-coding-plan-订阅) · [3. 订阅制免费额度速查](#3-订阅制免费额度速查)
@@ -29,14 +29,14 @@
 
 ## 2. 国内 Coding Plan 订阅
 
-**复核 2026-11-30**
+**复核 2026-12-06（同步 `ai_event` 腾讯云 12 月个人 Token Plan 活动与 `12/10` 旧版 Flash 下线）**
 
 | 平台 | 价格 / 活动 | 备注 |
 | :--- | :--- | :--- |
 | **Z.ai GLM Coding Plan** | **季付 8 折、年付 7 折（官方确认）**；Lite 年付 ≈$12.60/月（原 $18）；**GLM-5.4 已向 Coding Plan 全量开放（1.5× GLM-5.3 额度）** | 支持 20+ 工具；谷时（非周一至周五 14:00–18:00 UTC+8）半价积分；GLM-5.4 API 仍待评估 |
+| **腾讯云 Token Plan / CodeBuddy** | **个人 Token Plan 积分优惠（`🟢 12/04 00:00–12/15 12:00` 北京）**：通用版与 Hy 版均为 **Hy4 5 折**、**Hy4 Flash 8.8 折**；通用版另有托管 `deepseek-v4.1-flash-1017` **3 折**、Kimi K3.1 Pro **6.5 折**、Step 5 **5.5 折**；**TokenHub 按量**：仅旗舰 `hy4` 目录价 5 折（至 `12/31`）；**CodeBuddy IDE**：标准 ¥99（连包 ¥70）/ 高级 ¥199（¥140）/ 旗舰 ¥999（¥700） | 原厂直供 `deepseek/deepseek-flash` 按标准积分抵扣，不参与上述积分折抵；⚠️ **TokenHub / CloudBase 自 `12/10 00:00` 北京起下线 4 个旧版 DS V4 Flash ID**（迁往 `deepseek/deepseek-flash`） |
 | **通义灵码 / Qoder CN** | 体验版 300 credits/月；Pro ¥59/月、Pro+ ¥169/月；企业 ¥99/席·月 | 常规定价 |
 | **文心快码 Comate** | 标准版**永久免费**；专业版 ¥59–100/月；旗舰 ¥299/月 | 常规定价 |
-| **腾讯 CodeBuddy** | 标准 ¥99（连续包月 ¥70）；高级 ¥199（¥140）；旗舰 ¥999（¥700）；SaaS ¥198/人·月 | 官网按连续包月 7 折列价 |
 | **字节 Trae / MarsCode** | Lite ¥49 / Pro ¥99 / Pro+ ¥239 / Ultra ¥699；国际版 Pro $10 或 $3/月 | 常规定价 |
 
 ---
@@ -50,9 +50,8 @@
 | **OpenCode** | 4 款不限量免费模型（Beam / HungerG / Hy4 flash / Iceman） | ⚠️ **仅限 OpenCode 客户端**（外部调用返回 `403`） |
 | **CommandCode** | Glyph Cluster / Flint，各 up to 1,000 req/天 | 另设 $1 GO 试水档 |
 | **Charm Hyper** | 100 credits/月（注册赠 ≈$5） | ⚠️ **存续性待核**（docs Plans 表已不列 Free 档） |
-| **AWS Kiro** | **50 credits/月（永久免费，免绑卡）** | 首升 Pro 再赠 500 trial credits |
 | **GitHub Copilot** | Free 2,000 次补全/月 | 常驻免费层 |
 | **AWS Kiro** | **50 credits/月**永久免费（免绑卡）+ **首升 Pro 赠当月剩余免费与 500 trial credits**（12 个月内有效） | 含开源权重与限量 Claude Sonnet |
 | **通义灵码** | 体验版 300 credits/月 | 常驻免费层 |
 | **文心快码 Comate** | 标准版永久免费 | 常驻免费层 |
-| **OpenKodo** | **无免费层 / 无体验额度**（官方新手指南明确新账号不再赠送体验额度） | API 需订阅 Go/Pro；37 款价目见 [openkodo-models.md](../openkodo-models.md) |
+| **OpenKodo** | **无免费层 / 无稳定体验金**（`getting-started` 称无赠额，`billing` 列最高 `$10` 冲突待核） | API 需订阅 Go/Pro；`38` 款价目见 [openkodo-models.md](../openkodo-models.md) |
