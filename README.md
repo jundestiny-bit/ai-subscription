@@ -4,8 +4,8 @@
 
 **专注追踪高性价比第三方 Coding Plan、AI 编程工具订阅、6 维度客观评分与避坑红黑榜**
 
-[![Last Reviewed](https://img.shields.io/badge/数据复核-2026--12--06-2563eb?style=for-the-badge)](./changelog.md#2026-12-06-复核)
-[![Synced](https://img.shields.io/badge/专题同步-2026--12--06-6366f1?style=for-the-badge)](./changelog.md)
+[![Last Reviewed](https://img.shields.io/badge/数据复核-2026--12--07-2563eb?style=for-the-badge)](./changelog.md#2026-12-07-复核)
+[![Synced](https://img.shields.io/badge/专题同步-2026--12--07-6366f1?style=for-the-badge)](./changelog.md)
 [![Focus](https://img.shields.io/badge/聚焦方向-Coding%20Plan%20%2F%20订阅制-10b981?style=for-the-badge)](#-红黑榜与自研评分体系)
 [![Avoid Pitfalls](https://img.shields.io/badge/避坑专栏-缩水与暗倍率预警-dc2626?style=for-the-badge)](./docs/coding-plans.md#三-避坑--缩水--低性价比警示专区)
 
@@ -14,11 +14,11 @@
 </div>
 
 > [!IMPORTANT]
-> **2026-12-06 核心速报**（详情见 [changelog.md](./changelog.md#2026-12-06-复核)）
-> - 🔬 **OpenKodo `12/06` 接口与实测**：目录 `40 → 38` 款（昨日 `503` 的 `Haiku 5.5` 与 `GPT-6 Luna` 已移出接口并 `404`，官网文案未同步）；**`Flash Eco` 已修复为峰时 `1.00×` / 谷时 `0.46×`**、**`GPT-6.2` 实测 `2.67×–2.89×`**（约常规 4 折）、`6.1-terra` 注入 `~5,225` 系统 token、`MiniMax-M4` 涨价至 `$1.05/$4.05` 且今日 `503`；Pro 确认 `20` Key，Max 仍 `coming_soon`。⚠️ **维持画中线暂不评分**。
-> - 🔄 **OpenDesign & DeepAI**：**OpenDesign** 黑五已结束，当前转为 `Motion Week`（DS 1017 全日谷价一周，等效 `$60/$80/$180/$300`）+ 首月 8 折 / 年付卡面 7 折（`续费价待核`）；**DeepAI** 黑五下线，标准年付 75 折（省 25%）。
-> - 📊 **OpenCode Go / CodingPass / Atlas Cloud**：**OpenCode Go** 维持 `31` 款（新增 `GLM-5.4`/`M4`）；**CodingPass** 官网 Go/Plus/Pro 为 `12/19/24` 款，早鸟 `12/25` 截止；**Atlas Cloud** `17` 款价格保持。
-> - 🟢 **12 月核心窗口**：**腾讯云旧版 Flash 下线**（`12/10`）· **腾讯云个人 Token Plan 折抵**（`12/15 12:00`）· **CodingPass** 早鸟（`12/25`）· **Copilot Fusion / 腾讯云 Hy4**（`12/31`）· **Z.ai GLM** 季 8 / 年 7 折。
+> **2026-12-07 核心速报**（详情见 [changelog.md](./changelog.md#2026-12-07-复核)）
+> - 🚫 **OpenKodo `12/07` 明确不推荐购买**：接口新增 `allowances_enforced: true`（硬限额全面回滚）；**Go 档（`$9.9`）被移出 GPT 三款（`astra/sol/terra` 恢复 `7.2×` 原价）与 `GLM-5.3-FlashX`**（实测 **`HTTP 402 wallet_required`**）；**Pro 档（`$19.9`）主力模型上限暴砍 `67%–88%`**（`Claude Opus/Sonnet 5.5` `$210→$25`、`MiniMax-M4` `$250→$30`）；新回架 `Haiku 5.5` 暗倍率高达 **`4.69×`**（`$0.47/$2.34`）、`M4` **`1.44×`**；**24 款视频全数转为 `wallet_only`**。维持画中线暂不评分并**明确不推荐购买**。
+> - 📅 **今日（`12/07`）到期提醒**：**Grok Build** `@Build` 额度与 **OpenAI Business** 新建窗口最后窗口；**火山方舟 GLM-5.4** 8 折、**腾讯云 `Hy4-preview`** 免费今日截止；**Adobe Firefly**（`12/06`）已截止。
+> - 📊 **OpenDesign / OpenCode Go / CodingPass / Atlas Cloud / DeepAI**：`12/07` 复核均无新增价格或目录变动（`OpenDesign` `Motion Week` + 7 折年付、`OpenCode Go` `31` 款、`CodingPass` 早鸟 `12/25` 截止、`Atlas Cloud` `17` 款、`DeepAI` 年付 75 折）。
+> - 🟢 **12 月后续窗口**：**腾讯云旧版 Flash 下线**（`12/10`）· **腾讯云个人 Token Plan 折抵**（`12/15 12:00`）· **CodingPass** 早鸟（`12/25`）· **Copilot Fusion / 腾讯云 Hy4**（`12/31`）· **Z.ai GLM** 季 8 / 年 7 折。
 
 <details>
 <summary><b>🔎 展开查看：12/05 全网增量历史快照 &amp; 12/03 接口技术细节 &amp; 已截止归档</b></summary>
@@ -69,14 +69,14 @@
 | 🟡 **C 级** | [**FreeBuff**](./docs/coding-plans.md#27-freebufffreebuffcom广告补贴型按小时计量) | **68 / 3.4★** | `Freebuff, Inc.`<br/><sub>海外 YC 团队</sub> | Free `$0` | **30 小时/天**慷慨免费层；⚠️ **广告补贴 ZDR 极高风险严禁传敏感代码** |
 | 🟡 **C 级** | [**DeepAI**](./docs/coding-plans.md#32-deepaideepaicom通用全家桶编程非核心) | **64 / 3.2★** | `Deep AI, Inc.`<br/><sub>海外老牌实体</sub> | Pro `$9.99/月` | 仅适合免费/Pro 轻度碰旗舰；高档位编程额度不涨且不退款 |
 | ⚠️ **避坑** | [**Charm Hyper**](./docs/coding-plans.md#31-charm-hyperhypercharmland--1改版同价缩水-7-倍) | **37 / 1.9★**<br/><sub>(外部 1★)</sub> | `Charmbracelet, Inc.`<br/><sub>海外开源厂商</sub> | Shred Diet `$10/周` | **10.16 改版缩水约 7 倍**、JS 空壳、Shred 存续性存疑 |
-| ⏸️ **观察** | [**OpenKodo**](./docs/coding-plans.md#23-openkodoopenkododev共享额度池历史暗倍率实测) | ~~89 / 4.5★~~<br/><sub>(暂不参与评分)</sub> | 未公开注册实体<br/><sub>疑似华人团队（`@yunna11` 认领）</sub> | Go `$9.9` / Pro `$19.9` / Max `$99`（`coming_soon`） | ⚠️ **近期调整极其频繁、实体未公开且存在暗倍率，暂画中线不参与评分，请在官网核实** |
+| 🚫 **不推荐** | [**OpenKodo**](./docs/coding-plans.md#23-openkodoopenkododev共享额度池历史暗倍率实测) | ~~89 / 4.5★~~<br/><sub>(🚫 不推荐购买·暂不评分)</sub> | 未公开注册实体<br/><sub>疑似华人团队（`@yunna11` 认领）</sub> | Lite `$4.99` / Go `$9.9` / Pro `$19.9` / Max `$99` | 🚫 **明确不推荐购买**：`12/07` `allowances_enforced: true` 硬限额回滚、Go 踢出 GPT+FlashX（`402`）、Pro 砍 `67%–88%`、`Haiku` `4.69×`、24 视频全踢出套餐 |
 
 <details>
-<summary><b>📊 展开对比图：为什么 OpenCode Go 排第一（88 分）而 OpenKodo 暂不评分？（含 11/26–12/06 每日变动详单）</b></summary>
+<summary><b>📊 展开对比图：为什么 OpenCode Go 排第一（88 分）而 OpenKodo 明确不推荐购买？（含 11/26–12/07 每日变动详单）</b></summary>
 
 ![OpenCode Go vs OpenKodo 变更频率与透明度全景对比](./assets/opencode-vs-openkodo.svg)
 
-![OpenKodo 11/26–12/06 每日变动详单](./assets/openkodo-timeline-1126-1206.svg)
+![OpenKodo 11/26–12/07 每日变动详单](./assets/openkodo-timeline-1126-1206.svg)
 
 </details>
 
@@ -99,7 +99,7 @@ flowchart LR
         OD["🥈 OpenDesign Go · 4.4★<br/>$10→$220 · 上海VC实体/不限人数"]
         SYN["🥈 Synthetic / Chutes · 4.2★/3.8★<br/>$9周再生5×并发 / $10 TEE隐私"]
         NANO["🥈 NanoGPT Pro · 4.1★<br/>$12/月 · 60M/周开源大流量"]
-        OK["⏸️ OpenKodo Go · 暂不评分<br/>$8.25/月 · 频繁调整请核实官网"]
+        OK["🚫 OpenKodo Go · 不推荐购买<br/>Go踢出GPT+FlashX / 视频全踢出"]
         CC["🥉 CommandCode · 3.6★<br/>GO $1试水 · GOAT $10结转"]
     end
 
@@ -109,21 +109,21 @@ flowchart LR
         KILO["🥈 Kilo Pass Starter · 4.1★<br/>$19 · 无速限+最高50%续订加赠"]
         ZAI["🥈 Z.ai GLM Plan<br/>年付7折 · GLM-5.4 1.5×额度"]
         CP["🥉 CodingPass Plus · 3.8★<br/>$30早鸟 · Gemini4/Grok4.7补全"]
-        OKPRO["⏸️ OpenKodo Pro · 暂不评分<br/>$19.9→$250 · 频繁调整请核实官网"]
+        OKPRO["🚫 OpenKodo Pro · 不推荐购买<br/>主力上限暴砍67%-88% / 暗倍率4.69×"]
     end
 
     Low -->|"透明矩阵 + 明确美国实体"| OC
     Low -->|"最高杠杆 + 团队共享"| OD
     Low -->|"ZDR隐私 / TEE硬件隔离"| SYN
     Low -->|"60M/周开源大流量"| NANO
-    Low -->|"GPT/开源模型 · 38款实时核验"| OK
+    Low -->|"⚠️ 不推荐：Go已踢出GPT(402)"| OK
     Low -->|"$1试水 + 充值永不过期"| CC
 
     Mid -->|"精算倍率 + 20+客户端"| AC
     Mid -->|"无速限 + 500+模型加赠"| KILO
     Mid -->|"GLM-5.4 / 国内生态"| ZAI
     Mid -->|"要Gemini4/Grok/目录稳定"| CP
-    Mid -->|"Claude/GPT + 40并发(高频变动)"| OKPRO
+    Mid -->|"⚠️ 不推荐：Pro上限砍67%-88%"| OKPRO
 
     classDef entry fill:#4f46e5,stroke:#4338ca,color:#ffffff,stroke-width:2px,rx:12,ry:12;
     classDef gate fill:#f8fafc,stroke:#64748b,color:#0f172a,stroke-width:1.5px;
@@ -132,12 +132,14 @@ flowchart LR
     classDef silver fill:#f0f9ff,stroke:#0ea5e9,color:#0c4a6e,stroke-width:1.5px;
     classDef bronze fill:#f8fafc,stroke:#94a3b8,color:#334155,stroke-width:1.5px;
     classDef ide fill:#fef3c7,stroke:#f59e0b,color:#78350f,stroke-width:1.5px;
+    classDef avoid fill:#fef2f2,stroke:#ef4444,color:#991b1b,stroke-width:1.5px,stroke-dasharray: 4 3;
 
     class Start entry;
     class Q1,Low,Mid gate;
     class Free free;
     class OD,OC gold;
-    class OK,OKPRO,SYN,NANO,ZAI,CP,AC silver;
+    class SYN,NANO,ZAI,CP,AC silver;
+    class OK,OKPRO avoid;
     class CC,KILO bronze;
     class IDE ide;
 ```
@@ -161,4 +163,4 @@ flowchart LR
 
 - **聚焦范围**：本仓库仅维护**高性价比订阅制 Coding Plan、AI 编程工具订阅及配套活动/避坑**，不收录纯按量 API 中转、GPU 算力云或大厂通用消费级订阅。
 - **严谨口径**：严格区分「官方确认」与「待核 / 第三方宣传」；遇到页面 JS 空壳（如 OpenKodo、Charm Hyper）以官方公开接口与前端源码为准；历史缩水记录独立留档，年付前务必先查。
-- **上游来源**：核心数据提取自 [jundestiny-bit/ai_event](https://github.com/jundestiny-bit/ai_event) 并于 `2026-12-06` 完成官方接口与官网实时复核，外部评分参考 [AIPlanHub](https://github.com/HsMirage/AIPlanHub)。
+- **上游来源**：核心数据提取自 [jundestiny-bit/ai_event](https://github.com/jundestiny-bit/ai_event) 并于 `2026-12-07` 完成官方接口与官网实时复核，外部评分参考 [AIPlanHub](https://github.com/HsMirage/AIPlanHub)。

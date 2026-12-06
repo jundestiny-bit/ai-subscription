@@ -29,7 +29,7 @@
 
 ## 2. 国内 Coding Plan 订阅
 
-**复核 2026-12-06（同步 `ai_event` 腾讯云 12 月个人 Token Plan 活动与 `12/10` 旧版 Flash 下线）**
+**复核 2026-12-07（同步 `ai_event` 12 月截止窗口与 OpenKodo 不推荐购买定性）**
 
 | 平台 | 价格 / 活动 | 备注 |
 | :--- | :--- | :--- |
@@ -54,4 +54,4 @@
 | **AWS Kiro** | **50 credits/月**永久免费（免绑卡）+ **首升 Pro 赠当月剩余免费与 500 trial credits**（12 个月内有效） | 含开源权重与限量 Claude Sonnet |
 | **通义灵码** | 体验版 300 credits/月 | 常驻免费层 |
 | **文心快码 Comate** | 标准版永久免费 | 常驻免费层 |
-| **OpenKodo** | **无免费层 / 无稳定体验金**（`getting-started` 称无赠额，`billing` 列最高 `$10` 冲突待核） | API 需订阅 Go/Pro；`38` 款价目见 [openkodo-models.md](../openkodo-models.md) |
+| **OpenKodo** | 🚫 **明确不推荐购买**（无免费层；`12/07` 硬限额回滚） | `40` 款价目与避坑见 [openkodo-models.md](../openkodo-models.md) |

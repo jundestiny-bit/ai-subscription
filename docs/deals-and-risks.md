@@ -2,7 +2,7 @@
 
 # 🛡️ 订阅制活动时间线、选型指南与避坑档案
 
-[![Last Reviewed](https://img.shields.io/badge/数据复核-2026--12--06-2563eb?style=for-the-badge)](../changelog.md#2026-12-06-复核)
+[![Last Reviewed](https://img.shields.io/badge/数据复核-2026--12--07-2563eb?style=for-the-badge)](../changelog.md#2026-12-07-复核)
 [![Focus](https://img.shields.io/badge/专题-活动窗口%20%2F%20话术避坑%20%2F%20历史缩水-dc2626?style=for-the-badge)](#3-易误读话术避坑表)
 
 [↩ 返回首页](../README.md) · [1. 活动时间线](#1-订阅制活动时间线) · [2. 横向选型](#2-按预算--场景横向选型) · [3. 话术避坑](#3-易误读话术避坑表) · [4. 待核清单](#4-订阅制待核清单) · [5. 历史缩水](#5-历史缩水与变更记录年付前必查)
@@ -10,10 +10,10 @@
 </div>
 
 > [!IMPORTANT]
-> **12 月窗口与风控核心速报（截至 2026-12-06）**
-> - ⚫ **黑五窗口已全部收官（`12/05` 确认）**：**OpenDesign** 黑五已结束（当前转为 `Motion Week` + 年付卡面 7 折）· **DeepAI** `BLACKFRIDAY` 已到期并下线。
+> **12 月窗口与风控核心速报（截至 2026-12-07）**
+> - 🔴 **今日（`12/07`）到期窗口**：**Grok Build** `@Build` 额度与 **OpenAI Business** 新建窗口最后一天；**火山方舟 GLM-5.4** 8 折、**腾讯云 `Hy4-preview`** 免费今日截止；**Adobe Firefly**（`12/06`）已截止。
 > - 🟢 **中下旬关键节点**：**腾讯云旧版 Flash 下线**（`12/10 00:00` 北京）· **腾讯云个人 Token Plan 积分折抵**（`12/15 12:00` 北京）· **CodingPass** 早鸟（`12/25`）· **Copilot Fusion / 腾讯云 Hy4**（`12/31`）· **Z.ai GLM** 季 8 / 年 7 折 · **AWS Kiro** 首升赠 `500` credits。
-> - ⚠️ **高频避坑提醒**：OpenKodo `12/06` 接口 `40→38` 款（移出 `Haiku/Luna` 实测 `404`）、`GPT-6.2` 实测 `2.67×–2.89×`、`6.1-terra` 注入 `~5,225` 系统 token、`Flash Eco` 已修复 `1.00×`；OpenCode 免费模型限客户端（外部 `403`）。
+> - 🚫 **OpenKodo 明确不推荐购买（`12/07 01:13`）**：接口启用 `allowances_enforced: true`（硬限额全面回滚）、Go 档踢出 GPT 三款 + `FlashX`（`402`）、Pro 主力模型上限暴砍 `67%–88%`、`Haiku 5.5` 暗倍率 `4.69×`、`M4` `1.44×`、24 款视频全数改为 `wallet_only`。
 
 <details>
 <summary><b>🔎 展开查看：已过期窗口归档与风控核验边界</b></summary>
@@ -64,7 +64,7 @@
 | 你的场景 | 推荐方案 | 备注 |
 | :--- | :--- | :--- |
 | **日常编码、开源模型为主、追求高杠杆** | **OpenCode Go**（$10/月，31 款；88/4.4★）或 **OpenDesign Go**（$10→$220，87/4.4★） | OpenCode 矩阵全公开且有免费兜底；OpenDesign 不限成员数 |
-| **共享池（GPT/开源；Claude 旗舰需 Pro）** | **OpenKodo Go $9.9/月 / Pro $19.9/月**（20/40 并发） | `12/06` 实时接口 **`38` 款**（已移出 `Haiku/Luna`，实测 `404`）；`Flash Eco` 已修复 `1.00×`、`GPT-6.2` `2.67×–2.89×`；高频变动请勿盲目年付 |
+| **🚫 OpenKodo（不推荐购买）** | **OpenKodo Lite/Go/Pro/Max**（`12/07` 硬限额回滚） | 🚫 **明确不推荐购买**：Go 踢出 GPT+FlashX（`402`）、Pro 砍 `67%–88%`、`Haiku` `4.69×`、24 视频全踢出套餐；请改选 **OpenCode Go / OpenDesign / CodingPass** |
 | **重度依赖 Claude 旗舰** | **CodingPass Plus**（早鸟 $30，Opus 5.5 $200/月） | 只要 Claude 可看纯 Claude plans（$25 起）；12/25 早鸟截止 |
 | **需要全部旗舰 + 兼容 API 端点** | **CommandCode Pro**（$20）或 **OpenDesign Pro/Max** | CommandCode 充值永不过期，需留意下午延迟与账单核对 |
 | **多人团队共享** | **OpenDesign**（工作空间不限人数）· **OpenCode Go Teams**（$20/人）· **CommandCode Teams**（$40）· **CodingPass Team**（$200/5 席） | OpenDesign 按工作空间不收席位费 |
@@ -116,7 +116,7 @@
 
 ## 5. 历史缩水与变更记录（年付前必查）
 
-![OpenKodo 11/26–12/06 每日变动详单](../assets/openkodo-timeline-1126-1206.svg)
+![OpenKodo 11/26–12/07 每日变动详单](../assets/openkodo-timeline-1126-1206.svg)
 
 <details>
 <summary><b>🕒 展开查看：订阅制平台历史变动记录（10.11 – 12.01）</b></summary>
@@ -169,6 +169,7 @@
 | 12.02 | **OpenKodo** | 接口 `2026-12-01T17:09:29Z`：**在售 68 → 37 款（-31）**——下架全系 Qwen/Kimi、`V4.1 Flash Eco`、`M3.1-Flash` 及全部图像(4)/嵌入(2)与 15 款视频；`glm-5.3-flashx` 涨至 `0.3944 / 1.3803` |
 | 12.05 | **全网增量 & OpenKodo 复测** | OpenKodo 目录 `38 → 40` 款、`Flash Eco` 暗倍率由 `2.38×` 修复为 **`1.00×`**、`MiniMax-M4` 涨价至 `$1.05/$4.05`；OpenCode Go `31` 款（新增 `GLM-5.4`/`M4`，K3.1 Pro 上调 `$60/$120`）；CodingPass `27 → 24` 款（移 3 款 Gemini）；OpenDesign 旗舰扩至 `22` 款、黑五结束；DeepAI 黑五下线 |
 | 12.06 | **OpenKodo & 全网核验** | OpenKodo 接口 `40 → 38` 款（移出昨日 `503` 的 `Haiku 5.5`/`GPT-6 Luna`，API `404` 而官网未撤）、`GPT-6.2` 实测 `2.67×–2.89×`、`6.1-terra` 注入 `~5,225` 系统 token、`MiniMax-M4` `503`；OpenDesign 转为 `Motion Week` + 7 折年付卡面；DeepAI 明确年付 75 折 |
+| 12.07 | **OpenKodo 🚫 不推荐购买** | 启用 `allowances_enforced: true`（硬限额全面回滚）；Go 踢出 GPT 三款 + `FlashX`（`402`），Pro 主力模型上限暴砍 `67%–88%`；`Haiku 5.5` 回架即带 `4.69×`、`M4` `1.44×`；全部 `24` 款视频改为 `wallet_only`；新增 `Lite $4.99` 与 `Max` 首促 8 折 |
 
 </details>
 

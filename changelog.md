@@ -4,6 +4,17 @@
 
 ---
 
+## 2026-12-07 复核
+
+> 覆盖：OpenKodo `12/07 01:13` 实时接口与实测核验（🚫 **明确不推荐购买**）· OpenDesign / OpenCode Go / CodingPass / Atlas Cloud / DeepAI `12/07` 官网核查 · 同步 `ai_event` 12/07 到期窗口
+
+| 平台 / 模块 | 时间戳 / 来源 | 本轮真实变化 | 影响 |
+| :--- | :--- | :--- | :--- |
+| **OpenKodo（🚫 明确不推荐购买）** | `2026-12-07 01:13`（API 实测 + [Plans 接口](https://api.openkodo.dev/api/public/plans)） | **硬限额全面回滚**：接口新增 `"allowances_enforced": true`；**Go 档（`$9.9`）踢出 `gpt-6.2-astra` / `sol` / `gpt-6.1-terra` / `glm-5.3-flashx`**（实测 `HTTP 402 wallet_required`），GPT 三款恢复 `7.2×` 原价标价（`$8/$40`、`$2/$10`、`$1/$5`）；**Pro 档（`$19.9`）主力模型上限暴砍 `67%–88%`**（`Opus/Sonnet 5.5` `$210→$25`、`M4` `$250→$30`、`FlashX` `$175→$25`、`Astra` `$75→$25`）；重新上架 `claude-haiku-5-5` 即实测 **`4.69×`**（`$0.47/$2.34`）、`MiniMax-M4` **`1.44×`**（`$1.15/$4.46`）且 Go/Pro 砍 `85%–88%`；`claude-fable-5-2` 仅限 `Max`（`$125`）；`Flash Eco` 涨至 `$0.30/$1.20`（谷时 `0.47×`）；**全部 `24` 款视频模型转为 `wallet_only: true`**；新增 `Lite $4.99`（`$40` 池/5 并发），`Max $99`（200 并发、`coming_soon: false`、首促 8 折至 `12/31`） | 推翻 `12/03` “无单模型上限”承诺，Go 档残废、Pro 旗舰大幅缩水且暗倍率反弹，**明确不推荐购买**（维持画中线暂不评分） |
+| **5 大主流官网复核 & 12/07 截止提醒** | `2026-12-07`（OpenDesign / OpenCode Go / CodingPass / Atlas Cloud / DeepAI） | **5 大平台价格与模型目录较 `12/06` 无变化**；同步更新 `12/07` 当日截止节点（Grok `@Build`、OpenAI Business 新建窗口、火山 GLM-5.4 8 折、腾讯云 `Hy4-preview` 免费；`12/06` Adobe Firefly 已截止） | 推荐优先转向 **OpenCode Go / OpenDesign / CodingPass** |
+
+---
+
 ## 2026-12-06 复核
 
 > 覆盖：OpenKodo `12/06 09:56` 实时接口与实测倍率核验 · OpenDesign / CodingPass / DeepAI / OpenCode Go / Atlas Cloud `12/06` 官网核查 · 同步 `ai_event` PR #12（腾讯云 12 月个人 Token Plan 活动）
