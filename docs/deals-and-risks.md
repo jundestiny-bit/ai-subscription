@@ -116,6 +116,8 @@
 
 ## 5. 历史缩水与变更记录（年付前必查）
 
+![OpenKodo 11/26–12/06 每日变动详单](../assets/openkodo-timeline-1126-1206.svg)
+
 <details>
 <summary><b>🕒 展开查看：订阅制平台历史变动记录（10.11 – 12.01）</b></summary>
 

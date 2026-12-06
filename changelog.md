@@ -15,6 +15,7 @@
 | **CodingPass（款数与涨幅纠偏）** | `2026-12-06` [Pricing](https://codingpass.ai/pricing) · [Models](https://codingpass.ai/models) | 官网确认 **Go/Plus/Pro 各 `12 / 19 / 24` 款**，价格及 `2 / 4 / 10` 并发不变；`12/25` 前持续订阅锁早鸟价，`12/26` 新用户 Go `$20`、Plus `$40`（Plus 涨幅 **`33.3%`**，修正此前 `+100%` 笔误） | 修正套餐款数与 Plus 涨幅；目录总数仍 `24` 款 |
 | **OpenCode Go / Atlas Cloud** | `2026-12-06` [OpenCode](https://opencode.ai/console/go) · [Atlas](https://www.atlascloud.ai/coding-plan) | 官网仍列 **`31 / 17` 款**；OpenCode `$10/$40`、Atlas Starter/Lite `$10/$20`、`qwen3.8-max` `3.960/11.880` 保持 | 所核字段无新变动 |
 | **DeepAI（年付折扣纠偏）** | `2026-12-06` [Pricing](https://deepai.com/pricing) | 标准年付实为**省 `25%`（75 折）**——Pro `$89.99/年`、Mega `$269.99/年`、Giga `$899.99/年`；黑五码已撤 | 修正旧 `8 折` 口径笔误，价格不变 |
+| **OpenCode Go vs OpenKodo 看板 & 早期审计** | `2026-12-06` [anomalyco/opencode](https://github.com/anomalyco/opencode) · [assets/](./assets/) | 基于 `anomalyco/opencode` 上线首 10 天（`02-25~03-07`）真实 GitHub 提交与 OpenKodo `11/26–12/06` 追踪，新增 **`opencode-vs-openkodo.svg`**（首页折叠、详表 §2.3）与 **`openkodo-timeline-1126-1206.svg`**（`openkodo-models.md`、`deals-and-risks.md` §5）两张 SVG 看板 | 直观解释 S 级榜首 OpenCode Go 与暂不评分 OpenKodo 的稳定性及透明度本质差异 |
 | **腾讯云个人 Token Plan & 下线** | `2026-12-06` 同步 [ai_event PR #12](https://github.com/jundestiny-bit/ai_event/pull/12) | 补录**个人 Token Plan 12 月活动**（`12/04 00:00–12/15 12:00` 北京：通用/Hy 版 Hy4 `5 折`、Hy4 Flash `8.8 折`；通用版托管 `DS V4.1 Flash 1017` `3 折`、`Kimi K3.1 Pro` `6.5 折`、`Step 5` `5.5 折`；原厂直供 `1017` 不参与）；同步 **TokenHub / CloudBase** 旧版 4 个 DS Flash ID `12/10 00:00` 下线 | 明确国内套餐积分折扣窗口与 `12/10` 迁移期限 |
 
 ---

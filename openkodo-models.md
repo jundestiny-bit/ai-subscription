@@ -31,6 +31,8 @@
 > - **权限与长上下文**：`claude-opus-5-5` 与 `claude-sonnet-5-5` 在 Go 档返回 `HTTP 403 model_not_in_plan`（限 `Pro / Max`）；`deepseek-v4-pro-0813` / `glm-5.3` / `hy4` 实测返回 `403 model_disabled`（控制台关闭）。GPT 3 款 `high_rate_threshold_tokens` 为 `272,000`，超阈按 `high_*` 计价。
 > - **目录构成（`2026-12-06 09:53` 快照）**：共计 **38 款** = `14` 聊天（下架 `claude-haiku-5-5` 与 `gpt-6-luna`）+ `24` 视频（`18` 款套餐内 + `6` 款 `wallet_only` 仅钱包计费 `HappyHorse 1.1`×3 / `MiniMax-H3`×3）。
 
+![OpenKodo 11/26–12/06 每日变动详单](./assets/openkodo-timeline-1126-1206.svg)
+
 ---
 
 ## 1. 聊天模型（14 款，含 `12/06` 实测倍率与真实单价对照）

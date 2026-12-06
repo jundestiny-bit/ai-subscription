@@ -109,6 +109,8 @@
 
 - **全量 `38` 款有效单价、实测倍率与 `24` 款视频明细**见 👉 **[附录：openkodo-models.md](../openkodo-models.md)**。
 
+![OpenCode Go vs OpenKodo 变更频率与透明度全景对比](../assets/opencode-vs-openkodo.svg)
+
 ---
 
 ### 2.4 CodingPass（codingpass.ai）—「Claude 旗舰中心」

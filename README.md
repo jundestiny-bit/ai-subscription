@@ -71,6 +71,15 @@
 | ⚠️ **避坑** | [**Charm Hyper**](./docs/coding-plans.md#31-charm-hyperhypercharmland--1改版同价缩水-7-倍) | **37 / 1.9★**<br/><sub>(外部 1★)</sub> | `Charmbracelet, Inc.`<br/><sub>海外开源厂商</sub> | Shred Diet `$10/周` | **10.16 改版缩水约 7 倍**、JS 空壳、Shred 存续性存疑 |
 | ⏸️ **观察** | [**OpenKodo**](./docs/coding-plans.md#23-openkodoopenkododev共享额度池历史暗倍率实测) | ~~89 / 4.5★~~<br/><sub>(暂不参与评分)</sub> | 未公开注册实体<br/><sub>疑似华人团队（`@yunna11` 认领）</sub> | Go `$9.9` / Pro `$19.9` / Max `$99`（`coming_soon`） | ⚠️ **近期调整极其频繁、实体未公开且存在暗倍率，暂画中线不参与评分，请在官网核实** |
 
+<details>
+<summary><b>📊 展开对比图：为什么 OpenCode Go 排第一（88 分）而 OpenKodo 暂不评分？（含 11/26–12/06 每日变动详单）</b></summary>
+
+![OpenCode Go vs OpenKodo 变更频率与透明度全景对比](./assets/opencode-vs-openkodo.svg)
+
+![OpenKodo 11/26–12/06 每日变动详单](./assets/openkodo-timeline-1126-1206.svg)
+
+</details>
+
 ---
 
 ## 🧭 10 秒选型决策树
