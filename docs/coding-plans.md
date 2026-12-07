@@ -269,9 +269,23 @@
 | :--- | :---: | :--- | :--- | :--- | :--- |
 | **[Synthetic](https://synthetic.new/pricing)** | **83 / 4.2★** | **Go `$9/月`** · **Standard `$30/月`**（官网 12/02 实采） | 额度**按周再生** + 折扣模型费率；超额支持按 API 价继续用 | 专为编程 Agent 优化；含 Web Search API、Fast/Infinite 模式（5× 并发）与隐私托管 | 仅覆盖开源/托管模型，无 Claude/GPT 旗舰 |
 | **[Kilo Pass](https://kilo.ai/pricing)** | **82 / 4.1★** | **Starter `$19/月`** · **Pro `$49/月`** · **Expert `$199/月`** | 1:1 转为付费 credits + **连续订阅额外赠最高 40%–50% bonus**（如 `$19` 最高可用 `~$26.60`） | **无日/周/月速率限制**；通吃 Kilo IDE/CLI/Gateway 500+ 模型按官方刊例扣 | 官网明确对信用购买收 **5% 手续费**（如 `$20` 实付 `$21`） |
-| **[Ollama Cloud](https://ollama.com/pricing)** | **82 / 4.1★** | **Free `$0`** · **Pro `$20/月`**（年付 `$200`）· **Max `$100/月`** · **Team `$500/月`**（`12/07` 官网实采） | 取消旧版 session/weekly 限额，改按**月度美元额度池**（Pro `$60` / Max `$300` / Team `$1,000`，`3×`/`2×` 杠杆），不结转；超额平滑切 PAYG；`Off-Peak`（非工作日 UTC 12–18 点及周末）**DS 4.1 Flash / V4 Pro 半价** | **严格 ZDR（美欧 NCP 托管，不记录不训练）** + 本地无限免费混合；覆盖 `GLM-5.4`、`DS 4.1 Flash/V4 Pro`、`Kimi K3.1 Pro`、`Ergo` 等 `23` 款开源模型 | 仅开源模型（无 Claude/GPT）；Pro 仅 **`3` 并发**（Max/Team `10` 并发）；Fast mode 尚在 `coming soon` |
+| **[Ollama Cloud](https://ollama.com/pricing)** | **82 / 4.1★** | **Free `$0`** · **Pro `$20/月`**（年付 `$200`）· **Max `$100/月`** · **Team `$500/月`**（`12/07` 官网实采） | 取消旧版 session/weekly 限额，改按**月度美元额度池**（Pro `$60` / Max `$300` / Team `$1,000`，`3×`/`2×` 杠杆），不结转；超额平滑切 PAYG；`Off-Peak`（非工作日 UTC 12–18 点及周末）**DS 4.1 Flash / V4 Pro 半价** | **严格 ZDR（美欧 NCP 托管，不记录不训练）** + 本地无限免费混合；覆盖 `GLM-5.4`、`DS 4.1 Flash/V4 Pro`、`Kimi K3.1 Pro`、`Ergo` 等 `26` 款开源模型 | 仅开源模型（无 Claude/GPT）；Pro 仅 **`3` 并发**（Max/Team `10` 并发）；Fast mode 尚在 `coming soon` |
 | **[NanoGPT Pro](https://nano-gpt.com/subscription)** | **81 / 4.1★** | **Pro `$12/月`**（原 `$8/月` 已调价） | 每周 **60M 输入 token** 开源模型池 + 每日 100 张图 + 其它文本模型 5% 折扣 | 周配额极大，适合高频重度跑开源代码模型 | Claude/GPT/Gemini 闭源旗舰仍按 PAYG 余额扣费，不在 60M 池内 |
 | **[Chutes.ai](https://chutes.ai/pricing)** | **75 / 3.8★** | **Plus `$10/月`** · **Pro `$20/月`** | 捆绑每日请求配额 + 超额 PAYG 享 **6% / 10% 折扣** | **硬件级 TEE 隐私推理**（DeepSeek V4.1 Flash / GLM-5.3 / Qwen3.8 / Kimi K3 等） | 主打开源无审查/TEE，具体每日配额细节需登录后在控制台核对 |
+
+### 4.1 Ollama Cloud（ollama.com）— 套餐详表与 Coding 客户端兼容
+
+> **官网复核 `2026-12-07 18:34`** ｜ 取消旧版 session / weekly 限额，现已全面切换为**月度美元额度池**（不结转；耗尽按同价 PAYG 余额平滑接续；90% 用量邮件提醒）。支持 **OpenAI / Anthropic 兼容端点** 与 **`ollama` CLI / Claude Code / Codex / OpenCode / Cline** 等主流编程客户端，且可与本地免费模型无缝混用。
+
+| 档位 | 月付 | 年付 | 月度云端额度 | 杠杆率 | 并发上限 | 核心权益 |
+| :--- | ---: | ---: | ---: | :---: | :---: | :--- |
+| **Pay as you go** | `$0` | — | 按量充值扣费 | `1.0×` | `3` 路 | 本地模型永久免费无限；无服务费 |
+| **Pro（推荐）** | `$20` | `$200`（`$16.67/月`） | **`$60`** | **`3.0×`** *(年付 `3.6×`)* | `3` 路 | 解锁更大 Pro 模型；Fast mode（`coming soon`） |
+| **Max** | `$100` | — | **`$300`** | **`3.0×`** | **`10` 路** | 面向多 Agent 并发；最新模型抢先体验 |
+| **Team** *(Early access)* | `$500` | — | **`$1,000`** *(全员共享)* | `2.0×` | **`10` 路** | 无限成员、独立团队账号切换、集中账单与优先支持 |
+| **Enterprise** | 定制 | 定制 | 定制 | — | 定制 | 模型权限控制、单用户/Key 预算上限、专属 Slack 支持 |
+
+- **全量 `26` 款云端模型单价（含 `DS 4.1 Flash / V4 Pro` Off-Peak 半价）**见 👉 **[models-matrix.md §6](./models-matrix.md#6-ollama-cloud26-款云端模型全量单价表含-off-peak-半价)**。
 
 ---
 
@@ -286,7 +300,7 @@
 | **Synthetic** | 海外独立团队 | **未公开具体实体**（Terms 页 JS 渲染，待核） | 私有托管 + 开源模型推理集群 | **主打隐私零留存（ZDR）与不训练**，专为 Agent 设计 |
 | **Atlas Cloud** | 华人出海 / 海外实体 | **`Atlas Cloud AI Inc.`**（美国纽约 `1540 Broadway`） | 自建 / 合作开源推理云（17 款） | 倍率表与条款全公开，透明度极高 |
 | **Kilo Pass** | 海外商业实体 | **`Kilo Code Inc.`**（美国） | 60+ 官方与推理提供商（500+ 模型） | Stripe 合规收款；按刊例价 1:1 扣费（充值收 5% 手续费） |
-| **Ollama Cloud** | 海外知名开源实体 | **`Ollama Inc.`**（美国） | 美欧 NVIDIA Cloud Providers (NCPs) 原生权重托管（23 款） | **严格 ZDR（不记录不训练）**，支持本地免费无限 + 云端平滑切换 |
+| **Ollama Cloud** | 海外知名开源实体 | **`Ollama Inc.`**（美国） | 美欧 NVIDIA Cloud Providers (NCPs) 原生权重托管（26 款） | **严格 ZDR（不记录不训练）**，支持本地免费无限 + 云端平滑切换 |
 | **NanoGPT Pro** | 海外商业实体 | **`NanoGPT LLC`** | 直连各大官方 + 开源推理节点 | 支持法币与加密支付，主打隐私与无订阅门槛 |
 | **CodingPass** | 海外 / 独立第三方 | **未公开公司实体**（Terms 未披露，待核） | 官方 API / 第三方转售通道 | 支持 `≤5%` 用量全额退款，但实体透明度待核 |
 | **Chutes.ai** | 海外商业实体 | **`Chutes Global Corp.`** | 去中心化算力网络（Bittensor 生态） | **硬件级 TEE 隐私隔离**，无审查开源推理 |

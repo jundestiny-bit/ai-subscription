@@ -15,7 +15,7 @@
 
 > [!IMPORTANT]
 > **2026-12-07 核心速报**（详情见 [changelog.md](./changelog.md#2026-12-07-复核)）
-> - 🆕 **新增 Ollama Cloud Plans（`82 / 4.1★` · A 级，全库扩至 `14` 家）**：官网实时确认 `Pay as you go $0` / `Pro $20/月`（`$200/年` · 含 **`$60` 月度云端额度**、`3×` 杠杆、`3` 并发）/ `Max $100/月`（含 **`$300` 额度**、`10` 并发）/ `Team $500/月`（含 **`$1,000` 共享额度**、无限成员）；美欧 NCP 托管 + **严格 ZDR（不记录不训练）**，覆盖 `GLM-5.4`、`DS V4.1 Flash / V4 Pro`（含 `Off-Peak` 半价）、`Kimi K3.1 Pro`、`Ergo` 等 `23` 款开源模型。
+> - 🆕 **新增 Ollama Cloud Plans（`82 / 4.1★` · A 级，全库扩至 `14` 家）**：官网实时确认 `Pay as you go $0` / `Pro $20/月`（`$200/年` · 含 **`$60` 月度云端额度**、`3×` 杠杆、`3` 并发）/ `Max $100/月`（含 **`$300` 额度**、`10` 并发）/ `Team $500/月`（含 **`$1,000` 共享额度**、无限成员）；美欧 NCP 托管 + **严格 ZDR（不记录不训练）**，覆盖 `GLM-5.4`、`DS V4.1 Flash / V4 Pro`（含 `Off-Peak` 半价）、`Kimi K3.1 Pro`、`Ergo` 等 `26` 款开源模型。
 > - 🚫 **OpenKodo `12/07` 明确不推荐购买**：接口新增 `allowances_enforced: true`（硬限额全面回滚）；**Go 档（`$9.9`）被移出 GPT 三款（`astra/sol/terra` 恢复 `7.2×` 原价）与 `GLM-5.3-FlashX`**（实测 **`HTTP 402 wallet_required`**）；**Pro 档（`$19.9`）主力模型上限暴砍 `67%–88%`**（`Claude Opus/Sonnet 5.5` `$210→$25`、`MiniMax-M4` `$250→$30`）；新回架 `Haiku 5.5` 暗倍率高达 **`4.69×`**（`$0.47/$2.34`）、`M4` **`1.44×`**；**24 款视频全数转为 `wallet_only`**。维持画中线暂不评分并**明确不推荐购买**。
 > - 📅 **今日（`12/07`）到期提醒**：**Grok Build** `@Build` 额度与 **OpenAI Business** 新建窗口最后窗口；**火山方舟 GLM-5.4** 8 折、**腾讯云 `Hy4-preview`** 免费今日截止；**Adobe Firefly**（`12/06`）已截止。
 > - 📊 **OpenDesign / OpenCode Go / CodingPass / Atlas Cloud / DeepAI**：`12/07` 复核均无新增价格或目录变动（`OpenDesign` `Motion Week` + 7 折年付、`OpenCode Go` `31` 款、`CodingPass` 早鸟 `12/25` 截止、`Atlas Cloud` `17` 款、`DeepAI` 年付 75 折）。
