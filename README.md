@@ -71,7 +71,7 @@
 | 🟡 **C 级** | [**FreeBuff**](./docs/coding-plans.md#27-freebufffreebuffcom广告补贴型按小时计量) | **68 / 3.4★** | `Freebuff, Inc.`<br/><sub>海外 YC 团队</sub> | Free `$0` | **30 小时/天**慷慨免费层；⚠️ **广告补贴 ZDR 极高风险严禁传敏感代码** |
 | 🟡 **C 级** | [**DeepAI**](./docs/coding-plans.md#32-deepaideepaicom通用全家桶编程非核心) | **64 / 3.2★** | `Deep AI, Inc.`<br/><sub>海外老牌实体</sub> | Pro `$9.99/月` | 仅适合免费/Pro 轻度碰旗舰；高档位编程额度不涨且不退款 |
 | ⚠️ **避坑** | [**Charm Hyper**](./docs/coding-plans.md#31-charm-hyperhypercharmland--1改版同价缩水-7-倍) | **37 / 1.9★**<br/><sub>(外部 1★)</sub> | `Charmbracelet, Inc.`<br/><sub>海外开源厂商</sub> | Shred Diet `$10/周` | **10.16 改版缩水约 7 倍**、JS 空壳、Shred 存续性存疑 |
-| 🚫 **不推荐** | [**OpenKodo**](./docs/coding-plans.md#23-openkodoopenkododev共享额度池历史暗倍率实测) | ~~89 / 4.5★~~<br/><sub>(🚫 不推荐购买·暂不评分)</sub> | 未公开注册实体<br/><sub>疑似华人团队（`@yunna11` 认领）</sub> | Lite `$4.99` / Go `$9.9` / Pro `$19.9` / Max `$99` | 🚫 **明确不推荐购买**：`12/07` `allowances_enforced: true` 硬限额回滚、Go 踢出 GPT+FlashX（`402`）、Pro 砍 `67%–88%`、`Haiku` `4.69×`、24 视频全踢出套餐 |
+| 🚫 **避坑** | [**OpenKodo**](./docs/coding-plans.md#34-openkodoopenkododev-避坑硬限额回滚--暗倍率反弹已清空评分) | **— / 🚫 避坑**<br/><sub>(已清空评分·移入避坑专区)</sub> | 未公开注册实体<br/><sub>疑似华人团队（`@yunna11` 认领）</sub> | Lite `$4.99` / Go `$9.9` / Pro `$19.9` / Max `$99` | 🚫 **明确不推荐购买（已移入避坑专区）**：`12/07` `allowances_enforced: true` 硬限额回滚、Go 踢出 GPT+FlashX（`402`）、Pro 砍 `67%–88%`、`Haiku` `4.69×`、24 视频全踢出套餐 |
 
 <details>
 <summary><b>📊 展开对比图：为什么 OpenCode Go 排第一（88 分）而 OpenKodo 明确不推荐购买？（含 11/26–12/07 每日变动详单）</b></summary>
@@ -101,7 +101,6 @@ flowchart LR
         OD["🥈 OpenDesign Go · 4.4★<br/>$10→$220 · 上海VC实体/不限人数"]
         SYN["🥈 Synthetic / Chutes · 4.2★/3.8★<br/>$9周再生5×并发 / $10 TEE隐私"]
         NANO["🥈 NanoGPT Pro · 4.1★<br/>$12/月 · 60M/周开源大流量"]
-        OK["🚫 OpenKodo Go · 不推荐购买<br/>Go踢出GPT+FlashX / 视频全踢出"]
         CC["🥉 CommandCode · 3.6★<br/>GO $1试水 · GOAT $10结转"]
     end
 
@@ -112,14 +111,12 @@ flowchart LR
         KILO["🥈 Kilo Pass Starter · 4.1★<br/>$19 · 无速限+最高50%续订加赠"]
         ZAI["🥈 Z.ai GLM Plan<br/>年付7折 · GLM-5.4 1.5×额度"]
         CP["🥉 CodingPass Plus · 3.8★<br/>$30早鸟 · Gemini4/Grok4.7补全"]
-        OKPRO["🚫 OpenKodo Pro · 不推荐购买<br/>主力上限暴砍67%-88% / 暗倍率4.69×"]
     end
 
     Low -->|"透明矩阵 + 明确美国实体"| OC
     Low -->|"最高杠杆 + 团队共享"| OD
     Low -->|"ZDR隐私 / TEE硬件隔离"| SYN
     Low -->|"60M/周开源大流量"| NANO
-    Low -->|"⚠️ 不推荐：Go已踢出GPT(402)"| OK
     Low -->|"$1试水 + 充值永不过期"| CC
 
     Mid -->|"精算倍率 + 20+客户端"| AC
@@ -127,7 +124,6 @@ flowchart LR
     Mid -->|"无速限 + 500+模型加赠"| KILO
     Mid -->|"GLM-5.4 / 国内生态"| ZAI
     Mid -->|"要Gemini4/Grok/目录稳定"| CP
-    Mid -->|"⚠️ 不推荐：Pro上限砍67%-88%"| OKPRO
 
     classDef entry fill:#4f46e5,stroke:#4338ca,color:#ffffff,stroke-width:2px,rx:12,ry:12;
     classDef gate fill:#f8fafc,stroke:#64748b,color:#0f172a,stroke-width:1.5px;
@@ -136,14 +132,12 @@ flowchart LR
     classDef silver fill:#f0f9ff,stroke:#0ea5e9,color:#0c4a6e,stroke-width:1.5px;
     classDef bronze fill:#f8fafc,stroke:#94a3b8,color:#334155,stroke-width:1.5px;
     classDef ide fill:#fef3c7,stroke:#f59e0b,color:#78350f,stroke-width:1.5px;
-    classDef avoid fill:#fef2f2,stroke:#ef4444,color:#991b1b,stroke-width:1.5px,stroke-dasharray: 4 3;
 
     class Start entry;
     class Q1,Low,Mid gate;
     class Free free;
     class OD,OC gold;
     class SYN,NANO,ZAI,CP,AC,OLL silver;
-    class OK,OKPRO avoid;
     class CC,KILO bronze;
     class IDE ide;
 ```

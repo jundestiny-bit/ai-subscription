@@ -5,13 +5,13 @@
 [![Last Reviewed](https://img.shields.io/badge/数据复核-2026--12--07-2563eb?style=for-the-badge)](../changelog.md#2026-12-07-复核)
 [![Scope](https://img.shields.io/badge/分类-高性价比主推%20vs%20避坑警示-ea580c?style=for-the-badge)](#-避坑--缩水--低性价比警示专区)
 
-[↩ 返回首页](../README.md) · [📊 5 家全量模型对照](./models-matrix.md) · [OpenDesign](#21-opendesignopen-designai设计-agent--编码混合-5) · [OpenCode Go](#22-opencode-console-goopencodeai最透明的额度矩阵-45) · [OpenKodo](#23-openkodoopenkododev-不推荐购买硬限额回滚--暗倍率反弹) · [CodingPass](#24-codingpasscodingpassaiclaude-旗舰中心) · [🆕 海外增补 5 家](#四海外新兴高性价比-coding--agent-订阅5-家) · [⚠️ 避坑专区](#三-避坑--缩水--低性价比警示专区)
+[↩ 返回首页](../README.md) · [📊 6 家全量模型对照](./models-matrix.md) · [OpenDesign](#21-opendesignopen-designai设计-agent--编码混合-5) · [OpenCode Go](#22-opencode-console-goopencodeai最透明的额度矩阵-45) · [CodingPass](#24-codingpasscodingpassaiclaude-旗舰中心) · [🆕 海外增补 5 家](#四海外新兴高性价比-coding--agent-订阅5-家) · [⚠️ 避坑专区（含 OpenKodo）](#三-避坑--缩水--低性价比警示专区)
 
 </div>
 
 > [!IMPORTANT]
 > **12/07 选型核心速报**
-> - **第一梯队排序（6 维 100 分制）**：`OpenCode Go (88)` > `OpenDesign (87)` > `Synthetic (83)` > `Atlas Cloud (82)` = `Kilo Pass (82)` = **`Ollama Cloud (82)`** > `NanoGPT Pro (81)`（**OpenKodo 🚫 明确不推荐购买·暂不评分**）。
+> - **第一梯队排序（6 维 100 分制）**：`OpenCode Go (88)` > `OpenDesign (87)` > `Synthetic (83)` > `Atlas Cloud (82)` = `Kilo Pass (82)` = **`Ollama Cloud (82)`** > `NanoGPT Pro (81)`（**OpenKodo 已清空所有评分并移入避坑专区**）。
 > - **OpenKodo `12/07` 实测定性（🚫 不推荐购买）**：新增 `allowances_enforced: true`（硬限额全面回滚）；Go 档踢出 `GPT-6.2/6.1` 与 `GLM-5.3-FlashX`（`402`），Pro 主力模型上限暴砍 `67%–88%`；`Haiku 5.5` 回架即带 **`4.69×`** 暗倍率、`M4` **`1.44×`**；**24 款视频全数改为 `wallet_only`**。
 > - **OpenDesign / CodingPass 动态**：`12/07` 复核均无新增价格或目录变动（**OpenDesign** `Motion Week` + 7 折年付；**CodingPass** 早鸟 `12/25` 截止，`12/26` Plus 涨 `33.3%`）。
 
@@ -78,35 +78,6 @@
 - **目录（12/05 实采 31 款）**：新增 **`GLM-5.4`** 与 **`MiniMax M4`**（均标 `New`）；已移除 `GLM-5.2` 与 `Kimi K2.7 Code`；⚠️ **PR #3 官方边界**：OpenCode Console 免费模型（`Beam` / `Iceman`）**仅限 OpenCode 客户端**（其他客户端调用返回 `403`），不可当作通用 API 中转。
 - ⚠️ 维护者实测：**有人发现缓存命中被人为干预**，重度依赖 Prompt Caching 的实际成本高于宣传价。
 - ⚠️ Gemini 4 Argon 50% off（11/30 口径）在官方 pricing 页未见促销或日期，标**待核**；不要按已确认折扣预算。
-
----
-
-### 2.3 OpenKodo（openkodo.dev）—「🚫 不推荐购买：硬限额回滚 + 暗倍率反弹」
-
-> [!CAUTION]
-> **🚫 明确不推荐购买（`2026-12-07 01:13` 实测确认）**：OpenKodo `12/07` 启用 `allowances_enforced: true` **推翻“无单模型上限”承诺**——Go 档踢出全部 GPT 与 `FlashX`（`402`），Pro 主力模型上限暴砍 **`67%–88%`**，`Haiku 5.5` 回架即加 **`4.69×`** 暗倍率、`MiniMax-M4` **`1.44×`**，全部 `24` 款视频移至 `wallet_only`。规则朝令夕改且主体未公开，**现阶段明确不推荐购买**！
-
-**复核 2026-12-07 01:13** ｜ 数据源：`api.openkodo.dev/api/public/plans`（`12/07 01:13` 实时拉取；`allowances_enforced: true`、`plan_promo: Max 20% off` 至 `12/31`）及实测 API 扣费。
-
-**计量**：套餐内按月度池 + **`model_allowances` 单模型硬上限** + 隐含暗倍率扣减（`round(单次基准费用 × 倍率)`）；超单模型上限或无权限直接返回 `402 wallet_required`；全部 `24` 款视频不计入套餐。
-
-| 套餐 | 月付 | 年付 | 月度池 | 5h 上限 | 周上限 | Key | 并发 | 模型限制（`12/07` 实测） |
-| :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | :--- |
-| **Lite** *(新增)* | $4.99 | **$49.90** | $40 | $10 | $20 | 1 | **5** | 硬限额生效，仅基础开源模型 |
-| **Go** | $9.90 | **$99**（$8.25/月） | $100 | **$25** | $50 | 3 | **20** | ❌ **踢出 GPT 三款 + FlashX（`402`）**；M4 砍至 **$15**；Haiku `$20`（`4.69×`） |
-| **Pro** | $19.90 | **$199**（$16.58/月） | **$250** | **$50** | $100 | **20** | **40** | ⚠️ **主力上限暴砍 `67%–88%`**：Opus/Sonnet `$25`、M4 `$30`、Astra `$25`、FlashX `$25` |
-| **Max** | **$99.00** | $990 | **$1,250** | $400 | $625 | 100 | **200** | `coming_soon: false`（首促 `20% off` 至 `12/31`）；独占 `Fable 5.2`（`$125`） |
-
-> [!WARNING]
-> **⚠️ `2026-12-07 01:13` 实测暗倍率与权益暴跌明细**
-> - **Go 档残废（`402 wallet_required`）**：`gpt-6.2-astra` / `sol` / `gpt-6.1-terra` 恢复 `7.2×` 原价（`$8/$40`、`$2/$10`、`$1/$5`）并从 Go 档踢出；`glm-5.3-flashx` 同步踢出 Go 档；`MiniMax-M4` Go 上限暴砍 **`-85%`（`$100 → $15`）**。
-> - **Pro 档硬上限暴砍 `67%–88%`**：`Claude Opus/Sonnet 5.5` `$210 → $25`（`-88%`）、`MiniMax-M4` `$250 → $30`（`-88%`）、`GLM-5.3-FlashX` `$175 → $25`（`-86%`）、`GPT-6.2 Astra` `$75 → $25`（`-67%`）。
-> - **暗倍率反弹**：重新上架的 `claude-haiku-5-5`（标价 `$0.10/$0.50`）实测 **`4.69×`**（真实 **`$0.47/$2.34`**）；`MiniMax-M4`（`$0.80/$3.10`）实测 **`1.44×`**（真实 **`$1.15/$4.46`**）；`Flash Eco` 涨至 `$0.30/$1.20`（谷时 `0.47×`）；`GLM-5.3-Flash` `1.31×`；`hy4-flash` 谷时 `0.78×`。
-> - **全部 `24` 款视频移出套餐**：`Kling 6`、`Vidu 10`、`Wan 2` 与 `HappyHorse/H3` 全部标为 `wallet_only: true`。
-
-- **全量 `40` 款有效单价、实测倍率与 `24` 款视频明细**见 👉 **[附录：openkodo-models.md](../openkodo-models.md)**。
-
-![OpenCode Go vs OpenKodo 变更频率与透明度全景对比](../assets/opencode-vs-openkodo.svg)
 
 ---
 
@@ -258,6 +229,35 @@
 > - **OpenStarry（1★）**：套餐结构两周内翻改三次，社区反馈「模型造假、额度缩水」。
 > - **Wilco（wilco.run，`$59`/`$199` 每 30 天）**：「One coding agent. Three model families. One subscription.」——**单一共享周额度**的 Claude / GPT / Grok 转售代理（非订阅制额度矩阵，无公开倍率表、无开源生态），Starter `$59`（≈1,540 次 Opus/月）、Max `$199`；实体仅 `support@wilco.run`、未披露公司主体。**不在 13 家订阅制评分口径内**，仅作 Claude/GPT 转售代理黑箱预警。
 > - **OpusClaude（opusclaude.com，Basic `$68` / Pro `$136` / Flagship `$211`）**：Claude Max/Ultra 的**按人头转售代理**（Max `$100`/Ultra `$200` 官方价转售，年付折合 `$61`/`$122`/`$190`），非订阅额度池、无倍率透明表，实体未披露。**不在 13 家订阅制评分口径内**，仅作 Claude 转售代理黑箱预警。
+
+---
+
+### 3.4 OpenKodo（openkodo.dev）—「🚫 避坑：硬限额回滚 + 暗倍率反弹（已清空评分）」
+
+> [!CAUTION]
+> **🚫 已清空所有评分并移入避坑专区（`2026-12-07 01:13` 实测确认）**：OpenKodo `12/07` 启用 `allowances_enforced: true` **推翻“无单模型上限”承诺**——Go 档踢出全部 GPT 与 `FlashX`（`402`），Pro 主力模型上限暴砍 **`67%–88%`**，`Haiku 5.5` 回架即加 **`4.69×`** 暗倍率、`MiniMax-M4` **`1.44×`**，全部 `24` 款视频移至 `wallet_only`。规则朝令夕改且主体未公开，**现阶段明确不推荐购买**！
+
+**复核 2026-12-07 01:13** ｜ 数据源：`api.openkodo.dev/api/public/plans`（`12/07 01:13` 实时拉取；`allowances_enforced: true`、`plan_promo: Max 20% off` 至 `12/31`）及实测 API 扣费。
+
+**计量**：套餐内按月度池 + **`model_allowances` 单模型硬上限** + 隐含暗倍率扣减（`round(单次基准费用 × 倍率)`）；超单模型上限或无权限直接返回 `402 wallet_required`；全部 `24` 款视频不计入套餐。
+
+| 套餐 | 月付 | 年付 | 月度池 | 5h 上限 | 周上限 | Key | 并发 | 模型限制（`12/07` 实测） |
+| :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | :--- |
+| **Lite** *(新增)* | $4.99 | **$49.90** | $40 | $10 | $20 | 1 | **5** | 硬限额生效，仅基础开源模型 |
+| **Go** | $9.90 | **$99**（$8.25/月） | $100 | **$25** | $50 | 3 | **20** | ❌ **踢出 GPT 三款 + FlashX（`402`）**；M4 砍至 **$15**；Haiku `$20`（`4.69×`） |
+| **Pro** | $19.90 | **$199**（$16.58/月） | **$250** | **$50** | $100 | **20** | **40** | ⚠️ **主力上限暴砍 `67%–88%`**：Opus/Sonnet `$25`、M4 `$30`、Astra `$25`、FlashX `$25` |
+| **Max** | **$99.00** | $990 | **$1,250** | $400 | $625 | 100 | **200** | `coming_soon: false`（首促 `20% off` 至 `12/31`）；独占 `Fable 5.2`（`$125`） |
+
+> [!WARNING]
+> **⚠️ `2026-12-07 01:13` 实测暗倍率与权益暴跌明细**
+> - **Go 档残废（`402 wallet_required`）**：`gpt-6.2-astra` / `sol` / `gpt-6.1-terra` 恢复 `7.2×` 原价（`$8/$40`、`$2/$10`、`$1/$5`）并从 Go 档踢出；`glm-5.3-flashx` 同步踢出 Go 档；`MiniMax-M4` Go 上限暴砍 **`-85%`（`$100 → $15`）**。
+> - **Pro 档硬上限暴砍 `67%–88%`**：`Claude Opus/Sonnet 5.5` `$210 → $25`（`-88%`）、`MiniMax-M4` `$250 → $30`（`-88%`）、`GLM-5.3-FlashX` `$175 → $25`（`-86%`）、`GPT-6.2 Astra` `$75 → $25`（`-67%`）。
+> - **暗倍率反弹**：重新上架的 `claude-haiku-5-5`（标价 `$0.10/$0.50`）实测 **`4.69×`**（真实 **`$0.47/$2.34`**）；`MiniMax-M4`（`$0.80/$3.10`）实测 **`1.44×`**（真实 **`$1.15/$4.46`**）；`Flash Eco` 涨至 `$0.30/$1.20`（谷时 `0.47×`）；`GLM-5.3-Flash` `1.31×`；`hy4-flash` 谷时 `0.78×`。
+> - **全部 `24` 款视频移出套餐**：`Kling 6`、`Vidu 10`、`Wan 2` 与 `HappyHorse/H3` 全部标为 `wallet_only: true`。
+
+- **全量 `40` 款有效单价、实测倍率与 `24` 款视频明细**见 👉 **[附录：openkodo-models.md](../openkodo-models.md)**。
+
+![OpenCode Go vs OpenKodo 变更频率与透明度全景对比](../assets/opencode-vs-openkodo.svg)
 
 ---
 

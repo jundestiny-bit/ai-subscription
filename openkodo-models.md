@@ -9,7 +9,7 @@
 [![Models](https://img.shields.io/badge/在售模型-40%20款-16a34a?style=flat-square)](#1-聊天模型16-款含-1207-实测倍率与真实单价对照)
 [![Status](https://img.shields.io/badge/推荐状态-🚫%20不推荐购买-dc2626?style=flat-square)](#1-聊天模型16-款含-1207-实测倍率与真实单价对照)
 
-[🏠 仓库首页](./README.md) · [📊 5家全量模型对照](./docs/models-matrix.md) · [📝 变更记录](./changelog.md) · [↩️ 返回 OpenKodo 详表](./docs/coding-plans.md#23-openkodoopenkododev共享额度池历史暗倍率实测)
+[🏠 仓库首页](./README.md) · [📊 6家全量模型对照](./docs/models-matrix.md) · [📝 变更记录](./changelog.md) · [↩️ 返回 OpenKodo 避坑专节](./docs/coding-plans.md#34-openkodoopenkododev-避坑硬限额回滚--暗倍率反弹已清空评分)
 
 ---
 
