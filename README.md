@@ -15,11 +15,11 @@
 
 > [!IMPORTANT]
 > **2026-12-08 核心速报**（详情见 [changelog.md](./changelog.md#2026-12-08-复核)）
-> - 🔍 **全库 14 家黑历史与条款深挖重算（`6 维重评`）**：保留所有历史线索，同步核实官方隐私与计费条款——**Chutes.ai 已停止全部月付订阅**（官网转为纯按量 + GPU 按秒计费，移出订阅榜）；**FreeBuff（`68→58 / 2.9★`）**与 **DeepAI（`64→56 / 2.8★`）**因允许将代码/Prompt 用于第三方 AI 训练或广告画像且含可出售/非匿名条款，双双**降至 ⚠️ 避坑专区**；**NanoGPT Pro（`81→76 / 3.8★`）**实查 `Cached input counts in full`、`17` 款模型按 `2×` 计费、指定下游节点切回 PAYG；**Synthetic（`83→80 / 4.0★`）**实为最长 `14 天` 日志留存与 `~202 分钟 +2%` 缓慢再生；**CommandCode（`72 / 3.6★` B 级）**维持原档位并补充 `+ processing fee` 与 GO 档 `Limited usage analytics`（24h 计费窗）。
+> - 🔍 **全库 14 家黑历史与条款深挖重算（`12/08 方案 A`）**：补齐 **OpenCode / CommandCode / CodingPass** 法律条款与安全黑历史，**全场暂无 S 级（`≥88`）**——**OpenCode Go（`88→85 / 4.3★` 降 A 级）**补录 `2026-10` Console `1.4%` 托管 Key 泄露、`2026-01` Anthropic OAuth 封号下线、缺失 `x-opencode-session` 缓存暴扣与误封续费案例；**CommandCode（`72→63 / 3.2★` 降 C 级）**官方 Terms 白纸黑字写“最多仅保证 `1:1`、未用额度不结转、赠额随时无通知撤销 + JAMS 强制仲裁”与宣传杠杆严重打架；**CodingPass（`75→73 / 3.7★` B 级）**非欧盟区默认启用 OpenAI 广告像素回传购买/邮箱哈希、`SOC 2: not yet`、官网公司栏空白且 Go 开源限 `$40/月`；**Chutes.ai** 已停全部月付订阅；**FreeBuff（`58`）**与 **DeepAI（`56`）**因广告画像/GitHub 人工审查/数据可售卖第三方训练 AI 等条款降至 ⚠️ 避坑。
 > - ⚠️ **OpenDesign 核实后下调评分至 `78 / 3.9★`（A 级 → B 级）**：`12/08` 实查证实 [模型页](https://corouter.open-design.ai/zh/models/deepseek-v4-1-flash/) 宣称“立省 78% + 闲时再降 50%”，但 [帮助中心 FAQ](https://open-design.ai/zh/help/faq/) 明文写着“**日常采用全天统一固定费率，不区分高峰与闲时**”；且 Go `$220` 月额度仅针对低优先级 `Eco`，标准 `DeepSeek V4.1 Flash` **每周上限仅 `$30`（`5h $10`，全月 `$120`）**；另有社区曝光扣费仅留 4 位小数向上进一（待核）。
 > - 🆕 **Ollama Cloud Plans（`82 / 4.1★` · A 级，升至并列第二）**：官网实时确认 `Pay as you go $0` / `Pro $20/月`（`$200/年` · 含 **`$60` 月度云端额度**、`3×` 杠杆、`3` 并发）/ `Max $100/月`（`$300`、`10` 并发）/ `Team $500/月`（`$1,000`）；美欧 NCP 托管 + **严格 ZDR（不记录不训练）**，覆盖 `GLM-5.4`、`DS V4.1 Flash / V4 Pro`（含 `Off-Peak` 半价）、`Kimi K3.1 Pro`、`Ergo` 等 `26` 款开源模型。
 > - 🚫 **OpenKodo `12/07` 明确不推荐购买**：接口新增 `allowances_enforced: true`（硬限额全面回滚）；**Go 档（`$9.9`）被移出 GPT 三款（`astra/sol/terra` 恢复 `7.2×` 原价）与 `GLM-5.3-FlashX`**（实测 **`HTTP 402 wallet_required`**）；**Pro 档（`$19.9`）主力模型上限暴砍 `67%–88%`**（`Claude Opus/Sonnet 5.5` `$210→$25`、`MiniMax-M4` `$250→$30`）；新回架 `Haiku 5.5` 暗倍率高达 **`4.69×`**（`$0.47/$2.34`）、`M4` **`1.44×`**；**24 款视频全数转为 `wallet_only`**。维持清空评分并移入避坑专区。
-> - 📊 **Atlas Cloud / Kilo Pass / CodingPass / OpenCode Go 复核**：`Atlas` BF `20%` 加赠已于 `12/07 21:15` 下线、周/月双帽周一零点重置不结转；`Kilo Pass` 需注意 `5%` 充值手续费、月赠额度到期作废与付费余额 `12` 个月有效期；`CodingPass` 早鸟 `12/25` 截止、无个人 PAYG 超额充值（`5h 16.6%` 触顶直接 `429`）。
+> - 📊 **Atlas Cloud / Kilo Pass / CodingPass / OpenCode Go 复核**：`Atlas` BF `20%` 加赠已于 `12/07 21:15` 下线、周/月双帽周一零点重置不结转；`Kilo Pass` 需注意 `5%` 充值手续费、月赠额度到期作废与付费余额 `12` 个月有效期；`CodingPass` 早鸟 `12/25` 截止，隐实体/OpenAI 像素追踪且无个人 PAYG（`5h 16.6%` 硬 `429`）。
 > - 🟢 **12 月后续窗口**：**腾讯云旧版 Flash 下线**（`12/10`）· **腾讯云个人 Token Plan 折抵**（`12/15 12:00`）· **CodingPass** 早鸟（`12/25`）· **Copilot Fusion / 腾讯云 Hy4**（`12/31`）· **Z.ai GLM** 季 8 / 年 7 折。
 
 <details>
@@ -59,15 +59,15 @@
 
 | 梯队 | 平台 | 6 维评分 | 主体 / 阵营 | 推荐档位 & 价格 | 核心亮点 / 实测扣分项 |
 | :---: | :--- | :---: | :--- | :--- | :--- |
-| 🥇 **S 级** | [**OpenCode Go**](./docs/coding-plans.md#22-opencode-console-goopencodeai最透明的额度矩阵-45) | **88 / 4.4★**<br/><sub>(外部 4.5★)</sub> | `Anomaly Innovations, Inc.`<br/><sub>海外开源生态</sub> | Go `$10/月` / Teams `$20/人` | 明确美国实体 + 矩阵全公开 + GLM-5.3 `$200` 池；免费限客户端、有缓存干预报告 |
+| 🥈 **A 级** *(领跑)* | [**OpenCode Go**](./docs/coding-plans.md#22-opencode-console-goopencodeai最透明的额度矩阵-45) | **85 / 4.3★**<br/><sub>(外部 4.5★)</sub> | `Anomaly Innovations, Inc.`<br/><sub>海外开源生态</sub> | Go `$10/月` / Teams `$20/人` | 美国实体 + 矩阵全公开 + GLM-5.3 `$200` 池；⚠️ **`10/17` Console `1.4%` Key 泄露史、`01` 月 Anthropic OAuth 封号、缺 `x-opencode-session` 缓存失效、误封续费/免费限客户端** |
 | 🥈 **A 级** | [**Ollama Cloud**](./docs/coding-plans.md#四海外新兴高性价比-coding--agent-订阅4-家在售--chutes-停售归档) | **82 / 4.1★** | `Ollama Inc.`<br/><sub>美国实体（NCP 托管）</sub> | Pro `$20/月`（年付 `$16.67`） | **`$20→$60`（`3×` 额度）+ 严格 ZDR + 本地免费无限** + 谷时半价；仅 `26` 款开源、Pro `3` 并发 |
 | 🥈 **A 级** | [**Atlas Cloud**](./docs/coding-plans.md#26-atlas-cloud-coding-planatlascloudai机制最像主打四家的竞品) | **82 / 4.1★** | `Atlas Cloud AI Inc.`<br/><sub>华人出海/纽约实体</sub> | Lite `$20/月` | **全站唯一公开全部 token 倍率表**、20+ 客户端；BF 加赠已下线、周一 `00:00 UTC` 双帽不结转、算式缺缓存价 |
 | 🥈 **A 级** | [**Kilo Pass**](./docs/coding-plans.md#四海外新兴高性价比-coding--agent-订阅4-家在售--chutes-停售归档) | **82 / 4.1★** | `Kilo Code Inc.`<br/><sub>海外商业实体</sub> | Starter `$19/月` | **无速率限制** + 最高 40–50% 续订加赠 + 500+ 模型；收 `5%` 手续费、赠额当月过期、付费额 `12` 个月过期 |
 | 🥈 **A 级** | [**Synthetic**](./docs/coding-plans.md#四海外新兴高性价比-coding--agent-订阅4-家在售--chutes-停售归档) | **80 / 4.0★** | 实体未披露（Terms JS）<br/><sub>海外独立团队</sub> | Go `$9/月` / Standard `$30/月` | 周再生 + `5×` 并发 + Web 搜索；⚠️ **实查最长 `14 天` 日志留存**（非 0 秒 ZDR）、`~3.4h +2%` 慢速再生 |
 | 🥉 **B 级** | [**OpenDesign**](./docs/coding-plans.md#21-opendesignopen-designai设计-agent--编码混合-39) | **78 / 3.9★**<br/><sub>(外部 5★)</sub> | `Powerformer, Inc.`<br/><sub>上海 VC 背书</sub> | Go `$10/月`（年付 `$7/月`） | 不限人数 + 上海实体；⚠️ **扣分：模型页“闲时再降 50%”与 FAQ“全天固定费率”冲突、$220 靠 Eco、标准 Flash 仅 `$30/7d`** |
 | 🥉 **B 级** | [**NanoGPT Pro**](./docs/coding-plans.md#四海外新兴高性价比-coding--agent-订阅4-家在售--chutes-停售归档) | **76 / 3.8★** | `NanoGPT LLC`<br/><sub>海外商业实体</sub> | Pro `$12/月` | **60M/周**开源池 + 100 图/天；⚠️ **扣分：缓存输入全额计入额度、`17` 款模型按 `2×` 计费、指定节点切走 PAYG** |
-| 🥉 **B 级** | [**CodingPass**](./docs/coding-plans.md#24-codingpasscodingpassaiclaude-旗舰中心) | **75 / 3.8★** | 未公开实体<br/><sub>海外第三方转售</sub> | Plus 早鸟 `$30/月` | 含部分 Gemini 4 / Grok 4.7 / Kimi K3；`≤5%` 退款，⚠️ 并发仅 `2–4` 路、`5h 16.6%` 触顶直接 `429`、无个人 PAYG 充值、12/26 涨价 |
-| 🥉 **B 级** | [**CommandCode**](./docs/coding-plans.md#25-commandcodecommandcodeai激进低价--充值结转-3572--36--b-级) | **72 / 3.6★**<br/><sub>(外部 3.5★)</sub> | `Langbase, Inc.`<br/><sub>海外创业公司</sub> | GO `$1` / GOAT `$10` / Pro `$20` | 充值永不过期 + 解锁旗舰 + 免费档各 1K req/天；⚠️ 含 `+ processing fee`、GO 限 `Limited usage analytics`（24h 窗）、下午延迟 10–40s |
+| 🥉 **B 级** | [**CodingPass**](./docs/coding-plans.md#24-codingpasscodingpassaiclaude-旗舰中心) | **73 / 3.7★** | 未公开注册实体<br/><sub>海外第三方转售</sub> | Plus 早鸟 `$30/月` | 含部分 Gemini 4 / Grok 4.7 / Kimi K3；⚠️ **官网公司栏空白、`SOC 2: not yet`、默认 OpenAI 广告像素回传邮箱哈希/订单、Go 开源限 `$40/月`、并发含 Subagent、12/26 涨价** |
+| 🟡 **C 级** | [**CommandCode**](./docs/coding-plans.md#25-commandcodecommandcodeai激进低价--充值结转-3563--32--c-级观察) | **63 / 3.2★**<br/><sub>(外部 3.5★)</sub> | `Langbase, Inc.`<br/><sub>海外创业公司</sub> | GO `$1` / GOAT `$10` / Pro `$20` | 免费档各 1K/天；⚠️ **Terms 明文仅保 `1:1` 额度、未用不结转、赠额随时无通知撤销、JAMS 仲裁、`/internal/usage` 失真、#392 缓存暴扣、售后慢、加收手续费** |
 | ⚠️ **避坑** | [**FreeBuff**](./docs/coding-plans.md#35-freebufffreebuffcom-避坑无-zdr--广告画像--人工审查--数据可售卖58--29) | **58 / 2.9★** | `Freebuff, Inc.`<br/><sub>海外 YC 团队</sub> | Free `$0` / Starter `$8` | **30 小时/天**免费层；⚠️ **隐私条款明文：Prompt+击键/焦点用于广告、`GitHub` 仓库含人工审查、VPN 切训练档且数据可授权/出售第三方** |
 | ⚠️ **避坑** | [**DeepAI**](./docs/coding-plans.md#32-deepaideepaicom-避坑数据可售卖给第三方训练-ai--deepai-code-无-api--不退款56--28) | **56 / 2.8★** | `Deep AI, Inc.`<br/><sub>海外老牌实体</sub> | Pro `$9.99/月` | 免费可碰旗舰；⚠️ **隐私条款数据可授权第三方训练 AI 与定向广告/出售、DeepAI Code 不含 API、超额另扣费、`450→500` 几乎不涨、严格不退款** |
 | ⚠️ **避坑** | [**Charm Hyper**](./docs/coding-plans.md#31-charm-hyperhypercharmland--1改版同价缩水-7-倍) | **37 / 1.9★**<br/><sub>(外部 1★)</sub> | `Charmbracelet, Inc.`<br/><sub>海外开源厂商</sub> | Shred Diet `$10/周` | **10.16 改版缩水约 7 倍**、JS 空壳、Shred 存续性存疑 |
@@ -75,7 +75,7 @@
 | ⚫ **停售** | [**Chutes.ai**](./docs/coding-plans.md#四海外新兴高性价比-coding--agent-订阅4-家在售--chutes-停售归档) | **— / ⚫ 停售**<br/><sub>(原 75·已停月付订阅)</sub> | `Chutes Global Corp.`<br/><sub>去中心化算力</sub> | ~~Plus `$10` / Pro `$20`~~<br/>→ 纯 PAYG | ⚫ **已取消全部月付订阅制**：官网 `chutes.ai/pricing` 已改为纯按 token 付费（无订阅/无最低消费）+ GPU 按秒计费，移出订阅评分榜 |
 
 <details>
-<summary><b>📊 展开对比图：为什么 OpenCode Go 排第一（88 分）而 OpenKodo 明确不推荐购买？（含 11/26–12/07 每日变动详单）</b></summary>
+<summary><b>📊 展开对比图：为什么 OpenCode Go 排第一（85 分）而 OpenKodo 明确不推荐购买？（含 11/26–12/07 每日变动详单）</b></summary>
 
 ![OpenCode Go vs OpenKodo 变更频率与透明度全景对比](./assets/opencode-vs-openkodo.svg)
 
@@ -98,11 +98,11 @@ flowchart LR
 
     subgraph Tier10 ["💎 $9–$12 档 · 极客主力"]
         direction TB
-        OC["🥇 OpenCode Go · 4.4★<br/>$10→$60+ · 明确美国实体/GLM-5.3"]
+        OC["🥈 OpenCode Go · 4.3★<br/>$10→$60+ · 美国实体/注意Console历史泄密"]
         OD["🥉 OpenDesign Go · 3.9★<br/>$10→标准Flash $30/周 · 宣传与FAQ冲突"]
         SYN["🥈 Synthetic Go · 4.0★<br/>$9周再生(+2%/3.4h) · 最长14天留存"]
         NANO["🥉 NanoGPT Pro · 3.8★<br/>$12/月 · 60M周池(含缓存/17款2×)"]
-        CC["🥉 CommandCode · 3.6★<br/>GO $1试水(+手续费) · GOAT $10结转"]
+        CC["🟡 CommandCode · 3.2★<br/>GO $1试水 · 条款仅保1:1/不结转"]
     end
 
     subgraph Tier20 ["🔥 $19–$30 档 · 旗舰与生态"]
@@ -111,14 +111,14 @@ flowchart LR
         OLL["🥈 Ollama Cloud Pro · 4.1★<br/>$20→$60额度 · 严格ZDR+本地无限"]
         KILO["🥈 Kilo Pass Starter · 4.1★<br/>$19 · 无速限+最高50%续订加赠"]
         ZAI["🥈 Z.ai GLM Plan<br/>年付7折 · GLM-5.4 1.5×额度"]
-        CP["🥉 CodingPass Plus · 3.8★<br/>$30早鸟 · Gemini4/Grok4.7补全"]
+        CP["🥉 CodingPass Plus · 3.7★<br/>$30早鸟 · Gemini4/Grok4.7(隐实体)"]
     end
 
     Low -->|"透明矩阵 + 明确美国实体"| OC
     Low -->|"最高杠杆 + 团队共享"| OD
     Low -->|"14天上限隐私 / 周再生"| SYN
     Low -->|"60M/周开源大流量"| NANO
-    Low -->|"$1试水 + 充值永不过期"| CC
+    Low -->|"$1试水(留意1:1条款)"| CC
 
     Mid -->|"精算倍率 + 20+客户端"| AC
     Mid -->|"严格ZDR + $60开源池/本地混合"| OLL
@@ -137,10 +137,12 @@ flowchart LR
     class Start entry;
     class Q1,Low,Mid gate;
     class Free free;
-    class OC gold;
-    class SYN,NANO,ZAI,CP,AC,OLL silver;
-    class OD,CC,KILO bronze;
+    class OC silver;
+    class SYN,NANO,ZAI,AC,OLL silver;
+    class OD,CP,KILO bronze;
+    class CC warn;
     class IDE ide;
+    classDef warn fill:#fefce8,stroke:#ca8a04,color:#713f12,stroke-width:1.5px;
 ```
 
 ---

@@ -11,9 +11,10 @@
 
 > [!IMPORTANT]
 > **12/08 选型核心速报**
-> - **第一梯队排序（6 维 100 分制）**：`OpenCode Go (88)` > `Ollama Cloud (82)` = `Atlas Cloud (82)` = `Kilo Pass (82)` > `Synthetic (80)` > `OpenDesign (78, B 级)` > `NanoGPT Pro (76, B 级)` > `CodingPass (75)` > `CommandCode (72)`；**FreeBuff（`58`）/ DeepAI（`56`）因隐私与训练授权条款移入避坑专区；Chutes.ai 已停止月付订阅制移出榜单；OpenKodo 已清空评分移入避坑**。
+> - **第一梯队排序（6 维 100 分制 · 方案 A 全库重算）**：`OpenCode Go (85)` > `Ollama Cloud (82)` = `Atlas Cloud (82)` = `Kilo Pass (82)` > `Synthetic (80)` > `OpenDesign (78, B 级)` > `NanoGPT Pro (76, B 级)` > `CodingPass (73, B 级)` > `CommandCode (63, C 级)`（**全场暂空 S 级**；FreeBuff `58` / DeepAI `56` / Charm Hyper `37` / OpenKodo 在避坑专区；Chutes.ai 停订阅移出）。
+> - **OpenCode / CommandCode / CodingPass `12/08` 黑历史与条款实查**：**OpenCode Go（`88→85`）**补录 `2026-10-16` Console `1.4%` 托管 Key 泄露事件、`2026-01` Anthropic OAuth 封号下线风波、缺 `x-opencode-session` 缓存失效与误封续费案例；**CommandCode（`72→63`）**官网 Terms（`10-29` 版）明文写“订阅最多仅保 `1:1`、未用不结转、赠额随时无通知撤销、严禁多号、JAMS 仲裁、执法上报权”，与宣传页面存在落差且存 `/internal/usage` 失真与 `#392` 缓存暴扣；**CodingPass（`75→73`）**官网未公开注册公司、非欧盟区默认启 OpenAI 广告像素回传 SHA-256 邮箱/金额、`SOC 2: not yet` 且 Go 开源单模型限 `$40/月`。
 > - **OpenDesign `12/08` 口径冲突核实下调（`87 → 78`）**：官网 `corouter` 模型页写“立省 78% + 闲时再降 50%”，帮助中心 FAQ 却明写“日常全天统一固定费率”；`$220` 月额度靠低速 `Eco` 凑数，标准 `Flash` 周仅 `$30`（`5h $10`），由 A 级下调至 **B 级（`78 / 3.9★`）**。
-> - **12/08 全库条款深挖关键发现**：**FreeBuff（`58/2.9★`）**隐私条款明文将 Prompt 与击键/焦点用于广告、`GitHub` 连接仓库含人工评估（`Codebase Evaluation`）、VPN/特定区域限用 `AI Training` 模型且数据可授权/出售第三方；**DeepAI（`56/2.8★`）**数据可授权第三方训练 AI 与定向广告/出售、`DeepAI Code` 不含 API、超额另计费且严格不退款；**NanoGPT Pro（`76/3.8★`）**缓存输入全额计入 60M 周池且 17 款模型按 `2×` 计费；**Synthetic（`80/4.0★`）**实查最长 `14 天` 日志留存与 `~202 分钟 +2%` 再生；**CommandCode（`72/3.6★` B 级）**需叠加 `+ processing fee` 且 GO 限 `Limited usage analytics`（24h 窗口）。
+> - **12/08 全库条款深挖关键发现**：**FreeBuff（`58/2.9★`）**隐私条款明文将 Prompt 与击键/焦点用于广告、`GitHub` 连接仓库含人工评估（`Codebase Evaluation`）、VPN/特定区域限用 `AI Training` 模型且数据可授权/出售第三方；**DeepAI（`56/2.8★`）**数据可授权第三方训练 AI 与定向广告/出售、`DeepAI Code` 不含 API、超额另计费且严格不退款；**NanoGPT Pro（`76/3.8★`）**缓存输入全额计入 60M 周池且 17 款模型按 `2×` 计费；**Synthetic（`80/4.0★`）**实查最长 `14 天` 日志留存与 `~202 分钟 +2%` 再生；**CommandCode（`63/3.2★` 降 C 级）**需叠加 `+ processing fee`、GO 限 `Limited usage analytics`（24h 窗口）且 Terms 仅保 `1:1`/不结转。
 > - **OpenKodo `12/07` 实测定性（🚫 不推荐购买）**：新增 `allowances_enforced: true`（硬限额全面回滚）；Go 档踢出 `GPT-6.2/6.1` 与 `GLM-5.3-FlashX`（`402`），Pro 主力模型上限暴砍 `67%–88%`；`Haiku 5.5` 回架即带 **`4.69×`** 暗倍率、`M4` **`1.44×`**；**24 款视频全数改为 `wallet_only`**。
 
 <details>
@@ -82,6 +83,10 @@
 - **目录（12/05 实采 31 款）**：新增 **`GLM-5.4`** 与 **`MiniMax M4`**（均标 `New`）；已移除 `GLM-5.2` 与 `Kimi K2.7 Code`；⚠️ **PR #3 官方边界**：OpenCode Console 免费模型（`Beam` / `Iceman`）**仅限 OpenCode 客户端**（其他客户端调用返回 `403`），不可当作通用 API 中转。
 - ⚠️ 维护者实测：**有人发现缓存命中被人为干预**，重度依赖 Prompt Caching 的实际成本高于宣传价。
 - ⚠️ Gemini 4 Argon 50% off（11/30 口径）在官方 pricing 页未见促销或日期，标**待核**；不要按已确认折扣预算。
+- ⚠️ **`12/08` 黑历史与条款隐患实查（`88 → 85 / 4.3★ · A 级`）**：
+  1. **Console 托管 Key 重大泄露事件（`2026-10-16~17`）**：旧系统遭未授权访问（官方关联大规模模型蒸馏攻击），波及约 **`1.4%` Console 用户**并导致 OpenAI/Anthropic/Google API Key 遭盗刷数百至数千美元（纯本地不接托管 Console 的 CLI 不受影响）。
+  2. **Anthropic OAuth 封号风波（`2026-01`）**：早期支持用户挂 Claude Pro/Max OAuth 调用，因 harness 未对齐 Anthropic 缓存断点引发高额消耗与大面积封号，最终被迫下线内置 OAuth 支持。
+  3. **Go 订阅边界与社区异常**：官方 `docs/console/go` 列明 `DeepSeek Harness` / `Copilot Chat` / `Kimi Code` 等客户端缺 `x-opencode-session` 头会致缓存失效（GitHub `#44592` 等另有暴扣反馈）；模型池内 `Muse Spark 1.2/1.3 Contributor` / `Iceman Free` 为非 ZDR 训练通道，`Beam` / `Grok` / `GPT 6` / `Haiku` 留存 `30` 天、`Gemini 4 Argon` 留存 `55` 天，且 DeepSeek 零留存协议**逐月续签**（当前仅签至 `2026-12-31`）；社区偶发 Go 被风控误封（*"fraud or breach of terms"*）但自动续费仍在扣款、以及免费层高峰首条即 `HTTP 429`（冷却 `14–21h`）与 `HTTP 403` 误杀。
 
 ---
 
@@ -112,6 +117,12 @@
 > [!WARNING]
 > **早鸟价 2026-12-25 截止**，12.26 起 Go → $20、Plus → $40（+33.3%）、Studio → $299；早鸟订阅不中断即永久锁定。补充规则：仅用量 `≤5%` 可全额退款；**个人订阅暂不支持 PAYG 超额充值**（5h 上限仅占月额 `16.6%`，触顶即硬 `429` 阻断）。
 
+> [!CAUTION]
+> **隐私/实体/额度隐藏规则（`12/08` 官方条款实查，`75 → 73 / 3.7★`）**：
+> - **注册主体与审计空白**：通篇 `about` / `terms` / `privacy` / `security` 均**未写注册公司法定名称**（`Company` 栏空白），**未获 SOC 2 审计（`SOC 2: not yet`）**、托管商隐藏在 DPA 中、**不提供中国大陆增值税发票（`fapiao`）**。
+> - **默认开启 OpenAI 广告像素回传购买行为**：源码实测嵌入 **`bzrcdn.openai.com/sdk/oaiq.min.js`**，在 EU/EEA/UK/瑞士以外地区**默认开启**；用户购买订阅或充值时，服务端主动向 OpenAI 发送 **套餐类型、消费金额以及邮箱/账户 ID 的 SHA-256 哈希**。
+> - **Go 子上限与并发算 Subagent**：名义 `$60/月` 共享池内，**`7` 款开源模型各自被单模型封顶 `$40/月`（`$6.66/5h`）**；`2/4/10` 并发配额 **把 Claude Code subagent 与后台调用全部算在内**，撞线直接 `429`。
+
 > [!IMPORTANT]
 > **12/07 横向硬核对比（OpenKodo 已因硬限额回滚而不推荐）**：
 > 1. **旗舰额度对比**：Plus `$30`（涨价后 `$40`）给 `$200` 池（Claude Opus/Sonnet 可用 `$200`）；OpenKodo Pro `$19.9` 虽名义 `$250`，但 `12/07` 启用 `allowances_enforced: true` 后 **Claude Opus/Sonnet 暴砍至 `$25`（`-88%`）**，实际旗舰可用量反远低于 CodingPass Plus。
@@ -121,9 +132,9 @@
 
 ---
 
-### 2.5 CommandCode（commandcode.ai）—「激进低价 + 充值结转」⭐ 3.5★（`72 / 3.6★ · B 级`）
+### 2.5 CommandCode（commandcode.ai）—「激进低价 + 充值结转」⭐ 3.5★（`63 / 3.2★ · C 级/观察`）
 
-**复核 2026-12-08（v1.93.5，441 个版本）** ｜ 计量：月度美元额度 + 超额充值（**结转永不过期**）；升降级无罚金；额度用尽可手动 / 自动充值，按底层 API 成本零加价。**`12/08` 官网条款复核**：定价页明确结账需另加 **`+ processing fee`**、GO `$1` 档仅提供 **`Limited usage analytics`**，计费/统计以 **24 小时滚动窗口**核算。
+**复核 2026-12-08（v1.93.5 + Terms `2026-10-29` 原文核实）** ｜ 计量：官网宣传月度美元额度 + 超额充值，实查官网 Terms 后发现多项条款与宣传页存在实质落差；全档均加 **`+ processing fee`**、GO `$1` 仅 **`Limited usage analytics`**（`24h` 滚动窗）。
 
 | 档位 | 月价（均另加 `+ processing fee`） | 额度 | 请求估算 | 模型范围 |
 | :--- | ---: | :--- | ---: | :--- |
@@ -137,7 +148,11 @@
 | **Teams** | $40 | 共享额度池 | ≈35K/月 | 团队协作 + API + 优先支持 |
 
 - 免费：Glyph Cluster、Flint（各 up to 1,000 req/天）。
-- ⚠️ 实测提醒：**多人反馈首字延迟 10–40 秒、下午固定变慢；有 GOAT 扣费与套餐额度对不上的报告**，建议逐笔核对账单。
+- ⚠️ **实测提醒与 `12/08` Terms 法律条款核实（`72 → 63 / C 级`）**：
+  1. **Terms 推翻高倍杠杆宣传**：`commandcode.ai/terms` 明文写明 **订阅最多只保证 `1:1` API 额度**（*"do not guarantee any ratio greater than 1:1"*），所有额外/促销/赠额（Additional Credits）**按“售完即止”提供，公司可随时不经通知削减、撤销或使其过期**。
+  2. **“不退款、不结转” vs “永不过期”口径打架**：Terms 明确 `All fees are final, non-refundable` 且 **`unused credits and capacity do not roll over to any subsequent period`**（未用订阅月额度随账单周期清零，仅部分额外 Top-Up 说明称不随周期过期）。
+  3. **多号封号与仲裁/上报条款**：严禁同一人多账号（含 `$1` GO 档），违者可 **永久不可撤销封号且不退款**；强制特拉华州 JAMS 仲裁；合规条款允许**自行决定向执法机构报告 Inputs / Outputs**。
+  4. **工程与售后异常**：多人反馈下午延迟 10–40 秒；`/internal/usage` 控制台统计存在不同步；Agent 长循环与恢复会话易因前缀/TTL（10–60 分钟）触发 **Prompt Cache 失效并暴扣输入 token（GitHub `#392` 等）**；社区反馈账单/退款工单处理耗时数周。
 
 ---
 
@@ -307,16 +322,16 @@
 
 | 平台 | 归属阵营 | 注册主体（官网/考证） | 上游资源渠道 | 运行合规与数据安全 |
 | :--- | :--- | :--- | :--- | :--- |
-| **OpenCode Go** | 海外开源生态（原 SST） | **`Anomaly Innovations, Inc.`**（美国特拉华/旧金山） | 官方 API + 主流开源推理云直连 | Stripe 合规收款；条款完善；⚠️ 免费兜底限客户端，有缓存干预实测 |
+| **OpenCode Go** | 海外开源生态（原 SST） | **`Anomaly Innovations, Inc.`**（美国特拉华/旧金山） | 官方 API + 主流开源推理云直连 | Stripe 合规收款；⚠️ **`2026-10` 发生 Console `1.4%` Key 泄露、含部分训练/55天留存模型、DeepSeek ZDR 逐月续签、有误封续费与缓存问题报告** |
 | **OpenDesign** | 国人出海（上海 VC 背书） | **`Powerformer, Inc.`**（创始人黄巍 Tom Huang，前飞书团队；同系 Refly.ai，获金沙江/高瓴投资） | 多模型聚合路由 | 提供完整简体中文站与跨境收款；客户端开源，有明确 VC 与实体背书 |
 | **Synthetic** | 海外独立团队 | **未公开具体实体**（Terms 页 JS 渲染，待核） | 私有托管 + 开源模型推理集群 | 宣称不训练，但隐私页允许最长 **`14 天` 日志留存**（非 strict 0s ZDR） |
 | **Atlas Cloud** | 华人出海 / 海外实体 | **`Atlas Cloud AI Inc.`**（美国纽约 `1540 Broadway`） | 自建 / 合作开源推理云（17 款） | 倍率表与条款全公开，透明度极高 |
 | **Kilo Pass** | 海外商业实体 | **`Kilo Code Inc.`**（美国） | 60+ 官方与推理提供商（500+ 模型） | Stripe 合规收款；按刊例价 1:1 扣费（充值收 5% 手续费） |
 | **Ollama Cloud** | 海外知名开源实体 | **`Ollama Inc.`**（美国） | 美欧 NVIDIA Cloud Providers (NCPs) 原生权重托管（26 款） | **严格 ZDR（不记录不训练）**，支持本地免费无限 + 云端平滑切换 |
 | **NanoGPT Pro** | 海外商业实体 | **`NanoGPT LLC`** | 直连各大官方 + 开源推理节点 | 支持法币与加密支付；注意缓存全额计数、`17` 款模型双倍扣量、指定节点走 PAYG |
-| **CodingPass** | 海外 / 独立第三方 | **未公开公司实体**（Terms 未披露，待核） | 官方 API / 第三方转售通道 | 支持 `≤5%` 用量全额退款，但实体透明度待核；无个人 PAYG 充值 |
+| **CodingPass** | 海外 / 独立第三方 | **未公开注册公司实体**（About/Terms `Company` 栏空白，`SOC 2: not yet`） | 官方 API / 第三方转售通道 | ⚠️ 仅 `13` 月元数据留存且不存代码，但**非欧盟区默认开 OpenAI 广告像素传邮箱哈希/订单**；支持 `≤5%` 退款，无个人 PAYG 充值 |
 | **Chutes.ai** *(⚫ 已停订阅)* | 海外商业实体 | **`Chutes Global Corp.`** | 去中心化算力网络（Bittensor 生态） | 硬件级 TEE 隐私推理；**已取消全部月付订阅，仅存按量与 GPU 按秒** |
-| **CommandCode** | 海外创业公司（VC 支持） | **`Langbase, Inc.`**（美国，Ahmad Awais 创立） | 多模型聚合路由 | Stripe 合规收款；加收 `+ processing fee`、GO 限基础统计（24h 窗）、下午延迟与账单核对反馈 |
+| **CommandCode** | 海外创业公司（VC 支持） | **`Langbase, Inc.`**（美国旧金山/特拉华） | 多模型聚合路由 | Stripe 合规收款；⚠️ **Terms 只保 `1:1` 含“赠额随时可撤/不结转/不退款/JAMS仲裁”**，加收 `+ processing fee`、`/internal/usage` 失真、缓存失效暴扣、下午延迟 |
 | **FreeBuff** *(⚠️ 避坑)* | 海外创业公司（YC 孵化） | **`Freebuff, Inc.`**（美国，Codebuff 团队） | 广告补贴 + 推理网关 | ⚠️ **无 ZDR / 极高隐私风险**：Prompt+击键用于广告、`GitHub` 含人工审查、VPN 切训练且数据可授权/出售、人脸核验 |
 | **DeepAI** *(⚠️ 避坑)* | 海外老牌商业实体 | **`Deep AI, Inc.`**（美国，2016 年创立） | 自研 + 第三方旗舰 API | ⚠️ **条款风险**：可授权第三方训练 AI 与定向广告/出售、`Code` 不含 API、超额另计费且不退款 |
 | **Charm Hyper** | 海外知名开源厂商 | **`Charmbracelet, Inc.`**（美国） | 自研路由 Prism + 开源推理 | 实体正规，但 10.16 缩水 7 倍且 Shred 存续性待核 |

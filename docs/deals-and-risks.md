@@ -11,7 +11,7 @@
 
 > [!IMPORTANT]
 > **12 月窗口与风控核心速报（截至 2026-12-08）**
-> - ⚠️ **OpenDesign（`78/3.9★` B 级）/ FreeBuff（`58/2.9★` 避坑）/ DeepAI（`56/2.8★` 避坑）/ Chutes（停订阅）**：`12/08` 实查多平台隐私与计费暗坑后重算 6 维评分——**FreeBuff** 因 Prompt 广告画像、`GitHub` 人工评估、VPN 训练通道及数据可售条款降至避坑；**DeepAI** 因允许授权第三方训练 AI 与不退款降至避坑；**Chutes.ai** 已停月付订阅转纯按量。
+> - ⚠️ **OpenCode / CommandCode / CodingPass & 全库条款深挖重算**：`12/08` 补充核实 **CommandCode（`72→63` 降 C 级）**官网 Terms 明文写最多仅保 `1:1`、未用不结转、赠额可无通知撤销；**OpenCode Go（`88→85` 降 A 级）**补录 `2026-10` Console `1.4%` Key 泄露、`01` 月 Anthropic OAuth 封号与误封续费问题；**CodingPass（`75→73` B 级）**隐实体 + OpenAI 广告像素追踪；另 **FreeBuff（`58`）/ DeepAI（`56`）**降至避坑、**Chutes** 停订阅。
 > - 🟢 **中下旬关键节点**：**腾讯云旧版 Flash 下线**（`12/10 00:00` 北京）· **腾讯云个人 Token Plan 积分折抵**（`12/15 12:00` 北京）· **CodingPass** 早鸟（`12/25`）· **Copilot Fusion / 腾讯云 Hy4**（`12/31`）· **Z.ai GLM** 季 8 / 年 7 折 · **AWS Kiro** 首升赠 `500` credits。
 > - 🚫 **OpenKodo 明确不推荐购买（`12/07 01:13`）**：接口启用 `allowances_enforced: true`（硬限额全面回滚）、Go 档踢出 GPT 三款 + `FlashX`（`402`）、Pro 主力模型上限暴砍 `67%–88%`、`Haiku 5.5` 暗倍率 `4.69×`、`M4` `1.44×`、24 款视频全数改为 `wallet_only`。
 
@@ -65,10 +65,10 @@
 
 | 你的场景 | 推荐方案 | 备注 |
 | :--- | :--- | :--- |
-| **日常编码、开源模型为主、追求高杠杆** | **OpenCode Go**（$10/月，31 款；88/4.4★）或 **OpenDesign Go**（$10→标准 Flash $30/7d，78/3.9★） | OpenCode 矩阵全公开且有免费兜底；OpenDesign 不限成员数但标准 Flash 周仅 `$30` 且无日常闲时半价 |
+| **日常编码、开源模型为主、追求高杠杆** | **OpenCode Go**（$10/月，31 款；85/4.3★）或 **OpenDesign Go**（$10→标准 Flash $30/7d，78/3.9★） | OpenCode 矩阵全公开，需留意 Console 历史泄密（纯 CLI 建议本地存 key）及缺失 `x-opencode-session` 缓存失效；OpenDesign 标准 Flash 周仅 `$30` |
 | **🚫 OpenKodo（不推荐购买）** | **OpenKodo Lite/Go/Pro/Max**（`12/07` 硬限额回滚） | 🚫 **明确不推荐购买**：Go 踢出 GPT+FlashX（`402`）、Pro 砍 `67%–88%`、`Haiku` `4.69×`、24 视频全踢出套餐；请改选 **OpenCode Go / OpenDesign / CodingPass** |
-| **重度依赖 Claude 旗舰** | **CodingPass Plus**（早鸟 $30，Opus 5.5 $200/月） | 只要 Claude 可看纯 Claude plans（$25 起）；12/25 早鸟截止，注意 `≤5%` 退款与无个人 PAYG 充值 |
-| **需要全部旗舰 + 兼容 API 端点** | **CommandCode Pro**（$20）或 **OpenDesign Pro/Max** | CommandCode 充值永不过期（+ 手续费、GO 限基础统计），需留意下午延迟与账单核对 |
+| **重度依赖 Claude 旗舰** | **CodingPass Plus**（早鸟 $30，Opus 5.5 $200/月，73/3.7★） | 只要 Claude 可看纯 Claude plans（$25 起）；12/25 早鸟截止，注意隐实体/OAI 像素/`≤5%` 退款与无个人 PAYG 充值 |
+| **需要全部旗舰 + 兼容 API 端点** | **OpenDesign Pro/Max** 或 **CommandCode Pro**（$20，63/3.2★） | CommandCode 官方 Terms 只保 `1:1`、赠额可撤且未用不结转、下午延迟/缓存易失效，需谨慎预期 |
 | **多人团队共享** | **OpenDesign**（工作空间不限人数）· **OpenCode Go Teams**（$20/人）· **CommandCode Teams**（$40）· **CodingPass Team**（$200/5 席） | OpenDesign 按工作空间不收席位费 |
 | **想精确核算每 token 成本** | **Atlas Cloud**（Lite $20，倍率表全公开） | 支持 20+ 编程客户端，仅含 17 款开源模型（周一 `00:00 UTC` 重置，算式未单列 cache 价） |
 | **国内工具 / GLM-5.4** | **Z.ai GLM Coding Plan**（年付 7 折）· **CodeBuddy** · **Trae** · **通义灵码** | Z.ai 谷时（非工作日 14:00–18:00 UTC+8）半价积分 |
@@ -84,7 +84,7 @@
 > **订阅制 6 条核心防坑原则**
 > 1. **限时杠杆会到期**：OpenCode Step 5 Preview 4 倍用量一个月内回落（$60→$15）；Space Bunny 转付费后 13 天下架。**按活动价做长期预算不可靠**。
 > 2. **同价缩水真实发生过**：Charm Hyper 10.16 一夜缩水 7 倍；智谱 08.11 涨价 2.3 倍；Kimi 10.13 入门档砍掉 Kimi Code。**年付前先查第 5 节历史变动记录**。
-> 3. **账单与缓存核对**：CommandCode GOAT 有扣费与额度对不上的报告；OpenCode 有缓存命中被人为干预的实测。
+> 3. **账单与缓存核对**：CommandCode 控制台 `/internal/usage` 有不同步报告且 Issue `#392` 暴露缓存失效暴扣、Terms 与宣传杠杆/结转存在冲突；OpenCode Go 缺失 `x-opencode-session` 或切模型触发缓存失效，亦有 Console `1.4%` Key 泄露史（2026-10）与误封自动续费反馈。
 > 4. **看清续费价**：OpenDesign 年付卡面 7 折；历史续费文案矛盾，12/06 FAQ 未明确次年金额，结账前核实。
 > 5. **国内厂商黑五基本无活动**：真正的低价窗口是年付/连续包月折扣，或双 11/双 12。
 > 6. **同名项目区分**：OpenKodo（`openkodo.dev`）与 `paxtone-studio/openkodo`（古道 CLI）是两个完全不同的项目。
@@ -172,7 +172,7 @@
 | 12.05 | **全网增量 & OpenKodo 复测** | OpenKodo 目录 `38 → 40` 款、`Flash Eco` 暗倍率由 `2.38×` 修复为 **`1.00×`**、`MiniMax-M4` 涨价至 `$1.05/$4.05`；OpenCode Go `31` 款（新增 `GLM-5.4`/`M4`，K3.1 Pro 上调 `$60/$120`）；CodingPass `27 → 24` 款（移 3 款 Gemini）；OpenDesign 旗舰扩至 `22` 款、黑五结束；DeepAI 黑五下线 |
 | 12.06 | **OpenKodo & 全网核验** | OpenKodo 接口 `40 → 38` 款（移出昨日 `503` 的 `Haiku 5.5`/`GPT-6 Luna`，API `404` 而官网未撤）、`GPT-6.2` 实测 `2.67×–2.89×`、`6.1-terra` 注入 `~5,225` 系统 token、`MiniMax-M4` `503`；OpenDesign 转为 `Motion Week` + 7 折年付卡面；DeepAI 明确年付 75 折 |
 | 12.07 | **OpenKodo 🚫 不推荐购买** | 启用 `allowances_enforced: true`（硬限额全面回滚）；Go 踢出 GPT 三款 + `FlashX`（`402`），Pro 主力模型上限暴砍 `67%–88%`；`Haiku 5.5` 回架即带 `4.69×`、`M4` `1.44×`；全部 `24` 款视频改为 `wallet_only`；新增 `Lite $4.99` 与 `Max` 首促 8 折 |
-| 12.08 | **全库隐私与计费条款深挖重算** | **OpenDesign**（`87→78`）核实全天固定费率与标准 Flash 周仅 `$30`；**Chutes.ai** 取消月付订阅转纯 PAYG；**FreeBuff**（`68→58` 避坑）明文 Prompt 广告画像、`GitHub` 人工审查、VPN `AI Training` 与可出售条款；**DeepAI**（`64→56` 避坑）数据可授权第三方训练 AI、`Code` 无 API 且不退款；**NanoGPT Pro**（`81→76`）缓存全额计数 + `17` 款模型 `2×` + 指定节点切 PAYG；**Synthetic**（`83→80`）最长 14 天留存 + `~3.4h +2%` 慢再生 |
+| 12.08 | **全库隐私与计费条款深挖重算（方案 A）** | **OpenDesign**（`87→78`）核实全天固定费率与标准 Flash 周仅 `$30`；**OpenCode Go**（`88→85` 降 A 级）补录 `2026-10` Console `1.4%` Key 泄露、`01` 月 OAuth 封号、缓存与误封续费；**CodingPass**（`75→73`）补录隐实体、默认 OpenAI 广告像素及 Go 开源 `$40` 帽；**CommandCode**（`72→63` 降 C 级）补录 Terms 仅保 `1:1`/赠额可撤/不结转与 `/internal/usage` 失真；**Chutes.ai** 取消月付订阅转纯 PAYG；**FreeBuff**（`58`）/ **DeepAI**（`56`）降至避坑；**NanoGPT**（`76`）/ **Synthetic**（`80`）扣分 |
 
 </details>
 
