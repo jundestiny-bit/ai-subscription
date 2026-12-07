@@ -10,10 +10,9 @@
 </div>
 
 > [!IMPORTANT]
-> **12 月窗口与风控核心速报（截至 2026-12-08）**
-> - ⚠️ **OpenCode / CommandCode / CodingPass & 全库条款深挖重算**：`12/08` 补充核实 **CommandCode（`72→63` 降 C 级）**官网 Terms 明文写最多仅保 `1:1`、未用不结转、赠额可无通知撤销；**OpenCode Go（`88→85` 降 A 级）**补录 `2026-10` Console `1.4%` Key 泄露、`01` 月 Anthropic OAuth 封号与误封续费问题；**CodingPass（`75→73` B 级）**隐实体 + OpenAI 广告像素追踪；另 **FreeBuff（`58`）/ DeepAI（`56`）**降至避坑、**Chutes** 停订阅。
-> - 🟢 **中下旬关键节点**：**腾讯云旧版 Flash 下线**（`12/10 00:00` 北京）· **腾讯云个人 Token Plan 积分折抵**（`12/15 12:00` 北京）· **CodingPass** 早鸟（`12/25`）· **Copilot Fusion / 腾讯云 Hy4**（`12/31`）· **Z.ai GLM** 季 8 / 年 7 折 · **AWS Kiro** 首升赠 `500` credits。
-> - 🚫 **OpenKodo 明确不推荐购买（`12/07 01:13`）**：接口启用 `allowances_enforced: true`（硬限额全面回滚）、Go 档踢出 GPT 三款 + `FlashX`（`402`）、Pro 主力模型上限暴砍 `67%–88%`、`Haiku 5.5` 暗倍率 `4.69×`、`M4` `1.44×`、24 款视频全数改为 `wallet_only`。
+> **12 月窗口与风控速报（截至 2026-12-08）**
+> - ⚠️ **避坑与降级提示**：`12/08` 重算后 `OpenCode Go (85)` 领跑 A 级（暂无 S 级）；**CommandCode（`63` C 级）**Terms 只保 `1:1`/不结转；**FreeBuff（`58`）/ DeepAI（`56`）/ OpenKodo（🚫 停推）**入避坑；**Chutes.ai** 停月付订阅。
+> - 🟢 **后续窗口**：`12/10` 腾讯云旧 Flash 4 ID 下线 · `12/15 12:00` 腾讯云折抵 · `12/25` CodingPass 早鸟 · `12/31` Copilot Fusion / 腾讯云 Hy4 · **Z.ai GLM** 季 8 / 年 7 折。
 
 <details>
 <summary><b>🔎 展开查看：已过期窗口归档与风控核验边界</b></summary>

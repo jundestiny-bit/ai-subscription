@@ -14,13 +14,10 @@
 </div>
 
 > [!IMPORTANT]
-> **2026-12-08 核心速报**（详情见 [changelog.md](./changelog.md#2026-12-08-复核)）
-> - 🔍 **全库 14 家黑历史与条款深挖重算（`12/08 方案 A`）**：补齐 **OpenCode / CommandCode / CodingPass** 法律条款与安全黑历史，**全场暂无 S 级（`≥88`）**——**OpenCode Go（`88→85 / 4.3★` 降 A 级）**补录 `2026-10` Console `1.4%` 托管 Key 泄露、`2026-01` Anthropic OAuth 封号下线、缺失 `x-opencode-session` 缓存暴扣与误封续费案例；**CommandCode（`72→63 / 3.2★` 降 C 级）**官方 Terms 白纸黑字写“最多仅保证 `1:1`、未用额度不结转、赠额随时无通知撤销 + JAMS 强制仲裁”与宣传杠杆严重打架；**CodingPass（`75→73 / 3.7★` B 级）**非欧盟区默认启用 OpenAI 广告像素回传购买/邮箱哈希、`SOC 2: not yet`、官网公司栏空白且 Go 开源限 `$40/月`；**Chutes.ai** 已停全部月付订阅；**FreeBuff（`58`）**与 **DeepAI（`56`）**因广告画像/GitHub 人工审查/数据可售卖第三方训练 AI 等条款降至 ⚠️ 避坑。
-> - ⚠️ **OpenDesign 核实后下调评分至 `78 / 3.9★`（A 级 → B 级）**：`12/08` 实查证实 [模型页](https://corouter.open-design.ai/zh/models/deepseek-v4-1-flash/) 宣称“立省 78% + 闲时再降 50%”，但 [帮助中心 FAQ](https://open-design.ai/zh/help/faq/) 明文写着“**日常采用全天统一固定费率，不区分高峰与闲时**”；且 Go `$220` 月额度仅针对低优先级 `Eco`，标准 `DeepSeek V4.1 Flash` **每周上限仅 `$30`（`5h $10`，全月 `$120`）**；另有社区曝光扣费仅留 4 位小数向上进一（待核）。
-> - 🆕 **Ollama Cloud Plans（`82 / 4.1★` · A 级，升至并列第二）**：官网实时确认 `Pay as you go $0` / `Pro $20/月`（`$200/年` · 含 **`$60` 月度云端额度**、`3×` 杠杆、`3` 并发）/ `Max $100/月`（`$300`、`10` 并发）/ `Team $500/月`（`$1,000`）；美欧 NCP 托管 + **严格 ZDR（不记录不训练）**，覆盖 `GLM-5.4`、`DS V4.1 Flash / V4 Pro`（含 `Off-Peak` 半价）、`Kimi K3.1 Pro`、`Ergo` 等 `26` 款开源模型。
-> - 🚫 **OpenKodo `12/07` 明确不推荐购买**：接口新增 `allowances_enforced: true`（硬限额全面回滚）；**Go 档（`$9.9`）被移出 GPT 三款（`astra/sol/terra` 恢复 `7.2×` 原价）与 `GLM-5.3-FlashX`**（实测 **`HTTP 402 wallet_required`**）；**Pro 档（`$19.9`）主力模型上限暴砍 `67%–88%`**（`Claude Opus/Sonnet 5.5` `$210→$25`、`MiniMax-M4` `$250→$30`）；新回架 `Haiku 5.5` 暗倍率高达 **`4.69×`**（`$0.47/$2.34`）、`M4` **`1.44×`**；**24 款视频全数转为 `wallet_only`**。维持清空评分并移入避坑专区。
-> - 📊 **Atlas Cloud / Kilo Pass / CodingPass / OpenCode Go 复核**：`Atlas` BF `20%` 加赠已于 `12/07 21:15` 下线、周/月双帽周一零点重置不结转；`Kilo Pass` 需注意 `5%` 充值手续费、月赠额度到期作废与付费余额 `12` 个月有效期；`CodingPass` 早鸟 `12/25` 截止，隐实体/OpenAI 像素追踪且无个人 PAYG（`5h 16.6%` 硬 `429`）。
-> - 🟢 **12 月后续窗口**：**腾讯云旧版 Flash 下线**（`12/10`）· **腾讯云个人 Token Plan 折抵**（`12/15 12:00`）· **CodingPass** 早鸟（`12/25`）· **Copilot Fusion / 腾讯云 Hy4**（`12/31`）· **Z.ai GLM** 季 8 / 年 7 折。
+> **2026-12-08 核心速报**（逐项实查与扣分明细见 [changelog.md](./changelog.md#2026-12-08-复核)）
+> - 📊 **6 维重算总览（12 家在售 + 2 家移出 · 暂无 S 级）**：`OpenCode Go (85)` 领跑 A 级（补 `10/16` Console 泄密 & `01` 月封号史）> `Ollama (82)` = `Atlas (82)` = `Kilo (82)` > `Synthetic (80)` > `OpenDesign (78, B级)` > `NanoGPT (76, B级)` > `CodingPass (73, B级)` > `CommandCode (63, 降 C 级，Terms 仅保 1:1/不结转)`。
+> - ⚠️ **避坑与停售警示**：**Chutes.ai** 已停月付订阅转纯按量；**FreeBuff（`58`）**与 **DeepAI（`56`）**因广告画像/GitHub 人工审查/可授权出售训练数据降至 ⚠️ 避坑；**OpenKodo** 清空评分明确不推荐（Go 踢出 GPT+FlashX、Pro 砍 `67%–88%`、`Haiku 4.69×`）。
+> - 🟢 **12 月后续窗口**：`12/10` 腾讯云旧版 Flash 4 ID 下线 · `12/15 12:00` 腾讯云个人折抵 · `12/25` CodingPass 早鸟涨价前截止 · `12/31` Copilot Fusion 30% off / 腾讯云 Hy4 · **Z.ai GLM** 季 8 / 年 7 折。
 
 <details>
 <summary><b>🔎 展开查看：12/05 全网增量历史快照 &amp; 12/03 接口技术细节 &amp; 已截止归档</b></summary>
@@ -91,58 +88,55 @@
 flowchart LR
     Start(["🎯 10 秒选型入口"]) --> Q1{"💰 月度预算"}
 
-    Q1 -->|"$0 零成本"| Free["🆓 OpenCode 免费(限客户端) · 文心快码<br/>AWS Kiro Free · Ollama 本地 (⚠️FreeBuff无ZDR)"]
+    Q1 -->|"$0 零成本"| Free["🆓 OpenCode 免费(限客户端) · 文心快码<br/>AWS Kiro Free · Ollama 本地"]
     Q1 -->|"$9–$12 入门高性价比"| Low{"⚙️ 核心偏好"}
     Q1 -->|"$19–$30 进阶与旗舰"| Mid{"🚀 主要需求"}
     Q1 -->|"IDE 原生 / 企业"| IDE["💻 Copilot (Fusion 30% off) · AWS Kiro<br/>Grok Build(原Cursor) · Windsurf · CodeBuddy · Trae"]
+    Q1 -.->|"⚠️ 避坑 / 慎入"| WarnBox["🚫 OpenKodo(硬限额/暗倍率) · ⚠️ Charm(37)<br/>⚠️ FreeBuff(58 无ZDR可售) · DeepAI(56) · 🟡 CommandCode(63)"]
 
-    subgraph Tier10 ["💎 $9–$12 档 · 极客主力"]
+    subgraph Tier10 ["💎 $9–$12 档 · 极客主力（A/B 级）"]
         direction TB
-        OC["🥈 OpenCode Go · 4.3★<br/>$10→$60+ · 美国实体/注意Console历史泄密"]
-        OD["🥉 OpenDesign Go · 3.9★<br/>$10→标准Flash $30/周 · 宣传与FAQ冲突"]
-        SYN["🥈 Synthetic Go · 4.0★<br/>$9周再生(+2%/3.4h) · 最长14天留存"]
-        NANO["🥉 NanoGPT Pro · 3.8★<br/>$12/月 · 60M周池(含缓存/17款2×)"]
-        CC["🟡 CommandCode · 3.2★<br/>GO $1试水 · 条款仅保1:1/不结转"]
+        OC["🥈 OpenCode Go · 85/4.3★<br/>$10 · 31款/美国实体(CLI存Key防Console泄密)"]
+        SYN["🥈 Synthetic Go · 80/4.0★<br/>$9周再生(+2%/3.4h) · 最长14天留存"]
+        OD["🥉 OpenDesign Go · 78/3.9★<br/>$10→标准Flash $30/周 · 无日常闲时半价"]
+        NANO["🥉 NanoGPT Pro · 76/3.8★<br/>$12/月 · 60M周池(含缓存/17款2×)"]
     end
 
-    subgraph Tier20 ["🔥 $19–$30 档 · 旗舰与生态"]
+    subgraph Tier20 ["🔥 $19–$30 档 · 旗舰与生态（A/B 级）"]
         direction TB
-        AC["🥈 Atlas Cloud Lite · 4.1★<br/>$20 · 纽约实体/倍率全公开"]
-        OLL["🥈 Ollama Cloud Pro · 4.1★<br/>$20→$60额度 · 严格ZDR+本地无限"]
-        KILO["🥈 Kilo Pass Starter · 4.1★<br/>$19 · 无速限+最高50%续订加赠"]
+        OLL["🥈 Ollama Cloud Pro · 82/4.1★<br/>$20→$60额度 · 严格ZDR+本地无限"]
+        AC["🥈 Atlas Cloud Lite · 82/4.1★<br/>$20 · 纽约实体/倍率全公开"]
+        KILO["🥈 Kilo Pass Starter · 82/4.1★<br/>$19 · 无速限+最高50%续订加赠"]
         ZAI["🥈 Z.ai GLM Plan<br/>年付7折 · GLM-5.4 1.5×额度"]
-        CP["🥉 CodingPass Plus · 3.7★<br/>$30早鸟 · Gemini4/Grok4.7(隐实体)"]
+        CP["🥉 CodingPass Plus · 73/3.7★<br/>$30早鸟 · Claude+Gemini4/Grok(隐实体)"]
     end
 
     Low -->|"透明矩阵 + 明确美国实体"| OC
-    Low -->|"最高杠杆 + 团队共享"| OD
     Low -->|"14天上限隐私 / 周再生"| SYN
+    Low -->|"多人不限席 + 团队工作空间"| OD
     Low -->|"60M/周开源大流量"| NANO
-    Low -->|"$1试水(留意1:1条款)"| CC
 
-    Mid -->|"精算倍率 + 20+客户端"| AC
     Mid -->|"严格ZDR + $60开源池/本地混合"| OLL
+    Mid -->|"精算倍率 + 20+客户端"| AC
     Mid -->|"无速限 + 500+模型加赠"| KILO
     Mid -->|"GLM-5.4 / 国内生态"| ZAI
-    Mid -->|"要Gemini4/Grok/目录稳定"| CP
+    Mid -->|"Claude旗舰 + Gemini4/Grok4.7"| CP
 
     classDef entry fill:#4f46e5,stroke:#4338ca,color:#ffffff,stroke-width:2px,rx:12,ry:12;
     classDef gate fill:#f8fafc,stroke:#64748b,color:#0f172a,stroke-width:1.5px;
     classDef free fill:#ecfdf5,stroke:#10b981,color:#065f46,stroke-width:1.5px;
-    classDef gold fill:#eef2ff,stroke:#6366f1,color:#1e1b4b,stroke-width:1.5px;
     classDef silver fill:#f0f9ff,stroke:#0ea5e9,color:#0c4a6e,stroke-width:1.5px;
     classDef bronze fill:#f8fafc,stroke:#94a3b8,color:#334155,stroke-width:1.5px;
+    classDef warn fill:#fef2f2,stroke:#ef4444,color:#7f1d1d,stroke-width:1.5px;
     classDef ide fill:#fef3c7,stroke:#f59e0b,color:#78350f,stroke-width:1.5px;
 
     class Start entry;
     class Q1,Low,Mid gate;
     class Free free;
-    class OC silver;
-    class SYN,NANO,ZAI,AC,OLL silver;
-    class OD,CP,KILO bronze;
-    class CC warn;
+    class OC,SYN,OLL,AC,KILO,ZAI silver;
+    class OD,NANO,CP bronze;
+    class WarnBox warn;
     class IDE ide;
-    classDef warn fill:#fefce8,stroke:#ca8a04,color:#713f12,stroke-width:1.5px;
 ```
 
 ---
