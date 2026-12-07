@@ -45,8 +45,8 @@
 
 | 平台 | 免费额度 | 备注 |
 | :--- | :--- | :--- |
-| **FreeBuff** | **30 小时/天**（全场最慷慨） | 广告补贴，严禁传敏感代码 |
-| **DeepAI** | 250 Theos/天（≈5 次 GPT-6.2 Astra 或 16 次 Opus 5.5） | 全场唯一免费档可碰顶级旗舰 |
+| **FreeBuff** *(⚠️ 避坑)* | **30 小时/天**（名义最慷慨） | ⚠️ **无 ZDR**：Prompt+击键用于广告、`GitHub` 人工评估、VPN 训练且可售卖数据，**严禁传任何敏感/商业代码** |
+| **DeepAI** *(⚠️ 避坑)* | 250 Theos/天（≈5 次 Astra 或 16 次 Opus） | ⚠️ 免费含广告且非私密，数据可授权第三方训练 AI；`DeepAI Code` 不含 API |
 | **OpenCode** | 4 款不限量免费模型（Beam / HungerG / Hy4 flash / Iceman） | ⚠️ **仅限 OpenCode 客户端**（外部调用返回 `403`） |
 | **CommandCode** | Glyph Cluster / Flint，各 up to 1,000 req/天 | 另设 $1 GO 试水档 |
 | **Charm Hyper** | 100 credits/月（注册赠 ≈$5） | ⚠️ **存续性待核**（docs Plans 表已不列 Free 档） |
