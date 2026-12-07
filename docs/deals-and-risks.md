@@ -2,7 +2,7 @@
 
 # 🛡️ 订阅制活动时间线、选型指南与避坑档案
 
-[![Last Reviewed](https://img.shields.io/badge/数据复核-2026--12--07-2563eb?style=for-the-badge)](../changelog.md#2026-12-07-复核)
+[![Last Reviewed](https://img.shields.io/badge/数据复核-2026--12--08-2563eb?style=for-the-badge)](../changelog.md#2026-12-08-复核)
 [![Focus](https://img.shields.io/badge/专题-活动窗口%20%2F%20话术避坑%20%2F%20历史缩水-dc2626?style=for-the-badge)](#3-易误读话术避坑表)
 
 [↩ 返回首页](../README.md) · [1. 活动时间线](#1-订阅制活动时间线) · [2. 横向选型](#2-按预算--场景横向选型) · [3. 话术避坑](#3-易误读话术避坑表) · [4. 待核清单](#4-订阅制待核清单) · [5. 历史缩水](#5-历史缩水与变更记录年付前必查)
@@ -65,7 +65,7 @@
 
 | 你的场景 | 推荐方案 | 备注 |
 | :--- | :--- | :--- |
-| **日常编码、开源模型为主、追求高杠杆** | **OpenCode Go**（$10/月，31 款；88/4.4★）或 **OpenDesign Go**（$10→$220，87/4.4★） | OpenCode 矩阵全公开且有免费兜底；OpenDesign 不限成员数 |
+| **日常编码、开源模型为主、追求高杠杆** | **OpenCode Go**（$10/月，31 款；88/4.4★）或 **OpenDesign Go**（$10→标准 Flash $30/7d，78/3.9★） | OpenCode 矩阵全公开且有免费兜底；OpenDesign 不限成员数但标准 Flash 周仅 `$30` 且无日常闲时半价 |
 | **🚫 OpenKodo（不推荐购买）** | **OpenKodo Lite/Go/Pro/Max**（`12/07` 硬限额回滚） | 🚫 **明确不推荐购买**：Go 踢出 GPT+FlashX（`402`）、Pro 砍 `67%–88%`、`Haiku` `4.69×`、24 视频全踢出套餐；请改选 **OpenCode Go / OpenDesign / CodingPass** |
 | **重度依赖 Claude 旗舰** | **CodingPass Plus**（早鸟 $30，Opus 5.5 $200/月） | 只要 Claude 可看纯 Claude plans（$25 起）；12/25 早鸟截止 |
 | **需要全部旗舰 + 兼容 API 端点** | **CommandCode Pro**（$20）或 **OpenDesign Pro/Max** | CommandCode 充值永不过期，需留意下午延迟与账单核对 |

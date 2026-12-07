@@ -4,6 +4,16 @@
 
 ---
 
+## 2026-12-08 复核
+
+> 覆盖：OpenDesign `12/08` 口径冲突实查与评分下调（`87 → 78 / B 级`）
+
+| 平台 / 模块 | 时间戳 / 来源 | 本轮真实变化 | 影响 |
+| :--- | :--- | :--- | :--- |
+| **OpenDesign（`87/4.4★ → 78/3.9★` · B 级）** | `2026-12-08 01:36`（[corouter 模型页](https://corouter.open-design.ai/zh/models/deepseek-v4-1-flash/) + [FAQ](https://open-design.ai/zh/help/faq/) + [Billing](https://open-design.ai/zh/help/billing/)） | **核实多项口径冲突与杠杆注水**：① 模型页写“闲时美元单价再降 50%（`$0.033/$0.132`）”，FAQ 却明写“**日常采用全天统一固定费率，不区分高峰与闲时**”；② `$220` 月额度仅针对 `Eco`，标准版 `DeepSeek V4.1 Flash` 每周上限仅 **`$30`（`5h $10`，全月 `$120`）**；③ 子域仍挂黑五假倒计时条幅，另有社区曝光仅留 4 位小数向上进一（`0.00015 → 0.0002`，待核） | 6 维度评分：`25→21`（杠杆）、`14→10`（透明度）、`13→12`（稳定性），总分 **`87 → 78 / 3.9★`（降至 B 级）**；同步重排 `README.md` 与 `coding-plan-scores.svg` |
+
+---
+
 ## 2026-12-07 复核
 
 > 覆盖：OpenKodo `12/07 01:13` 实时接口与实测核验（🚫 **明确不推荐购买**）· OpenDesign / OpenCode Go / CodingPass / Atlas Cloud / DeepAI `12/07` 官网核查 · 同步 `ai_event` 12/07 到期窗口

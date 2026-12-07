@@ -2,16 +2,17 @@
 
 # 💎 第三方订阅制 Coding Plan 详表（14 家 + 避坑专区）
 
-[![Last Reviewed](https://img.shields.io/badge/数据复核-2026--12--07-2563eb?style=for-the-badge)](../changelog.md#2026-12-07-复核)
+[![Last Reviewed](https://img.shields.io/badge/数据复核-2026--12--08-2563eb?style=for-the-badge)](../changelog.md#2026-12-08-复核)
 [![Scope](https://img.shields.io/badge/分类-高性价比主推%20vs%20避坑警示-ea580c?style=for-the-badge)](#-避坑--缩水--低性价比警示专区)
 
-[↩ 返回首页](../README.md) · [📊 6 家全量模型对照](./models-matrix.md) · [OpenDesign](#21-opendesignopen-designai设计-agent--编码混合-5) · [OpenCode Go](#22-opencode-console-goopencodeai最透明的额度矩阵-45) · [CodingPass](#24-codingpasscodingpassaiclaude-旗舰中心) · [🆕 海外增补 5 家](#四海外新兴高性价比-coding--agent-订阅5-家) · [⚠️ 避坑专区（含 OpenKodo）](#三-避坑--缩水--低性价比警示专区)
+[↩ 返回首页](../README.md) · [📊 6 家全量模型对照](./models-matrix.md) · [OpenDesign](#21-opendesignopen-designai设计-agent--编码混合-39) · [OpenCode Go](#22-opencode-console-goopencodeai最透明的额度矩阵-45) · [CodingPass](#24-codingpasscodingpassaiclaude-旗舰中心) · [🆕 海外增补 5 家](#四海外新兴高性价比-coding--agent-订阅5-家) · [⚠️ 避坑专区（含 OpenKodo）](#三-避坑--缩水--低性价比警示专区)
 
 </div>
 
 > [!IMPORTANT]
-> **12/07 选型核心速报**
-> - **第一梯队排序（6 维 100 分制）**：`OpenCode Go (88)` > `OpenDesign (87)` > `Synthetic (83)` > `Atlas Cloud (82)` = `Kilo Pass (82)` = **`Ollama Cloud (82)`** > `NanoGPT Pro (81)`（**OpenKodo 已清空所有评分并移入避坑专区**）。
+> **12/08 选型核心速报**
+> - **第一梯队排序（6 维 100 分制）**：`OpenCode Go (88)` > `Synthetic (83)` > `Atlas Cloud (82)` = `Kilo Pass (82)` = **`Ollama Cloud (82)`** > `NanoGPT Pro (81)` > `OpenDesign (78, B 级)`（**OpenKodo 已清空所有评分并移入避坑专区**）。
+> - **OpenDesign `12/08` 口径冲突核实下调（`87 → 78`）**：官网 `corouter` 模型页写“立省 78% + 闲时再降 50%”，帮助中心 FAQ 却明写“日常全天统一固定费率”；`$220` 月额度靠低速 `Eco` 凑数，标准 `Flash` 周仅 `$30`（`5h $10`），由 A 级下调至 **B 级（`78 / 3.9★`）**。
 > - **OpenKodo `12/07` 实测定性（🚫 不推荐购买）**：新增 `allowances_enforced: true`（硬限额全面回滚）；Go 档踢出 `GPT-6.2/6.1` 与 `GLM-5.3-FlashX`（`402`），Pro 主力模型上限暴砍 `67%–88%`；`Haiku 5.5` 回架即带 **`4.69×`** 暗倍率、`M4` **`1.44×`**；**24 款视频全数改为 `wallet_only`**。
 > - **OpenDesign / CodingPass 动态**：`12/07` 复核均无新增价格或目录变动（**OpenDesign** `Motion Week` + 7 折年付；**CodingPass** 早鸟 `12/25` 截止，`12/26` Plus 涨 `33.3%`）。
 
@@ -30,9 +31,9 @@
 
 ## 二、高性价比主推阵营（7 家）
 
-### 2.1 OpenDesign（open-design.ai）—「设计 Agent + 编码混合」⭐ 5★
+### 2.1 OpenDesign（open-design.ai）—「设计 Agent + 编码混合」🥉 3.9★
 
-**官网复核 2026-12-06** ｜ 计量：每月模型用量额度池，Go 同时受 5 小时 / 7 天窗口限制，不结转；以工作空间订阅，**不限成员数、不收席位费**；仅支持升档 / 月转年，不可降档。官方页档位名义为 Go / **Go Plus** / **Go Pro** / **Go Max**（下文简写 Plus / Pro / Max）。
+**官网复核 2026-12-08（评分由 `87 / 4.4★` 下调至 `78 / 3.9★`）** ｜ 计量：每月模型用量额度池，Go 同时受 5 小时 / 7 天窗口限制，不结转；以工作空间订阅，**不限成员数、不收席位费**；仅支持升档 / 月转年，不可降档。官方页档位名义为 Go / **Go Plus** / **Go Pro** / **Go Max**（下文简写 Plus / Pro / Max）。
 
 - **Coding Plan 使用窗口**（[官方计费说明](https://open-design.ai/help/billing/) · [额度与重置规则](https://open-design.ai/model-credits/)）：Go 的常规 **DeepSeek V4.1 Flash 1017** 最高 **$10 / 5h、$30 / 7d**；**Flash Eco** 最高 **$18 / 5h、$55 / 7d**。两者是共享池内按模型折算的用量上限，不是可叠加的赠金；OpenDesign 站内与 API 共用额度和窗口。新订阅的 7 天窗口从订阅时刻起算。Plus / Pro / Max 的 Coding Plan 仅有 7 天窗口，Top Model Credits 不受这两个窗口限制。
 
@@ -60,7 +61,10 @@
 > - 旗舰款数在 **18 / 20 / 24** 之间反复（11.25 标准页 20 款、黑五模板 24 条；11.28 回 18 款），但**价格 / 额度 / 并发三轮完全一致**，按款数做决策不可靠。
 > - **年付续费价格待核**：12/06 卡面显示 $84/$168/$840/$1,680（7 折），FAQ 仅说明按年续费，未确认下一年折扣；历史首年/续费文案冲突，付款前确认。
 > - **黑五窗口正式结束（12/05 实采）**：官方 HTML 常量已清空为 `blackFridayEnd=""`（`start=2026-11-21T18:00+08:00` 保留），黑五倒计时已下线；12/06 卡面仍显示 30% 年付折扣及新月订首月 20% off，不能视为黑五延续。
-> - **Go 窗口口径修正（12/02 官方计费说明）**：Go 同时受 **5 小时与 7 天**用量窗口限制，常规 Flash 1017 最高 `$10 / 5h`、`$30 / 7d`，Flash Eco 最高 `$18 / 5h`、`$55 / 7d`；站内与 API 共用额度，不额外增加月额度。
+> - **Go 窗口与计费口径矛盾（`12/08` 实查核实）**：
+>   1. **“闲时半价”与“全天固定费率”直接矛盾**：`corouter` 模型目录页（`deepseek-v4-1-flash`）写明 *“闲时美元单价再降 50%（折后 `$0.033/$0.132`）”*，但官方 [帮助中心 FAQ](https://open-design.ai/zh/help/faq/) 明文规定 *“日常情况下，DeepSeek V4.1 Flash 采用**全天统一固定费率**，不区分高峰与闲时”*，仅「限时谷价」活动周才下调倍率；此外子域还残留黑五 `0天23:59:59` 假倒计时条幅。
+>   2. **`$220` 月额度仅限 `Eco`，标准 `Flash` 周上限仅 `$30`**：Go 档 **`$10 / 5h`、`$30 / 7d`**（全月最高 **`$120`**）才是常规 `DeepSeek V4.1 Flash`，宣传页主打的 `$220`（`$18/5h`、`$55/7d`）对应高延迟/批处理档 `Flash Eco`；
+>   3. **结算进位粒度未披露（待核）**：模型页费用计算器展示 6 位小数（`$0.001188`），官网与 FAQ 均未说明真实结算精度，社区用户实测反馈后台仅保留 4 位小数且逢零头向上进一（如 `$0.00015 → $0.0002`）。
 
 ---
 
