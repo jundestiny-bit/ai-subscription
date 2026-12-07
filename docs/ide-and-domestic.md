@@ -52,6 +52,7 @@
 | **Charm Hyper** | 100 credits/月（注册赠 ≈$5） | ⚠️ **存续性待核**（docs Plans 表已不列 Free 档） |
 | **GitHub Copilot** | Free 2,000 次补全/月 | 常驻免费层 |
 | **AWS Kiro** | **50 credits/月**永久免费（免绑卡）+ **首升 Pro 赠当月剩余免费与 500 trial credits**（12 个月内有效） | 含开源权重与限量 Claude Sonnet |
+| **Ollama** | **本地模型永久免费无限**；Cloud Pay as you go `$0` 起（`3` 并发） | Pro `$20/月` 含 `$60` 云端额度，美欧 NCP **严格 ZDR** |
 | **通义灵码** | 体验版 300 credits/月 | 常驻免费层 |
 | **文心快码 Comate** | 标准版永久免费 | 常驻免费层 |
 | **OpenKodo** | 🚫 **明确不推荐购买**（无免费层；`12/07` 硬限额回滚） | `40` 款价目与避坑见 [openkodo-models.md](../openkodo-models.md) |

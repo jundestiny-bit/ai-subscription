@@ -23,7 +23,7 @@
 
 </details>
 
-![13 家 Coding Plan 6 维度评分与价格象限](../assets/coding-plan-scores.svg)
+![14 家 Coding Plan 6 维度评分与价格象限](../assets/coding-plan-scores.svg)
 
 ---
 
@@ -70,7 +70,7 @@
 | **多人团队共享** | **OpenDesign**（工作空间不限人数）· **OpenCode Go Teams**（$20/人）· **CommandCode Teams**（$40）· **CodingPass Team**（$200/5 席） | OpenDesign 按工作空间不收席位费 |
 | **想精确核算每 token 成本** | **Atlas Cloud**（Lite $20，倍率表全公开） | 支持 20+ 编程客户端，仅含 17 款开源模型 |
 | **国内工具 / GLM-5.4** | **Z.ai GLM Coding Plan**（年付 7 折）· **CodeBuddy** · **Trae** · **通义灵码** | Z.ai 谷时（非工作日 14:00–18:00 UTC+8）半价积分 |
-| **隐私优先 / ZDR / TEE 开源编码** | **Synthetic Go**（`$9/月`）· **Chutes Plus**（`$10/月`） | Synthetic 周再生+5×并发；Chutes 主打 TEE 硬件级隐私 |
+| **隐私优先 / ZDR / TEE 开源编码** | **Synthetic Go**（`$9/月`）· **Ollama Cloud Pro**（`$20→$60`）· **Chutes Plus**（`$10/月`） | Synthetic 周再生+5×并发；**Ollama 严格 ZDR + 本地无限混合**；Chutes 主打 TEE 硬件级隐私 |
 | **重度开源大流量 / 无速限加赠** | **NanoGPT Pro**（`$12/月`，60M/周）· **Kilo Pass**（`$19/月`起） | Kilo Pass 无速限且连续订阅最高赠 40–50%，注意 5% 手续费 |
 | **零预算 / 白嫖** | **FreeBuff Free**（30h/天）→ **文心快码 Comate**（标准版永久免费）→ **DeepAI Free**（250 Theos/天） | FreeBuff 含广告补贴，**严禁传敏感代码** |
 

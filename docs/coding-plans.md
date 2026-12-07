@@ -1,17 +1,17 @@
 <div align="center">
 
-# 💎 第三方订阅制 Coding Plan 详表（13 家 + 避坑专区）
+# 💎 第三方订阅制 Coding Plan 详表（14 家 + 避坑专区）
 
 [![Last Reviewed](https://img.shields.io/badge/数据复核-2026--12--07-2563eb?style=for-the-badge)](../changelog.md#2026-12-07-复核)
 [![Scope](https://img.shields.io/badge/分类-高性价比主推%20vs%20避坑警示-ea580c?style=for-the-badge)](#-避坑--缩水--低性价比警示专区)
 
-[↩ 返回首页](../README.md) · [📊 5 家全量模型对照](./models-matrix.md) · [OpenDesign](#21-opendesignopen-designai设计-agent--编码混合-5) · [OpenCode Go](#22-opencode-console-goopencodeai最透明的额度矩阵-45) · [OpenKodo](#23-openkodoopenkododev共享额度池历史暗倍率实测) · [CodingPass](#24-codingpasscodingpassaiclaude-旗舰中心) · [🆕 海外增补 4 家](#四海外新兴高性价比-coding--agent-订阅4-家) · [⚠️ 避坑专区](#三-避坑--缩水--低性价比警示专区)
+[↩ 返回首页](../README.md) · [📊 5 家全量模型对照](./models-matrix.md) · [OpenDesign](#21-opendesignopen-designai设计-agent--编码混合-5) · [OpenCode Go](#22-opencode-console-goopencodeai最透明的额度矩阵-45) · [OpenKodo](#23-openkodoopenkododev-不推荐购买硬限额回滚--暗倍率反弹) · [CodingPass](#24-codingpasscodingpassaiclaude-旗舰中心) · [🆕 海外增补 5 家](#四海外新兴高性价比-coding--agent-订阅5-家) · [⚠️ 避坑专区](#三-避坑--缩水--低性价比警示专区)
 
 </div>
 
 > [!IMPORTANT]
 > **12/07 选型核心速报**
-> - **第一梯队排序（6 维 100 分制）**：`OpenCode Go (88)` > `OpenDesign (87)` > `Synthetic (83)` > `Atlas Cloud (82)` = `Kilo Pass (82)` > `NanoGPT Pro (81)`（**OpenKodo 🚫 明确不推荐购买·暂不评分**）。
+> - **第一梯队排序（6 维 100 分制）**：`OpenCode Go (88)` > `OpenDesign (87)` > `Synthetic (83)` > `Atlas Cloud (82)` = `Kilo Pass (82)` = **`Ollama Cloud (82)`** > `NanoGPT Pro (81)`（**OpenKodo 🚫 明确不推荐购买·暂不评分**）。
 > - **OpenKodo `12/07` 实测定性（🚫 不推荐购买）**：新增 `allowances_enforced: true`（硬限额全面回滚）；Go 档踢出 `GPT-6.2/6.1` 与 `GLM-5.3-FlashX`（`402`），Pro 主力模型上限暴砍 `67%–88%`；`Haiku 5.5` 回架即带 **`4.69×`** 暗倍率、`M4` **`1.44×`**；**24 款视频全数改为 `wallet_only`**。
 > - **OpenDesign / CodingPass 动态**：`12/07` 复核均无新增价格或目录变动（**OpenDesign** `Motion Week` + 7 折年付；**CodingPass** 早鸟 `12/25` 截止，`12/26` Plus 涨 `33.3%`）。
 
@@ -24,7 +24,7 @@
 
 </details>
 
-![13 家 Coding Plan 6 维度评分与价格象限](../assets/coding-plan-scores.svg)
+![14 家 Coding Plan 6 维度评分与价格象限](../assets/coding-plan-scores.svg)
 
 ---
 
@@ -261,20 +261,21 @@
 
 ---
 
-## 四、海外新兴高性价比 Coding / Agent 订阅（4 家）
+## 四、海外新兴高性价比 Coding / Agent 订阅（5 家）
 
-> **复核 2026-12-02（全网检索增补）**：以下 4 家为海外开发者社区（Cline / Roo Code / OpenCode 生态）高频使用的高性价比订阅制服务商，主打**隐私零留存、每周大流量开源池或无速率限制加赠**，与前文 9 家形成互补。
+> **复核 2026-12-07（全网检索与官网实采增补）**：以下 5 家为海外开发者社区（Cline / Roo Code / OpenCode / Ollama 生态）高频使用的高性价比订阅制服务商，主打**隐私零留存、3× 美元额度池、每周大流量开源池或无速率限制加赠**，与前文 9 家形成互补。
 
 | 平台 | 综合评分 | 核心档位与价格 | 计费与额度机制 | 核心优势 | 注意事项 / 边界 |
 | :--- | :---: | :--- | :--- | :--- | :--- |
 | **[Synthetic](https://synthetic.new/pricing)** | **83 / 4.2★** | **Go `$9/月`** · **Standard `$30/月`**（官网 12/02 实采） | 额度**按周再生** + 折扣模型费率；超额支持按 API 价继续用 | 专为编程 Agent 优化；含 Web Search API、Fast/Infinite 模式（5× 并发）与隐私托管 | 仅覆盖开源/托管模型，无 Claude/GPT 旗舰 |
 | **[Kilo Pass](https://kilo.ai/pricing)** | **82 / 4.1★** | **Starter `$19/月`** · **Pro `$49/月`** · **Expert `$199/月`** | 1:1 转为付费 credits + **连续订阅额外赠最高 40%–50% bonus**（如 `$19` 最高可用 `~$26.60`） | **无日/周/月速率限制**；通吃 Kilo IDE/CLI/Gateway 500+ 模型按官方刊例扣 | 官网明确对信用购买收 **5% 手续费**（如 `$20` 实付 `$21`） |
+| **[Ollama Cloud](https://ollama.com/pricing)** | **82 / 4.1★** | **Free `$0`** · **Pro `$20/月`**（年付 `$200`）· **Max `$100/月`** · **Team `$500/月`**（`12/07` 官网实采） | 取消旧版 session/weekly 限额，改按**月度美元额度池**（Pro `$60` / Max `$300` / Team `$1,000`，`3×`/`2×` 杠杆），不结转；超额平滑切 PAYG；`Off-Peak`（非工作日 UTC 12–18 点及周末）**DS 4.1 Flash / V4 Pro 半价** | **严格 ZDR（美欧 NCP 托管，不记录不训练）** + 本地无限免费混合；覆盖 `GLM-5.4`、`DS 4.1 Flash/V4 Pro`、`Kimi K3.1 Pro`、`Ergo` 等 `23` 款开源模型 | 仅开源模型（无 Claude/GPT）；Pro 仅 **`3` 并发**（Max/Team `10` 并发）；Fast mode 尚在 `coming soon` |
 | **[NanoGPT Pro](https://nano-gpt.com/subscription)** | **81 / 4.1★** | **Pro `$12/月`**（原 `$8/月` 已调价） | 每周 **60M 输入 token** 开源模型池 + 每日 100 张图 + 其它文本模型 5% 折扣 | 周配额极大，适合高频重度跑开源代码模型 | Claude/GPT/Gemini 闭源旗舰仍按 PAYG 余额扣费，不在 60M 池内 |
 | **[Chutes.ai](https://chutes.ai/pricing)** | **75 / 3.8★** | **Plus `$10/月`** · **Pro `$20/月`** | 捆绑每日请求配额 + 超额 PAYG 享 **6% / 10% 折扣** | **硬件级 TEE 隐私推理**（DeepSeek V4.1 Flash / GLM-5.3 / Qwen3.8 / Kimi K3 等） | 主打开源无审查/TEE，具体每日配额细节需登录后在控制台核对 |
 
 ---
 
-## 五、13 家归属阵营、注册主体、上游渠道与合规安全档案
+## 五、14 家归属阵营、注册主体、上游渠道与合规安全档案
 
 > **口径说明**：严格依据各平台官网 `Terms` / `Privacy` / `About` 实采披露；未公开具体公司实体的，结合社区公开考证标注「未公开 / 社区考证待核」，绝不编造。
 
@@ -285,6 +286,7 @@
 | **Synthetic** | 海外独立团队 | **未公开具体实体**（Terms 页 JS 渲染，待核） | 私有托管 + 开源模型推理集群 | **主打隐私零留存（ZDR）与不训练**，专为 Agent 设计 |
 | **Atlas Cloud** | 华人出海 / 海外实体 | **`Atlas Cloud AI Inc.`**（美国纽约 `1540 Broadway`） | 自建 / 合作开源推理云（17 款） | 倍率表与条款全公开，透明度极高 |
 | **Kilo Pass** | 海外商业实体 | **`Kilo Code Inc.`**（美国） | 60+ 官方与推理提供商（500+ 模型） | Stripe 合规收款；按刊例价 1:1 扣费（充值收 5% 手续费） |
+| **Ollama Cloud** | 海外知名开源实体 | **`Ollama Inc.`**（美国） | 美欧 NVIDIA Cloud Providers (NCPs) 原生权重托管（23 款） | **严格 ZDR（不记录不训练）**，支持本地免费无限 + 云端平滑切换 |
 | **NanoGPT Pro** | 海外商业实体 | **`NanoGPT LLC`** | 直连各大官方 + 开源推理节点 | 支持法币与加密支付，主打隐私与无订阅门槛 |
 | **CodingPass** | 海外 / 独立第三方 | **未公开公司实体**（Terms 未披露，待核） | 官方 API / 第三方转售通道 | 支持 `≤5%` 用量全额退款，但实体透明度待核 |
 | **Chutes.ai** | 海外商业实体 | **`Chutes Global Corp.`** | 去中心化算力网络（Bittensor 生态） | **硬件级 TEE 隐私隔离**，无审查开源推理 |
