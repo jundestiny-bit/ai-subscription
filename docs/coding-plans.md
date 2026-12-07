@@ -153,7 +153,7 @@
 - 按量包（90 天有效）：$99→280M / $299→850M / $599→1,700M points。
 - **17 个纯开源模型**：DeepSeek 6 / GLM 4 / Kimi 3 / 豆包 2 / Qwen 2。**无 MiniMax 行**（页面文案仍提），**无任何 Claude/GPT/Gemini**。
 - 倍率示例：`deepseek-v4.1-flash` 0.5/1.98（省 50%）、`glm-5.3-flash` 0.4/3.96、`kimi-k2.7-code` 1.72/7.26、`Doubao Seed 2.1 Turbo` 1.19/5.94；**`12/05` 调价**：`qwen/qwen3.8-max` 由 `1.19/5.94` 上调至 **`3.96/11.88`**（cache 写 `4.95`/读 `0.5`，省 40% 不变）。
-- **黑五文案**：「Get up to 20% extra credits when you top up」，倒计时 `--d--h--m--s` 空占位、无日期；属充值加赠，不是套餐折扣。
+- **黑五文案**：「Get up to 20% extra credits when you top up」充值加赠文案已于 `12/07 21:15` 实采确认从官网下线（已结束）。
 - 客户端覆盖最广：Claude Code、Cursor、Cline、Codex CLI、Roo Code、Kilo Code、OpenCode、OpenClaw 等 20+。
 - 全站唯一公开全部 token 倍率表。
 

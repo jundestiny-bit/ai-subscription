@@ -35,13 +35,15 @@
 | :--- | :--- | :--- |
 | **一周，起止待核** | **OpenDesign Motion Week** | [官网](https://open-design.ai/pricing/) DS V4.1 Flash 1017 全日谷价；四档每周等效 $60/$80/$180/$300，不另赠额度 |
 | **12/10 00:00（北京）** | **腾讯云 TokenHub / CloudBase** | 下线 4 个旧版 DeepSeek V4 Flash 原厂直供 ID，推荐迁往 `deepseek/deepseek-flash`（1017） |
+| **12/11** | **Qoder Service Accounts** | [官方退役通知](https://docs.qoder.com/release-notes/model-retirement-notice)下线 Performance / Qwen3.7 / GLM-5.2 / MiniMax-M2.7,M3，自动化集成需手动换型 |
+| **12/14** | **GitHub Copilot** | [官方公告](https://blog.github.com/changelog/2026-11-13-upcoming-deprecation-of-selected-github-copilot-models-in-december/)下线 Fable 5 / Haiku 4.5 / Gemini 3.8 Flash / Argon / Grok 4.6 / Kimi K3（个人年付保留 Haiku 4.5） |
 | **12/15 12:00（北京）** | **腾讯云个人 Token Plan** | 12/04 起指定模型积分折扣结束：通用/Hy 版 Hy4 5 折、Hy4 Flash 8.8 折；通用版托管 1017 3 折等（原厂直供 1017 不参与） |
 | **12/25** | **CodingPass** | 早鸟价截止 |
 | **12/26** | **CodingPass** | 涨价生效：Go $10→$20、Plus $30→$40（+33.3%）、Studio $249→$299；此前订阅不中断即永久锁定 |
 | **12/31** | **GitHub Copilot / 腾讯云** | **Copilot Fusion 模型费用 30% off** 结束；**腾讯云 TokenHub 旗舰 Hy4 按量 5 折**（23:59:59 北京）结束 |
 | **常年 / 待核** | **Z.ai GLM Coding Plan** | 季付 8 折 / 年付 7 折（11/30 官方确认）；GLM-5.4 已全量开放（1.5× GLM-5.3 额度） |
 | **常年** | **OpenKodo** | 年付「付 10 得 12」省 16.7%（Go $99 / Pro $199）；Pro 池 11/28 起已升至 $250 |
-| **待核** | **Atlas Cloud** | 「Get up to 20% extra credits when you top up」充值加赠，倒计时 `--d--h--m--s` 空占位、无日期 |
+| **已下线（12/07 确认）** | **Atlas Cloud** | 原「Get up to 20% extra credits when you top up」充值加赠文案已于 `12/07 21:15` 从官网撤下 |
 
 <details>
 <summary><b>🕒 展开查看：11 月已结束或历史窗口对照</b></summary>
@@ -105,7 +107,7 @@
 | 1 | **OpenDesign 年付续费 / Motion Week 截止** | 黑五已结束；12/06 官网显示首月 8 折、年付卡面 7 折；Motion Week 一周但起止待核，续费金额待确认 |
 | 2 | **OpenDesign 旗舰款数** | `12/05` 实采扩至 **22 款**（历史 18 / 20 / 24 波动）；价格 / 额度 / 并发保持一致 |
 | 3 | **Charm Hyper 四档实际价格与存续性** | 三个定价入口均 JS 空壳；App JS 现「Shred subscription is being deprecated」，Free 档存续性存疑 |
-| 4 | **Atlas Cloud BF 20% 加赠日期** | 倒计时空占位，以结账页为准 |
+| ~~4~~ | ~~Atlas Cloud BF 20% 加赠日期~~ | **✅ 已下线**：`12/07 21:15` 官网复核原 `20% extra credits` 充值加赠文案已撤下 |
 | ~~5~~ | ~~Amazon Q 停售传闻~~ | **已解除**：非整体停售，而是分功能生命周期（IDE 插件 `2026-05-15` 停新注册、`2027-04-30` 停支持；GitHub App `2026-11-18` 停新安装、`2027-01-30` 停支持） |
 | 6 | **Grok Build（原 Cursor）/ X Subscription 价格** | 待核（11/30 已官宣更名为 Grok Build） |
 | 7 | **OpenCode Go Gemini 4 Argon 50% off** | 官方 pricing 页无促销 / 日期，待核 |

@@ -1,6 +1,6 @@
 # 💻 编程工具 / 国内 Coding Plan & 免费额度速查
 
-![Last Reviewed](https://img.shields.io/badge/数据复核-2026--12--06-blue?style=flat-square)
+![Last Reviewed](https://img.shields.io/badge/数据复核-2026--12--07-blue?style=flat-square)
 ![Scope](https://img.shields.io/badge/覆盖范围-国际IDE%20%2B%20国内Coding%20Plan%20%2B%20免费额度-10b981?style=flat-square)
 
 > **快速跳转**：[↩ 返回首页](../README.md) · [1. 国际编程工具 / IDE 订阅](#1-国际编程工具--ide-订阅) · [2. 国内 Coding Plan 订阅](#2-国内-coding-plan-订阅) · [3. 订阅制免费额度速查](#3-订阅制免费额度速查)
@@ -9,11 +9,11 @@
 
 ## 1. 国际编程工具 / IDE 订阅
 
-**复核 2026-12-03 ｜ Cursor 已官宣更名为 Grok Build；Amazon Q 停售传闻解除（分功能生命周期停用）；已收录 AWS Kiro 与 TypingMind**
+**复核 2026-12-07 ｜ Cursor 已更名 Grok Build（12/07 切换 `@Build`）；Copilot `12/14` 下线 6 款模型；Qoder Service Accounts `12/11` 下线旧模型**
 
 | 平台 | 价格 / 活动 | 备注 |
 | :--- | :--- | :--- |
-| **GitHub Copilot** | Free $0（2,000 次补全）；Pro $10；Pro+ $39；Max $100；Business $19；Enterprise $39；**Copilot Fusion 模型费用 30% off 已延长至 12/31**（官方文档 11.29 复核） | 订阅无黑五降价；GitHub Enterprise 自 11/04 起含 Copilot；网传优惠码不可信 |
+| **GitHub Copilot** | Free $0（2,000 次补全）；Pro $10；Pro+ $39；Max $100；Business $19；Enterprise $39；**Copilot Fusion 模型费用 30% off 已延长至 12/31**（官方文档 11.29 复核） | 订阅无黑五降价；GitHub Enterprise 自 11/04 起含 Copilot；网传优惠码不可信；**[12/14 下线 6 款模型](https://blog.github.com/changelog/2026-11-13-upcoming-deprecation-of-selected-github-copilot-models-in-december/)**：Fable 5 / Haiku 4.5 / Gemini 3.8 Flash / Argon / Grok 4.6 / Kimi K3（个人年付保留 Haiku 4.5，Argon 建议换 Carbon） |
 | **Grok Build（原 Cursor）** | 标准月付 / 年付；**X Subscription 价格待核** | **11/30 官宣更名为 Grok Build**；**12/07 起** GitHub/Slack/Linear/Jira 集成提及由 `@Cursor` 改用 `@Build`，CLI/API `agent` 保持可用 |
 | **Windsurf / Codeium** | Free $0；Pro $20；Max $200；Teams $80 + $40/席 | 券站称 5 折未验证 |
 | **JetBrains** | 券站称 25% / 20% off | 官方无 2026 黑五公告 |
@@ -35,7 +35,7 @@
 | :--- | :--- | :--- |
 | **Z.ai GLM Coding Plan** | **季付 8 折、年付 7 折（官方确认）**；Lite 年付 ≈$12.60/月（原 $18）；**GLM-5.4 已向 Coding Plan 全量开放（1.5× GLM-5.3 额度）** | 支持 20+ 工具；谷时（非周一至周五 14:00–18:00 UTC+8）半价积分；GLM-5.4 API 仍待评估 |
 | **腾讯云 Token Plan / CodeBuddy** | **个人 Token Plan 积分优惠（`🟢 12/04 00:00–12/15 12:00` 北京）**：通用版与 Hy 版均为 **Hy4 5 折**、**Hy4 Flash 8.8 折**；通用版另有托管 `deepseek-v4.1-flash-1017` **3 折**、Kimi K3.1 Pro **6.5 折**、Step 5 **5.5 折**；**TokenHub 按量**：仅旗舰 `hy4` 目录价 5 折（至 `12/31`）；**CodeBuddy IDE**：标准 ¥99（连包 ¥70）/ 高级 ¥199（¥140）/ 旗舰 ¥999（¥700） | 原厂直供 `deepseek/deepseek-flash` 按标准积分抵扣，不参与上述积分折抵；⚠️ **TokenHub / CloudBase 自 `12/10 00:00` 北京起下线 4 个旧版 DS V4 Flash ID**（迁往 `deepseek/deepseek-flash`） |
-| **通义灵码 / Qoder CN** | 体验版 300 credits/月；Pro ¥59/月、Pro+ ¥169/月；企业 ¥99/席·月 | 常规定价 |
+| **通义灵码 / Qoder CN** | 体验版 300 credits/月；Pro ¥59/月、Pro+ ¥169/月；企业 ¥99/席·月 | 常规定价；**Qoder International Service Accounts `12/11`** [下线旧档/模型](https://docs.qoder.com/release-notes/model-retirement-notice)（Performance / Qwen3.7 / GLM-5.2 / MiniMax-M2.7,M3，不自动切换） |
 | **文心快码 Comate** | 标准版**永久免费**；专业版 ¥59–100/月；旗舰 ¥299/月 | 常规定价 |
 | **字节 Trae / MarsCode** | Lite ¥49 / Pro ¥99 / Pro+ ¥239 / Ultra ¥699；国际版 Pro $10 或 $3/月 | 常规定价 |
 
