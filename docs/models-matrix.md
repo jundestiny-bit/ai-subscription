@@ -1,9 +1,9 @@
 # 📊 主流 Coding Plan 全量模型价目与额度对照表
 
 ![Snapshot](https://img.shields.io/badge/数据复核-2026--12--07-blue?style=flat-square)
-![Coverage](https://img.shields.io/badge/对照平台-5%20大主流-10b981?style=flat-square)
+![Coverage](https://img.shields.io/badge/对照平台-6%20大主流-10b981?style=flat-square)
 
-> **快速跳转**：[↩ 返回首页](../README.md) · [💎 套餐详表](./coding-plans.md) · [🔥 热门模型跨平台横向对照](#-热门模型跨-5-家平台横向对照表) · [1. OpenCode Go (31款)](#1-opencode-go31-款实采目录全量额度矩阵) · [2. CodingPass (24款)](#2-codingpass24-款全量额度与-5h-上限表) · [3. Atlas Cloud (17款)](#3-atlas-cloud17-款纯开源全量-token-倍率表) · [4. OpenDesign (14 Coding + 22 旗舰)](#4-opendesign14-款-coding--22-款旗舰分档额度表) · [5. OpenKodo (40款 · 🚫 不推荐)](../openkodo-models.md)
+> **快速跳转**：[↩ 返回首页](../README.md) · [💎 套餐详表](./coding-plans.md) · [🔥 热门模型跨平台横向对照](#-热门模型跨-5-家平台横向对照表) · [1. OpenCode Go (31款)](#1-opencode-go31-款实采目录全量额度矩阵) · [2. CodingPass (24款)](#2-codingpass24-款全量额度与-5h-上限表) · [3. Atlas Cloud (17款)](#3-atlas-cloud17-款纯开源全量-token-倍率表) · [4. OpenDesign (14 Coding + 22 旗舰)](#4-opendesign14-款-coding--22-款旗舰分档额度表) · [5. OpenKodo (40款 · 🚫 不推荐)](../openkodo-models.md) · [6. Ollama Cloud (26款)](#6-ollama-cloud26-款云端模型全量单价表含-off-peak-半价)
 
 > [!NOTE]
 > 本页以 **2026-12-07** 实时复核为基准：OpenCode Go（`31` 款）、CodingPass（`24` 款）、Atlas Cloud（`17` 款）与 OpenDesign（`14+22` 款）`12/07` 官网复核无变动；OpenKodo 已于 **`12/07 01:13` 重拉接口并完成实测（`40` 款 · `allowances_enforced: true` 硬限额回滚，🚫 明确不推荐购买）**，详见 [openkodo-models.md](../openkodo-models.md)。
@@ -153,3 +153,38 @@
 | **Anthropic** | `Claude Fable 5.2` · `Claude Fable 5.1` · `Claude Opus 5.5` · `Claude Sonnet 5.5` |
 | **Google** | `Gemini 4 Neon` · `Gemini 4 Hydrogen` · `Gemini 4 Argon` · `Gemini 4 Carbon` · `Gemini 3.8 Flash` |
 | **xAI / 国产旗舰** | `Grok 4.7` · `Kimi K3.1 Pro` · `Kimi K3` · `Muse Ember` · `Muse Spark 1.3` · `Muse Wonder` · `GLM-5.3 Flash-X` · `Hunyuan 4 Flash` |
+
+---
+
+## 6. Ollama Cloud（26 款云端模型全量单价表，含 Off-Peak 半价）
+
+> 数据源：`https://ollama.com/pricing`（`2026-12-07 18:34` 官网实采）。`Pro $20/月`（年付 `$200`）含 **`$60` 月度额度**、`Max $100/月` 含 **`$300` 额度**、`Team $500/月` 含 **`$1,000` 共享额度**，均按以下单价以美元额度扣减（折算后相当于官网 PAYG 单价 **3.3 折**）；`Off-Peak` 时段为**工作日 UTC 12:00–18:00 以外 + 全周末**。
+
+| 模型 ID | 输入 ($/1M) | 缓存输入 ($/1M) | 输出 ($/1M) | 备注 |
+| :--- | ---: | ---: | ---: | :--- |
+| `beam` | `$0.125` | `$0.015` | `$0.40` | — |
+| `clef` | `$0.24` | `-` | `-` | — |
+| `deepseek-v4.1-flash` | `$0.30` | `$0.006` | `$1.20` | 谷时半价 `$0.15 / $0.003 / $0.60` |
+| `deepseek-v4-pro` | `$1.32` | `$0.044` | `$3.96` | 谷时半价 `$0.66 / $0.022 / $1.98` |
+| `ergo` | `$1.10` | `$0.033` | `$3.30` | Amazon Ergo 开源权重 MoE |
+| `gemma4` | `$0.14` | `$0.05` | `$0.40` | — |
+| `glm-5.4` | `$1.40` | `$0.26` | `$4.40` | — |
+| `glm-5.3` | `$1.40` | `$0.26` | `$4.40` | — |
+| `glm-5.3-flash` | `$0.15` | `$0.03` | `$0.50` | — |
+| `glm-5.2` | `$1.40` | `$0.26` | `$4.40` | — |
+| `gpt-oss:120b` | `$0.15` | `$0.014` | `$0.60` | — |
+| `gpt-oss:20b` | `$0.07` | `$0.035` | `$0.30` | — |
+| `hy4` | `$0.834` | `$0.042` | `$2.501` | — |
+| `inkling-2-small` | `$0.30` | `$0.03` | `$1.00` | — |
+| `kimi-k3.1-pro` | `$2.00` | `$0.20` | `$10.00` | — |
+| `kimi-k3` | `$3.00` | `$0.30` | `$15.00` | — |
+| `kimi-k2.7-code` | `$0.95` | `$0.19` | `$4.00` | — |
+| `kimi-k2.6` | `$0.95` | `$0.16` | `$4.00` | — |
+| `mimo-v2.6-flash` | `$0.14` | `$0.0028` | `$0.28` | — |
+| `mimo-v2.6-pro` | `$0.435` | `$0.0036` | `$0.87` | — |
+| `minimax-m3.1-flash` | `$0.15` | `$0.015` | `$0.60` | — |
+| `minimax-m3` | `$0.60` | `$0.12` | `$2.40` | — |
+| `mistral-large-4` | `$0.70` | `$0.07` | `$2.10` | — |
+| `muse-spark-open` | `$1.25` | `$0.15` | `$4.25` | — |
+| `nemotron-3-super` | `$0.015` | `$0.015` | `$0.60` | — |
+| `nemotron-3-ultra` | `$0.10` | `$0.10` | `$3.00` | — |
