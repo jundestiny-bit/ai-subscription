@@ -1,15 +1,15 @@
 # 💻 编程工具 / 国内 Coding Plan & 免费额度速查
 
-![Last Reviewed](https://img.shields.io/badge/数据复核-2026--12--07-blue?style=flat-square)
+![Last Reviewed](https://img.shields.io/badge/数据复核-2026--12--09-blue?style=flat-square)
 ![Scope](https://img.shields.io/badge/覆盖范围-国际IDE%20%2B%20国内Coding%20Plan%20%2B%20免费额度-10b981?style=flat-square)
 
-> **快速跳转**：[↩ 返回首页](../README.md) · [1. 国际编程工具 / IDE 订阅](#1-国际编程工具--ide-订阅) · [2. 国内 Coding Plan 订阅](#2-国内-coding-plan-订阅) · [3. 订阅制免费额度速查](#3-订阅制免费额度速查)
+> **快速跳转**：[↩ 返回首页](../README.md) · [1. 国际编程工具 / IDE 订阅](#1-国际编程工具--ide-订阅) · [2. 国内 Coding Plan 订阅](#2-国内-coding-plan-订阅独立-6-维评判体系--9-家主力) · [3. 订阅制免费额度速查](#3-订阅制免费额度速查)
 
 ---
 
 ## 1. 国际编程工具 / IDE 订阅
 
-**复核 2026-12-07 ｜ Cursor 已更名 Grok Build（12/07 切换 `@Build`）；Copilot `12/14` 下线 6 款模型；Qoder Service Accounts `12/11` 下线旧模型**
+**复核 2026-12-07 ｜ Cursor 已更名 Grok Build（12/07 切换 `@Build`）；Copilot `12/14` 下线 6 款模型；Qoder Service Accounts `12/11` 下线旧模型与 Performance 模型档（客户端已先行下线）**
 
 | 平台 | 价格 / 活动 | 备注 |
 | :--- | :--- | :--- |
@@ -29,7 +29,7 @@
 
 ## 2. 国内 Coding Plan 订阅（独立 6 维评判体系 · 9 家主力）
 
-**复核 2026-12-09（新增小米 MiMo Token Plan、腾讯 WorkBuddy/CodeBuddy 统一工作台，并将自研 IDE 配套入口正式纳入「生态/IDE 配套」评分）**
+**复核 2026-12-09（核对百炼与腾讯个人版额度、MiMo 限时权益和订阅周期、国内 IDE 现行权益；评分沿用原 6 维口径）**
 
 > [!NOTE]
 > **为什么国内与海外拆分为双轨独立评判体系？**
@@ -44,12 +44,12 @@
 | 排名 | 平台 | 等级 | 总分 | 续费杠杆 `/25` | 模型代际 `/20` | 限流透明 `/20` | 工具兼容 `/15` | 条款合规 `/10` | 生态/IDE `/10` | 套餐价格与核心规则摘要 |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :--- |
 | **1** | **智谱 GLM Coding Plan** | **A** | **85** | 21 | 18 | 18 | 13 | 8 | 7 | 国内 `Lite ¥118`（5h `2K`/周 `10K` 积分）· `Pro ¥538`（`12K/60K`）· `Max ¥1,078`（`28K/140K`），季 8 / 年 7 折；公式公开，非工作日 `14–18 点` 半价；配 `ZCode` / `AutoClaw` |
-| **2** | **阿里云百炼 Token Plan** | **A** | **84** | 21 | 18 | 16 | 12 | 8 | 9 | `Lite ¥39`（`11.5K–20K` Credits）· `Essential ~¥79`（`45K`）· `Standard ¥139`（`45K–80K`）· `Pro ¥499`（`180K–200K`，`6–8` 并发 & 超额 88 折）；配 **通义灵码 + Qoder (`Quest` 70+并发)** 加分 |
-| **3** | **小米 MiMo Token Plan** | **A** | **84** | 22 | 16 | 19 | 12 | 9 | 6 | **不设 5h 强制限流**：`Lite ¥39 (41亿)` · `Standard ¥99 (110亿)` · `Pro ¥329 (380亿)` · `Max ¥659 (820亿)` Credits/自然月；首购/包年 **88 折**、0–8 点 `0.8×`、**耗尽暂停不扣费**；暂无独立 IDE |
-| **4** | **腾讯云 Token Plan** | **B+** | **79** | 19 | 17 | 15 | 10 | 8 | 10 | 通用版 `¥39–¥599`（`35M–650M` Tokens）；Hy 版 `¥28–¥468`；**个人版仅限 1 个 Key**；但 **CodeBuddy IDE + WorkBuddy 桌面智能体工作台**统一积分协同拿满生态 `10/10` 加分 |
+| **2** | **阿里云百炼 Token Plan** | **A** | **84** | 21 | 18 | 16 | 12 | 8 | 9 | [个人版现行价](https://help.aliyun.com/zh/model-studio/token-plan-personal-overview)：`Lite ¥39（20K）` · `Essential ¥79（45K）` · `Standard ¥139（80K）` · `Pro ¥312（200K）` Credits/月，并发依次 `1–2/2–3/3–4/6–8`；符合条件新客 Lite `¥19.5`、Essential `¥39.5`，至 `2027-01-01 00:00（北京）`；配 **通义灵码 + Qoder (`Quest` 70+并发)** 加分 |
+| **3** | **小米 MiMo Token Plan** | **A** | **84** | 22 | 16 | 19 | 12 | 9 | 6 | **不设 5h 强制限流**：`Lite ¥39 (41亿)` · `Standard ¥99 (110亿)` · `Pro ¥329 (380亿)` · `Max ¥659 (820亿)` Credits/订阅月（自购买日按 UTC 计一个自然月，不是每月 1 日重置）；首购/包年 **88 折**、0–8 点 `0.8×`、**耗尽暂停不扣费**；暂无独立 IDE |
+| **4** | **腾讯云 Token Plan** | **B+** | **79** | 19 | 17 | 15 | 10 | 8 | 10 | [个人版套餐](https://cloud.tencent.com/document/product/1823/130060/)：通用版 `¥39/99/299/599`（`780/1,980/5,980/11,980` 积分/订阅月），Hy 版 `¥28/78/238/468`（`560/1,560/4,760/9,360` 积分/订阅月）；**限 1 个套餐 Key**；Buddy IDE / 工作台配套加分不代表 TokenHub 与会员积分互通 |
 | **5** | **阶跃星辰 Step Plan** | **B+** | **79** | 21 | 17 | 16 | 12 | 7 | 6 | `1元 = 1M Credit` 月池：`Plus ¥99 (1,600M)` · `Pro ¥199 (8,000M)` · `Max ¥399 (20,000M)`（季/年折）；原 `Mini` 与 `¥699` 停新购；加油包 `¥49/¥99`（30 天）；无重度自研 IDE |
 | **6** | **Kimi Code（Coding Plan）** | **B+** | **78** | 18 | 17 | 17 | 12 | 7 | 7 | `Go ¥49`（**不含 Kimi Code**）· **`Plus ¥99`**（年 `¥948`，国际 `~$19`）· `Pro ¥199` · `Max ¥699` · `Ultra ¥1,399`（`28×` Agent、4 并发）；取消周限改 `5h + 共享月池`；配原生 Kimi Code 工具 |
-| **7** | **火山引擎方舟 Coding Plan** | **B** | **77** | 19 | 17 | 13 | 12 | 7 | 9 | `Lite ¥49`（首月 `¥9.9`，`5h 1,200 / 月 18K` 次）· `Pro ¥200`（首月 `¥49.9`，`5h 6K / 周 45K / 月 90K` 次）；**实测第三方按倍率扣减**；配 **字节 Trae CN 全免费** 强生态加分 |
+| **7** | **火山引擎方舟 Coding Plan** | **B** | **77** | 19 | 17 | 13 | 12 | 7 | 9 | `Lite ¥49`（首月 `¥9.9`，`5h 1,200 / 月 18K` 次）· `Pro ¥200`（首月 `¥49.9`，`5h 6K / 周 45K / 月 90K` 次）；**实测第三方按倍率扣减**；配 **字节 TRAE CN（有免费档，另有付费档）** 强生态加分 |
 | **8** | **MiniMax M Plan** | **B** | **75** | 17 | 17 | 15 | 12 | 7 | 7 | 全模态按 Token：海外 `Go $22`（`1×`）· `Explore $55`（`3×`）· `Build $132`（`7.5×`）· `Scale $200`（`11.5×`，**无 5h 限**）；国内 `Go ¥49/月起`（其余人民币 `🔍 待核`）；配 `MiniMax Code` 多端 |
 | **9** | **百度千帆 Token Plan** | **B-** | **70** | 18 | 15 | 12 | 11 | 6 | 8 | 旧 Coding Plan 停新购；新版 `Mini ¥4.9` · `Lite ¥39–40`（首月 `¥19.9`，`~11.5K` 积分）· `Pro ~¥99.9` · `Max ~¥299.9`（Token+积分双轨）；配 **文心快码 Comate（标准永久免费）** 加分 |
 
@@ -60,9 +60,9 @@
 | 平台 | 旗舰模型额度与限制 | 主力模型额度与限制 | 实惠模型额度与限制 | 核心坑点 / 扣减规则提示 |
 | :--- | :--- | :--- | :--- | :--- |
 | **智谱 GLM Coding Plan** | **`GLM-5.4`**：1M 上下文（建议客户端设 `512K`）；公式系数 **`4.6 / 1.1 / 16`**（入/缓存/出 ÷ 10000），相比 `5.3` 等效 **`1.5×`** 额度；受 `5h` 与周积分双帽 | **`GLM-5.3`**：系数 **`6.9 / 1.7 / 24`**（同等 token 下比 `5.4` 多扣 50% 积分）；同受 `5h + 周` 双帽 | **`GLM-5.3-Flash`**：系数 **`2.3 / 0.56 / 8`**，且 Coding Plan 专享积分 **5 折**（`11/24–12/24`） | 非工作日 `14:00–18:00 (UTC+8)` 全模型积分 **50% 抵扣**；建议主力直接切 `GLM-5.4`，比 `5.3` 更省积分 |
-| **阿里云百炼 Token Plan** | **`Qwen4-Max`**：正式接入（原 preview 自动路由），Credits 消耗系数**全系最高**，支持深度思考与长上下文；开启 `enable_thinking`/内置工具叠加扣减 | **`Qwen3.8-Max / Plus / 第三方主力`**：统一按 Credits 动态权重扣减，适合日常重构与代码生成 | **`Qwen-Flash / 轻量模型`**：Credits 单价极低，适合高频补全与检索；Lite 支持夜间限时 4 折 | 通用百炼 Key 无法抵扣，必须用 **`sk-sp-`** 专属 Key；旗舰+思考模式耗 Credits 极快 |
-| **小米 MiMo Token Plan** | **`mimo-v2.6-pro-ultraspeed`**：**仅限 `Pro ¥329 / Max ¥659` 档可用**；系数 `25 / 3,000 / 6,000` Credits（缓存/未命中/输出，是 Pro 的 **10×**） | **`mimo-v2.6-pro`**：全档位可用；系数 `2.5 / 300 / 600` Credits；**无 5 小时强制限流**，全自然月畅用 | **`mimo-v2.6-flash`**：系数 `2 / 100 / 200` Credits；另 **TTS 语音合成限时免费（0 Credits）**、ASR `30M/小时` | 北京时间 `00:00–08:00` 夜间 `0.8×`；支持差价升级；**耗尽即停，不自动扣费**；暂缺官方自研 IDE |
-| **腾讯云 Token Plan** | **通用版 `Hy4 / GLM / Kimi` 旗舰**：`12/04–12/15` 个人活动享 **Hy4 5 折**、Kimi K3.1 Pro **6.5 折**、Step 5 **5.5 折**；Hy 版仅含混元系 | **通用版主力托管模型**：按套餐总 Token 池（`35M–650M`）统一抵扣 | **`Hy4 Flash`（8.8 折） / 托管 `deepseek-v4.1-flash-1017`（3 折）**：通用版极其划算；原厂 `deepseek/deepseek-flash` 按标准积分无折扣 | **个人版仅限 1 个 API Key**；⚠️ `12/10 00:00` 起 TokenHub 下线 4 个旧版 DS V4 Flash ID |
+| **阿里云百炼 Token Plan** | **`Qwen4-Max`**：正式接入（原 preview 自动路由），Credits 消耗系数**全系最高**，支持深度思考与长上下文；开启 `enable_thinking`/内置工具叠加扣减 | **`Qwen3.8-Max / Plus / 第三方主力`**：统一按 Credits 动态权重扣减，适合日常重构与代码生成 | **`Qwen-Flash / 轻量模型`**：Credits 单价极低，适合高频补全与检索；Lite 支持夜间限时 4 折 | 通用百炼 Key 无法抵扣，必须用 **`sk-sp-`** 专属 Key；旗舰+思考模式耗 Credits 极快；有效订阅可购 [独立用量包](https://help.aliyun.com/zh/model-studio/token-plan-personal-overview) `¥100/20,000 Credits`，有效期 1 个月、同时最多持有 5 个 |
+| **小米 MiMo Token Plan** | **`mimo-v2.6-pro-ultraspeed`**：[限时开放](https://mimo.mi.com/docs/zh-CN/updates/feature)：**仅 `Pro ¥329 / Max ¥659`**，未公布结束日；系数 `25 / 3,000 / 6,000` Credits（缓存/未命中/输出，是 Pro 的 **10×**） | **`mimo-v2.6-pro`**：全档位可用；系数 `2.5 / 300 / 600` Credits；**无 5 小时强制限流**，订阅月[自购买日按 UTC 计算](https://mimo.mi.com/docs/zh-CN/quick-start/faq/token-plan/Validity%26Expiry) | **`mimo-v2.6-flash`**：系数 `2 / 100 / 200` Credits；另 **TTS 语音合成限时免费（0 Credits）**、ASR `30M/小时` | 北京时间 `00:00–08:00` 夜间 `0.8×`；支持差价升级；**耗尽即停，不自动扣费**；暂缺官方自研 IDE |
+| **腾讯云 Token Plan** | **通用版 `Hy4 / GLM / Kimi` 旗舰**：[个人积分活动](https://cloud.tencent.com/document/product/1823/140042) `12/04 00:00–12/15 12:00（北京）`：Hy4 **5 折**、Kimi K3.1 Pro **6.5 折**、Step 5 **5.5 折**；Hy 版仅含混元系 | **通用版主力托管模型**：按各模型 [积分抵扣表](https://cloud.tencent.com/document/product/1823/133811)扣套餐积分，非固定 Token 总量 | **`Hy4 Flash`（8.8 折）/ 托管 `deepseek-v4.1-flash-1017`（3 折）**：仅适用活动所列路由，原厂直供 `deepseek/deepseek-flash` 不参与托管 3 折 | [迁移公告](https://cloud.tencent.com/announce/detail/2568)：`12/10 00:00（北京）` TokenHub / CloudBase 下线 4 个旧原厂直供 Flash ID，符合条件方自动切至 `deepseek/deepseek-flash`；新模型每百万未缓存输入 / 输出 / 缓存读分别扣空闲 `20/80/0.4`、高峰 `40/160/0.8` 积分，非现金单价 |
 | **阶跃星辰 Step Plan** | **`Step 5`（1M 上下文）**：统一从月池 Credit 扣减（`1元=1M`），但**工作日 `09:00–12:00`、`14:00–18:00` 高峰按低谷 `2×` 扣减** | **`Step 5 Preview` / 常规主力档**：同月池计费，分时规则同 `Step 5`（高峰 `2×`、其余时段 `1×`） | **轻量 / 低谷时段调用**：非高峰时段全天按 `1×` 标准扣减，无独立周硬帽 | 原 `Mini` 与 `¥699` 停新购；当期未用 Credit 清零不结转，用尽需购 `¥49/¥99` 加油包 |
 | **Kimi Code（Coding Plan）** | **`Kimi K3.1 Pro / Agent 旗舰`**：`Go ¥49` **不可用**；`Plus ¥99` 起解锁，高并发与长 Agent 链路需 `Max ¥699 / Ultra ¥1,399`（`28×` Agent 额度） | **`Kimi K3 / K2.7-Code`**：同享月度额度池 + **5 小时滚动频率窗口**（新版已取消周限额）；注意 K2 系列计划 12 月底下线 | **轻量 / 普通对话档**：同月池计费；如只需网页基础对话可选 `Go ¥49` | 高档 `Ultra` 限 `4` 并发；无周限但 `5h` 滚动窗连续高并发仍会触发频控 |
 | **火山引擎方舟 Coding Plan** | **第三方旗舰（`GLM / Kimi K3.1 / MiniMax`）**：社区实测按 **`5×` 请求倍率**扣减（Pro 5h `6,000` 次实跑仅相当于约 `1,200` 次） | **`DeepSeek V3/V4` 系列**：社区实测按 **`2×` 请求倍率**扣减，适合主力重构 | **`Doubao-Seed / Doubao-Seed-Code`**：**`1×` 基准倍率**，跑满标称 `5h 1,200 / 6,000` 次额度 | 官网只写总请求次数，**未公开精确模型倍率系数**；开 `Auto` 模式误触 `5×` 旗舰会光速撞 `5h` 墙 |
@@ -75,9 +75,9 @@
 
 | 平台 | 配套产品 | 价格 / 权益 |
 | :--- | :--- | :--- |
-| **腾讯 Buddy AI** | **CodeBuddy IDE + WorkBuddy 桌面智能体工作台** | 统一账号、Credits 共享：Free `100–500` 积分/月；Pro 约 `$10/月` (`$96/年`，`2,000` 积分) 或国内标准/高级 `¥58–¥140/月`（IDE 连包 `¥70/¥140/¥700`）；SaaS 企业 `¥198/人·月`、专有云 `¥316/人·月`；个人加量包约 `¥38 / 1,000 Credits` |
-| **阿里云** | **通义灵码 / Qoder CN** | 体验版 300 credits/月；Qoder CN Pro ¥68（首月 ¥38）· Pro+ ¥208（首月 ¥128）· Ultra ¥688；**Quest** 12 月支持 **70+ 并发任务**；**Qoder Intl `12/11`** [下线旧档/模型](https://docs.qoder.com/release-notes/model-retirement-notice) |
-| **字节跳动** | **字节 Trae / MarsCode** | 国内 CN **完全免费**（含 Doubao-Seed）；Lite ¥49 / Pro ¥99 / Pro+ ¥239 / Ultra ¥699；国际版 Pro `$10`（首月 `$3`）；12 月新增 `/handoff` 多会话任务交接 |
+| **腾讯 Buddy AI** | **WorkBuddy Code 编程工具 + WorkBuddy 桌面智能体工作台** | [国内会员](https://www.workbuddy.cn/docs/workbuddy/Pricing)：同账号 WorkBuddy / WorkBuddy Code 共享会员积分，不与 TokenHub 订阅积分混算；标准/高级/旗舰月付 `¥99/199/999`，连续包月 `¥70/140/700`；`¥58/月` 仅符合条件的老标准版自动续费过渡价（至 `12/31`）；加量包 `¥50 / 1,000 积分`，有效期 1 个月 |
+| **阿里云** | **通义灵码 / Qoder CN** | 体验版 300 credits/月；Qoder CN Pro ¥68（首月 ¥38）· Pro+ ¥208（首月 ¥128）· Ultra ¥688；**Quest** 12 月支持 **70+ 并发任务**；[Qoder `12/11` 公告](https://docs.qoder.com/release-notes/model-retirement-notice)仅针对 **Service Accounts** 的旧模型与 Performance 模型档，客户端已下线；Service Accounts 须手动迁移，不是个人订阅档下线 |
+| **字节跳动** | **字节 Trae / MarsCode** | [国内 CN](https://www.trae.cn/pricing) **有免费档**（`500` 积分/月、`2` 个同时执行的云端任务）；另有 Lite `¥49` / Pro `¥99` / Pro+ `¥239` / Ultra `¥699` 月付档；国际版 Pro `$10`（首月 `$3`）；12 月新增 `/handoff` 多会话任务交接 |
 | **百度** | **文心快码 Comate** | 标准版**永久免费**；专业版 ¥59–100/月；旗舰 ¥299/月 |
 
 ---

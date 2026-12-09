@@ -76,7 +76,7 @@
       <rect x="337.5" y="0" width="40.5" height="20" rx="2" fill="#ec4899"/>
       <text x="387" y="15" fill="#f8fafc" font-size="13" font-weight="700">84</text>
     </g>
-    <text x="685" y="18" fill="#cbd5e1" font-size="11.5">¥39–¥499 Credits · Qwen4-Max · 灵码/Qoder(Quest 70并发)生态加分</text>
+    <text x="685" y="18" fill="#cbd5e1" font-size="11.5">¥39–¥312/月 · Qwen4-Max · 灵码/Qoder(Quest 70并发)生态加分</text>
   </g>
 
   <!-- Row 3: 小米 MiMo Token Plan = 84 (22+16+19+12+9+6) -->
@@ -161,7 +161,7 @@
       <rect x="306" y="0" width="40.5" height="20" rx="2" fill="#ec4899"/>
       <text x="356" y="15" fill="#f8fafc" font-size="13" font-weight="700">77</text>
     </g>
-    <text x="685" y="18" fill="#cbd5e1" font-size="11.5">Lite ¥49/Pro ¥200 · 实测 DS 2× / 第三方旗舰 5× · Trae CN 全免费加分</text>
+    <text x="685" y="18" fill="#cbd5e1" font-size="11.5">Lite ¥49/Pro ¥200 · 实测 DS 2× / 第三方旗舰 5× · TRAE CN 有免费档</text>
   </g>
 
   <!-- Row 8: MiniMax M Plan = 75 (17+17+15+12+7+7) -->
