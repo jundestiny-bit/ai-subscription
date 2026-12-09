@@ -115,35 +115,83 @@
 
 ---
 
-## 🧭 10 秒选型决策树
+## 🧭 10 秒选型决策树（双轨分开 · 按需直选）
+
+### 🌍 海外 10 秒选型决策树（美元订阅）
 
 ```mermaid
 flowchart LR
-    Start(["🎯 10 秒选型入口"]) --> Track{"🌐 赛道选择"}
+    Start(["🎯 海外预算入口"]) --> Q1{"💰 月度预算"}
 
-    Track -->|"🌍 海外美元订阅"| Q_US{"💰 月度预算"}
-    Track -->|"🇨🇳 国内人民币订阅"| Q_CN{"⚙️ 核心诉求"}
-    Track -->|"🆓 零成本 / IDE 原生"| FreeIDE["🆓 Trae CN / 文心快码 / OpenCode 免费<br/>💻 WorkBuddy+CodeBuddy · Qoder · Copilot"]
-    Track -.->|"⚠️ 避坑 / 慎入"| WarnBox["🚫 OpenKodo(硬限额/暗倍率) · ⚠️ Charm(37)<br/>⚠️ FreeBuff(58) · DeepAI(56) · 🟡 CommandCode(63)"]
+    Q1 -->|"$0 零成本"| Free["🆓 OpenCode 免费(限客户端) · AWS Kiro Free · Ollama 本地"]
+    Q1 -->|"$9–$12 入门"| Low{"⚙️ 核心偏好"}
+    Q1 -->|"$19–$30 旗舰"| Mid{"🚀 主要需求"}
+    Q1 -->|"IDE 原生 / 企业"| IDE["💻 Copilot (Fusion 30% off) · AWS Kiro · Grok Build · Windsurf"]
+    Q1 -.->|"⚠️ 避坑 / 慎入"| WarnBox["🚫 OpenKodo(硬限额/暗倍率) · ⚠️ Charm(37)<br/>⚠️ FreeBuff(58) · DeepAI(56) · 🟡 CommandCode(63)"]
 
-    Q_US -->|"$9–$12 入门"| US_Low["🥈 OpenCode Go · 85 ($10 透明矩阵)<br/>🥈 Synthetic Go · 80 ($9 周再生)<br/>🥉 OpenDesign · 78 / NanoGPT · 76"]
-    Q_US -->|"$19–$30 旗舰"| US_High["🥈 Ollama Cloud · 82 ($20→$60 ZDR)<br/>🥈 Atlas Cloud · 82 / Kilo Pass · 82<br/>🥉 CodingPass · 73 ($30早鸟)"]
+    Low -->|"透明矩阵 + 美国实体"| OC["🥈 OpenCode Go · 85/4.3★ ($10)"]
+    Low -->|"14天留存 / 周再生"| SYN["🥈 Synthetic Go · 80/4.0★ ($9)"]
+    Low -->|"不限席位 / 团队协作"| OD["🥉 OpenDesign Go · 78/3.9★ ($10)"]
+    Low -->|"60M/周开源大流量"| NANO["🥉 NanoGPT Pro · 76/3.8★ ($12)"]
 
-    Q_CN -->|"无 5h 限 / 规则透明"| CN_Clean["🥇 智谱 GLM · 85 (5.4系数1.5×/谷时半价)<br/>🥈 小米 MiMo · 84 (¥39起无5h限/0-8点0.8×)"]
-    Q_CN -->|"大厂聚合 / IDE 协同"| CN_Cloud["🥈 阿里云百炼 · 84 (Qwen4-Max+灵码/Qoder)<br/>🥉 腾讯云 · 79 (WorkBuddy+CodeBuddy 满生态)<br/>🥉 火山方舟 · 77 (首月¥9.9+Trae CN)"]
-    Q_CN -->|"重度 Agent / 全模态"| CN_Agent["🥉 阶跃 Step Plan · 79 (¥99/1.6B Credit)<br/>🥉 Kimi Code · 78 (Plus¥99取消周限)<br/>🥉 MiniMax M Plan · 75 (M4+H3全模态)"]
+    Mid -->|"严格ZDR + $60池 + 本地"| OLL["🥈 Ollama Cloud · 82/4.1★ ($20)"]
+    Mid -->|"精算倍率 + 纽约实体"| AC["🥈 Atlas Cloud · 82/4.1★ ($20)"]
+    Mid -->|"无速限 + 500+模型加赠"| KILO["🥈 Kilo Pass · 82/4.1★ ($19)"]
+    Mid -->|"Claude + Gemini4 / Grok4.7"| CP["🥉 CodingPass · 73/3.7★ ($30早鸟)"]
 
-    classDef entry fill:#4f46e5,stroke:#4338ca,color:#ffffff,stroke-width:2px,rx:12,ry:12;
+    classDef entry fill:#2563eb,stroke:#1d4ed8,color:#ffffff,stroke-width:2px,rx:12,ry:12;
     classDef gate fill:#f8fafc,stroke:#64748b,color:#0f172a,stroke-width:1.5px;
     classDef free fill:#ecfdf5,stroke:#10b981,color:#065f46,stroke-width:1.5px;
     classDef silver fill:#f0f9ff,stroke:#0ea5e9,color:#0c4a6e,stroke-width:1.5px;
+    classDef bronze fill:#f8fafc,stroke:#94a3b8,color:#334155,stroke-width:1.5px;
     classDef warn fill:#fef2f2,stroke:#ef4444,color:#7f1d1d,stroke-width:1.5px;
+    classDef ide fill:#fef3c7,stroke:#f59e0b,color:#78350f,stroke-width:1.5px;
 
     class Start entry;
-    class Track,Q_US,Q_CN gate;
-    class FreeIDE free;
-    class US_Low,US_High,CN_Clean,CN_Cloud,CN_Agent silver;
+    class Q1,Low,Mid gate;
+    class Free free;
+    class OC,SYN,OLL,AC,KILO silver;
+    class OD,NANO,CP bronze;
     class WarnBox warn;
+    class IDE ide;
+```
+
+### 🇨🇳 国内 10 秒选型决策树（人民币 / Token Plan / IDE）
+
+```mermaid
+flowchart LR
+    StartCN(["🎯 国内场景入口"]) --> Q_CN{"⚙️ 核心诉求"}
+
+    Q_CN -->|"¥0 零成本白嫖 IDE"| CN_Free["🆓 字节 Trae CN 全免费 · 文心快码 Comate 标准免费<br/>CodeBuddy CN · Qoder CN (300 credits/月)"]
+    Q_CN -->|"规则透明 / 怕 5h 限流"| CN_Rule{"🔍 计费偏好"}
+    Q_CN -->|"大厂多模型 + 自研 IDE"| CN_Cloud{"☁️ 云厂生态"}
+    Q_CN -->|"重度 Agent / 全模态"| CN_Agent{"🤖 专项强项"}
+
+    CN_Rule -->|"官方公式 + GLM-5.4 1.5× + 谷时半价"| ZHIPU["🥇 智谱 GLM · 85 (¥118起 · 季8年7折)"]
+    CN_Rule -->|"无 5h 限流 + 0-8点 0.8× + 用尽不扣费"| MIMO["🥈 小米 MiMo · 84 (¥39起 · 首购/年88折)"]
+
+    CN_Cloud -->|"Qwen4-Max + 通义灵码/Qoder"| ALI["🥈 阿里云百炼 · 84 (¥39–¥499 Credits)"]
+    CN_Cloud -->|"WorkBuddy + CodeBuddy 满分协同"| TX["🥉 腾讯云 Token · 79 (¥28起 · 限1 Key)"]
+    CN_Cloud -->|"首月 ¥9.9 + Trae CN 免费"| VOLC["🥉 火山方舟 · 77 (¥49起 · DS 2×/旗舰 5×)"]
+    CN_Cloud -->|"¥4.9 尝鲜 + 活动多"| BAIDU["🟡 百度千帆 · 70 (¥4.9起 · 活动频切)"]
+
+    CN_Agent -->|"Credit 月池(1元=1M) + Step 5"| STEP["🥉 阶跃 Step Plan · 79 (¥99起 · 高峰 2×)"]
+    CN_Agent -->|"取消周限 + 28× Agent/4并发"| KIMI["🥉 Kimi Code · 78 (Plus ¥99起 · Go不含)"]
+    CN_Agent -->|"M4(1M) + H3视频 + Scale无5h限"| MM["🥉 MiniMax M Plan · 75 (海外$22起/国内¥49起)"]
+
+    classDef entry fill:#10b981,stroke:#059669,color:#ffffff,stroke-width:2px,rx:12,ry:12;
+    classDef gate fill:#f8fafc,stroke:#64748b,color:#0f172a,stroke-width:1.5px;
+    classDef free fill:#ecfdf5,stroke:#10b981,color:#065f46,stroke-width:1.5px;
+    classDef top fill:#f0f9ff,stroke:#0ea5e9,color:#0c4a6e,stroke-width:1.5px;
+    classDef mid fill:#f8fafc,stroke:#94a3b8,color:#334155,stroke-width:1.5px;
+    classDef warn fill:#fef3c7,stroke:#f59e0b,color:#78350f,stroke-width:1.5px;
+
+    class StartCN entry;
+    class Q_CN,CN_Rule,CN_Cloud,CN_Agent gate;
+    class CN_Free free;
+    class ZHIPU,MIMO,ALI top;
+    class TX,VOLC,STEP,KIMI,MM mid;
+    class BAIDU warn;
 ```
 
 ---
