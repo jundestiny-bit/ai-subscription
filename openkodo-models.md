@@ -4,16 +4,16 @@
 
 **基于 `openkodo.dev` 公开接口 `api/public/plans` 的全量模型定价、限额与倍率快照**
 
-[![Snapshot](https://img.shields.io/badge/快照日期-2026--12--07-2563eb?style=flat-square)](./openkodo-models.md)
-[![API Updated](https://img.shields.io/badge/接口更新-2026--12--07%2001%3A13-0891b2?style=flat-square)](https://api.openkodo.dev/api/public/plans)
-[![Models](https://img.shields.io/badge/在售模型-40%20款-16a34a?style=flat-square)](#1-聊天模型16-款含-1207-实测倍率与真实单价对照)
+[![Snapshot](https://img.shields.io/badge/快照日期-2026--12--09-2563eb?style=flat-square)](./openkodo-models.md)
+[![API Updated](https://img.shields.io/badge/接口更新-2026--12--09%2010%3A17-0891b2?style=flat-square)](https://api.openkodo.dev/api/public/plans)
+[![Models](https://img.shields.io/badge/在售模型-43%20款-16a34a?style=flat-square)](#1-聊天模型16-款含-1207-实测倍率与真实单价对照)
 [![Status](https://img.shields.io/badge/推荐状态-🚫%20不推荐购买-dc2626?style=flat-square)](#1-聊天模型16-款含-1207-实测倍率与真实单价对照)
 
 [🏠 仓库首页](./README.md) · [📊 6家全量模型对照](./docs/models-matrix.md) · [📝 变更记录](./changelog.md) · [↩️ 返回 OpenKodo 避坑专节](./docs/coding-plans.md#34-openkodoopenkododev-避坑硬限额回滚--暗倍率反弹已清空评分)
 
 ---
 
-**本页目录**：[1. 聊天模型（16）](#1-聊天模型16-款含-1207-实测倍率与真实单价对照) · [2. 图像模型（0）](#2-图像模型0-款1201-已全部下架) · [3. 视频模型（24）](#3-视频模型24-款1207-已全部移至-wallet_only) · [4. 嵌入模型（0）](#4-嵌入模型0-款1201-已全部下架) · [5. 更新与巡检提示](#5-更新与巡检提示)
+**本页目录**：[1. 聊天模型（16）](#1-聊天模型16-款含-1207-实测倍率与真实单价对照) · [2. 图像模型（3 · 仅钱包）](#2-图像模型3-款1207-2344-回架仅-wallet_only) · [3. 视频模型（24）](#3-视频模型24-款1207-已全部移至-wallet_only) · [4. 嵌入模型（0）](#4-嵌入模型0-款1201-已全部下架) · [5. 更新与巡检提示](#5-更新与巡检提示)
 
 </div>
 
@@ -23,8 +23,12 @@
 > 2. **暗倍率反弹且所有视频踢出套餐**：新回架的 `claude-haiku-5-5`（标价 `$0.10/$0.50`）实测倍率高达 **`4.69×`**（真实 **`$0.47/$2.34`**）；`MiniMax-M4` 实测 **`1.44×`**（真实 **`$1.15/$4.46`**）；**全部 `24` 款视频模型已改为 `wallet_only: true`**（套餐额度不再覆盖任何视频）。规则高频朝令夕改，**现阶段明确不推荐购买**！
 
 > [!NOTE]
-> **数据源与口径说明（`2026-12-07 01:13` 实时接口 + API 实测）**
-> - **数据来源**：[`https://api.openkodo.dev/api/public/plans`](https://api.openkodo.dev/api/public/plans)（`2026-12-07 01:13` 实时拉取；同步执行 Go 档实测）。
+> **数据源与口径说明（`2026-12-09 10:17` 实时接口增量复核）**
+> - **数据来源**：[`https://api.openkodo.dev/api/public/plans`](https://api.openkodo.dev/api/public/plans)（`12/07 01:13` 实测定性，并于 **`2026-12-09 10:17`** 实时拉取 diff 确认；`allowances_enforced: true` 及 Go/Pro 砍额均无松动）。
+> - **`12/07 23:44 ~ 12/09 10:17` 新增增量（`40 → 43` 款：`16` 聊天 + `3` 图像 + `24` 视频）**：
+>   - `12/07 23:44` 回架 `3` 款图像（`qwen-image-3.0` / `wan2.7-image` / `wan2.7-image-pro`），但全部标记 **`wallet_only: true`**（仅限钱包按量，不计入套餐）。
+>   - `deepseek-v4.1-flash-1017` 与 `economy` 恢复显式 `offpeak` 半价字段（`$0.15 / $0.003 / $0.60`）；`12/09 00:03` `glm-5.3` / `-flash` / `-flashx` / `hy4-flash` 新增 `vision` 能力标签；`MiniMax-M4` 于 `09:50` 刷新时间戳。
+>   - `Lite` 仅覆盖 `6` 款基础开源模型；`model_requests` 显示高价模型的 `five_hour` 与 `monthly` 请求上限设为同一天花板（如 Pro `Opus` `360` 次、`Astra` `180` 次）。
 > - **计划级配额（4 档）**：
 >   - **Lite（新增）**：`$4.99/月`（`$49.90/年` · 月度池 `$40` · 5h `$10` · 周 `$20` · **并发 5** · 1 Key）；
 >   - **Go**：`$9.90/月`（`$99/年` · 月度池 `$100` · 5h `$25` · 周 `$50` · **并发 20** · 3 Key）；
@@ -66,9 +70,15 @@
 
 ---
 
-## 2. 图像模型（0 款，12/01 已全部下架）
+## 2. 图像模型（3 款，`12/07 23:44` 回架，仅 `wallet_only`）
 
-> 原 `wan2.7-image`、`wan2.7-image-pro`、`qwen-image-3.0`、`qwen-image-3.0-pro`（4 款）已于 `2026-12-01` 从 `api/public/plans` 目录移除，当前图像模型在售数为 `0`。
+> 此前 `12/01` 下架的 `4` 款图像中，有 `3` 款于 `2026-12-07T15:44Z`（北京 `23:44`）重新上架，但全部标 **`wallet_only: true`**（不走任何套餐额度）；`qwen-image-3.0-pro` 仍缺席。
+
+| 模型 ID | 厂商 | 按张单价 ($/张) | 文本折算 ($/M) | 备注 |
+| :--- | :--- | ---: | ---: | :--- |
+| `qwen-image-3.0` | Qwen | `0.026987` | `0.18 / 0.72` | 输入参考图 `$0.002999/张` · `wallet_only` |
+| `wan2.7-image` | Alibaba | `0.029985` | `0.18 / 0.72` | `wallet_only` |
+| `wan2.7-image-pro` | Alibaba | `0.074963` | `0.18 / 0.72` | 支持 `4k` · `wallet_only` |
 
 ---
 

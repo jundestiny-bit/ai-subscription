@@ -4,8 +4,8 @@
 
 **专注追踪高性价比第三方 Coding Plan、AI 编程工具订阅、6 维度客观评分与避坑红黑榜**
 
-[![Last Reviewed](https://img.shields.io/badge/数据复核-2026--12--08-2563eb?style=for-the-badge)](./changelog.md#2026-12-08-复核)
-[![Synced](https://img.shields.io/badge/专题同步-2026--12--08-6366f1?style=for-the-badge)](./changelog.md)
+[![Last Reviewed](https://img.shields.io/badge/数据复核-2026--12--09-2563eb?style=for-the-badge)](./changelog.md#2026-12-09-复核)
+[![Synced](https://img.shields.io/badge/专题同步-2026--12--09-6366f1?style=for-the-badge)](./changelog.md)
 [![Focus](https://img.shields.io/badge/聚焦方向-Coding%20Plan%20%2F%20订阅制-10b981?style=for-the-badge)](#-红黑榜与自研评分体系)
 [![Avoid Pitfalls](https://img.shields.io/badge/避坑专栏-缩水与暗倍率预警-dc2626?style=for-the-badge)](./docs/coding-plans.md#三-避坑--缩水--低性价比警示专区)
 

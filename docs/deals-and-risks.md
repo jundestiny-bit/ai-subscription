@@ -2,7 +2,7 @@
 
 # 🛡️ 订阅制活动时间线、选型指南与避坑档案
 
-[![Last Reviewed](https://img.shields.io/badge/数据复核-2026--12--08-2563eb?style=for-the-badge)](../changelog.md#2026-12-08-复核)
+[![Last Reviewed](https://img.shields.io/badge/数据复核-2026--12--09-2563eb?style=for-the-badge)](../changelog.md#2026-12-09-复核)
 [![Focus](https://img.shields.io/badge/专题-活动窗口%20%2F%20话术避坑%20%2F%20历史缩水-dc2626?style=for-the-badge)](#3-易误读话术避坑表)
 
 [↩ 返回首页](../README.md) · [1. 活动时间线](#1-订阅制活动时间线) · [2. 横向选型](#2-按预算--场景横向选型) · [3. 话术避坑](#3-易误读话术避坑表) · [4. 待核清单](#4-订阅制待核清单) · [5. 历史缩水](#5-历史缩水与变更记录年付前必查)
@@ -10,9 +10,9 @@
 </div>
 
 > [!IMPORTANT]
-> **12 月窗口与风控速报（截至 2026-12-08）**
-> - ⚠️ **避坑与降级提示**：`12/08` 重算后 `OpenCode Go (85)` 领跑 A 级（暂无 S 级）；**CommandCode（`63` C 级）**Terms 只保 `1:1`/不结转；**FreeBuff（`58`）/ DeepAI（`56`）/ OpenKodo（🚫 停推）**入避坑；**Chutes.ai** 停月付订阅。
-> - 🟢 **后续窗口**：`12/10` 腾讯云旧 Flash 4 ID 下线 · `12/15 12:00` 腾讯云折抵 · `12/25` CodingPass 早鸟 · `12/31` Copilot Fusion / 腾讯云 Hy4 · **Z.ai GLM** 季 8 / 年 7 折。
+> **12 月窗口与风控速报（截至 2026-12-09）**
+> - ⚠️ **避坑与降级提示**：`12/08` 重算后 `OpenCode Go (85)` 领跑 A 级（暂无 S 级）；**CommandCode（`63` C 级）**Terms 只保 `1:1`/不结转；**FreeBuff（`58`）/ DeepAI（`56`）/ OpenKodo（🚫 `43` 款但限额未松动）**入避坑；**Chutes.ai** 停月付订阅。
+> - 🟢 **近期节点**：**今天 `12/09 12:00`** DMXAPI 5 折 / Together AI 下线两款 Serverless · **明天 `12/10`** 腾讯云旧 Flash 4 ID 下线 · `12/15 12:00` 腾讯云折抵 · `12/25` CodingPass 早鸟（已扩至 `15/22/27` 款）· `12/31` Copilot Fusion / Hy4。
 
 <details>
 <summary><b>🔎 展开查看：已过期窗口归档与风控核验边界</b></summary>

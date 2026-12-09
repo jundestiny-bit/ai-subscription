@@ -4,6 +4,18 @@
 
 ---
 
+## 2026-12-09 复核
+
+> 覆盖：CodingPass 目录扩容（`12/19/24 → 15/22/27` 款）· OpenKodo `43` 款实时增量（图像回架全 `wallet_only` + `vision` 标签 + Flash `offpeak` 恢复）· `12/09` 窗口推进
+
+| 平台 / 模块 | 时间戳 / 来源 | 本轮真实变化 | 影响 |
+| :--- | :--- | :--- | :--- |
+| **CodingPass（维持 `73 / 3.7★` B 级）** | `2026-12-09 10:17`（[pricing.md](https://codingpass.ai/pricing) + [usage-limits.md](https://codingpass.ai/usage-limits)） | **Go/Plus/Pro 在售模型数全线 `+3`（`12/19/24 → 15/22/27`）**：新增/重列 **`GLM-5.4` · `MiniMax-M4` · `Qwen3.8 Flash` · `Qwen4 Max`**（`Hy4` 归入 `$40/$125/$300` 档），但这 `4` 款新开源模型被设更严子上限：**Go `$24/月 · $24/周 · $4/5h`**、Plus `$75/$75/$12.50`、Pro `$180/$180/$30` | 覆盖面扩大但新开源子上限收紧，净影响抵消，维持 **`73 / 3.7★`** 不变（SVG 注释微调为 `开源$24-40帽`） |
+| **OpenKodo（`40 → 43` 款 · 维持 🚫 不推荐）** | `2026-12-09 10:17`（[api/public/plans](https://api.openkodo.dev/api/public/plans)） | `12/07 23:44` 回架 `3` 款图像（`qwen-image-3.0` `$0.026987/张`、`wan2.7-image` `$0.029985/张`、`wan2.7-image-pro` `$0.074963/张`），**全部标 `wallet_only: true`**；`deepseek-v4.1-flash-1017` 与 `economy` 恢复 `offpeak` 半价字段（`$0.15/$0.003/$0.60`）；`12/09 00:03` `glm-5.3` / `-flash` / `-flashx` / `hy4-flash` 新增 `vision` 标签；`M4` 于 `09:50` 刷新时间戳 | `allowances_enforced: true` 及 Go 踢出 GPT+FlashX、Pro 暴砍 `67%–88%`、24 视频 `wallet_only` 均无松动，继续不推荐 |
+| **OpenDesign / Ollama / OpenCode Go 复核** | `2026-12-09 10:17` | 官网价格与核心模型池均无新增调价或目录变动（OpenCode `/inference/go/v1/models` 含 Decision/Embedding/Free 共 `36` 条目） | 主榜排名与分值保持不变 |
+
+---
+
 ## 2026-12-08 复核
 
 > 覆盖：OpenDesign `12/08` 口径冲突实查（`87 → 78`）· **全库 14 家（含 OpenCode / CommandCode / CodingPass）条款与黑历史深挖重算（方案 A）**
