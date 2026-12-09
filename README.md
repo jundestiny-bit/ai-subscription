@@ -8,7 +8,7 @@
 [![Dual Track](https://img.shields.io/badge/双轨独立评分-海外12%2B2%20%7C%20国内9家-10b981?style=for-the-badge)](#️-双轨评判体系说明为什么国内外不混评)
 [![Avoid Pitfalls](https://img.shields.io/badge/避坑专栏-缩水与暗倍率预警-dc2626?style=for-the-badge)](./docs/coding-plans.md#三-避坑--缩水--低性价比警示专区)
 
-[🌍 海外 12+2 家榜](#-轨道一海外-12-家在售-coding-plan-2-家停售清零避坑) · [🇨🇳 国内 9 家榜](#-轨道二国内-9-家-coding-plan--token-plan含-ide-配套加分) · [🧭 选型决策树](#-10-秒选型决策树) · [📊 5 家模型矩阵](./docs/models-matrix.md) · [🛡️ 活动与避坑](./docs/deals-and-risks.md) · [📝 变更记录](./changelog.md)
+[🌍 海外 12+2 家榜](#-轨道一海外-12-家在售-coding-plan-2-家停售清零避坑) · [🇨🇳 国内 9 家榜](#-轨道二国内-9-家-coding-plan--token-plan含-ide-配套加分) · [⚖️ 双轨标准](#-双轨评判体系说明为什么国内外不混评) · [📊 5 家模型矩阵](./docs/models-matrix.md) · [🛡️ 活动与避坑](./docs/deals-and-risks.md) · [📝 变更记录](./changelog.md)
 
 </div>
 
@@ -81,42 +81,6 @@
 
 </details>
 
----
-
-## 🇨🇳 轨道二：国内 9 家 Coding Plan / Token Plan（含 IDE 配套加分）
-
-![国内 9 家 Coding Plan 独立 6 维评分对比](./assets/domestic-coding-plan-scores.svg)
-
-<details>
-<summary><b>📐 展开查看：国内专属 6 维度评分体系（满分 100 分，含自研 IDE 配套加分）</b></summary>
-
-1. **续费杠杆（25 分）**：剔除首月 ¥9.9/¥19.9 诱饵，评估常驻续费/年付单价与真实积分/Credit 折算性价比。
-2. **模型代际（20 分）**：是否开放最新旗舰（`GLM-5.4` / `Qwen4-Max` / `Step 5` / `M4` / `Hy4` / `MiMo-V2.6` / `Doubao-Seed`）及多模型路由能力。
-3. **限流透明（20 分）**：`5h / 周 / 月` 三线限流、高峰 `2×` / 夜间折扣、第三方隐含倍率是否明示。
-4. **工具兼容（15 分）**：Claude Code / Cursor / Cline / OpenCode 接入顺畅度、API Key 数量限制与并发上限。
-5. **条款合规（10 分）**：停新购迁移政策、耗尽拦截机制（是否自动扣余额）、加油包有效期。
-6. **生态/IDE 配套（10 分）**：自研 IDE 与桌面智能体工作台（`WorkBuddy + CodeBuddy` / `Qoder + 灵码` / `Trae CN` / `Comate`）协同体验加分。
-
-> 完整 9 家**旗舰 / 主力 / 实惠**三层模型额度对照表与详评见 👉 [ide-and-domestic.md](./docs/ide-and-domestic.md#2-国内-coding-plan-订阅独立-6-维评判体系--9-家主力)
-
-</details>
-
-| 排名 | 平台 | 等级 / 总分 | 主力定价 | 旗舰 / 主力 / 实惠分层与核心机制 | 生态 / IDE 配套 |
-| :---: | :--- | :---: | :--- | :--- | :--- |
-| **1** | [**智谱 GLM Coding Plan**](./docs/ide-and-domestic.md#22-各-plan旗舰--主力--实惠三层模型额度与限制对照) | **A / 85** | `Lite ¥118 / Pro ¥538 / Max ¥1,078`（季8年7折） | **`GLM-5.4`** 系数 `4.6/1.1/16`（等效 `1.5× GLM-5.3`）；`5.3-Flash` 5 折；非工作日 `14–18点` 半价积分 | `ZCode` / `AutoClaw` |
-| **2** | [**阿里云百炼 Token Plan**](./docs/ide-and-domestic.md#22-各-plan旗舰--主力--实惠三层模型额度与限制对照) | **A / 84** | `Lite ¥39 / Standard ¥139 / Pro ¥499` Credits | 首发 **`Qwen4-Max`**（系数最高），Pro `6–8` 并发 & 超额 88 折；**须配 `sk-sp-` 专属 Key** | **通义灵码 + Qoder (`Quest`)** |
-| **3** | [**小米 MiMo Token Plan**](./docs/ide-and-domestic.md#22-各-plan旗舰--主力--实惠三层模型额度与限制对照) | **A / 84** | `Lite ¥39 (41亿) – Max ¥659 (820亿)`（首购/年 88 折） | **无 5h 限流**；`ultraspeed`（10× Pro）**仅 Pro/Max 可用**；`0–8点` `0.8×`；**耗尽即停不扣余额** | 兼容 Claude Code / OpenCode |
-| **4** | [**腾讯云 Token Plan**](./docs/ide-and-domestic.md#22-各-plan旗舰--主力--实惠三层模型额度与限制对照) | **B+ / 79** | 通用 `¥39–¥599` / Hy `¥28–¥468` | `12/04–12/15` 享 Hy4 5 折 / 托管 DS Flash 3 折；⚠️ **个人版仅限 1 个 API Key** | **CodeBuddy + WorkBuddy** 统一积分 (`10/10`) |
-| **5** | [**阶跃星辰 Step Plan**](./docs/ide-and-domestic.md#22-各-plan旗舰--主力--实惠三层模型额度与限制对照) | **B+ / 79** | `Plus ¥99 (1,600M) / Pro ¥199 / Max ¥399` Credit | `1元=1M` 月池；**`Step 5` 工作日高峰 `2×`**；原 `Mini` 与 `¥699` 停新购；加油包 `¥49/¥99` | StepFun Studio / API |
-| **6** | [**Kimi Code（Coding Plan）**](./docs/ide-and-domestic.md#22-各-plan旗舰--主力--实惠三层模型额度与限制对照) | **B+ / 78** | `Plus ¥99 / Pro ¥199 / Max ¥699 / Ultra ¥1,399` | **`Go ¥49` 不含 Kimi Code**；取消周限改 **`5h + 共享月池`**；Ultra `28×` Agent 额度与 4 并发 | 原生 **Kimi Code** 工具链 |
-| **7** | [**火山引擎方舟 Coding Plan**](./docs/ide-and-domestic.md#22-各-plan旗舰--主力--实惠三层模型额度与限制对照) | **B / 77** | `Lite ¥49（首月 ¥9.9）/ Pro ¥200（首月 ¥49.9）` | 含 Auto 调度；**实测请求倍率：Doubao `1×` · DeepSeek `2×` · GLM/Kimi 旗舰 `5×`** | **字节 Trae CN 全免费** |
-| **8** | [**MiniMax M Plan**](./docs/ide-and-domestic.md#22-各-plan旗舰--主力--实惠三层模型额度与限制对照) | **B / 75** | 海外 `$22 / $55 / $132 / $200`（国内 `Go ¥49起`） | 全模态按 Token；`Go` 不含 `H3 Video`；**`Scale` 无 5h 限**仅周限 | **MiniMax Code** 多端 |
-| **9** | [**百度千帆 Token Plan**](./docs/ide-and-domestic.md#22-各-plan旗舰--主力--实惠三层模型额度与限制对照) | **B- / 70** | `Mini ¥4.9 / Lite ¥39–40（首月 ¥19.9）/ Pro ~¥99.9` | Token + 积分双轨、无周硬帽；依赖大促/闲时活动，常驻续费落差大 | **文心快码 Comate（标准免费）** |
-
----
-
-## 🧭 10 秒选型决策树（双轨分开 · 按需直选）
-
 ### 🌍 海外 10 秒选型决策树（美元订阅）
 
 ```mermaid
@@ -155,6 +119,38 @@ flowchart LR
     class WarnBox warn;
     class IDE ide;
 ```
+
+---
+
+## 🇨🇳 轨道二：国内 9 家 Coding Plan / Token Plan（含 IDE 配套加分）
+
+![国内 9 家 Coding Plan 独立 6 维评分对比](./assets/domestic-coding-plan-scores.svg)
+
+<details>
+<summary><b>📐 展开查看：国内专属 6 维度评分体系（满分 100 分，含自研 IDE 配套加分）</b></summary>
+
+1. **续费杠杆（25 分）**：剔除首月 ¥9.9/¥19.9 诱饵，评估常驻续费/年付单价与真实积分/Credit 折算性价比。
+2. **模型代际（20 分）**：是否开放最新旗舰（`GLM-5.4` / `Qwen4-Max` / `Step 5` / `M4` / `Hy4` / `MiMo-V2.6` / `Doubao-Seed`）及多模型路由能力。
+3. **限流透明（20 分）**：`5h / 周 / 月` 三线限流、高峰 `2×` / 夜间折扣、第三方隐含倍率是否明示。
+4. **工具兼容（15 分）**：Claude Code / Cursor / Cline / OpenCode 接入顺畅度、API Key 数量限制与并发上限。
+5. **条款合规（10 分）**：停新购迁移政策、耗尽拦截机制（是否自动扣余额）、加油包有效期。
+6. **生态/IDE 配套（10 分）**：自研 IDE 与桌面智能体工作台（`WorkBuddy + CodeBuddy` / `Qoder + 灵码` / `Trae CN` / `Comate`）协同体验加分。
+
+> 完整 9 家**旗舰 / 主力 / 实惠**三层模型额度对照表与详评见 👉 [ide-and-domestic.md](./docs/ide-and-domestic.md#2-国内-coding-plan-订阅独立-6-维评判体系--9-家主力)
+
+</details>
+
+| 排名 | 平台 | 等级 / 总分 | 主力定价 | 旗舰 / 主力 / 实惠分层与核心机制 | 生态 / IDE 配套 |
+| :---: | :--- | :---: | :--- | :--- | :--- |
+| **1** | [**智谱 GLM Coding Plan**](./docs/ide-and-domestic.md#22-各-plan旗舰--主力--实惠三层模型额度与限制对照) | **A / 85** | `Lite ¥118 / Pro ¥538 / Max ¥1,078`（季8年7折） | **`GLM-5.4`** 系数 `4.6/1.1/16`（等效 `1.5× GLM-5.3`）；`5.3-Flash` 5 折；非工作日 `14–18点` 半价积分 | `ZCode` / `AutoClaw` |
+| **2** | [**阿里云百炼 Token Plan**](./docs/ide-and-domestic.md#22-各-plan旗舰--主力--实惠三层模型额度与限制对照) | **A / 84** | `Lite ¥39 / Standard ¥139 / Pro ¥499` Credits | 首发 **`Qwen4-Max`**（系数最高），Pro `6–8` 并发 & 超额 88 折；**须配 `sk-sp-` 专属 Key** | **通义灵码 + Qoder (`Quest`)** |
+| **3** | [**小米 MiMo Token Plan**](./docs/ide-and-domestic.md#22-各-plan旗舰--主力--实惠三层模型额度与限制对照) | **A / 84** | `Lite ¥39 (41亿) – Max ¥659 (820亿)`（首购/年 88 折） | **无 5h 限流**；`ultraspeed`（10× Pro）**仅 Pro/Max 可用**；`0–8点` `0.8×`；**耗尽即停不扣余额** | 兼容 Claude Code / OpenCode |
+| **4** | [**腾讯云 Token Plan**](./docs/ide-and-domestic.md#22-各-plan旗舰--主力--实惠三层模型额度与限制对照) | **B+ / 79** | 通用 `¥39–¥599` / Hy `¥28–¥468` | `12/04–12/15` 享 Hy4 5 折 / 托管 DS Flash 3 折；⚠️ **个人版仅限 1 个 API Key** | **CodeBuddy + WorkBuddy** 统一积分 (`10/10`) |
+| **5** | [**阶跃星辰 Step Plan**](./docs/ide-and-domestic.md#22-各-plan旗舰--主力--实惠三层模型额度与限制对照) | **B+ / 79** | `Plus ¥99 (1,600M) / Pro ¥199 / Max ¥399` Credit | `1元=1M` 月池；**`Step 5` 工作日高峰 `2×`**；原 `Mini` 与 `¥699` 停新购；加油包 `¥49/¥99` | StepFun Studio / API |
+| **6** | [**Kimi Code（Coding Plan）**](./docs/ide-and-domestic.md#22-各-plan旗舰--主力--实惠三层模型额度与限制对照) | **B+ / 78** | `Plus ¥99 / Pro ¥199 / Max ¥699 / Ultra ¥1,399` | **`Go ¥49` 不含 Kimi Code**；取消周限改 **`5h + 共享月池`**；Ultra `28×` Agent 额度与 4 并发 | 原生 **Kimi Code** 工具链 |
+| **7** | [**火山引擎方舟 Coding Plan**](./docs/ide-and-domestic.md#22-各-plan旗舰--主力--实惠三层模型额度与限制对照) | **B / 77** | `Lite ¥49（首月 ¥9.9）/ Pro ¥200（首月 ¥49.9）` | 含 Auto 调度；**实测请求倍率：Doubao `1×` · DeepSeek `2×` · GLM/Kimi 旗舰 `5×`** | **字节 Trae CN 全免费** |
+| **8** | [**MiniMax M Plan**](./docs/ide-and-domestic.md#22-各-plan旗舰--主力--实惠三层模型额度与限制对照) | **B / 75** | 海外 `$22 / $55 / $132 / $200`（国内 `Go ¥49起`） | 全模态按 Token；`Go` 不含 `H3 Video`；**`Scale` 无 5h 限**仅周限 | **MiniMax Code** 多端 |
+| **9** | [**百度千帆 Token Plan**](./docs/ide-and-domestic.md#22-各-plan旗舰--主力--实惠三层模型额度与限制对照) | **B- / 70** | `Mini ¥4.9 / Lite ¥39–40（首月 ¥19.9）/ Pro ~¥99.9` | Token + 积分双轨、无周硬帽；依赖大促/闲时活动，常驻续费落差大 | **文心快码 Comate（标准免费）** |
 
 ### 🇨🇳 国内 10 秒选型决策树（人民币 / Token Plan / IDE）
 
