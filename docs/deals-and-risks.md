@@ -32,11 +32,11 @@
 
 | 日期（2026） | 平台 | 事件与条款 |
 | :--- | :--- | :--- |
-| **一周，起止待核** | **OpenDesign Motion Week** | [官网](https://open-design.ai/pricing/) DS V4.1 Flash 1017 全日谷价；四档每周等效 $60/$80/$180/$300，不另赠额度 |
 | **12/10 00:00（北京）** | **腾讯云 TokenHub / CloudBase** | 下线 4 个旧版 DeepSeek V4 Flash 原厂直供 ID，推荐迁往 `deepseek/deepseek-flash`（1017） |
-| **12/11** | **Qoder Service Accounts** | [官方退役通知](https://docs.qoder.com/release-notes/model-retirement-notice)下线 Performance / Qwen3.7 / GLM-5.2 / MiniMax-M2.7,M3，自动化集成需手动换型 |
+| **12/11** | **Qoder Service Accounts** | [官方退役通知](https://docs.qoder.com/release-notes/model-retirement-notice)仅 Service Accounts 的旧模型及 Performance 模型档退役，客户端相应项目此前已退役；须手动切换，不是订阅档停售 |
 | **12/14** | **GitHub Copilot** | [官方公告](https://blog.github.com/changelog/2026-11-13-upcoming-deprecation-of-selected-github-copilot-models-in-december/)下线 Fable 5 / Haiku 4.5 / Gemini 3.8 Flash / Argon / Grok 4.6 / Kimi K3（个人年付保留 Haiku 4.5） |
 | **12/15 12:00（北京）** | **腾讯云个人 Token Plan** | 12/04 起指定模型积分折扣结束：通用/Hy 版 Hy4 5 折、Hy4 Flash 8.8 折；通用版托管 1017 3 折等（原厂直供 1017 不参与） |
+| **截至 12/22 00:00（北京）** | **OpenCode Go / Plus Step 5** | [官网套餐表](https://opencode.ai/console/go)单模型月等效 `$60/$180`、5h 约 `1,700/5,110` 次，仍扣共享额度；[活动公告](https://x.com/StepFun_ai/status/2129999710362718286)，活动后额度未公布 |
 | **12/25** | **CodingPass** | 早鸟价截止 |
 | **12/26** | **CodingPass** | 涨价生效：Go $10→$20、Plus $30→$40（+33.3%）、Studio $249→$299；此前订阅不中断即永久锁定 |
 | **12/31** | **GitHub Copilot / 腾讯云** | **Copilot Fusion 模型费用 30% off** 结束；**腾讯云 TokenHub 旗舰 Hy4 按量 5 折**（23:59:59 北京）结束 |
@@ -45,10 +45,11 @@
 | **已下线（12/07 确认）** | **Atlas Cloud** | 原「Get up to 20% extra credits when you top up」充值加赠文案已于 `12/07 21:15` 从官网撤下 |
 
 <details>
-<summary><b>🕒 展开查看：11 月已结束或历史窗口对照</b></summary>
+<summary><b>🕒 展开查看：已结束或历史窗口对照</b></summary>
 
 | 日期（2026） | 事件 |
 | :--- | :--- |
+| **10/20 起当周** | [OpenDesign Motion Week](https://x.com/OpenDesignHQ/status/2112515534810173854)：DS V4.1 Flash 1017 历史全日谷价活动，不另赠额度；残留定价页文案不代表仍有效，[FAQ](https://open-design.ai/help/faq/)明确常态全天固定费率。 |
 | **11/09** | 阿里云百炼 Token Plan 个人版调价 / 加量生效 |
 | **11/21 18:00** | OpenDesign 黑五加码开始 |
 | **11/27** | Black Friday；OpenKodo 复核无活动 |
@@ -64,7 +65,7 @@
 
 | 你的场景 | 推荐方案 | 备注 |
 | :--- | :--- | :--- |
-| **日常编码、开源模型为主、追求高杠杆** | **OpenCode Go**（$10/月，31 款；85/4.3★）或 **OpenDesign Go**（$10→标准 Flash $30/7d，78/3.9★） | OpenCode 矩阵全公开，需留意 Console 历史泄密（纯 CLI 建议本地存 key）及缺失 `x-opencode-session` 缓存失效；OpenDesign 标准 Flash 周仅 `$30` |
+| **日常编码、开源模型为主、追求高杠杆** | **OpenCode Go**（$10/月，30 款；85/4.3★）或 **OpenDesign Go**（$10→标准 Flash $30/7d，78/3.9★） | OpenCode 矩阵全公开，需留意 Console 历史泄密（纯 CLI 建议本地存 key）及缺失 `x-opencode-session` 缓存失效；OpenDesign 标准 Flash 周仅 `$30` |
 | **🚫 OpenKodo（不推荐购买）** | **OpenKodo Lite/Go/Pro/Max**（`12/07` 硬限额回滚） | 🚫 **明确不推荐购买**：Go 踢出 GPT+FlashX（`402`）、Pro 砍 `67%–88%`、`Haiku` `4.69×`、24 视频全踢出套餐；请改选 **OpenCode Go / OpenDesign / CodingPass** |
 | **重度依赖 Claude 旗舰** | **CodingPass Plus**（早鸟 $30，Opus 5.5 $200/月，73/3.7★） | 只要 Claude 可看纯 Claude plans（$25 起）；12/25 早鸟截止，注意隐实体/OAI 像素/`≤5%` 退款与无个人 PAYG 充值 |
 | **需要全部旗舰 + 兼容 API 端点** | **OpenDesign Pro/Max** 或 **CommandCode Pro**（$20，63/3.2★） | CommandCode 官方 Terms 只保 `1:1`、赠额可撤且未用不结转、下午延迟/缓存易失效，需谨慎预期 |
@@ -103,7 +104,7 @@
 
 | # | 待核项 | 现状 |
 | :---: | :--- | :--- |
-| 1 | **OpenDesign 年付续费 / Motion Week 截止** | 黑五已结束；12/06 官网显示首月 8 折、年付卡面 7 折；Motion Week 一周但起止待核，续费金额待确认 |
+| 1 | **OpenDesign 年付续费 / Nano Banana 3 活动** | 黑五和 Motion Week 已归档；[Nano Banana 3 活动页](https://banana3.live/)首年卡面独立于标准价，普通 Go 资格、活动截止及续费价格未核实 |
 | 2 | **OpenDesign 旗舰款数** | `12/05` 实采扩至 **22 款**（历史 18 / 20 / 24 波动）；价格 / 额度 / 并发保持一致 |
 | 3 | **Charm Hyper 四档实际价格与存续性** | 三个定价入口均 JS 空壳；App JS 现「Shred subscription is being deprecated」，Free 档存续性存疑 |
 | ~~4~~ | ~~Atlas Cloud BF 20% 加赠日期~~ | **✅ 已下线**：`12/07 21:15` 官网复核原 `20% extra credits` 充值加赠文案已撤下 |
