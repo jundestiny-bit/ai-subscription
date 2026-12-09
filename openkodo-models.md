@@ -5,15 +5,15 @@
 **基于 `openkodo.dev` 公开接口 `api/public/plans` 的全量模型定价、限额与倍率快照**
 
 [![Snapshot](https://img.shields.io/badge/快照日期-2026--12--09-2563eb?style=flat-square)](./openkodo-models.md)
-[![API Updated](https://img.shields.io/badge/接口更新-2026--12--09%2010%3A17-0891b2?style=flat-square)](https://api.openkodo.dev/api/public/plans)
-[![Models](https://img.shields.io/badge/在售模型-43%20款-16a34a?style=flat-square)](#1-聊天模型16-款含-1207-实测倍率与真实单价对照)
-[![Status](https://img.shields.io/badge/推荐状态-🚫%20不推荐购买-dc2626?style=flat-square)](#1-聊天模型16-款含-1207-实测倍率与真实单价对照)
+[![API Updated](https://img.shields.io/badge/接口更新-2026--12--09%2018%3A00-0891b2?style=flat-square)](https://api.openkodo.dev/api/public/plans)
+[![Models](https://img.shields.io/badge/在售模型-44%20款-16a34a?style=flat-square)](#1-聊天模型17-款含-1207--1209-实测倍率与真实单价对照)
+[![Status](https://img.shields.io/badge/推荐状态-🚫%20不推荐购买-dc2626?style=flat-square)](#1-聊天模型17-款含-1207--1209-实测倍率与真实单价对照)
 
 [🏠 仓库首页](./README.md) · [📊 6家全量模型对照](./docs/models-matrix.md) · [📝 变更记录](./changelog.md) · [↩️ 返回 OpenKodo 避坑专节](./docs/coding-plans.md#34-openkodoopenkododev-避坑硬限额回滚--暗倍率反弹已清空评分)
 
 ---
 
-**本页目录**：[1. 聊天模型（16）](#1-聊天模型16-款含-1207-实测倍率与真实单价对照) · [2. 图像模型（3 · 仅钱包）](#2-图像模型3-款1207-2344-回架仅-wallet_only) · [3. 视频模型（24）](#3-视频模型24-款1207-已全部移至-wallet_only) · [4. 嵌入模型（0）](#4-嵌入模型0-款1201-已全部下架) · [5. 更新与巡检提示](#5-更新与巡检提示)
+**本页目录**：[1. 聊天模型（17）](#1-聊天模型17-款含-1207--1209-实测倍率与真实单价对照) · [2. 图像模型（3 · 仅钱包）](#2-图像模型3-款1207-2344-回架仅-wallet_only) · [3. 视频模型（24）](#3-视频模型24-款1207-已全部移至-wallet_only) · [4. 嵌入模型（0）](#4-嵌入模型0-款1201-已全部下架) · [5. 更新与巡检提示](#5-更新与巡检提示)
 
 </div>
 
@@ -25,7 +25,7 @@
 > [!NOTE]
 > **数据源与口径说明（`2026-12-09 10:17` 实时接口增量复核）**
 > - **数据来源**：[`https://api.openkodo.dev/api/public/plans`](https://api.openkodo.dev/api/public/plans)（`12/07 01:13` 实测定性，并于 **`2026-12-09 10:17`** 实时拉取 diff 确认；`allowances_enforced: true` 及 Go/Pro 砍额均无松动）。
-> - **`12/07 23:44 ~ 12/09 10:17` 新增增量（`40 → 43` 款：`16` 聊天 + `3` 图像 + `24` 视频）**：
+> - **`12/09 15:29` 新增模型（`43 → 44` 款：`17` 聊天 + `3` 图像 + `24` 视频）**：上架 Meta `Muse` 系列 **`muse-ember-1.1`**（`1M` 上下文 / `512K` 输出，`Lite/Go/Pro/Max` 四档可用，`wallet_only: false`），官网与接口标价 `$0.07 / $0.35 / $0.002`（无 `offpeak`），但 **`12/09 18:00` API Key 实测 165 tokens 返回 `x-openkodo-credits-used-micros: 0`（剩余 `87671017` 未扣费）**，暂处于隐藏限免状态（随时可能恢复按标价扣费）。
 >   - `12/07 23:44` 回架 `3` 款图像（`qwen-image-3.0` / `wan2.7-image` / `wan2.7-image-pro`），但全部标记 **`wallet_only: true`**（仅限钱包按量，不计入套餐）。
 >   - `deepseek-v4.1-flash-1017` 与 `economy` 恢复显式 `offpeak` 半价字段（`$0.15 / $0.003 / $0.60`）；`12/09 00:03` `glm-5.3` / `-flash` / `-flashx` / `hy4-flash` 新增 `vision` 能力标签；`MiniMax-M4` 于 `09:50` 刷新时间戳。
 >   - `Lite` 仅覆盖 `6` 款基础开源模型；`model_requests` 显示高价模型的 `five_hour` 与 `monthly` 请求上限设为同一天花板（如 Pro `Opus` `360` 次、`Astra` `180` 次）。
@@ -43,7 +43,7 @@
 
 ---
 
-## 1. 聊天模型（16 款，含 `12/07` 实测倍率与真实单价对照）
+## 1. 聊天模型（17 款，含 `12/07` & `12/09` 实测倍率与真实单价对照）
 
 > **读法**：**真实扣费单价 = 接口标价 × 实测倍率**。`allowances_enforced: true` 生效后，各档按 `model_allowances` 硬封顶，超额或无权限均返回 `402 wallet_required`。
 
@@ -65,8 +65,9 @@
 | `glm-5.3-flashx` | GLM | `0.3700 / 1.2500` | *（已移出 Go）* | *（Pro 仅 `$25`）* | ❌ **Go 踢出（`402 wallet_required`）**；**Pro 暴砍 `-86%`（`$175 → $25`）** / Max `$125` |
 | `hy4` | Hunyuan | `0.8340 / 2.5010` | *（参考额度约 `1.43×`）* | *（约 `1.19 / 3.58`）* | Go `$70` / Pro `$175` / Max `$875` |
 | `hy4-flash` | Hunyuan | `0.0700 / 0.2810` | **`0.78×`** *(谷时)* | **`$0.05 / $0.22`** *(谷时)* | Go `$70 → $100` / Pro `$175 → $250` / Max `$1,250` |
+| `muse-ember-1.1` | Meta (`Muse`) | `0.0700 / 0.3500` | **`0.00×`** *(12/09 18:00 实测)* | **`$0 / $0`** *(隐藏限免)* | 🆕 `12/09 15:29` 上架；`Lite/Go/Pro/Max` 可用（`1M/512K`）；官网标价 `$0.07/$0.35` 但实测 `credits-used-micros: 0`（随时可能恢复扣费） |
 
-> **厂商分布（16 款聊天）**：Anthropic `4` / DeepSeek `3` / GLM `3` / GPT `3` / Hunyuan `2` / MiniMax `1`。`allowances_enforced: true` 下，各档均按 `model_allowances` 硬封顶，不再按全月池共享任意比例。
+> **厂商分布（17 款聊天）**：Anthropic `4` / DeepSeek `3` / GLM `3` / GPT `3` / Hunyuan `2` / Meta `1` / MiniMax `1`。`allowances_enforced: true` 下，各档均按 `model_allowances` 硬封顶，不再按全月池共享任意比例。
 
 ---
 
