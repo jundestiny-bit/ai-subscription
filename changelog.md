@@ -4,6 +4,14 @@
 
 ---
 
+## 2026-12-10 复核
+
+| 平台 / 模块 | 时间戳 / 来源 | 本轮真实变化 | 影响 |
+| :--- | :--- | :--- | :--- |
+| **Qoder 国际版** | [M4 活动规则](https://docs.qoder.com/events/minimax-m4-discount) | 符合条件账户有每日免费池，至北京 12/13 00:00 | 不与 12/11 Service Accounts 退役混同 |
+| **OpenCode** | [Google 试点](https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/) · [Console 定价](https://opencode.ai/docs/console/models/#pricing) | 个人 Google AI Ultra 独立月额度试点至 2027/01/09；另有临时按量模型 `deepseek-v4.1-flash-ultra-fast`，每百万 tokens 输入 $1.20 / 缓存读取 $0.024 / 输出 $4.80 | 两者均不计为 Go 套餐新增权益；Ultra Fast 未公布结束时间 |
+| **OpenKodo** | [模型目录](https://openkodo.ai/models) · [公告](https://x.com/OpenKodo/status/2130665239100485859) | SubQ Savant 1.4 限免至 12/13 | 与历史实扣、44 款接口快照分列；评分不变 |
+
 ## 2026-12-09 复核
 
 > 覆盖：CodingPass 目录扩容（`12/19/24 → 15/22/27` 款）· OpenKodo `43` 款实时增量（图像回架全 `wallet_only` + `vision` 标签 + Flash `offpeak` 恢复）· `12/09` 窗口推进；增补国内外价格、额度与限时权益交叉核对。
