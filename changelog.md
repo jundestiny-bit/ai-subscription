@@ -10,7 +10,7 @@
 | :--- | :--- | :--- | :--- |
 | **Qoder 国际版** | [M4 活动规则](https://docs.qoder.com/events/minimax-m4-discount) | 符合条件账户有每日免费池，至北京 12/13 00:00 | 不与 12/11 Service Accounts 退役混同 |
 | **OpenCode** | [Google 试点](https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/) · [Console 定价](https://opencode.ai/docs/console/models/#pricing) | 个人 Google AI Ultra 独立月额度试点至 2027/01/09；另有临时按量模型 `deepseek-v4.1-flash-ultra-fast`，每百万 tokens 输入 $1.20 / 缓存读取 $0.024 / 输出 $4.80 | 两者均不计为 Go 套餐新增权益；Ultra Fast 未公布结束时间 |
-| **OpenKodo** | [模型目录](https://openkodo.ai/models) · [公告](https://x.com/OpenKodo/status/2130665239100485859) | SubQ Savant 1.4 限免至 12/13 | 与历史实扣、44 款接口快照分列；评分不变 |
+| **OpenKodo（`44 → 45` 款 · 维持 🚫 不推荐）** | `2026-12-10 09:54`（[api/public/plans](https://api.openkodo.dev/api/public/plans) + [模型目录](https://openkodo.ai/models) + [公告](https://x.com/OpenKodo/status/2130665239100485859)） | ① 接口新增 **`subq-savant-1.4`**（`4M/4M`，标价 `0/0/0`，`daily_request_limit: 1,000`，限免至 `12/13`，四档可用）；② **`muse-ember-1.1`** 于 `12/10 09:52` 再次 API Key 实测 `115 tokens` 仍返回 `x-openkodo-credits-used-micros: 0`；③ `glm-5.3` / `-flash` 于 `12/10 03:17` 刷新时间戳 | 与历史实扣及 `allowances_enforced: true` 砍额分列；评分维持清零不推荐 |
 
 ## 2026-12-09 复核
 
