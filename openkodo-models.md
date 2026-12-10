@@ -17,6 +17,8 @@
 
 </div>
 
+> **12/10 官方目录补充（不改写 12/09 接口快照）**：[目录](https://openkodo.ai/models)已列出 `subq-savant-1.4`，4M 上下文，支持图像、工具及结构化输出；[官方公告](https://x.com/OpenKodo/status/2130665239100485859)称免费至 12/13，未公布准确截止时刻。目录标价不等于账户实扣、套餐可用性或留存承诺；本页 44 款仍是 12/09 接口快照，不按新增公告推算当前总数。
+
 > [!CAUTION]
 > **🚫 明确不推荐购买（`2026-12-07 01:13` 实测确认）**：
 > 1. **硬限额全面回滚**：`api/public/plans` 新增 `"allowances_enforced": true`，推翻 `12/03` “无单模型上限”承诺；**Go 档（`$9.9`）被移出 `gpt-6.2-astra`、`gpt-6.2-sol`、`gpt-6.1-terra`、`glm-5.3-flashx`**（实测返回 **`HTTP 402 wallet_required`**），**MiniMax-M4 Go 上限暴砍 `-85%`（`$100 → $15`）**；**Pro 档（`$19.9`）主力模型上限暴砍 `67%–88%`**（`Claude Opus/Sonnet 5.5` `$210 → $25`、`MiniMax-M4` `$250 → $30`、`GLM-5.3-FlashX` `$175 → $25`、`GPT-6.2 Astra` `$75 → $25`）。
