@@ -17,7 +17,7 @@
 <details>
 <summary><b>🔎 展开查看：计量口径、OpenKodo 03:05Z 差异与评分说明</b></summary>
 
-- 本页「订阅制」指按月/年付费换取固定额度池（美元 / credits / 小时），区别于按 token 后付费。外部星级（\*）来自 [AIPlanHub](https://github.com/HsMirage/AIPlanHub)，综合得分按本库 [6 维度评分体系](../README.md#-红黑榜与-6-维度评分体系) 独立评定。
+- 本页「订阅制」指按月/年付费换取固定额度池（美元 / credits / 小时），区别于按 token 后付费。外部星级（\*）来自 [AIPlanHub](https://github.com/HsMirage/AIPlanHub)，综合得分按本库 [6 维度评分体系](../README.md#-轨道一海外-12-家在售-coding-plan-2-家停售清零避坑) 独立评定。
 - **OpenKodo 03:05Z 口径差异**：`ai_event` 于 `12/03 02:44Z/03:05Z` 读取接口为 `32` 款（14 chat + 18 video），官网 `/models` 为 `36` 行（官网多出 `glm-5.2` 与 3 款 `MiniMax`），仅记录差异不推断下线；`Max $99` 仅官网列出。
 - **OpenDesign Go 窗口**：受 `5h` 与 `7d` 双窗口限制（Flash 1017 `$10/5h`·`$30/7d`；Flash Eco `$18/5h`·`$55/7d`），站内与 API 共用额度。
 

@@ -32,8 +32,7 @@
 
 | 日期（2026） | 平台 | 事件与条款 |
 | :--- | :--- | :--- |
-| **12/10 00:00（北京）** | **腾讯云 TokenHub / CloudBase** | 下线 4 个旧版 DeepSeek V4 Flash 原厂直供 ID，推荐迁往 `deepseek/deepseek-flash`（1017） |
-| **12/11** | **Qoder Service Accounts** | [官方退役通知](https://docs.qoder.com/release-notes/model-retirement-notice)仅 Service Accounts 的旧模型及 Performance 模型档退役，客户端相应项目此前已退役；须手动切换，不是订阅档停售 |
+| **12/11（今日生效）** | **Qoder Service Accounts** | [官方退役通知](https://docs.qoder.com/release-notes/model-retirement-notice)仅 Service Accounts 的旧模型及 Performance 模型档退役，客户端相应项目此前已退役；须手动切换，不是订阅档停售 |
 | **12/08 01:00 至 12/13 00:00（北京）** | **Qoder 国际版 MiniMax M4** | [活动规则](https://docs.qoder.com/events/minimax-m4-discount)：新注册试用及个人付费 Lite / Pro / Pro+ / Ultra 共享跨客户端的每日免费额度（0×，未公布数量），北京零点重置。用尽后须有 Credits 才能按 0.16× 继续；非试用 Free、Teams、Enterprise 无免费池 |
 | **12/14** | **GitHub Copilot** | [官方公告](https://blog.github.com/changelog/2026-11-13-upcoming-deprecation-of-selected-github-copilot-models-in-december/)下线 Fable 5 / Haiku 4.5 / Gemini 3.8 Flash / Argon / Grok 4.6 / Kimi K3（个人年付保留 Haiku 4.5） |
 | **12/15 12:00（北京）** | **腾讯云个人 Token Plan** | 12/04 起指定模型积分折扣结束：通用/Hy 版 Hy4 5 折、Hy4 Flash 8.8 折；通用版托管 1017 3 折等（原厂直供 1017 不参与） |
@@ -51,6 +50,7 @@
 
 | 日期（2026） | 事件 |
 | :--- | :--- |
+| **12/10 00:00（北京）** | 腾讯云 TokenHub / CloudBase 下线 4 个旧版 DeepSeek V4 Flash 原厂直供 ID（迁往 `deepseek/deepseek-flash`） |
 | **10/20 起当周** | [OpenDesign Motion Week](https://x.com/OpenDesignHQ/status/2112515534810173854)：DS V4.1 Flash 1017 历史全日谷价活动，不另赠额度；残留定价页文案不代表仍有效，[FAQ](https://open-design.ai/help/faq/)明确常态全天固定费率。 |
 | **11/09** | 阿里云百炼 Token Plan 个人版调价 / 加量生效 |
 | **11/21 18:00** | OpenDesign 黑五加码开始 |
