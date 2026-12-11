@@ -135,15 +135,15 @@
 
 | 档位 | 月价（均另加 `+ processing fee`） | 额度 | 请求估算 | 模型范围 |
 | :--- | ---: | :--- | ---: | :--- |
-| **GO** | $1 | $10（优惠后 ~$15） | ≈9K | 开源 + 精选闭源；官方含 API access with credits；⚠️ 仅 `Limited usage analytics` |
-| **GOAT** | $10 | 最高 $100 | ≈75K | + Ling 3.1 Flash / DS-V4.1-Flash / GLM-5.3 Flash 各 $100；**新增 API 访问** |
+| **GO** | $1 | $10（优惠后 ~$15） | ≈9K | 开源 + 精选闭源；[Provider API](https://commandcode.ai/docs/provider) 只用额外 Credits，不扣此档月池；⚠️ 仅 `Limited usage analytics` |
+| **GOAT** | $10 | 最高 $100 | ≈75K | + Ling 3.1 Flash / DS-V4.1-Flash / GLM-5.3 Flash 各 $100；**Provider API 按本档 Credits 及模型权限计量** |
 | **Pro** | $20 | $110 | ≈100K | **解锁全部旗舰 + Claude Opus 4.8** |
 | **Max** | $100 | $150（优惠后 ~$300） | ≈219K | 全部模型 + 更高速率 + 优先支持 |
 | **Max 10× / 20×** | $100 / $200 | $150 / $300 | ≈219K / 437K | 速率限制更高 |
 | **MOAT** | $10/月 或 $60/年 | PAYG 折扣会员 | — | `GLM-5.3 Flash` 70% off、`GLM-5.3` 65% off、`DS V4.1 Flash` 60% off（`12/11` 核实，原 `Provider API $15` 已下线） |
 | **Teams** | $40 | 共享额度池 | ≈35K/月 | 团队协作 + API + 优先支持 |
 
-- 免费：Glyph Cluster、Flint（各 up to 1,000 req/天）。
+- [Provider API 免费模型](https://commandcode.ai/docs/provider)：Glyph Cluster、Flint 1.1 各上限 `1,000 次/日`；SubQ Savant 1.4 上限 `2,000 次/日`，至 **12/13 08:00（北京）**；Muse Ember 1.1 免费路由 `meta/muse-ember-1.1:free` 不扣点数、无每日请求上限，至 **12/15**（未公布具体时刻与时区）。无日限不等于不限速；限免不计为 GO 套餐权益，未复测实际扣费或该路由 ZDR。
 - ⚠️ **实测提醒与 `12/08` Terms 法律条款核实（`72 → 63 / C 级`）**：
   1. **Terms 推翻高倍杠杆宣传**：`commandcode.ai/terms` 明文写明 **订阅最多只保证 `1:1` API 额度**（*"do not guarantee any ratio greater than 1:1"*），所有额外/促销/赠额（Additional Credits）**按“售完即止”提供，公司可随时不经通知削减、撤销或使其过期**。
   2. **“不退款、不结转” vs “永不过期”口径打架**：Terms 明确 `All fees are final, non-refundable` 且 **`unused credits and capacity do not roll over to any subsequent period`**（未用订阅月额度随账单周期清零，仅部分额外 Top-Up 说明称不随周期过期）。
@@ -240,6 +240,8 @@
 **复核 2026-12-07 01:13** ｜ 数据源：`api.openkodo.dev/api/public/plans`（`12/07 01:13` 实时拉取；`allowances_enforced: true`、`plan_promo: Max 20% off` 至 `12/31`）及实测 API 扣费。
 
 **计量**：套餐内按月度池 + **`model_allowances` 单模型硬上限** + 隐含暗倍率扣减（`round(单次基准费用 × 倍率)`）；超单模型上限或无权限直接返回 `402 wallet_required`；全部 `24` 款视频不计入套餐。
+
+> **12/11 核对官方生效口径**：[12 月计费条款](https://openkodo.ai/docs/billing#changes-in-december-2026)载明，视频自 **12/06** 起所有账户只扣钱包；图像改扣钱包，以及 DeepSeek V4 Pro、GLM-5.3 FlashX、GPT / Claude 旗舰月上限下调，对老订户在 **12/12（含）以后首次续费**时生效。条款未给时刻和时区，不替代下方历史实测。
 
 | 套餐 | 月付 | 年付 | 月度池 | 5h 上限 | 周上限 | Key | 并发 | 模型限制（`12/07` 实测） |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | :--- |

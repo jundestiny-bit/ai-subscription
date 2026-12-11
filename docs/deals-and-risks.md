@@ -10,9 +10,9 @@
 </div>
 
 > [!IMPORTANT]
-> **12 月窗口与风控速报（截至 2026-12-09）**
+> **12 月窗口与风控速报（截至 2026-12-11）**
 > - ⚠️ **避坑与降级提示**：`12/08` 重算后 `OpenCode Go (85)` 领跑 A 级（暂无 S 级）；**CommandCode（`63` C 级）**Terms 只保 `1:1`/不结转；**FreeBuff（`58`）/ DeepAI（`56`）/ OpenKodo（🚫 `43` 款但限额未松动）**入避坑；**Chutes.ai** 停月付订阅。
-> - 🟢 **近期节点**：**今天 `12/09 12:00`** DMXAPI 5 折 / Together AI 下线两款 Serverless · **明天 `12/10`** 腾讯云旧 Flash 4 ID 下线 · `12/15 12:00` 腾讯云折抵 · `12/25` CodingPass 早鸟（已扩至 `15/22/27` 款）· `12/31` Copilot Fusion / Hy4。
+> - 🟢 **近期节点**：`12/12` 起 OpenKodo 老订户首续按新规 · `12/13 00:00` Qoder 国际 M4 免费池截止 · `12/13 08:00` CommandCode SubQ 限免截止 · `12/15 12:00` 腾讯云折抵 · `12/18 20:00` Kimi Code 两个旧别名下线（所列时刻均为北京）· `12/25` CodingPass 早鸟截止。
 
 <details>
 <summary><b>🔎 展开查看：已过期窗口归档与风控核验边界</b></summary>
@@ -33,9 +33,13 @@
 | 日期（2026） | 平台 | 事件与条款 |
 | :--- | :--- | :--- |
 | **12/11（今日生效）** | **Qoder Service Accounts** | [官方退役通知](https://docs.qoder.com/release-notes/model-retirement-notice)仅 Service Accounts 的旧模型及 Performance 模型档退役，客户端相应项目此前已退役；须手动切换，不是订阅档停售 |
+| **首续 ≥ 12/12** | **OpenKodo 老订户** | [官方计费条款](https://openkodo.ai/docs/billing#changes-in-december-2026)：图片改钱包、指定模型下调月上限；视频已于 12/06 对所有账户改为仅钱包 |
 | **12/08 01:00 至 12/13 00:00（北京）** | **Qoder 国际版 MiniMax M4** | [活动规则](https://docs.qoder.com/events/minimax-m4-discount)：新注册试用及个人付费 Lite / Pro / Pro+ / Ultra 共享跨客户端的每日免费额度（0×，未公布数量），北京零点重置。用尽后须有 Credits 才能按 0.16× 继续；非试用 Free、Teams、Enterprise 无免费池 |
+| **12/13 08:00（北京）** | **CommandCode Provider API · SubQ** | [官方文档](https://commandcode.ai/docs/provider)：Savant 1.4 限免截止，最多 `2,000 次/日`；不是 OpenKodo 同模型活动 |
 | **12/14** | **GitHub Copilot** | [官方公告](https://blog.github.com/changelog/2026-11-13-upcoming-deprecation-of-selected-github-copilot-models-in-december/)下线 Fable 5 / Haiku 4.5 / Gemini 3.8 Flash / Argon / Grok 4.6 / Kimi K3（个人年付保留 Haiku 4.5） |
 | **12/15 12:00（北京）** | **腾讯云个人 Token Plan** | 12/04 起指定模型积分折扣结束：通用/Hy 版 Hy4 5 折、Hy4 Flash 8.8 折；通用版托管 1017 3 折等（原厂直供 1017 不参与） |
+| **12/15（时刻 / 时区未公布）** | **CommandCode Provider API · Ember** | [官方文档](https://commandcode.ai/docs/provider)：Muse Ember 1.1 免费路由不扣点数、无每日请求上限；不等于不限速 |
+| **12/18 20:00（北京）** | **Kimi Code Plan** | [官方模型公告](https://www.kimi.com/code/docs/kimi-code/models.html)：`k3` / `k3-256k` 下线，可切至 `k3.1-pro` 或其他可用模型；不外推到 Moonshot 公共 API |
 | **截至 12/22 00:00（北京）** | **OpenCode Go / Plus Step 5** | [官网套餐表](https://opencode.ai/console/go)单模型月等效 `$60/$180`、5h 约 `1,700/5,110` 次，仍扣共享额度；[活动公告](https://x.com/StepFun_ai/status/2129999710362718286)，活动后额度未公布 |
 | **12/25** | **CodingPass** | 早鸟价截止 |
 | **12/26** | **CodingPass** | 涨价生效：Go $10→$20、Plus $30→$40（+33.3%）、Studio $249→$299；此前订阅不中断即永久锁定 |
