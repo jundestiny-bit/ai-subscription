@@ -4,7 +4,7 @@
 
 **双轨独立追踪「海外 Coding Plan（12+2 家）」与「国内 Coding Plan / Token Plan（9 家）」真实定价、6 维客观评分与避坑红黑榜**
 
-[![Last Reviewed](https://img.shields.io/badge/数据复核-2026--12--10-2563eb?style=for-the-badge)](./changelog.md#2026-12-10-复核)
+[![Last Reviewed](https://img.shields.io/badge/数据复核-2026--12--11-2563eb?style=for-the-badge)](./changelog.md#2026-12-11-复核)
 [![Dual Track](https://img.shields.io/badge/双轨独立评分-海外12%2B2%20%7C%20国内9家-10b981?style=for-the-badge)](#️-双轨评判体系说明为什么国内外不混评)
 [![Avoid Pitfalls](https://img.shields.io/badge/避坑专栏-缩水与暗倍率预警-dc2626?style=for-the-badge)](./docs/coding-plans.md#三-避坑--缩水--低性价比警示专区)
 
@@ -13,10 +13,10 @@
 </div>
 
 > [!IMPORTANT]
-> **2026-12-10 核心速报**（逐项实查与扣分明细见 [changelog.md](./changelog.md#2026-12-10-复核)）
-> - 🌍 **海外 12+2 家（满分 100 · 暂无 S 级）**：`OpenCode Go (85)` 领跑 A 级（另新增按量 `DS Flash Ultra Fast`、Google AI Ultra 试点至 `2027/01/09`，均不计入 Go）> `Ollama (82)` = `Atlas (82)` = `Kilo (82)` > `Synthetic (80)`；`OpenDesign (78)` / `NanoGPT (76)` / `CodingPass (73, 扩容至 15/22/27 款)` 居 B 级；`CommandCode (63)` 降 C 级；**OpenKodo (`45` 款 · 🚫 清零)** 新增 `subq-savant-1.4` 限免至 `12/13` 及 `muse-ember-1.1` `12/10` 实测仍 `0 micros`，核心砍额与暗倍率无松动。
+> **2026-12-11 核心速报**（逐项实查与扣分明细见 [changelog.md](./changelog.md#2026-12-11-复核)）
+> - 🌍 **海外 12+2 家（满分 100 · 暂无 S 级）**：`OpenCode Go (85)` 领跑 A 级 > `Ollama (82)` = `Atlas (82)` = `Kilo (82)` > `Synthetic (80)`；`OpenDesign (78)` / `NanoGPT (76)` / `CodingPass (73, 扩容至 15/22/27 款)` 居 B 级；`CommandCode (63)` 降 C 级；**OpenKodo (`46` 款 · 🚫 清零)** `12/10–12/11` 实测 GPT 下放 Go 复发 **`5.88×–10.00×` 阴阳账单**、`gpt-6-luna` 恢复可用但 **`4.96×`**、`subq-savant-1.4` 接口已改标 **`$0.10/$0.50`**（实测暂仍 `0 micros`）。
 > - 🇨🇳 **国内 9 家独立体系（满分 100 · 含 IDE 配套加分）**：`智谱 GLM (85)` 领跑（`GLM-5.4` 系数降至 `4.6/1.1/16` 等效 `1.5×`）> `阿里云百炼 (84)` = `小米 MiMo (84, 无5h限流+夜间0.8×)` > `腾讯云 (79, CodeBuddy+WorkBuddy 满生态)` = `阶跃 Step (79)` > `Kimi Code (78)` > `火山方舟 (77, Trae CN 有免费档)` > `MiniMax (75)` > `百度千帆 (70)`。
-> - 🟢 **近期重要窗口**：**今日 `12/10 00:00`** 腾讯云下线 4 个旧版 DS Flash ID · **`12/11`** [Qoder Service Accounts](https://docs.qoder.com/release-notes/model-retirement-notice) 下线旧档 · **`12/13`** Qoder Intl M4 免费池 & OpenKodo `subq-savant-1.4` 限免截止 · `12/15 12:00` 腾讯云个人折抵 · `12/25` CodingPass 涨价截止。
+> - 🟢 **近期重要窗口**：**今日 `12/11`** [Qoder Service Accounts](https://docs.qoder.com/release-notes/model-retirement-notice) 下线旧档/模型 · **`12/13`** Qoder Intl M4 免费池 & OpenKodo SubQ 窗口截止 · `12/15 12:00` 腾讯云个人折抵 · `12/25` CodingPass 涨价截止 · `12/31` Copilot Fusion 30% off / 腾讯云 Hy4。
 
 ---
 

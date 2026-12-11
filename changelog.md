@@ -4,6 +4,15 @@
 
 ---
 
+## 2026-12-11 复核
+
+| 平台 / 模块 | 时间戳 / 来源 | 本轮真实变化 | 影响 |
+| :--- | :--- | :--- | :--- |
+| **OpenKodo（维持 `46` 款 · 🚫 不推荐）** | `2026-12-11 10:08`（[api/public/plans](https://api.openkodo.dev/api/public/plans) + 真实 Key 实测） | ① **`subq-savant-1.4`** 接口标价已于 `12/10 21:54` / `12/11 01:17` 从 `0/0/0` 改标 **`$0.10 / $0.50 / $0.01`**，但 `12/11 10:08` 实测 `123 tokens` 暂仍返回 `used=0`；② **`gpt-6-luna`** 从 `404` 恢复可用，实测 `4,392` 入（`4,224` 缓存）+ `9` 出，理论 `63.54 μ$` 实扣 **`315 μ$`（`4.96×` 暗倍率）**；③ **`muse-ember-1.1`** 实测仍 `0 micros` | 标价与实际扣费持续不一致，仍 🚫 不推荐购买，[openkodo-models.md](./openkodo-models.md) 已同步 |
+| **Qoder International** | `2026-12-11`（[退役公告](https://docs.qoder.com/release-notes/model-retirement-notice)） | 今日 `12/11` 正式按公告停服 Service Accounts 旧档及 `Qwen3.7 / GLM-5.2 / MiniMax-M2.7, M3` 等旧模型 | 不自动切换，需手动改用可用替代模型 |
+
+---
+
 ## 2026-12-10 复核
 
 | 平台 / 模块 | 时间戳 / 来源 | 本轮真实变化 | 影响 |
