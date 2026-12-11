@@ -131,7 +131,7 @@
 
 ### 2.5 CommandCode（commandcode.ai）—「激进低价 + 充值结转」⭐ 3.5★（`63 / 3.2★ · C 级/观察`）
 
-**复核 2026-12-08（v1.93.5 + Terms `2026-10-29` 原文核实）** ｜ 计量：官网宣传月度美元额度 + 超额充值，实查官网 Terms 后发现多项条款与宣传页存在实质落差；全档均加 **`+ processing fee`**、GO `$1` 仅 **`Limited usage analytics`**（`24h` 滚动窗）。
+**复核 2026-12-11（commandcode.ai/pricing + Terms `2026-10-29` 原文核实）** ｜ 计量：官网宣传月度美元额度 + 超额充值，实查官网 Terms 后发现多项条款与宣传页存在实质落差；全档均加 **`+ processing fee`**、GO `$1` 仅 **`Limited usage analytics`**（`24h` 滚动窗）。
 
 | 档位 | 月价（均另加 `+ processing fee`） | 额度 | 请求估算 | 模型范围 |
 | :--- | ---: | :--- | ---: | :--- |
@@ -140,8 +140,7 @@
 | **Pro** | $20 | $110 | ≈100K | **解锁全部旗舰 + Claude Opus 4.8** |
 | **Max** | $100 | $150（优惠后 ~$300） | ≈219K | 全部模型 + 更高速率 + 优先支持 |
 | **Max 10× / 20×** | $100 / $200 | $150 / $300 | ≈219K / 437K | 速率限制更高 |
-| **MOAT** | $10/月 或 $60/年 | 按模型分配 | — | 年付档 |
-| ~~Provider API~~ | ~~$15~~ | 按量付费零加价 | — | **公开页已消失，现行 MOAT $10/月·$60/年，待核** |
+| **MOAT** | $10/月 或 $60/年 | PAYG 折扣会员 | — | `GLM-5.3 Flash` 70% off、`GLM-5.3` 65% off、`DS V4.1 Flash` 60% off（`12/11` 核实，原 `Provider API $15` 已下线） |
 | **Teams** | $40 | 共享额度池 | ≈35K/月 | 团队协作 + API + 优先支持 |
 
 - 免费：Glyph Cluster、Flint（各 up to 1,000 req/天）。
@@ -293,8 +292,8 @@
 | :--- | :---: | :--- | :--- | :--- | :--- |
 | **[Ollama Cloud](https://ollama.com/pricing)** | **82 / 4.1★** | **Free `$0`** · **Pro `$20/月`**（年付 `$200`）· **Max `$100/月`** · **Team `$500/月`**（`12/07` 官网实采） | 取消旧版 session/weekly 限额，改按**月度美元额度池**（Pro `$60` / Max `$300` / Team `$1,000`，`3×`/`2×` 杠杆），不结转；超额平滑切 PAYG；`Off-Peak`（非工作日 UTC 12–18 点及周末）**DS 4.1 Flash / V4 Pro 半价** | **严格 ZDR（美欧 NCP 托管，不记录不训练）** + 本地无限免费混合；覆盖 `GLM-5.4`、`DS 4.1 Flash/V4 Pro`、`Kimi K3.1 Pro`、`Ergo` 等 `26` 款开源模型 | 仅开源模型（无 Claude/GPT）；Pro 仅 **`3` 并发**（Max/Team `10` 并发）；Fast mode 尚在 `coming soon` |
 | **[Kilo Pass](https://kilo.ai/pricing)** | **82 / 4.1★** | **Starter `$19/月`** · **Pro `$49/月`** · **Expert `$199/月`** | 1:1 转为付费 credits + **连续订阅额外赠最高 40%–50% bonus**（如 `$19` 最高可用 `~$26.60`） | **无日/周/月速率限制**；通吃 Kilo IDE/CLI/Gateway 500+ 模型按官方刊例扣 | 收 **`5%` 手续费**；加赠呈月度阶梯爬坡，**每月赠额当月过期**，付费本金有效期 `12` 个月 |
-| **[Synthetic](https://synthetic.new/pricing)** | **80 / 4.0★** | **Go `$9/月`** · **Standard `$30/月`**（`12/08` 复核） | 周刷新主配额 + 渐进慢速再生（**每 `~202 分钟` / 3.4h 仅恢复 `+2%`**）+ 5× 并发；超额切 API 计费 | 专为编程 Agent 优化；含 Web Search API 与私有托管集群 | ⚠️ **隐私页实写最长 `14 天` 日志留存**（非绝对 0 秒 ZDR）；再生速率慢；Terms 页 JS 未公开实体；无闭源旗舰 |
-| **[NanoGPT Pro](https://nano-gpt.com/subscription)** | **76 / 3.8★** | **Pro `$12/月`**（原 `$8/月` 已调价） | 每周 **60M 输入 token** 开源模型池 + 每日 100 张图 + 其它文本模型 5% 折扣 | 周配额总量较大，支持法币/加密货币免门槛支付 | ⚠️ **`Cached input counts in full`**（缓存输入全额吃额度）；**`17` 款模型按 `2×` 双倍消耗**；**手动指定特定供应商自动切回 PAYG**；无闭源旗舰 |
+| **[Synthetic](https://synthetic.new/pricing)** | **80 / 4.0★** | **Go `$9/月`** · **Standard `$30/月`** · **Big `$90/月`** · **Bigger `$300/月`**（`12/11` 复核） | 周刷新主配额 + 渐进慢速再生（**每 `~202 分钟` / 3.4h 仅恢复 `+2%`**）+ 5× 并发；超额切 API 计费 | 专为编程 Agent 优化；含 Web Search API 与私有托管集群 | ⚠️ **隐私页实写最长 `14 天` 日志留存**（非绝对 0 秒 ZDR）；再生速率慢；Terms 页 JS 未公开实体；无闭源旗舰 |
+| **[NanoGPT Pro](https://nano-gpt.com/subscription)** | **76 / 3.8★** | **Pro `$12/月`**（原 `$8/月` 已调价，`12/11` 复核） | 每周 **60M 输入 token** 开源模型池 + 每日 100 张图 + 其它文本模型 5% 折扣 | 周配额总量较大，支持法币/加密货币免门槛支付 | ⚠️ **`Cached input counts in full`**（缓存输入全额吃额度）；**`17` 款模型按 `2×` 双倍消耗**（含 `GLM 5~5.4` / `DS V4 Pro` / `MiniMax M4` / `Tencent Hy4` / `Kimi K2.7 Code`）；**手动指定特定供应商自动切回 PAYG**；无闭源旗舰 |
 | ~~**[Chutes.ai](https://chutes.ai/pricing)**~~ | **— / ⚫ 停售**<br/><sub>(原 75)</sub> | ~~Plus `$10` / Pro `$20`~~ → **纯 PAYG** | **已停止全部月付订阅制**：官网已改标 *“Pay per token. No subscription, no minimum, no markup.”* + GPU 按秒计费 | 仍保留 TEE 硬件级隐私去中心化按量推理 | 已无固定月费订阅套餐，移出订阅榜（仍可作按量备用源） |
 
 ### 4.1 Ollama Cloud（ollama.com）— 套餐详表与 Coding 客户端兼容

@@ -10,6 +10,7 @@
 | :--- | :--- | :--- | :--- |
 | **OpenKodo（维持 `46` 款 · 🚫 不推荐）** | `2026-12-11 10:08`（[api/public/plans](https://api.openkodo.dev/api/public/plans) + 真实 Key 实测） | ① **`subq-savant-1.4`** 接口标价已于 `12/10 21:54` / `12/11 01:17` 从 `0/0/0` 改标 **`$0.10 / $0.50 / $0.01`**，但 `12/11 10:08` 实测 `123 tokens` 暂仍返回 `used=0`；② **`gpt-6-luna`** 从 `404` 恢复可用，实测 `4,392` 入（`4,224` 缓存）+ `9` 出，理论 `63.54 μ$` 实扣 **`315 μ$`（`4.96×` 暗倍率）**；③ **`muse-ember-1.1`** 实测仍 `0 micros` | 标价与实际扣费持续不一致，仍 🚫 不推荐购买，[openkodo-models.md](./openkodo-models.md) 已同步 |
 | **Qoder International** | `2026-12-11`（[退役公告](https://docs.qoder.com/release-notes/model-retirement-notice)） | 今日 `12/11` 正式按公告停服 Service Accounts 旧档及 `Qwen3.7 / GLM-5.2 / MiniMax-M2.7, M3` 等旧模型 | 不自动切换，需手动改用可用替代模型 |
+| **Synthetic / NanoGPT / Z.ai / CommandCode** | `2026-12-11`（各官网实时核对） | ① **Synthetic** 补全 `Big $90`、`Bigger $300` 两档；② **Z.ai / 智谱** 纠偏积分半价规则为**非高峰时段半价**（高峰为工作日 `14:00–18:00 UTC+8`）并补全海外 V3 `Lite $18 / Pro $80 / Max $168`；③ **CommandCode** 核实 `MOAT` 为 PAYG 折扣会员；④ **NanoGPT Pro** `$12/月`、`60M/周` 与 `17` 款 `2×` 核实无变动 | 已同步更新 `docs/coding-plans.md` 与 `docs/ide-and-domestic.md` |
 
 ---
 
