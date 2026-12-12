@@ -1,6 +1,6 @@
 # 💻 编程工具 / 国内 Coding Plan & 免费额度速查
 
-![Last Reviewed](https://img.shields.io/badge/数据复核-2026--12--09-blue?style=flat-square)
+![Last Reviewed](https://img.shields.io/badge/数据复核-2026--12--12-blue?style=flat-square)
 ![Scope](https://img.shields.io/badge/覆盖范围-国际IDE%20%2B%20国内Coding%20Plan%20%2B%20免费额度-10b981?style=flat-square)
 
 > **快速跳转**：[↩ 返回首页](../README.md) · [1. 国际编程工具 / IDE 订阅](#1-国际编程工具--ide-订阅) · [2. 国内 Coding Plan 订阅](#2-国内-coding-plan-订阅独立-6-维评判体系--9-家主力) · [3. 订阅制免费额度速查](#3-订阅制免费额度速查)
@@ -9,16 +9,16 @@
 
 ## 1. 国际编程工具 / IDE 订阅
 
-**复核 2026-12-07 ｜ Cursor 已更名 Grok Build（12/07 切换 `@Build`）；Copilot `12/14` 下线 6 款模型；Qoder Service Accounts `12/11` 下线旧模型与 Performance 模型档（客户端已先行下线）**
+**12/12 补充 Copilot、Kiro · 原复核 2026-12-07 ｜ Cursor 已更名 Grok Build（12/07 切换 `@Build`）；Copilot `12/14` 下线 6 款模型；Qoder Service Accounts `12/11` 下线旧模型与 Performance 模型档（客户端已先行下线）**
 
 | 平台 | 价格 / 活动 | 备注 |
 | :--- | :--- | :--- |
-| **GitHub Copilot** | Free $0（2,000 次补全）；Pro $10；Pro+ $39；Max $100；Business $19；Enterprise $39；**Copilot Fusion 模型费用 30% off 已延长至 12/31**（官方文档 11.29 复核） | 订阅无黑五降价；GitHub Enterprise 自 11/04 起含 Copilot；网传优惠码不可信；**[12/14 下线 6 款模型](https://blog.github.com/changelog/2026-11-13-upcoming-deprecation-of-selected-github-copilot-models-in-december/)**：Fable 5 / Haiku 4.5 / Gemini 3.8 Flash / Argon / Grok 4.6 / Kimi K3（个人年付保留 Haiku 4.5，Argon 建议换 Carbon） |
+| **GitHub Copilot** | Free $0（2,000 次补全）；Pro $10；Pro+ $39；Max $100；Business $19；Enterprise $39；**Copilot Fusion 模型费用 30% off 已延长至 12/31**（官方文档 11.29 复核） | [GPT-6.3 Astra](https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/) 分批开放给 Pro+ / Max / Business / Enterprise，**不含 Pro**；组织可限制，手选模型不享 [Fusion 折扣](https://docs.github.com/en/copilot/concepts/models/copilot-fusion#billing-for-copilot-fusion)；GitHub Enterprise 自 11/04 起含 Copilot；网传优惠码不可信；**[12/14 下线 6 款模型](https://blog.github.com/changelog/2026-11-13-upcoming-deprecation-of-selected-github-copilot-models-in-december/)**：Fable 5 / Haiku 4.5 / Gemini 3.8 Flash / Argon / Grok 4.6 / Kimi K3（个人年付保留 Haiku 4.5，Argon 建议换 Carbon） |
 | **Grok Build（原 Cursor）** | 标准月付 / 年付；**X Subscription 价格待核** | **11/30 官宣更名为 Grok Build**；**12/07 起** GitHub/Slack/Linear/Jira 集成提及由 `@Cursor` 改用 `@Build`，CLI/API `agent` 保持可用 |
 | **Windsurf / Codeium** | Free $0；Pro $20；Max $200；Teams $80 + $40/席 | 券站称 5 折未验证 |
 | **JetBrains** | 券站称 25% / 20% off | 官方无 2026 黑五公告 |
 | **Amazon Q Developer** | Free：50 agentic requests/月 + 1,000 行 Java 转换；Pro **$19/用户/月**，4,000 行/月 | **非整体停售，而是分功能生命周期**：IDE 插件 `2026-05-15` 停新注册、`2027-04-30` 停支持；GitHub App `2026-11-18` 停新安装、`2027-01-30` 停支持；新团队勿列为首选 |
-| **AWS Kiro** | Free **$0**（**50 credits/月**，免绑卡）；Pro **$20**/月（1,000 credits）；Pro+ **$40**（2,000）；Pro Max **$100**（5,000）；Power **$200**（10,000）；Teams **$20/席·月**（2 席起共享池，500 credits/席，加购 `$0.04/credit`）；**首升 Pro 送当月剩余免费 + 500 trial credits**（12 个月内有效） | [kiro.dev/pricing](https://kiro.dev/pricing/) 12/02 复核；支持按秒折算升级；含开源权重模型与限量 Claude Sonnet；AWS 官方建议 Amazon Q IDE 新用户看此工具 |
+| **AWS Kiro** | Free **$0**（**50 credits/月**，免绑卡）；Pro **$20**/月（1,000 credits）；Pro+ **$40**（2,000）；Pro Max **$100**（5,000）；Power **$200**（10,000）；Teams **$20/席·月**（2 席起共享池，500 credits/席，加购 `$0.04/credit`）；**首升 Pro 送当月剩余免费 + 500 trial credits**（12 个月内有效） | [kiro.dev/pricing](https://kiro.dev/pricing/) 12/02 复核；支持按秒折算升级；含开源权重模型与限量 Claude Sonnet；[12/09 Ergo 预览](https://kiro.dev/changelog/models/)扩至法兰克福企业配置，须管理员启用，`1.2×` credits，全球推理可在欧盟外处理 |
 | **TypingMind（BYOK 客户端）** | 官网当前标 **Lifetime 买断 50% off**；Cyber Week 码 `BLACKFRIDAY2026` 曾享 6 折（原 $198 → 约 **$79**，截止以结账页为准） | 纯 BYOK 多模型前端（支持 GPT / Claude / Gemini / DeepSeek + MCP / Artifacts / Canvas + 本地缓存省 90%），**不含 API token 额度** |
 | **Tabnine** | 未公开 | 定价页已跳转 Tricentis，需联系销售；不训练、不保留代码 |
 | **Cline** | **开源免费**，只付推理 credits | Enterprise 定制；BYOK，ZDR 取决于上游 |
@@ -49,7 +49,7 @@
 | **4** | **腾讯云 Token Plan** | **B+** | **79** | 19 | 17 | 15 | 10 | 8 | 10 | [个人版套餐](https://cloud.tencent.com/document/product/1823/130060/)：通用版 `¥39/99/299/599`（`780/1,980/5,980/11,980` 积分/订阅月），Hy 版 `¥28/78/238/468`（`560/1,560/4,760/9,360` 积分/订阅月）；**限 1 个套餐 Key**；Buddy IDE / 工作台配套加分不代表 TokenHub 与会员积分互通 |
 | **5** | **阶跃星辰 Step Plan** | **B+** | **79** | 21 | 17 | 16 | 12 | 7 | 6 | `1元 = 1M Credit` 月池：`Plus ¥99 (1,600M)` · `Pro ¥199 (8,000M)` · `Max ¥399 (20,000M)`（季/年折）；原 `Mini` 与 `¥699` 停新购；加油包 `¥49/¥99`（30 天）；无重度自研 IDE |
 | **6** | **Kimi Code（Coding Plan）** | **B+** | **78** | 18 | 17 | 17 | 12 | 7 | 7 | `Go ¥49`（**不含 Kimi Code**）· **`Plus ¥99`**（年 `¥948`，国际 `~$19`）· `Pro ¥199` · `Max ¥699` · `Ultra ¥1,399`（`28×` Agent、4 并发）；取消周限改 `5h + 共享月池`；配原生 Kimi Code 工具 |
-| **7** | **火山引擎方舟 Coding Plan** | **B** | **77** | 19 | 17 | 13 | 12 | 7 | 9 | `Lite ¥49`（首月 `¥9.9`，`5h 1,200 / 月 18K` 次）· `Pro ¥200`（首月 `¥49.9`，`5h 6K / 周 45K / 月 90K` 次）；**实测第三方按倍率扣减**；配 **字节 TRAE CN（有免费档，另有付费档）** 强生态加分 |
+| **7** | **火山引擎方舟 Coding Plan** | **B** | **77** | 19 | 17 | 13 | 12 | 7 | 9 | `Lite ¥49`（首月 `¥9.9`，`5h 1,200 / 月 18K` 次）· `Pro ¥200`（首月 `¥49.9`，`5h 6K / 周 45K / 月 90K` 次）；**第三方倍率为历史实测，现行活动见下表**；配 **字节 TRAE CN（有免费档，另有付费档）** 强生态加分 |
 | **8** | **MiniMax M Plan** | **B** | **75** | 17 | 17 | 15 | 12 | 7 | 7 | 全模态按 Token：海外 `Go $22`（`1×`）· `Explore $55`（`3×`）· `Build $132`（`7.5×`）· `Scale $200`（`11.5×`，**无 5h 限**）；国内 `Go ¥49/月起`（其余人民币 `🔍 待核`）；配 `MiniMax Code` 多端 |
 | **9** | **百度千帆 Token Plan** | **B-** | **70** | 18 | 15 | 12 | 11 | 6 | 8 | 旧 Coding Plan 停新购；新版 `Mini ¥4.9` · `Lite ¥39–40`（首月 `¥19.9`，`~11.5K` 积分）· `Pro ~¥99.9` · `Max ~¥299.9`（Token+积分双轨）；配 **文心快码 Comate（标准永久免费）** 加分 |
 
@@ -65,7 +65,7 @@
 | **腾讯云 Token Plan** | **通用版 `Hy4 / GLM / Kimi` 旗舰**：[个人积分活动](https://cloud.tencent.com/document/product/1823/140042) `12/04 00:00–12/15 12:00（北京）`：Hy4 **5 折**、Kimi K3.1 Pro **6.5 折**、Step 5 **5.5 折**；Hy 版仅含混元系 | **通用版主力托管模型**：按各模型 [积分抵扣表](https://cloud.tencent.com/document/product/1823/133811)扣套餐积分，非固定 Token 总量 | **`Hy4 Flash`（8.8 折）/ 托管 `deepseek-v4.1-flash-1017`（3 折）**：仅适用活动所列路由，原厂直供 `deepseek/deepseek-flash` 不参与托管 3 折 | [迁移公告](https://cloud.tencent.com/announce/detail/2568)：`12/10 00:00（北京）` TokenHub / CloudBase 下线 4 个旧原厂直供 Flash ID，符合条件方自动切至 `deepseek/deepseek-flash`；新模型每百万未缓存输入 / 输出 / 缓存读分别扣空闲 `20/80/0.4`、高峰 `40/160/0.8` 积分，非现金单价 |
 | **阶跃星辰 Step Plan** | **`Step 5`（1M 上下文）**：统一从月池 Credit 扣减（`1元=1M`），但**工作日 `09:00–12:00`、`14:00–18:00` 高峰按低谷 `2×` 扣减** | **`Step 5 Preview` / 常规主力档**：同月池计费，分时规则同 `Step 5`（高峰 `2×`、其余时段 `1×`） | **轻量 / 低谷时段调用**：非高峰时段全天按 `1×` 标准扣减，无独立周硬帽 | 原 `Mini` 与 `¥699` 停新购；当期未用 Credit 清零不结转，用尽需购 `¥49/¥99` 加油包 |
 | **Kimi Code（Coding Plan）** | **`Kimi K3.1 Pro / Agent 旗舰`**：`Go ¥49` **不可用**；`Plus ¥99` 起解锁，高并发与长 Agent 链路需 `Max ¥699 / Ultra ¥1,399`（`28×` Agent 额度） | **`Kimi K3 / K3 256K / K2.8 Preview / K2.7 Code Highspeed`**：同享月度额度池 + **5 小时滚动频率窗口**（新版已取消周限额）；[官方模型公告](https://www.kimi.com/code/docs/kimi-code/models.html)：`k3` / `k3-256k` 于 **12/18 20:00（北京）**从 Kimi Code Plan 下线，切至 `k3.1-pro` 或其他可用模型；不外推至 Moonshot 公共 API | **轻量 / 普通对话档**：同月池计费；如只需网页基础对话可选 `Go ¥49` | 高档 `Ultra` 限 `4` 并发；无周限但 `5h` 滚动窗连续高并发仍会触发频控 |
-| **火山引擎方舟 Coding Plan** | **第三方旗舰（`GLM / Kimi K3.1 / MiniMax`）**：社区实测按 **`5×` 请求倍率**扣减（Pro 5h `6,000` 次实跑仅相当于约 `1,200` 次） | **`DeepSeek V3/V4` 系列**：社区实测按 **`2×` 请求倍率**扣减，适合主力重构 | **`Doubao-Seed / Doubao-Seed-Code`**：**`1×` 基准倍率**，跑满标称 `5h 1,200 / 6,000` 次额度 | 官网只写总请求次数，**未公开精确模型倍率系数**；开 `Auto` 模式误触 `5×` 旗舰会光速撞 `5h` 墙 |
+| **火山引擎方舟 Coding Plan** | **第三方旗舰（`GLM / Kimi K3.1 / MiniMax`）**：社区历史实测按 **`5×` 请求倍率**扣减（Pro 5h `6,000` 次实跑仅相当于约 `1,200` 次） | **`DeepSeek V3/V4` 系列**：社区历史实测按 **`2×` 请求倍率**扣减 | **`Doubao-Seed / Doubao-Seed-Code`**：历史基准 **`1×`**，标称 `5h 1,200 / 6,000` 次额度 | [个人版活动](https://docs.volcengine.com/docs/ark/coding-plan-personal-model-discount?lang=zh)至 `2027/01/31`，GLM-5.4 / DeepSeek V4.1 Flash / Kimi K3.1 Pro 可用量分别相当于 Agent Plan `8 / 3 / 5` 折活动；不是固定请求倍率，左列历史值不代表当前额度 |
 | **MiniMax M Plan** | **`MiniMax-M4`（1M 上下文）+ `H3 Video`**：`Go` 档**不含 `H3 Video`**；`Explore/Build` 中 `M4` 与图像/视频仅计周额度（不计 `5h` 限） | **文本与常规多模态（图像/语音）**：`Go/Explore/Build` 其余模型同时计 `5h + 周` 双限 | **`M3.1-Flash` / 轻量文本**：`Scale $200` 档下**全模型无 `5h` 限制**，仅按周总量限制 | 多模态生视频/高清生图扣额远高于纯文本；国内除 `Go ¥49起` 外高档人民币售价待官方补全 |
 | **百度千帆 Token Plan** | **`GLM-5.3 / DeepSeek-V4-Pro`**：通过积分池共享抵扣；无单日/周硬性限额，可集中突击 | **`ERNIE-5.5-Flash-Preview` / 主力开源**：新上模型常配阶段性日间 5 折 / 夜间 2.5 折等窗口优惠 | **`DeepSeek-V4.1-Flash / GLM-5.3-Flash`**：夜间 `22:00–08:00` 与周末活动期可低至 `0.5–2` 折 | 必须用 Token Plan 专属 Key；非活动期常驻单价与首月大促价落差大，折扣规则非长期保证 |
 

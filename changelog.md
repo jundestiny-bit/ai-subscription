@@ -11,6 +11,9 @@
 | **ChatGPT Work / Codex** | `2026-12-12` 北京（[发布](https://openai.com/index/introducing-gpt-6-3-astra/) · [Business 额度](https://help.openai.com/en/articles/12003714-chatgpt-business-models-and-limits)） | GPT-6.3 Astra 分批开放；Business 同套餐 Standard 速度下随席用量约为 6.2 Astra 的 3 倍，购买点数后两款每 token 扣点相同；ChatGPT 登录的 Codex CLI 至少 `0.177.1` | 不等于 3 倍工作区点数或账户已开通，不混同直接 API |
 | **OpenCode Go** | `2026-12-12`（[赠送条款](https://opencode.ai/docs/console/go/#gift-go) · [v2.4.6](https://github.com/anomalyco/opencode/releases/tag/v2.4.6)） | 基础 Go 新增一次性赠送方案（`1 / 3 / 6 / 12` 个月）；TUI / Desktop `/usage` 可查已连接套餐的 5h、周、月窗口 | 赠送不是自动续费或 Go Plus / Teams 权益，账号资格待结账确认 |
 | **OpenKodo** | `2026-12-12`（[CLI](https://openkodo.ai/docs/cli#usage) · [用量 API](https://openkodo.ai/docs/api#subscription-usage-for-quota-plugins)） | 上线终端配额查询；CLI 与 API 对 5h/7d 重置口径不一致 | 不更改 `12/11` 模型实测、评级或账单记录；实际重置待核 |
+| **OpenCode Go / Teams** | `2026-12-12`（[套餐表](https://opencode.ai/console/go) · [计费](https://opencode.ai/docs/console/go/#billing-cycles)） | 目录 `30 → 31` 款；新增限时 Flash Fast，Go / Plus 月等效 `$20 / $80`；Teams 改为 1 席起 | 与标准版共用额度；Teams 按人独立计算 |
+| **CodingPass / GitHub Copilot** | `2026-12-12`（[CodingPass](https://codingpass.ai/changelog) · [Copilot](https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/)） | GPT-6.3 Astra：CodingPass 个人档 `15/22/27 → 15/22/28`，仅 Pro，团队套餐另支持；Copilot 开放给 Pro+、Max、Business、Enterprise | 不含 CodingPass Go / Plus 或 Copilot Pro；评分不变 |
+| **火山方舟 / Kiro** | `2026-12-12`（[Coding Plan](https://docs.volcengine.com/docs/ark/coding-plan-personal-model-discount?lang=zh) · [Agent Plan](https://docs.volcengine.com/docs/ark/agent-plan-personal-model-discount?lang=zh) · [Kiro](https://kiro.dev/changelog/models/)） | 补录 GLM-5.4 延期与 M4 活动截止日；Kiro 企业版法兰克福配置可由管理员启用 Ergo 预览 | 区分可用量折算与抵扣系数；Ergo 请求可在欧盟外处理 |
 
 ---
 
