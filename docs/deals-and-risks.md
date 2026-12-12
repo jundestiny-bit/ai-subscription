@@ -32,8 +32,9 @@
 
 | 日期（2026） | 平台 | 事件与条款 |
 | :--- | :--- | :--- |
-| **12/11（今日生效）** | **Qoder Service Accounts** | [官方退役通知](https://docs.qoder.com/release-notes/model-retirement-notice)仅 Service Accounts 的旧模型及 Performance 模型档退役，客户端相应项目此前已退役；须手动切换，不是订阅档停售 |
+| **12/11（已生效）** | **Qoder Service Accounts** | [官方退役通知](https://docs.qoder.com/release-notes/model-retirement-notice)仅 Service Accounts 的旧模型及 Performance 模型档退役，客户端相应项目此前已退役；须手动切换，不是订阅档停售 |
 | **首续 ≥ 12/12** | **OpenKodo 老订户** | [官方计费条款](https://openkodo.ai/docs/billing#changes-in-december-2026)：图片改钱包、指定模型下调月上限；视频已于 12/06 对所有账户改为仅钱包 |
+| **12/12（北京，分批推出）** | **ChatGPT Work / Codex** | [GPT-6.3 Astra 发布](https://openai.com/index/introducing-gpt-6-3-astra/)覆盖符合资格的 Plus / Pro / Business / Enterprise / Edu，不等于各账户同时可选；Business 须在同一工作区分别查看 Work 与 Codex 模型选择器，ChatGPT 登录的 Codex CLI 至少 `0.177.1` |
 | **12/08 01:00 至 12/13 00:00（北京）** | **Qoder 国际版 MiniMax M4** | [活动规则](https://docs.qoder.com/events/minimax-m4-discount)：新注册试用及个人付费 Lite / Pro / Pro+ / Ultra 共享跨客户端的每日免费额度（0×，未公布数量），北京零点重置。用尽后须有 Credits 才能按 0.16× 继续；非试用 Free、Teams、Enterprise 无免费池 |
 | **12/13 08:00（北京）** | **CommandCode Provider API · SubQ** | [官方文档](https://commandcode.ai/docs/provider)：Savant 1.4 限免截止，最多 `2,000 次/日`；不是 OpenKodo 同模型活动 |
 | **12/14** | **GitHub Copilot** | [官方公告](https://blog.github.com/changelog/2026-11-13-upcoming-deprecation-of-selected-github-copilot-models-in-december/)下线 Fable 5 / Haiku 4.5 / Gemini 3.8 Flash / Argon / Grok 4.6 / Kimi K3（个人年付保留 Haiku 4.5） |
@@ -44,10 +45,13 @@
 | **12/25** | **CodingPass** | 早鸟价截止 |
 | **12/26** | **CodingPass** | 涨价生效：Go $10→$20、Plus $30→$40（+33.3%）、Studio $249→$299；此前订阅不中断即永久锁定 |
 | **12/31** | **GitHub Copilot / 腾讯云** | **Copilot Fusion 模型费用 30% off** 结束；**腾讯云 TokenHub 旗舰 Hy4 按量 5 折**（23:59:59 北京）结束 |
+| **至 12/31** | **ChatGPT Business** | [官方额度说明](https://help.openai.com/en/articles/12003714-chatgpt-business-models-and-limits)：支持模型的 Work / Codex Fast 暂按 Standard 速率扣随席额度或工作区点数，适用 Standard / Premium 席位；另有新工作区每周随席额度翻倍，仅限 11/23–12/07 创建的工作区，Standard 的 5h 限制仍在，已有或重新激活工作区续费不触发翻倍 |
 | **至 2027/01/09** | **Google AI Ultra × OpenCode 等 7 个工具** | [Google 试点](https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/)：符合条件的个人 Ultra 付费订阅者通过 OAuth 共用一份独立月额度（未公布数量）；不含 Pro、家庭共享成员、Workspace，不是 OpenCode Go 权益或 API Key 余额。支持 Gemini 4 Neon / Hydrogen / Carbon 和 Gemini 3.5 Flash-Lite；按 Google 免费服务条款处理数据，不代表 ZDR。官方仅公布截止日期 |
 | **常年 / 待核** | **Z.ai GLM Coding Plan** | 季付 8 折 / 年付 7 折（11/30 官方确认）；GLM-5.4 已全量开放（1.5× GLM-5.3 额度） |
 | **常年** | **OpenKodo** | 年付「付 10 得 12」省 16.7%（Go $99 / Pro $199）；Pro 池 11/28 起已升至 $250 |
 | **已下线（12/07 确认）** | **Atlas Cloud** | 原「Get up to 20% extra credits when you top up」充值加赠文案已于 `12/07 21:15` 从官网撤下 |
+
+> **Business 额度要分别看**：同套餐、Standard 速度下，已有 Work / Codex 随席用量的 Business 席位，GPT-6.3 Astra 的**随席用量约为 6.2 Astra 的 3 倍**。用到购买的工作区点数后，两模型在 Standard 速度下**每 token 扣点相同**；不是总额度翻倍、固定请求数或直接 API 降价。[官方说明](https://help.openai.com/en/articles/12003714-chatgpt-business-models-and-limits)
 
 <details>
 <summary><b>🕒 展开查看：已结束或历史窗口对照</b></summary>

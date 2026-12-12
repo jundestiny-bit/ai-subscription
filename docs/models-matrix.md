@@ -25,7 +25,7 @@
 | **Claude Opus 5.5** | 旗舰池（Plus `$20` / Pro `$120`） | ❌ 未收录 | ❌ 纯开源（无 Claude） | 🚫 Go `402`；**Pro 上限暴砍 `-88%`（仅 `$25`）** | Plus `$200`（5h: `570` · Go 锁死不可用 · 4并发） | ❌ 未收录 | **CodingPass Plus（`$200` 池）**；OpenKodo Pro 仅 `$25` 远不如前者 |
 | **Claude Sonnet 5.5** | 旗舰池（Plus `$20` / Pro `$120`） | ❌ 未收录 | ❌ 纯开源（无 Claude） | 🚫 Go `402`；**Pro 上限暴砍 `-88%`（仅 `$25`）** | Go `$60` / Plus `$200`（5h: `342` / `1,140`） | ❌ 未收录 | **CodingPass**（Go `$60`/Plus `$200`）；OpenKodo 仅 `$25` |
 | **Claude Haiku 5.5** | 小档 `$15` / `$20`（Go 可用） | `$15` / `$60`（5h: `3,850` / `15,400`） | ❌ 纯开源（无 Claude） | ⚠️ `12/07` 回架即带 **`4.69×` 暗倍率**（`$0.47/$2.34`）；Go `$20`/Pro `$50` | Go `$60` / Plus `$200`（5h: `5,180` / `17,300`） | ❌ 未收录 | **CodingPass**（`$60` 池）· **OpenDesign Go** · **OpenCode Go** |
-| **GPT-6.2 Sol / Astra** | 旗舰池含 `GPT-6.2 Astra / Sol` | ❌ 仅 `GPT-6 Luna` | ❌ 仅 `gpt-oss:120b/20b` | 🚫 **Go 已被踢出（`402`）**；恢复 `7.2×` 原价；Pro `Astra` 仅 `$25`/`Sol` `$50` | Sol Plus `$200` · Astra Pro `$500` | ❌ 未收录 | **OpenDesign / CodingPass**（OpenKodo Go 已不可用、Pro 暴砍） |
+| **GPT-6.2 Sol / Astra** | 旗舰池含 `GPT-6.2 Astra / Sol` | ❌ 仅 `GPT-6 Luna` | ❌ 仅 `gpt-oss:120b/20b` | ⚠️ Go 曾于 `12/07` 返回 `402`，`12/10` 账号实测 Astra / Sol 回归但扣费异常；现行账户权益未实测 | Sol Plus `$200` · Astra Pro `$500` | ❌ 未收录 | **OpenDesign / CodingPass**（OpenKodo 套餐档位与实扣需分开核对） |
 
 ---
 

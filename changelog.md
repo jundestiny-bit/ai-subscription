@@ -4,6 +4,16 @@
 
 ---
 
+## 2026-12-12 复核
+
+| 平台 / 模块 | 时间戳 / 来源 | 本轮真实变化 | 影响 |
+| :--- | :--- | :--- | :--- |
+| **ChatGPT Work / Codex** | `2026-12-12` 北京（[发布](https://openai.com/index/introducing-gpt-6-3-astra/) · [Business 额度](https://help.openai.com/en/articles/12003714-chatgpt-business-models-and-limits)） | GPT-6.3 Astra 分批开放；Business 同套餐 Standard 速度下随席用量约为 6.2 Astra 的 3 倍，购买点数后两款每 token 扣点相同；ChatGPT 登录的 Codex CLI 至少 `0.177.1` | 不等于 3 倍工作区点数或账户已开通，不混同直接 API |
+| **OpenCode Go** | `2026-12-12`（[赠送条款](https://opencode.ai/docs/console/go/#gift-go) · [v2.4.6](https://github.com/anomalyco/opencode/releases/tag/v2.4.6)） | 基础 Go 新增一次性赠送方案（`1 / 3 / 6 / 12` 个月）；TUI / Desktop `/usage` 可查已连接套餐的 5h、周、月窗口 | 赠送不是自动续费或 Go Plus / Teams 权益，账号资格待结账确认 |
+| **OpenKodo** | `2026-12-12`（[CLI](https://openkodo.ai/docs/cli#usage) · [用量 API](https://openkodo.ai/docs/api#subscription-usage-for-quota-plugins)） | 上线终端配额查询；CLI 与 API 对 5h/7d 重置口径不一致 | 不更改 `12/11` 模型实测、评级或账单记录；实际重置待核 |
+
+---
+
 ## 2026-12-11 复核
 
 | 平台 / 模块 | 时间戳 / 来源 | 本轮真实变化 | 影响 |

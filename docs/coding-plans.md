@@ -83,6 +83,8 @@
 - **目录（12/09 官网套餐表 30 款）**：此前 `12/05` 快照为 31 款；现不列 `Hy4 preview` 与 `Hy3`，新增 `SubQ Savant 1.4 Free`（限时、独立每日上限）。`GLM-5.4` 与 `MiniMax M4` 仍标 `New`；Console 免费模型不是通用 API 中转。
 - **Step 5 限时加量**：[Go 套餐表](https://opencode.ai/console/go)显示 Go / Plus 月等效 `$60/$180`，5h 估算 `1,700/5,110` 次，仍扣原共享额度；[活动公告](https://x.com/StepFun_ai/status/2129999710362718286)期限至 `12/22 00:00`（北京），到期后未公布。
 - **Console 免费预览**：[Muse Ember 1.1 Free](https://opencode.ai/docs/console/models/#free-models)限地区、独立日上限；不用于训练，留存 30 天，不等同 Go 付费权益。
+- **基础 Go 赠送（12/12 复核）**：[Gift Go](https://opencode.ai/docs/console/go/#gift-go)仅供送给他人，`1 / 3 / 6 / 12` 个月分别 `$10 / $28.50 / $55.50 / $108`（税前），Checkout 一次性预付，不扣工作区余额，赠送方不自动续费；逐步开放，档期依账号与付款记录。接收方不能用 Go Plus、Teams 或发票结算工作区；符合资格的现有 Go 账号排在当前付费周期之后。未领取可全退，30 天未领取自动退；已领取通常不退，以当地规则为准。
+- **查看 Go 用量**：[OpenCode v2.4.6](https://github.com/anomalyco/opencode/releases/tag/v2.4.6)起，TUI / Desktop 可用 `/usage` 查看已连接 Go 的 5h、周、月窗口；Desktop 的 Providers 设置也显示用量。不用发推理请求来查看。
 - ⚠️ 维护者实测：**有人发现缓存命中被人为干预**，重度依赖 Prompt Caching 的实际成本高于宣传价。
 - ⚠️ Gemini 4 Argon 50% off（11/30 口径）在官方 pricing 页未见促销或日期，标**待核**；不要按已确认折扣预算。
 - ⚠️ **`12/08` 黑历史与条款隐患实查（`88 → 85 / 4.3★ · A 级`）**：
@@ -242,6 +244,8 @@
 **计量**：套餐内按月度池 + **`model_allowances` 单模型硬上限** + 隐含暗倍率扣减（`round(单次基准费用 × 倍率)`）；超单模型上限或无权限直接返回 `402 wallet_required`；全部 `24` 款视频不计入套餐。
 
 > **12/11 核对官方生效口径**：[12 月计费条款](https://openkodo.ai/docs/billing#changes-in-december-2026)载明，视频自 **12/06** 起所有账户只扣钱包；图像改扣钱包，以及 DeepSeek V4 Pro、GLM-5.3 FlashX、GPT / Claude 旗舰月上限下调，对老订户在 **12/12（含）以后首次续费**时生效。条款未给时刻和时区，不替代下方历史实测。
+>
+> **12/12 官方 CLI**：`ok usage --percent` 可查套餐月度、5h 与 7d 用量。窗口重置描述与 API 文档冲突，详见[附录口径](../openkodo-models.md#5-更新与巡检提示)；不视作套餐加量或历史计费异常已修复。
 
 | 套餐 | 月付 | 年付 | 月度池 | 5h 上限 | 周上限 | Key | 并发 | 模型限制（`12/07` 实测） |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | :--- |
