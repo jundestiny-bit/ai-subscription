@@ -137,6 +137,8 @@
 
 ## 5. 更新与巡检提示
 
+- **官方 CLI（12/12 复核）**：[CLI 用量文档](https://openkodo.ai/docs/cli#usage)的 `ok usage --percent` 可查套餐月度、5 小时及 7 天用量，不发推理请求。CLI 将 5h/7d 描述为随用量到期逐步释放的滚动窗口；[同一用量端点的 API 文档](https://openkodo.ai/docs/api#subscription-usage-for-quota-plugins)则称按计费周期起点划分固定区间、到期恢复。实际重置行为未实测，不据倒计时承诺整池恢复。API 的旧 `*_micros` 字段是套餐用量单位，不是现金余额；查看实付仍以账单为准。
+
 > [!TIP]
 > **2026-12-07 复核状态与巡检要点（🚫 不推荐购买）**
 > - **当前快照**：`2026-12-07 01:13`；`allowances_enforced: true`、`plan_promo` 为 Max 首促 `20% off`（至 `12/31`），套餐扩展为 `Lite / Go / Pro / Max` 四档，共 **40** 款模型（`16` 聊天 + `24` 视频，视频全数 `wallet_only`）。
