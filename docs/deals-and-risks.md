@@ -130,9 +130,9 @@
 | ~~5~~ | ~~Amazon Q 停售传闻~~ | **已解除**：非整体停售，而是分功能生命周期（IDE 插件 `2026-05-15` 停新注册、`2027-04-30` 停支持；GitHub App `2026-11-18` 停新安装、`2027-01-30` 停支持） |
 | 6 | **Grok Build（原 Cursor）一手细则** | 第三方监测现行档位为 Free / Plus `$8` / Premium `$30` / Super `$100` / Ultra `$200`；`>272K 2×/1.5×` 一手文档正文 `🔍 待核` |
 | 7 | **OpenCode Go Gemini 4 Argon 50% off** | 官方 pricing 页无促销 / 日期，`🔍 待核` |
-| 8 | **CommandCode Provider API** | [套餐表](https://commandcode.ai/docs/resources/pricing-limits)列 MOAT `$10/月` 按量折扣；[Go](https://commandcode.ai/docs/provider) 不含 API 月池。原 `$15` 档老用户续费口径 `🔍 待核` |
+| 8 | **CommandCode Provider API** | **✅ 12/13 已核实**：`GOAT+` 直接可用、`GO` 档不可用套餐内含额度调用 API（须额外充值/免费 credits，否则 403）；支持 `x-cmd-zdr: 1`；现行 MOAT `$10/月`（原 `$15` 老用户续费 `🔍 待核`） |
 | 9 | **OpenKodo 峰谷时段定义** | 接口未返回；此前工作日 UTC 01:00–04:00、06:00–10:00 仅历史参考，勿据此自动切换 |
-| 10 | **dl.new 免费额度** | [价格页](https://dl.new/pricing)列免绑卡 `10M/周`，但[条款](https://dl.new/terms)仍写一次性 `10M` 试用，账号能否逐周恢复 `🔍 待核` |
+| ~~10~~ | ~~dl.new 免费额度~~ | **✅ 12/13 已核实**：直采 `dl.new/pricing` 与 `terms` 确认现行 Free 为免绑卡 **`10M tokens/周`**（每周一 `00:00 UTC` 重置，首次触顶赠 `50M`）；Launch 首月 5 折已于 `12/12 PT` 结束，新增 Ultra Fast 三档 |
 | 11 | **海外隐私与地区拦截项（`🔍 待核`）** | `Qoder Intl`（完整 ZDR 及 `0.16×` 细则）、`T3 Chat`（未登录官网原表与 ZDR）、`Flowith`（运营主体与 ZDR）、`Zed Pro`（Google 模型等 ZDR 例外）、`Abacus.AI`（个人版严格 ZDR 原文）、`FreeBuff`（四档小时数与条款原文）、`Synthetic`（隐私子页与 Terms 实体） |
 | 12 | **国内动态页与高档售价（`🔍 待核`）** | `火山方舟`（`Lite ¥49/Pro ¥200` 及 `2027/01/31` 模型折扣正文因文档拦截未直采）、`Kimi Code`（动态页人民币五档数字）、`腾讯 WorkBuddy`（国内 JS 空壳人民币定价）、`MiniMax M Plan`（国内 `Build/Scale` 人民币售价）、`七牛云`（调用内容留存策略） |
 
@@ -195,7 +195,7 @@
 | 12.06 | **OpenKodo & 全网核验** | OpenKodo 接口 `40 → 38` 款（移出昨日 `503` 的 `Haiku 5.5`/`GPT-6 Luna`，API `404` 而官网未撤）、`GPT-6.2` 实测 `2.67×–2.89×`、`6.1-terra` 注入 `~5,225` 系统 token、`MiniMax-M4` `503`；OpenDesign 转为 `Motion Week` + 7 折年付卡面；DeepAI 明确年付 75 折 |
 | 12.07 | **OpenKodo 🚫 不推荐购买** | 启用 `allowances_enforced: true`（硬限额全面回滚）；Go 踢出 GPT 三款 + `FlashX`（`402`），Pro 主力模型上限暴砍 `67%–88%`；`Haiku 5.5` 回架即带 `4.69×`、`M4` `1.44×`；全部 `24` 款视频改为 `wallet_only`；新增 `Lite $4.99` 与 `Max` 首促 8 折 |
 | 12.12–12.13 | **GPT-6.3 Astra 多端落地 & `12/13` 窗口到期** | **GitHub Copilot** 上线 `GPT-6.3 Astra`（按原厂标价 usage-based 计费）与 `Decision Models` 公测；**Grok Build** 上线 `GPT-6.3 Astra` 替代 `6.2 Astra`（扣第三方预付点数/`Other Models` 池）；**NanoGPT** 新增按量 `openai/gpt-6.3-astra`（`$8/$40`）；**OpenKodo** `12/13` 实时接口移除 `subq-savant-1.4` 并新增 `gpt-6.3-astra`；**Qoder Intl M4** 免费池于 `12/13 00:00` 按期到期；**腾讯 QClaw** 公告 `12/24 00:00` 停服 |
-| 12.13 | **全网扩展新增 14 家订阅收录** | 海外新增 **Zed Pro (`83`)** / **Augment Code (`80`)** / **Qoder Intl (`79`)** / **Abacus.AI (`78`)** / **Warp (`77`)** / **T3 Chat (`76`)** / **Mistral Vibe (`75`)** / **Factory Droid (`71`)** 及警示 **TRAE Intl (`66`)** / **Flowith (`65`)**；国内新增 **华为云码道 CodeArts (`81`)** / **PPIO 派欧云 (`76`)** / **七牛云 (`74`)** 及避坑警示 **华为云 MaaS (`68`)** |
+| 12.13 | **全网扩展并入、权重校准与晚间增量** | ① 海外 6 维校准为 `杠杆35+生态含新模型试用12`；② 全量审计修正 14 项并标记 `🔍 待核`；③ 晚间增量：**MiniMax M Plan** 官宣接入自部署 `DeepSeek Flash`；**Atlas Cloud** 横幅切为 `Alibaba HappyWan`（10% off，`$0.045/s` 起）；**`dl.new`** 核实 `10M/周` 免费池并上线 Ultra Fast 三档；**CommandCode** 移除已到期的 `subq-savant-1.4:free` |
 
 </details>
 

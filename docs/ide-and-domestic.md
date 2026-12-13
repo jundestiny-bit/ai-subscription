@@ -77,7 +77,7 @@
 | **阶跃星辰 Step Plan** | **`Step 5`（1M 上下文）**：统一从月池 Credit 扣减（`1元=1M`），但**工作日 `09:00–12:00`、`14:00–18:00` 高峰按低谷 `2×` 扣减** | **`Step 5 Preview` / 常规主力档**：同月池计费，分时规则同 `Step 5`（高峰 `2×`、其余时段 `1×`） | **轻量 / 低谷时段调用**：非高峰时段全天按 `1×` 标准扣减，无独立周硬帽 | 原 `Mini` 与 `¥699` 停新购；当期未用 Credit 清零不结转，用尽需购 `¥49/¥99` 加油包 |
 | **Kimi Code（Coding Plan）** | **`Kimi K3.1 Pro / Agent 旗舰`**：`Go ¥49` **不可用**；`Plus ¥99` 起解锁，高并发与长 Agent 链路需 `Max ¥699 / Ultra ¥1,399`（`28×` Agent 额度） | **`Kimi K3 / K3 256K / K2.8 Preview / K2.7 Code Highspeed`**：同享月度额度池 + **5 小时滚动频率窗口**（新版已取消周限额）；[官方模型公告](https://www.kimi.com/code/docs/kimi-code/models.html)：`k3` / `k3-256k` 于 **12/18 20:00（北京）**从 Kimi Code Plan 下线，切至 `k3.1-pro` 或其他可用模型；不外推至 Moonshot 公共 API | **轻量 / 普通对话档**：同月池计费；如只需网页基础对话可选 `Go ¥49` | 高档 `Ultra` 限 `4` 并发；无周限但 `5h` 滚动窗连续高并发仍会触发频控 |
 | **火山引擎方舟 Coding Plan** | **第三方旗舰（`GLM / Kimi K3.1 / MiniMax`）**：社区历史实测按 **`5×` 请求倍率**扣减（Pro 5h `6,000` 次实跑仅相当于约 `1,200` 次） | **`DeepSeek V3/V4` 系列**：社区历史实测按 **`2×` 请求倍率**扣减 | **`Doubao-Seed / Doubao-Seed-Code`**：历史基准 **`1×`**，标称 `5h 1,200 / 6,000` 次额度 | [个人版活动](https://docs.volcengine.com/docs/ark/coding-plan-personal-model-discount?lang=zh)至 `2027/01/31`，GLM-5.4 / DeepSeek V4.1 Flash / Kimi K3.1 Pro 可用量分别相当于 Agent Plan `8 / 3 / 5` 折活动；不是固定请求倍率，左列历史值不代表当前额度 |
-| **MiniMax M Plan** | **`MiniMax-M4`（1M 上下文）+ `H3 Video`**：`Go` 档**不含 `H3 Video`**；`Explore/Build` 中 `M4` 与图像/视频仅计周额度（不计 `5h` 限） | **文本与常规多模态（图像/语音）**：`Go/Explore/Build` 其余模型同时计 `5h + 周` 双限 | **`M3.1-Flash` / 轻量文本**：`Scale $200` 档下**全模型无 `5h` 限制**，仅按周总量限制 | 多模态生视频/高清生图扣额远高于纯文本；国内除 `Go ¥49起` 外高档人民币售价待官方补全 |
+| **MiniMax M Plan** | **`MiniMax-M4`（1M 上下文）+ `H3 Video`**：`Go` 档**不含 `H3 Video`**；`Explore/Build` 中 `M4` 与图像/视频仅计周额度（不计 `5h` 限） | **文本与常规多模态（图像/语音）**：`Go/Explore/Build` 其余模型同时计 `5h + 周` 双限 | **`M3.1-Flash` / `DeepSeek Flash`（`12/13` 官宣自部署接入）**：`DeepSeek Flash` 100% 对齐官方刊例与峰谷分时价并叠加 M Plan 倍率；`Scale $200` 全模型无 `5h` 限 | 多模态生视频/高清生图扣额远高于纯文本；国内 `Go ¥49 / Explore ¥119`，`Build/Scale` 人民币售价 `🔍 待核` |
 | **百度千帆 Token Plan** | **`GLM-5.3 / DeepSeek-V4-Pro`**：通过积分池共享抵扣；无单日/周硬性限额，可集中突击 | **`ERNIE-5.5-Flash-Preview` / 主力开源**：新上模型常配阶段性日间 5 折 / 夜间 2.5 折等窗口优惠 | **`DeepSeek-V4.1-Flash / GLM-5.3-Flash`**：夜间 `22:00–08:00` 与周末活动期可低至 `0.5–2` 折 | 必须用 Token Plan 专属 Key；非活动期常驻单价与首月大促价落差大，折扣规则非长期保证 |
 
 ---
@@ -104,7 +104,7 @@
 | **DeepAI** *(⚠️ 避坑)* | 250 Theos/天（≈5 次 Astra 或 16 次 Opus） | ⚠️ 免费含广告且非私密，数据可授权第三方训练 AI；`DeepAI Code` 不含 API |
 | **OpenCode** | [Go 套餐表](https://opencode.ai/console/go)限时列 Beam / Iceman / SubQ Savant 1.4；[Console](https://opencode.ai/docs/console/models/#free-models) 另列 Muse Ember 1.1 Free | 各有日限，部分限地区；`∞` 不代表永久不限量。Hy4 flash 已转付费 |
 | **CommandCode** | [Glyph Cluster / Flint 1.1 / Beam 1.0 Contributor](https://commandcode.ai/docs/resources/pricing-limits) 各 `1,000 次/日`，Crux Alpha `400 次/日` | Ember 限免至 `12/15`；`$1` GO 月池不含 [Provider API](https://commandcode.ai/docs/provider) |
-| **[dl.new](https://dl.new/pricing)**（榜外） | GitHub 登录免绑卡，DeepSeek V4.1 Flash 标称 `10M/周`（缓存输入占 `95.5%`） | [条款](https://dl.new/terms)仍写一次性试用，不保证每周恢复 |
+| **[dl.new](https://dl.new/pricing)**（榜外） | GitHub 登录免绑卡，现行 Free 为 **`10M tokens/周`**（每周一 `00:00 UTC` 重置，95.5% 缓存计入，首次触顶赠 `50M`） | Launch 首月 5 折已于 `12/12 PT` 结束，新增 **Ultra Fast** 三档（`Plus $60 / Max $129 / Pro $500`） |
 | **[Zro · MoonMath](https://zro.moonmath.ai/pricing)**（榜外） | DeepSeek V4.1 Flash 每日重置，未公布具体数额 | 免费请求可能保留内容和日志，不能沿用付费隐私承诺 |
 | **Charm Hyper** | ~~100 credits/月~~ → **Free 档已正式下线（`retired`）** | Shred 档非 ZDR 且 `10/14` 起用于训练 |
 | **GitHub Copilot** | Free 2,000 次补全/月 | 常驻免费层 |
