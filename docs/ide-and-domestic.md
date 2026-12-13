@@ -1,6 +1,6 @@
 # 💻 编程工具 / 国内 Coding Plan & 免费额度速查
 
-![Last Reviewed](https://img.shields.io/badge/数据复核-2026--12--12-blue?style=flat-square)
+![Last Reviewed](https://img.shields.io/badge/数据复核-2026--12--13-blue?style=flat-square)
 ![Scope](https://img.shields.io/badge/覆盖范围-国际IDE%20%2B%20国内Coding%20Plan%20%2B%20免费额度-10b981?style=flat-square)
 
 > **快速跳转**：[↩ 返回首页](../README.md) · [1. 国际编程工具 / IDE 订阅](#1-国际编程工具--ide-订阅) · [2. 国内 Coding Plan 订阅](#2-国内-coding-plan-订阅独立-6-维评判体系--9-家主力) · [3. 订阅制免费额度速查](#3-订阅制免费额度速查)
@@ -9,12 +9,12 @@
 
 ## 1. 国际编程工具 / IDE 订阅
 
-**12/12 补充 Copilot、Kiro · 原复核 2026-12-07 ｜ Cursor 已更名 Grok Build（12/07 切换 `@Build`）；Copilot `12/14` 下线 6 款模型；Qoder Service Accounts `12/11` 下线旧模型与 Performance 模型档（客户端已先行下线）**
+**复核 2026-12-13 ｜ Copilot 上线 `GPT-6.3 Astra`（不含 Pro，按原厂标价 usage-based 计费）与 Decision Models 公测、`12/14` 下线 6 款模型；Grok Build（原 Cursor）上线 `GPT-6.3 Astra` 成默认 Astra（第三方扣预付点数）；Qoder Intl M4 免费池于 `12/13 00:00` 按期结束**
 
 | 平台 | 价格 / 活动 | 备注 |
 | :--- | :--- | :--- |
-| **GitHub Copilot** | Free $0（2,000 次补全）；Pro $10；Pro+ $39；Max $100；Business $19；Enterprise $39；**Copilot Fusion 模型费用 30% off 已延长至 12/31**（官方文档 11.29 复核） | [GPT-6.3 Astra](https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/) 分批开放给 Pro+ / Max / Business / Enterprise，**不含 Pro**；组织可限制，手选模型不享 [Fusion 折扣](https://docs.github.com/en/copilot/concepts/models/copilot-fusion#billing-for-copilot-fusion)；GitHub Enterprise 自 11/04 起含 Copilot；网传优惠码不可信；**[12/14 下线 6 款模型](https://blog.github.com/changelog/2026-11-13-upcoming-deprecation-of-selected-github-copilot-models-in-december/)**：Fable 5 / Haiku 4.5 / Gemini 3.8 Flash / Argon / Grok 4.6 / Kimi K3（个人年付保留 Haiku 4.5，Argon 建议换 Carbon） |
-| **Grok Build（原 Cursor）** | 标准月付 / 年付；**X Subscription 价格待核** | **11/30 官宣更名为 Grok Build**；**12/07 起** GitHub/Slack/Linear/Jira 集成提及由 `@Cursor` 改用 `@Build`，CLI/API `agent` 保持可用 |
+| **GitHub Copilot** | Free $0（2,000 次补全）；Pro $10；Pro+ $39；Max $100；Business $19；Enterprise $39；**Copilot Fusion 模型费用 30% off 已延长至 12/31**（官方文档 11.29 复核） | [GPT-6.3 Astra](https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/) 分批开放给 Pro+ / Max / Business / Enterprise（**不含 Pro**，**按原厂标价 usage-based 计费**，手选模型不享 [Fusion 折扣](https://docs.github.com/en/copilot/concepts/models/copilot-fusion#billing-for-copilot-fusion)），同步开放 **[Decision Models](https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/)** 全档位公测；GitHub Enterprise 自 11/04 起含 Copilot；**[12/14 下线 6 款模型](https://blog.github.com/changelog/2026-11-13-upcoming-deprecation-of-selected-github-copilot-models-in-december/)**：Fable 5 / Haiku 4.5 / Gemini 3.8 Flash / Argon / Grok 4.6 / Kimi K3（个人年付保留 Haiku 4.5，Argon 建议换 Carbon） |
+| **Grok Build（原 Cursor）** | 标准月付 / 年付；**X Subscription 价格待核** | **11/30 官宣更名为 Grok Build**；**12/07 起**集成提及由 `@Cursor` 改用 `@Build`；`12/11–12/12` 上线 **[GPT-6.3 Astra](https://docs.grok.com/build/agents-window/models/gpt-6-3-astra)** 替代 `6.2 Astra` 成默认 Astra（第三方模型：**不计入套餐内含用量**，扣预付点数/`Other Models` 池；>272K `2×/1.5×`、Fast `2×`） |
 | **Windsurf / Codeium** | Free $0；Pro $20；Max $200；Teams $80 + $40/席 | 券站称 5 折未验证 |
 | **JetBrains** | 券站称 25% / 20% off | 官方无 2026 黑五公告 |
 | **Amazon Q Developer** | Free：50 agentic requests/月 + 1,000 行 Java 转换；Pro **$19/用户/月**，4,000 行/月 | **非整体停售，而是分功能生命周期**：IDE 插件 `2026-05-15` 停新注册、`2027-04-30` 停支持；GitHub App `2026-11-18` 停新安装、`2027-01-30` 停支持；新团队勿列为首选 |
@@ -75,8 +75,8 @@
 
 | 平台 | 配套产品 | 价格 / 权益 |
 | :--- | :--- | :--- |
-| **腾讯 Buddy AI** | **WorkBuddy Code 编程工具 + WorkBuddy 桌面智能体工作台** | [国内会员](https://www.workbuddy.cn/docs/workbuddy/Pricing)：同账号 WorkBuddy / WorkBuddy Code 共享会员积分，不与 TokenHub 订阅积分混算；标准/高级/旗舰月付 `¥99/199/999`，连续包月 `¥70/140/700`；`¥58/月` 仅符合条件的老标准版自动续费过渡价（至 `12/31`）；加量包 `¥50 / 1,000 积分`，有效期 1 个月 |
-| **阿里云** | **通义灵码 / Qoder CN** | 体验版 300 credits/月；Qoder CN Pro ¥68（首月 ¥38）· Pro+ ¥208（首月 ¥128）· Ultra ¥688；**Quest** 12 月支持 **70+ 并发任务**；[Qoder `12/11` 公告](https://docs.qoder.com/release-notes/model-retirement-notice)仅针对 **Service Accounts** 的旧模型与 Performance 模型档，客户端已下线；Service Accounts 须手动迁移，不是个人订阅档下线 |
+| **腾讯 Buddy AI** | **WorkBuddy Code 编程工具 + WorkBuddy 桌面智能体工作台** | [国内会员](https://www.workbuddy.cn/docs/workbuddy/Pricing)：同账号 WorkBuddy / WorkBuddy Code 共享会员积分，不与 TokenHub 订阅积分混算；标准/高级/旗舰月付 `¥99/199/999`，连续包月 `¥70/140/700`；`¥58/月` 仅符合条件的老标准版自动续费过渡价（至 `12/31`）；加量包 `¥50 / 1,000 积分`，有效期 1 个月；**另：腾讯 QClaw 将于 `12/24 00:00` 停服**，可迁移至个人版 WorkBuddy 领 `1,000` 积分补贴 |
+| **阿里云** | **通义灵码 / Qoder CN** | 体验版 300 credits/月；Qoder CN Pro ¥68（首月 ¥38）· Pro+ ¥208（首月 ¥128）· Ultra ¥688；「Token Plan + Qoder CN」组合新购减 `¥5`；**Quest** 12 月支持 **70+ 并发任务**；[Qoder `12/11` 公告](https://docs.qoder.com/release-notes/model-retirement-notice)仅针对 **Service Accounts** 的旧模型与 Performance 模型档，客户端已下线；Service Accounts 须手动迁移，不是个人订阅档下线 |
 | **字节跳动** | **字节 Trae / MarsCode** | [国内 CN](https://www.trae.cn/pricing) **有免费档**（`500` 积分/月、`2` 个同时执行的云端任务）；另有 Lite `¥49` / Pro `¥99` / Pro+ `¥239` / Ultra `¥699` 月付档；国际版 Pro `$10`（首月 `$3`）；12 月新增 `/handoff` 多会话任务交接 |
 | **百度** | **文心快码 Comate** | 标准版**永久免费**；专业版 ¥59–100/月；旗舰 ¥299/月 |
 
@@ -96,4 +96,4 @@
 | **Ollama** | **本地模型永久免费无限**；Cloud Pay as you go `$0` 起（`3` 并发） | Pro `$20/月` 含 `$60` 云端额度，美欧 NCP **严格 ZDR** |
 | **通义灵码** | 体验版 300 credits/月 | 常驻免费层 |
 | **文心快码 Comate** | 标准版永久免费 | 常驻免费层 |
-| **OpenKodo** | 🚫 **明确不推荐购买**（无免费层；`12/07` 硬限额回滚） | `40` 款价目与避坑见 [openkodo-models.md](../openkodo-models.md) |
+| **OpenKodo** | 🚫 **明确不推荐购买**（无免费层；`12/07` 硬限额回滚） | `46` 款价目与避坑见 [openkodo-models.md](../openkodo-models.md) |

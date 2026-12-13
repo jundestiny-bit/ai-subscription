@@ -4,6 +4,18 @@
 
 ---
 
+## 2026-12-13 复核
+
+| 平台 / 模块 | 时间戳 / 来源 | 本轮真实变化 | 影响 |
+| :--- | :--- | :--- | :--- |
+| **OpenKodo（维持 `46` 款 · 🚫 不推荐）** | `2026-12-13` 实时拉取 [api/public/plans](https://api.openkodo.dev/api/public/plans) | ① **`subq-savant-1.4`** 已从公开接口移除（`19` 聊天 + `3` 图像 `wallet_only` + `24` 视频 `wallet_only`）；② `12/12 13:17 UTC` 新增 **`gpt-6.3-astra`**（标价 `$8.00 / $40.00 / $0.40`），Go `$10 / 70次`、Pro `$25 / 180次`、Max `$125 / 910次`（Lite 不可用） | `allowances_enforced: true` 及历史暗倍率/阴阳账单问题未撤回，维持 🚫 不推荐购买，[openkodo-models.md](./openkodo-models.md) 已同步 |
+| **Qoder International** | `2026-12-13 00:00 (UTC+8)`（[M4 活动规则](https://docs.qoder.com/events/minimax-m4-discount)） | MiniMax M4 每日免费池（`0×`）按期于 `12/12 24:00` 结束，未见延期公告 | 恢复按限时 8 折（`0.16×`）消耗 Credits 计费 |
+| **GitHub Copilot** | `2026-12-11` / `12-12`（[GPT-6.3 Astra](https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/) · [Decision Models](https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/) · [退役公告](https://blog.github.com/changelog/2026-11-13-upcoming-deprecation-of-selected-github-copilot-models-in-december/)） | ① **GPT-6.3 Astra** 面向 Pro+/Max/Business/Enterprise 开放，**按原厂标价 usage-based 计费**（不走常规高级请求倍率）；② **Decision Models** 面向全档位开放公测（CLI `--decision` / SDK）；③ **`12/14`（明日）** 将下线 6 款模型（`Fable 5`、`Haiku 4.5`[个人年付例外]、`Gemini 3.8 Flash`、`Gemini 4 Argon`、`Grok 4.6`、`Kimi K3`） | 需注意 Astra 独立按量账单，非包内无限/固定倍率 |
+| **Grok Build（原 Cursor）/ NanoGPT / CommandCode / OpenCode Go** | `2026-12-12`（[Grok Build](https://docs.grok.com/build/agents-window/models/gpt-6-3-astra) · [NanoGPT](https://nano-gpt.com/models/text/openai/gpt-6.3-astra) · [CommandCode](https://commandcode.ai/changelog) · [LiteLLM](https://models.litellm.ai/providers/opencode_go)） | ① **Grok Build** 上线 `GPT-6.3 Astra` 替代 `6.2 Astra` 成默认 Astra（第三方模型，扣预付点数或 `Other Models` 池；>272K `2×` 入/`1.5×` 出、Fast `2×`）；② **NanoGPT** 新增按量 `openai/gpt-6.3-astra`（`$8/$40/$0.40`，不入 Pro `$12` 开源池）；③ **CommandCode** 发布 CLI `v0.5.0`（Studio/Usage 改进，套餐价无变动）；④ **OpenCode Go** 经 LiteLLM 收录 `Longcat 2.5` 与 `Subq Savant 1.4 Free`（官网套餐表口径待直查） | Grok Build / NanoGPT 均不把 6.3 Astra 计入基础订阅池 |
+| **国内 9 家 & 配套生态** | `2026-12-12` – `12-13`（[百炼权益](https://www.aliyun.com/benefit/client/index) · [QClaw 公告](https://www.shobserver.com/wx/detail.do?id=1183570) · [MiniMax 动态](https://finance.eastmoney.com/a/202612113953327283.html)） | ① 国内 9 家主力套餐价无涨价或缩水；② **腾讯 QClaw** 将于 `12/24 00:00` 停服，支持退款及迁移至个人版 WorkBuddy 领 `1,000` 积分补贴；③ **MiniMax** `12/11` 公开版 M4 限制部分前沿能力并内测 **MIM 内部模型**；④ **百炼**「Token Plan + Qoder CN」组合新购减 `¥5` | `12/15 12:00` 腾讯云个人折抵与 `12/18 20:00` Kimi 旧别名下线临近 |
+
+---
+
 ## 2026-12-12 复核
 
 | 平台 / 模块 | 时间戳 / 来源 | 本轮真实变化 | 影响 |

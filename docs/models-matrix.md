@@ -1,12 +1,12 @@
 # 📊 主流 Coding Plan 全量模型价目与额度对照表
 
-![Snapshot](https://img.shields.io/badge/数据复核-2026--12--12-blue?style=flat-square)
+![Snapshot](https://img.shields.io/badge/数据复核-2026--12--13-blue?style=flat-square)
 ![Coverage](https://img.shields.io/badge/对照平台-6%20大主流-10b981?style=flat-square)
 
-> **快速跳转**：[↩ 返回首页](../README.md) · [💎 套餐详表](./coding-plans.md) · [🔥 热门模型跨平台横向对照](#-热门模型跨-6-家平台横向对照表) · [1. OpenCode Go (31款)](#1-opencode-go31-款实采目录全量额度矩阵) · [2. CodingPass (28款)](#2-codingpass28-款全量额度与-5h-上限表) · [3. Atlas Cloud (17款)](#3-atlas-cloud17-款纯开源全量-token-倍率表) · [4. OpenDesign (14 Coding + 22 旗舰)](#4-opendesign14-款-coding--22-款旗舰分档额度表) · [5. OpenKodo (12/11 接口快照 · 🚫 不推荐)](../openkodo-models.md) · [6. Ollama Cloud (26款)](#6-ollama-cloud26-款云端模型全量单价表含-off-peak-半价)
+> **快速跳转**：[↩ 返回首页](../README.md) · [💎 套餐详表](./coding-plans.md) · [🔥 热门模型跨平台横向对照](#-热门模型跨-6-家平台横向对照表) · [1. OpenCode Go (31款)](#1-opencode-go31-款实采目录全量额度矩阵) · [2. CodingPass (28款)](#2-codingpass28-款全量额度与-5h-上限表) · [3. Atlas Cloud (17款)](#3-atlas-cloud17-款纯开源全量-token-倍率表) · [4. OpenDesign (14 Coding + 22 旗舰)](#4-opendesign14-款-coding--22-款旗舰分档额度表) · [5. OpenKodo (46款 · 🚫 不推荐)](../openkodo-models.md) · [6. Ollama Cloud (26款)](#6-ollama-cloud26-款云端模型全量单价表含-off-peak-半价)
 
 > [!NOTE]
-> 本页于 **2026-12-12** 定向更新 OpenCode Go（官网套餐表 `31` 款）与 CodingPass（Go / Plus / Pro `15 / 22 / 28` 款）；其他平台按各表所注快照，不把活动值当常态。OpenKodo 硬限额回滚，🚫 明确不推荐购买，历史接口记录见 [openkodo-models.md](../openkodo-models.md)。
+> 本页于 **2026-12-12** 定向更新 OpenCode Go（官网套餐表 `31` 款）与 CodingPass（Go / Plus / Pro `15 / 22 / 28` 款）；**2026-12-13** 复核：OpenKodo 实时接口维持 `46` 款（移除 `subq-savant-1.4`、新增 `gpt-6.3-astra`，仍 🚫 不推荐购买，详见 [openkodo-models.md](../openkodo-models.md)）；`GPT-6.3 Astra` 已陆续进入 ChatGPT Work/Codex、GitHub Copilot（usage-based 按量）与 Grok Build（第三方预付点数）。
 
 ---
 
