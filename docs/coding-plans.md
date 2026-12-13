@@ -366,3 +366,22 @@
 > 1. **有实体背书的国内大厂/VC 团队**（如 `OpenDesign / Powerformer`、`Cindy / 心动网络`）跑路风险极低；
 > 2. **未披露实体的个人/小团队中转站**（如 `OpenKodo`、`CodingPass`）绝不适合大额预充钱包，也严禁传 `.env` 密钥或核心涉密代码；
 > 3. **需要海外合规主体 + 严格 ZDR 时**，优先选择 `OpenGateway`（韩国 Sionic AI）、`OpenScale`（YC 背景）或 `Infron AI`（美国实体）。
+
+---
+
+## 七、扩展收录：海外高性价比 IDE / Agent / 多模型订阅（10 家 · 2026-12-13 新增）
+
+> 按海外 6 维体系初评（未核实字段均标注「待核」）。已排除：**Cerebras Code**（Pro `$50`/Max `$200` 售罄，仅余 `$10` 起纯 PAYG）、**Traycer AI**（个人永久免费 BYOA、推理纯 PAYG）、**Blackbox AI**（额度口径不透明）、**Replit / Devin**（高客单云环境/ACU）。
+
+| 平台 | 6 维初评 | 主体与 ZDR 合规 | 各档价格与额度机制 | 核心模型与兼容 | 优缺点与避坑提示 |
+| :--- | :---: | :--- | :--- | :--- | :--- |
+| **[Zed Pro](https://zed.dev/pricing)** | **83 / 4.2★**<br/>*(A 级)* | `Zed Industries, Inc.`（美国·开源编辑器；Business 可锁数据共享，完整 ZDR 待核） | Free `$0`（无限 BYOK + 2,000 次编辑预测）；**Pro `$10/月`**（永久腰斩 + 无限编辑预测 + `$5` 托管额，超额按 **API 原价 `+10%`**）；Biz `$30/席` | Claude / GPT-6 / Gemini + 任意 BYOK | ✅ 极度透明无暗倍率；❌ 仅含 `$5` 托管额，重度 Agent 建议配外部 BYOK |
+| **[Augment Code](https://www.augmentcode.com/pricing)** | **80 / 4.0★**<br/>*(A- 级)* | `Augment, Inc.`（美国；**SOC 2 Type II + ISO 42001 + 明文禁 AI 训练**） | **Standard `$20/月`** / **Business `$100/月`**（**不按人头收费，最多含 50 席位共享池！**）；超额 PAYG | Claude + 自研大型代码库 Context Engine；VS Code/JetBrains/CLI | ✅ 5–50 人团队免席位费+零训练；❌ 个人 `1:1` 杠杆一般，复杂任务耗点差 14.5× |
+| **[Qoder Intl](https://docs.qoder.com/account/pricing)** | **79 / 4.0★**<br/>*(B+ 级)* | `Bright Zenith Pte. Ltd.`（新加坡·阿里系；ZDR 待核） | Free `$0`（14 天试用 300 Credits+BYOK）；Lite `$10`（首 `$4.9`，1K）/ Pro `$20`（首 `$9.9`，2K）/ Pro+ `$60`（6K）/ Ultra `$200`（20K） | Qwen / DS / GLM / Kimi / MiniMax；IDE/CLI/JetBrains | ✅ 付费档**每日可手领 `100 Credits`**（30 天有效）；❌ `12/13` M4 免费池已结束、1 Credit≠1 次 |
+| **[Abacus.AI](https://abacus.ai/pricing)** | **78 / 3.9★**<br/>*(B 级)* | `Abacus.AI`（美国旧金山；个人 ZDR 待核） | Basic `$10/月`（首月 `$7`，20K Credits，限 3 次 Agent）；**Pro `$20/月`**（30K Credits，不限次 Agent & CLI） | 100+ 旗舰（Opus/Sonnet 5.5、GPT-6.3 Astra、Gemini 4）+ 图像视频 + **CodeLLM IDE** | ✅ 全能低价平替；❌ Credits 扣减黑箱、无对外通用 OpenAI API |
+| **[Warp](https://www.warp.dev/pricing)** | **77 / 3.9★**<br/>*(B 级)* | `Warp Dev, Inc.`（美国；ZDR 待核） | **Free `$0`**（2026 新增个人 **BYOK + 自定义端点**）；Build `$20` / Biz `$50` / Max `$200`（精确 Credit 数待核） | 官方模型 + 自定义端点直连 OpenRouter/LiteLLM/Z.ai；macOS/Linux 终端 | ✅ Free 档白嫖 AI 终端接自有网关；❌ Add-on 规则年内变动两次 |
+| **[T3 Chat](https://t3.chat)** | **76 / 3.8★**<br/>*(B 级·非API)* | `Ping Labs`（美国；ZDR 待核） | Free `$0`；**Pro `$8/月`**（每 4h 自动补额 + 月限）；Premier `$50/月`（10× 额度） | 多厂前沿对话模型 + 搜索 + 生图（纯高速 Web 客户端） | ✅ `$8` 全网最低多模型门槛；❌ 无 API / CLI / IDE 接入 |
+| **[Mistral Vibe](https://mistral.ai/pricing/)** | **75 / 3.8★**<br/>*(B 级)* | `Mistral AI`（法国巴黎·GDPR + DPA + Trust Center） | Free `$0`；**Pro `$14.99/月`**（不含税，Fair Usage 全天候编码 Agent）；Team 待核 | Mistral 全系（Codestral / 推理模型）；Web/桌面 Agent | ✅ 欧洲大厂合规强、低于 `$20`；❌ 仅限 Mistral 模型、无量化硬帽 |
+| **[Factory Droid](https://factory.com/pricing)** | **71 / 3.6★**<br/>*(B- 级)* | `Factory AI, Inc.`（美国；企业条款待核） | Pro `$20` / Plus `$100`（5×）/ Max `$200`（10×）/ Teams `$60+$40/人` | 多模型自主工程 Agent（CLI / Web / IDE） | ✅ 全链路工程 Agent；❌ 定价页未披露精确 Token 池与超额处理 |
+| **[TRAE Intl](https://www.trae.ai/pricing)** | **66 / 3.3★**<br/>*(C+ 级)* | `SPRING (SG) PTE. LTD.`（字节新加坡；**`2026-05` 隐私含训练条款，无企业 ZDR**） | Free `$0`（一次性体验+5K 补全）；**Pro `$20/月`**（年付省 17%，含 `$20` 用量）/ Pro+ `$60` / Ultra `$200` | Auto + 全模型列表；TRAE 独立 IDE + 10–20 并发云任务 | ⚠️ **Pro 从 `$10` 涨至 `$20`（沦为 `1:1` 额度）**且含训练条款，涉密代码慎用 |
+| **[Flowith](https://flowith.io/pricing/)** | **65 / 3.3★**<br/>*(C+ 级·警示)* | 运营主体与 ZDR 待核 | 入门 `$9` / Pro `$19`（正式 `$25`，20K+5K 编码）/ Ultimate `$44`（正式 `$60`）/ Infinite `$200–$500` | 标称 Claude Code / Codex 折扣 + 多模态视频 | ⚠️ **中英文折扣口径冲突（`-70%` vs `6 折`）且按视频非会员价注水**，切勿盲目年付 |

@@ -109,6 +109,9 @@
 | **CostBench 的「Black Friday Deals」页** | SEO 模板套用到所有厂商，实为自动生成 |
 | **Atlas Cloud「BF 20% extra credits」** | 仅限充值加赠（top up），不是套餐折扣；倒计时空占位无日期 |
 | **GitHub Copilot / Cursor / Windsurf 网传优惠码** | 实测券站无可用官方黑五订阅码；Copilot 仅 Fusion 模型费 30% off 至 12/31 |
+| **TRAE International（`trae.ai`）** | Pro 已从 `$10` 涨至 **`$20/月`**（沦为 `1:1` 额度无高倍杠杆）；`2026-05-20` 国际隐私政策明文含 `train and improve technology`（无企业 ZDR） |
+| **Flowith（`flowith.io`）** | 中英文定价页折扣口径冲突（Pro 英文 `-70%` vs 中文 `6 折`）且“等值 `$470–$15,005`”按视频非会员标价注水，**切勿盲目年付** |
+| **华为云 MaaS Token Plan 个人版** | 通用 Token **不区分输入、输出与缓存命中**——在 90% 缓存命中的重度 Agent 下相当于 **`1:1` 全额扣额**，且每日限量限购 |
 | **Amazon Q 停售传闻** | **非整体停售，而是分功能生命周期**：IDE 插件 `2026-05-15` 停新注册、`2027-04-30` 停支持；GitHub App `2026-11-18` 停新安装、`2027-01-30` 停支持（编程助手首选已调为 **Cline / Kiro**） |
 
 ---
@@ -186,6 +189,7 @@
 | 12.06 | **OpenKodo & 全网核验** | OpenKodo 接口 `40 → 38` 款（移出昨日 `503` 的 `Haiku 5.5`/`GPT-6 Luna`，API `404` 而官网未撤）、`GPT-6.2` 实测 `2.67×–2.89×`、`6.1-terra` 注入 `~5,225` 系统 token、`MiniMax-M4` `503`；OpenDesign 转为 `Motion Week` + 7 折年付卡面；DeepAI 明确年付 75 折 |
 | 12.07 | **OpenKodo 🚫 不推荐购买** | 启用 `allowances_enforced: true`（硬限额全面回滚）；Go 踢出 GPT 三款 + `FlashX`（`402`），Pro 主力模型上限暴砍 `67%–88%`；`Haiku 5.5` 回架即带 `4.69×`、`M4` `1.44×`；全部 `24` 款视频改为 `wallet_only`；新增 `Lite $4.99` 与 `Max` 首促 8 折 |
 | 12.12–12.13 | **GPT-6.3 Astra 多端落地 & `12/13` 窗口到期** | **GitHub Copilot** 上线 `GPT-6.3 Astra`（按原厂标价 usage-based 计费）与 `Decision Models` 公测；**Grok Build** 上线 `GPT-6.3 Astra` 替代 `6.2 Astra`（扣第三方预付点数/`Other Models` 池）；**NanoGPT** 新增按量 `openai/gpt-6.3-astra`（`$8/$40`）；**OpenKodo** `12/13` 实时接口移除 `subq-savant-1.4` 并新增 `gpt-6.3-astra`；**Qoder Intl M4** 免费池于 `12/13 00:00` 按期到期；**腾讯 QClaw** 公告 `12/24 00:00` 停服 |
+| 12.13 | **全网扩展新增 14 家订阅收录** | 海外新增 **Zed Pro (`83`)** / **Augment Code (`80`)** / **Qoder Intl (`79`)** / **Abacus.AI (`78`)** / **Warp (`77`)** / **T3 Chat (`76`)** / **Mistral Vibe (`75`)** / **Factory Droid (`71`)** 及警示 **TRAE Intl (`66`)** / **Flowith (`65`)**；国内新增 **华为云码道 CodeArts (`81`)** / **PPIO 派欧云 (`76`)** / **七牛云 (`74`)** 及避坑警示 **华为云 MaaS (`68`)** |
 
 </details>
 

@@ -24,6 +24,13 @@
 | **Cline** | **开源免费**，只付推理 credits | Enterprise 定制；BYOK，ZDR 取决于上游 |
 | **Sourcegraph Cody / Amp** | Enterprise 最低 $16K/年 | Amp Enterprise 强制 ZDR/MDR |
 | **Continue.dev** | 已被 **Cursor 收购**，开源 agent 仍免费 | 历史无黑五促销 |
+| **Zed Pro** | Free `$0`（无限 BYOK + 2K 预测）；**Pro `$10/月`**（永久腰斩，含无限编辑预测 + `$5` 额度，超额 **API 原价 `+10%`**）；Biz `$30/席` | 开源 Rust 编辑器（`Zed Industries, Inc.`），定价极透明，适合配外部低价 Coding Plan BYOK |
+| **Augment Code** | **Standard `$20/月`** / **Business `$100/月`**（**不按人头收费，最多含 50 席位共享池！**） | 美国实体，SOC 2 Type II + ISO 42001 + **明文禁止 AI 训练**；5–50 人团队极佳，个人 1:1 杠杆一般 |
+| **Qoder International** | Free `$0`（14 天 300 Credits+BYOK）；Lite `$10`（首 `$4.9`）/ Pro `$20`（首 `$9.9`）/ Pro+ `$60` / Ultra `$200` | 付费档**每日可手领 `100 Credits`**（30 天有效）；M4 免费池已于 `12/13 00:00` 结束 |
+| **TRAE International** | Free `$0`（一次性体验，不按月刷新）；**Pro `$20/月`** / Pro+ `$60` / Ultra `$200`（年付省 17%） | ⚠️ **Pro 已从 `$10` 涨至 `$20`（仅 `1:1` 用量）**；`2026-05` 国际隐私政策含 `train and improve`，无企业 ZDR |
+| **Warp** | **Free `$0`**（2026 新增个人 **BYOK + 自定义端点**）；Build `$20` / Biz `$50` / Max `$200` | 现代 AI 终端 + Warp Agent CLI，Free 档可直连 OpenRouter/LiteLLM/Z.ai |
+| **Factory (Droid)** | Pro `$20` / Plus `$100`（5×）/ Max `$200`（10×）/ Teams `$60+$40/人` | 自主工程 Agent，但定价页缺定量 Token 池披露 |
+| **Mistral Vibe / Abacus.AI** | Mistral Vibe Pro **`$14.99/月`**（Fair Usage 编码）；Abacus.AI Basic `$10`（首 `$7`）/ Pro `$20`（100+ 模型+CodeLLM） | Mistral 合规强但仅自研模型；Abacus 全能但 Credits 黑箱且无对外通用 API |
 
 ---
 
@@ -82,6 +89,19 @@
 
 ---
 
+### 2.4 扩展收录：国内新增 Coding / Token Plan（4 家 · 2026-12-13）
+
+> 依据 `2026-12-13` 全网核查新增收录；**硅基流动 SiliconFlow / 302.AI / 无问芯穹**（纯 PAYG 为主）及 **快手 Kwaipilot / 网易 CodeWave / 蚂蚁 CodeFuse**（未见公开透明 2026 个人 Coding Plan 价目表）暂不收录。
+
+| 平台 | 初评 | 定价与额度机制 | 支持模型与工具配套 | 核心亮点 / 避坑提示 |
+| :--- | :---: | :--- | :--- | :--- |
+| **[华为云码道 CodeArts](https://codearts.huaweicloud.com/pricing.html)** | **A- / 81** | **体验版 `¥0/月`**（每日赠 `50` 积分 = `1,500/月`）；轻享 `¥39`（800+日50）；畅享 `¥98`（2K+日100）；**优享 `¥198`**（4K+日100，**旗舰不限次+25 并发**）；尊享 `¥898`（18K+日150） | 码道 CodeArts 代码智能体（深度集成鸿蒙开发、DevOps、本地 AgentTeam 与云端定时任务） | ✅ 免费体验版与 `¥39` 入门诚意足；❌ 日赠积分**当日有效不结转**，积分折算 Token 比例待核 |
+| **[PPIO 派欧云企业版](https://ppio.com/token-plan)** | **B / 76** | 企业包月多模型 Token 订阅（各档人民币月费需登录/商务确认，待核）+ **3 个月有效期企业加量包**；支持 **200 席位**与分成员预算 | 覆盖 DeepSeek / GLM / Qwen / Kimi / MiniMax 及 Fusion；标准 OpenAI 兼容 API（Claude Code / Cline / Cursor） | ✅ **明确区分缓存命中、未命中输入与输出**，适合中小团队采购；❌ 个人低价门槛待核 |
+| **[七牛云 Token Plan](https://news.qiniu.com/articles/china-llm-api-platforms-cost-performance-ranking-2026)** | **B / 74** | **企业级 AI 订阅 `¥1,999/月`**、**Token Plan `¥2,999/月起`**（个人低价档待核）；**自然周刷新，超额自动停止计费（月费封顶）** | 单 Key 覆盖 DeepSeek / GLM / Kimi / MiniMax 共 **16 款模型**；OpenAI 兼容接口（国内直连） | ✅ 周刷新 + 超额硬封顶 + 国企/对公专票友好；❌ 起步门槛偏企业级，留存策略需合同确认 |
+| **[华为云 MaaS 个人版](https://support.huaweicloud.com/price-maas/price-maas-0035.html)** | **C+ / 68** | `Lite ¥59`（5,000万）/ `Standard ¥149`（1.3亿）/ `Pro ¥399`（3.8亿）/ `Max ¥799`（8.8亿 Tokens，仅 Max 耗尽可切按需） | 仅 **`GLM-5.3`** 与 **`DeepSeek-V4.1-Flash-1017`**；兼容 Claude Code / CodeArts / OpenClaw | ⚠️ **核心避坑：通用 Token 不区分输入/输出/缓存命中**（90% 缓存 Agent 相当于 **`1:1` 全额扣额**），且每日限量、每人每月限购 1 次 |
+
+---
+
 ## 3. 订阅制免费额度速查
 
 | 平台 | 免费额度 | 备注 |
@@ -96,4 +116,7 @@
 | **Ollama** | **本地模型永久免费无限**；Cloud Pay as you go `$0` 起（`3` 并发） | Pro `$20/月` 含 `$60` 云端额度，美欧 NCP **严格 ZDR** |
 | **通义灵码** | 体验版 300 credits/月 | 常驻免费层 |
 | **文心快码 Comate** | 标准版永久免费 | 常驻免费层 |
+| **Zed Free / Warp Free** | Zed 无限 BYOK + 2,000 次编辑预测/月；Warp Free 含个人 BYOK + 自定义 OpenAI 兼容端点 | 零成本接入自有 API Key / 低价 Coding Plan |
+| **Qoder Intl Free** | 14 天 Pro 试用 `300 Credits` + BYOK（注：每日领 `100 Credits` 仅限付费档） | 付费 Lite `$10`（首月 `$4.9`）起可日领 `100 Credits` |
+| **华为云码道 CodeArts** | **体验版 `¥0/月`**：每日赠 `50` 积分（月计 `1,500` 积分）+ 14 天进阶 AgentTeam | ⚠️ 每日赠额**当日有效不结转** |
 | **OpenKodo** | 🚫 **明确不推荐购买**（无免费层；`12/07` 硬限额回滚） | `46` 款价目与避坑见 [openkodo-models.md](../openkodo-models.md) |
