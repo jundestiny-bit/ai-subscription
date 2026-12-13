@@ -7,6 +7,8 @@
 
 > [!NOTE]
 > 本页于 **2026-12-12** 定向更新 OpenCode Go（官网套餐表 `31` 款）与 CodingPass（Go / Plus / Pro `15 / 22 / 28` 款）；**2026-12-13** 复核：OpenCode Go 英文套餐表改列 `30` 款；OpenKodo [公开目录](https://openkodo.ai/models)列 `38` 款，接口维持 `46` 款（移除 `subq-savant-1.4`、新增 `gpt-6.3-astra`，仍 🚫 不推荐购买，详见 [openkodo-models.md](../openkodo-models.md)）；`GPT-6.3 Astra` 已陆续进入 ChatGPT Work/Codex、GitHub Copilot（usage-based 按量）与 Grok Build（第三方预付点数）。
+>
+> **OpenKodo Ultra**：[官网](https://openkodo.ai/pricing)新增 `$500/月` 档。仅用一种模型时，Flash 1017 / Hunyuan 4 Flash、Flash Eco、GLM-5.3 的月上限分别为 Max 的 `5× / 2× / 3.5×`；[共用套餐额度](../openkodo-models.md)，并非所有模型均为 `5×`。
 
 ---
 

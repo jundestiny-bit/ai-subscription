@@ -246,7 +246,7 @@
 > [!CAUTION]
 > **🚫 已清空所有评分并移入避坑专区（`2026-12-07 01:13` 实测确认）**：OpenKodo `12/07` 启用 `allowances_enforced: true` **推翻“无单模型上限”承诺**——Go 档踢出全部 GPT 与 `FlashX`（`402`），Pro 主力模型上限暴砍 **`67%–88%`**，`Haiku 5.5` 回架即加 **`4.69×`** 暗倍率、`MiniMax-M4` **`1.44×`**，全部 `24` 款视频移至 `wallet_only`。规则朝令夕改且主体未公开，**现阶段明确不推荐购买**！
 
-**复核 2026-12-07 01:13** ｜ 数据源：`api.openkodo.dev/api/public/plans`（`12/07 01:13` 实时拉取；`allowances_enforced: true`、`plan_promo: Max 20% off` 至 `12/31`）及实测 API 扣费。
+**实测 2026-12-07 01:13 · 套餐页复核 2026-12-13** ｜ 数据源：`api.openkodo.dev/api/public/plans`（`12/07 01:13` 实时拉取；`allowances_enforced: true`、`plan_promo: Max 20% off` 至 `12/31`）及实测 API 扣费。
 
 **计量**：套餐内按月度池 + **`model_allowances` 单模型硬上限** + 隐含暗倍率扣减（`round(单次基准费用 × 倍率)`）；超单模型上限或无权限直接返回 `402 wallet_required`；全部 `24` 款视频不计入套餐。
 
@@ -254,14 +254,17 @@
 >
 > **12/12 官方 CLI**：`ok usage --percent` 可查套餐月度、5h 与 7d 用量。窗口重置描述与 API 文档冲突，详见[附录口径](../openkodo-models.md#5-更新与巡检提示)；不视作套餐加量或历史计费异常已修复。
 >
-> **12/13 Astra**：[套餐页](https://openkodo.ai/pricing)标半价至 `12/15`，GPT 旗舰从 Pro 起；[接口快照](../openkodo-models.md)另列 Go 额度，不能据此确认 Go 可用。
+> **12/13 Astra**：[套餐页](https://openkodo.ai/pricing)标半价至 `12/15`（时刻、时区未公布），[计费页](https://openkodo.ai/docs/billing)注明 Max / Ultra 可锁当期，GPT 旗舰从 Pro 起；[接口快照](../openkodo-models.md)另列 Go 额度，不能据此确认 Go 可用。
 
-| 套餐 | 月付 | 年付 | 月度池 | 5h 上限 | 周上限 | Key | 并发 | 模型限制（`12/07` 实测） |
+| 套餐 | 月付 | 年付 | 月度池 | 5h 上限 | 周上限 | Key | 并发 | 模型限制（前四档 `12/07` 实测；Ultra `12/13` 官网） |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | :--- |
 | **Lite** *(新增)* | $4.99 | **$49.90** | $40 | $10 | $20 | 1 | **5** | 硬限额生效，仅基础开源模型 |
 | **Go** | $9.90 | **$99**（$8.25/月） | $100 | **$25** | $50 | 3 | **20** | ❌ **踢出 GPT 三款 + FlashX（`402`）**；M4 砍至 **$15**；Haiku `$20`（`4.69×`） |
 | **Pro** | $19.90 | **$199**（$16.58/月） | **$250** | **$50** | $100 | **20** | **40** | ⚠️ **主力上限暴砍 `67%–88%`**：Opus/Sonnet `$25`、M4 `$30`、Astra `$25`、FlashX `$25` |
-| **Max** | **$99.00** | $990 | **$1,250** | $400 | $625 | 100 | **200** | `coming_soon: false`（首促 `20% off` 至 `12/31`）；独占 `Fable 5.2`（`$125`） |
+| **Max** | **$99.00** | $990 | **$1,250** | $400 | $625 | 100 | **200** | `coming_soon: false`（首促 `20% off` 至 `12/31`）；原四档仅 Max 含 `Fable 5.2`（`$125`） |
+| **[Ultra](https://openkodo.ai/pricing)** | **$500** | 待核 | **最高 $6,250** | $2,000（折算） | $3,125（折算） | 250 | **500** | Flash 1017 / Hunyuan 4 Flash `$6,250`；Flash Eco `$2,500`；GLM-5.3 `$4,375` |
+
+> **Ultra 与 Max** 的 `5h / 7d` 窗口均为各模型月上限的 `32% / 50%`。表中 Ultra 按最高档折算，不是额外余额；不同模型按比例共用同一池。Max 首月折扣与 Astra `$250` 上限不外推到 Ultra。
 
 > [!WARNING]
 > **⚠️ `2026-12-07 01:13` 实测暗倍率与权益暴跌明细**
@@ -387,9 +390,9 @@
 
 | 平台 | 6 维初评 | 主体与 ZDR 合规 | 各档价格与额度机制 | 核心模型与兼容 | 优缺点与避坑提示 |
 | :--- | :---: | :--- | :--- | :--- | :--- |
-| **[Zed Pro](https://zed.dev/pricing)** | **73 / 3.7★**<br/>*(B 级)* | `Zed Industries, Inc.`（美国·开源编辑器；完整 ZDR 例外 `🔍 待核`） | Personal `$0`（无 AI 功能 / 无限 BYOK + 14 天 Pro 试用）；**Pro `$10/月`**（`$5` 托管额 + 无限预测，超额 **API 原价 `+10%`**）；Biz `$30/席` | Claude / GPT-6 / Gemini + 任意 BYOK | ✅ 极度透明无暗倍率；❌ 仅含 `$5`（`0.5×`）托管额，无高倍池 |
+| **[Zed Pro](https://zed.dev/pricing)** | **73 / 3.7★**<br/>*(B 级)* | `Zed Industries, Inc.`（美国·开源编辑器；[托管 ZDR 有安全例外](https://zed.dev/docs/ai/privacy-and-security)） | Personal `$0`（无限 BYOK；Pro 试用仅限 GPT-6 Luna，14 天或 `$5` 先到为止）；**Pro `$10/月`**（`$5` 托管额 + 无限预测，托管按 **API 原价 `+10%`** 计费）；Biz `$30/席/月`（无固定托管额） | Claude / GPT-6 / Gemini + 任意 BYOK | ✅ 极度透明无暗倍率；❌ 仅含 `$5`（`0.5×`）托管额，无高倍池 |
 | **[Augment Code](https://www.augmentcode.com/pricing)** | **72 / 3.6★**<br/>*(B- 级·团队神价)* | `Augment, Inc.`（Harness 旗下·美国；**SOC 2 Type II + ISO 42001 + 明文禁 AI 训练**） | **Standard `$20/月`** / **Business `$100/月`**（**不按人头收费，最多含 50 席位共享池！**）；超额 PAYG | Claude + 自研大型代码库 Context Engine；VS Code/JetBrains/CLI | ✅ 5–50 人团队免席位费+满分零训练；❌ 个人仅 `1×` 额度，LLM 推理**另收 40% 固定服务费** |
-| **[Qoder Intl](https://docs.qoder.com/account/pricing)** | **79 / 4.0★**<br/>*(B+ 级)* | `Bright Zenith Pte. Ltd.`（新加坡·阿里系；完整 ZDR `🔍 待核`） | Free `$0`（14 天试用 300 Credits+BYOK）；Lite `$10`（首 `$4.9`，1K）/ Pro `$20`（首 `$9.9`，2K）/ Pro+ `$60`（6K）/ Ultra `$200`（20K） | Qwen / DS / GLM / Kimi / MiniMax；IDE/CLI/JetBrains | ✅ 付费档**每日可手领 `100 Credits`** + 新模型免费池加分；❌ `12/13` M4 免费池已结束（恢复 `0.16×` 细则 `🔍 待核`） |
+| **[Qoder Intl](https://docs.qoder.com/account/pricing)** | **79 / 4.0★**<br/>*(B+ 级)* | `Bright Zenith Pte. Ltd.`（新加坡·阿里系；完整 ZDR `🔍 待核`） | Free `$0`（14 天试用 300 Credits+BYOK）；Lite `$10`（首 `$4.9`，1K）/ Pro `$20`（首 `$9.9`，2K）/ Pro+ `$60`（6K）/ Ultra `$200`（20K） | Qwen / DS / GLM / Kimi / MiniMax；IDE/CLI/JetBrains | ✅ 付费档**每日可手领 `100 Credits`** + 新模型免费池加分；❌ `12/13` M4 免费池已结束（期后是否仍 `0.16×` `🔍 待核`） |
 | **[Abacus.AI](https://abacus.ai/pricing)** | **76 / 3.8★**<br/>*(B 级)* | `Abacus.AI`（美国旧金山；个人版严格 ZDR 原文 `🔍 待核`） | Basic `$10/月`（首月 `$7`，20K Credits，限 3 次 Agent）；**Pro `$20/月`**（30K Credits，不限次 Agent & CLI） | 100+ 旗舰（Opus/Sonnet 5.5、GPT-6.3 Astra、Gemini 4）+ 图像视频 + **CodeLLM IDE** | ✅ 全能低价平替；❌ Credits 扣减黑箱、无对外通用 OpenAI API |
 | **[Warp](https://www.warp.dev/pricing)** | **69 / 3.5★**<br/>*(C+ 级)* | `Warp Dev, Inc.`（美国；**全档含 Provider ZDR + SOC 2 Type II**） | **Free `$0`**（2026 个人 **BYOK + 自定义端点**）；Build `$20`（年 `$18`）/ Biz `$50`（含 `$20`/席）/ Max `$200`（年 `$180`） | 官方模型 + 自定义端点直连 OpenRouter/LiteLLM/Z.ai；macOS/Linux 终端 | ✅ Free 档白嫖 AI 终端且全档 ZDR；❌ 按美元 API 费率计量无高倍池、Add-on 规则年内变动两次 |
 | **[Mistral Vibe](https://mistral.ai/pricing/)** | **67 / 3.4★**<br/>*(C+ 级)* | `Mistral AI`（法国巴黎·GDPR + DPA + Trust Center） | Free `$0`；**Pro `$14.99/月`** / **Team `$24.99/人·月`**（均不含税，Fair Usage） | Mistral 全系（Codestral / 推理模型）；Web/桌面 Agent | ✅ 欧洲大厂合规强、低于 `$20`；❌ 仅限 Mistral 模型、无高倍池 |
