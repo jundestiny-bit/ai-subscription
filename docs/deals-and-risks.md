@@ -11,7 +11,7 @@
 
 > [!IMPORTANT]
 > **12 月窗口与风控速报（截至 2026-12-13）**
-> - ⚠️ **避坑与计费陷阱**：`12/08` 重算后 `OpenCode Go (85)` 领跑 A 级（暂无 S 级）；**CommandCode（`63` C 级）**Terms 只保 `1:1`/不结转；**FreeBuff（`58`）/ DeepAI（`56`）/ OpenKodo（🚫 `46` 款但限额未松动、`12/13` 移除 `subq-savant-1.4` 并新增 `gpt-6.3-astra`）**入避坑；**Chutes.ai** 停月付订阅。**新增计费提示**：`GPT-6.3 Astra` 在 **GitHub Copilot** 按原厂标价 usage-based 计费、在 **Grok Build** 扣第三方预付点数/`Other Models` 池（不计入基础订阅池）。
+> - ⚠️ **避坑与计费陷阱**：`12/13` 校准权重后 `OpenCode Go (89·S级)` 领跑、`OpenDesign (82)`、`Atlas (80) = CodingPass (80)`；**CommandCode（`72` B-级）**Terms 只保 `1:1`/不结转；**TRAE Intl（`58`）/ FreeBuff（`54`）/ DeepAI（`50`）/ Charm Hyper（`33`）/ OpenKodo（🚫 `46` 款但限额未松动、`12/13` 移除 `subq-savant-1.4` 并新增 `gpt-6.3-astra`）**入避坑；**Chutes.ai** 停月付订阅。**新增计费提示**：`GPT-6.3 Astra` 在 **GitHub Copilot** 按原厂标价 usage-based 计费、在 **Grok Build** 扣第三方预付点数/`Other Models` 池（不计入基础订阅池）。
 > - 🟢 **近期节点**：**`12/13` 已到期** Qoder 国际 M4 免费池（恢复 `0.16×`）、OpenKodo `subq-savant-1.4` 限免（已下线接口）、Atlas Cloud `Seed Audio 1.5` 70% off · `12/13 08:00` CommandCode SubQ 限免已截止 · **`12/14`** GitHub Copilot 下线 6 款模型 · `12/15 12:00` 腾讯云折抵 · `12/18 20:00` Kimi Code 两个旧别名下线 · `12/24 00:00` 腾讯 QClaw 停服（可迁移 WorkBuddy 领 `1,000` 积分）· `12/25` CodingPass 早鸟截止。
 
 <details>
@@ -123,16 +123,18 @@
 
 | # | 待核项 | 现状 |
 | :---: | :--- | :--- |
-| 1 | **OpenDesign 年付续费 / Nano Banana 3 活动** | 黑五和 Motion Week 已归档；[Nano Banana 3 活动页](https://banana3.live/)首年卡面独立于标准价，普通 Go 资格、活动截止及续费价格未核实 |
-| 2 | **OpenDesign 旗舰款数** | `12/05` 实采扩至 **22 款**（历史 18 / 20 / 24 波动）；价格 / 额度 / 并发保持一致 |
-| 3 | **Charm Hyper 四档实际价格与存续性** | 三个定价入口均 JS 空壳；App JS 现「Shred subscription is being deprecated」，Free 档存续性存疑 |
+| ~~1~~ | ~~OpenDesign 年付续费~~ | **✅ 12/13 已核实**：首年优惠后按原价续费（Go `$84→$120/yr`、Plus `$168→$240/yr`、Pro `$720→$1,200/yr`、Max `$1,200→$2,400/yr`），新增 `Go Ultra`（`$400/$600`）；另 Nano Banana 3 独立活动仍 `🔍 待核` |
+| ~~2~~ | ~~OpenDesign Coding 款数~~ | **✅ 12/13 已核实**：Coding Plan 扩至 **`15 款`**（新增 `Hunyuan 4 Preview`），全站 `57 款`；当前为 Year-End Sale |
+| ~~3~~ | ~~Charm Hyper 四档价格与 Free 档~~ | **✅ 12/13 已核实**：Shred 五档（`$10/180wk`~`$200/1,200wk`）已由官方 Docs 确认；**Free 档已下线**；Shred 档非 ZDR 且 `10/14` 起用于训练 |
 | ~~4~~ | ~~Atlas Cloud BF 20% 加赠日期~~ | **✅ 已下线**：`12/07 21:15` 官网复核原 `20% extra credits` 充值加赠文案已撤下 |
 | ~~5~~ | ~~Amazon Q 停售传闻~~ | **已解除**：非整体停售，而是分功能生命周期（IDE 插件 `2026-05-15` 停新注册、`2027-04-30` 停支持；GitHub App `2026-11-18` 停新安装、`2027-01-30` 停支持） |
-| 6 | **Grok Build（原 Cursor）/ X Subscription 价格** | 待核（11/30 已官宣更名为 Grok Build） |
-| 7 | **OpenCode Go Gemini 4 Argon 50% off** | 官方 pricing 页无促销 / 日期，待核 |
-| 8 | **CommandCode Provider API** | [套餐表](https://commandcode.ai/docs/resources/pricing-limits)列 MOAT `$10/月` 按量折扣；[Go](https://commandcode.ai/docs/provider) 不含 API 月池。原 `$15` 档老用户续费口径待核 |
+| 6 | **Grok Build（原 Cursor）一手细则** | 第三方监测现行档位为 Free / Plus `$8` / Premium `$30` / Super `$100` / Ultra `$200`；`>272K 2×/1.5×` 一手文档正文 `🔍 待核` |
+| 7 | **OpenCode Go Gemini 4 Argon 50% off** | 官方 pricing 页无促销 / 日期，`🔍 待核` |
+| 8 | **CommandCode Provider API** | [套餐表](https://commandcode.ai/docs/resources/pricing-limits)列 MOAT `$10/月` 按量折扣；[Go](https://commandcode.ai/docs/provider) 不含 API 月池。原 `$15` 档老用户续费口径 `🔍 待核` |
 | 9 | **OpenKodo 峰谷时段定义** | 接口未返回；此前工作日 UTC 01:00–04:00、06:00–10:00 仅历史参考，勿据此自动切换 |
-| 10 | **dl.new 免费额度** | [价格页](https://dl.new/pricing)列免绑卡 `10M/周`，但[条款](https://dl.new/terms)仍写一次性 `10M` 试用，账号能否逐周恢复待核 |
+| 10 | **dl.new 免费额度** | [价格页](https://dl.new/pricing)列免绑卡 `10M/周`，但[条款](https://dl.new/terms)仍写一次性 `10M` 试用，账号能否逐周恢复 `🔍 待核` |
+| 11 | **海外隐私与地区拦截项（`🔍 待核`）** | `Qoder Intl`（完整 ZDR 及 `0.16×` 细则）、`T3 Chat`（未登录官网原表与 ZDR）、`Flowith`（运营主体与 ZDR）、`Zed Pro`（Google 模型等 ZDR 例外）、`Abacus.AI`（个人版严格 ZDR 原文）、`FreeBuff`（四档小时数与条款原文）、`Synthetic`（隐私子页与 Terms 实体） |
+| 12 | **国内动态页与高档售价（`🔍 待核`）** | `火山方舟`（`Lite ¥49/Pro ¥200` 及 `2027/01/31` 模型折扣正文因文档拦截未直采）、`Kimi Code`（动态页人民币五档数字）、`腾讯 WorkBuddy`（国内 JS 空壳人民币定价）、`MiniMax M Plan`（国内 `Build/Scale` 人民币售价）、`七牛云`（调用内容留存策略） |
 
 ---
 
