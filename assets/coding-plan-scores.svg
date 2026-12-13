@@ -17,7 +17,7 @@
   <rect width="1280" height="860" rx="14" fill="url(#bgGrad)"/>
   <rect x="1" y="1" width="1278" height="858" rx="13" fill="none" stroke="#334155" stroke-width="1.5"/>
 
-  <text x="28" y="36" fill="#f8fafc" font-size="19" font-weight="700">海外 22+2 家 Coding Plan / IDE 订阅六维评分与避坑象限看板（2026-12-13 全量并入版）</text>
+  <text x="28" y="36" fill="#f8fafc" font-size="19" font-weight="700">海外 22+2 家 Coding Plan / IDE 订阅六维统一重评看板（2026-12-13）</text>
   <text x="28" y="57" fill="#94a3b8" font-size="12">总分 100 = 杠杆(25)+透明(20)+稳定(15)+覆盖(15)+生态(10)+合规(15) · 含实操暗坑扣分 · OpenKodo 清零 / Chutes 停售移出</text>
 
   <g transform="translate(28, 72)">
@@ -35,9 +35,8 @@
     <text x="572" y="10" fill="#cbd5e1" font-size="11.5">主体合规与安全 (15)</text>
   </g>
 
-  <!-- LEFT PANEL -->
   <rect x="24" y="98" width="696" height="740" rx="10" fill="#0b1120" stroke="#1e293b" stroke-width="1"/>
-  <text x="40" y="122" fill="#e2e8f0" font-size="14" font-weight="600">一、22 家在售订阅平台六维得分（降序 · 附核心亮点/扣分点）</text>
+  <text x="40" y="122" fill="#e2e8f0" font-size="14" font-weight="600">一、22 家在售订阅平台六维统一得分（降序 · 附核心亮点/扣分点）</text>
 
   <g stroke="#1e293b" stroke-width="1" stroke-dasharray="3,3">
     <line x1="255" y1="136" x2="255" y2="764"/>
@@ -110,14 +109,14 @@
   </g>
   <g transform="translate(0, 282)">
     <text x="166" y="14" fill="#f8fafc" font-size="11.5" font-weight="600" text-anchor="end">6. Augment Code</text>
-    <rect x="175.0" y="2" width="64.0" height="15" rx="2" fill="#3b82f6"/>
-    <rect x="239.0" y="2" width="64.0" height="15" fill="#10b981"/>
-    <rect x="303.0" y="2" width="52.0" height="15" fill="#8b5cf6"/>
-    <rect x="355.0" y="2" width="44.0" height="15" fill="#f59e0b"/>
-    <rect x="399.0" y="2" width="36.0" height="15" fill="#ec4899"/>
-    <rect x="435.0" y="2" width="60.0" height="15" rx="2" fill="#06b6d4"/>
-    <text x="501.0" y="14" fill="#34d399" font-size="11.5" font-weight="700">80 (A-)</text>
-    <text x="708" y="13.5" fill="#94a3b8" font-size="10.5" text-anchor="end">$20/50席+禁AI训练</text>
+    <rect x="175.0" y="2" width="68.0" height="15" rx="2" fill="#3b82f6"/>
+    <rect x="243.0" y="2" width="64.0" height="15" fill="#10b981"/>
+    <rect x="307.0" y="2" width="52.0" height="15" fill="#8b5cf6"/>
+    <rect x="359.0" y="2" width="44.0" height="15" fill="#f59e0b"/>
+    <rect x="403.0" y="2" width="36.0" height="15" fill="#ec4899"/>
+    <rect x="439.0" y="2" width="60.0" height="15" rx="2" fill="#06b6d4"/>
+    <text x="505.0" y="14" fill="#34d399" font-size="11.5" font-weight="700">81 (A)</text>
+    <text x="708" y="13.5" fill="#94a3b8" font-size="10.5" text-anchor="end">$20/50席+满分禁AI训练</text>
   </g>
   <g transform="translate(0, 310)">
     <text x="166" y="14" fill="#f8fafc" font-size="11.5" font-weight="600" text-anchor="end">7. Synthetic</text>
@@ -186,26 +185,26 @@
     <text x="708" y="13.5" fill="#94a3b8" font-size="10.5" text-anchor="end">缓存全计/17款2×</text>
   </g>
   <g transform="translate(0, 478)">
-    <text x="166" y="14" fill="#f8fafc" font-size="11.5" font-weight="600" text-anchor="end">13. T3 Chat</text>
+    <text x="166" y="14" fill="#f8fafc" font-size="11.5" font-weight="600" text-anchor="end">13. Mistral Vibe</text>
+    <rect x="175.0" y="2" width="72.0" height="15" rx="2" fill="#3b82f6"/>
+    <rect x="247.0" y="2" width="56.0" height="15" fill="#10b981"/>
+    <rect x="303.0" y="2" width="52.0" height="15" fill="#8b5cf6"/>
+    <rect x="355.0" y="2" width="40.0" height="15" fill="#f59e0b"/>
+    <rect x="395.0" y="2" width="28.0" height="15" fill="#ec4899"/>
+    <rect x="423.0" y="2" width="56.0" height="15" rx="2" fill="#06b6d4"/>
+    <text x="485.0" y="14" fill="#60a5fa" font-size="11.5" font-weight="700">76 (B)</text>
+    <text x="708" y="13.5" fill="#94a3b8" font-size="10.5" text-anchor="end">$14.99/GDPR+DPA</text>
+  </g>
+  <g transform="translate(0, 506)">
+    <text x="166" y="14" fill="#f8fafc" font-size="11.5" font-weight="600" text-anchor="end">14. T3 Chat</text>
     <rect x="175.0" y="2" width="84.0" height="15" rx="2" fill="#3b82f6"/>
     <rect x="259.0" y="2" width="60.0" height="15" fill="#10b981"/>
     <rect x="319.0" y="2" width="48.0" height="15" fill="#8b5cf6"/>
     <rect x="367.0" y="2" width="52.0" height="15" fill="#f59e0b"/>
-    <rect x="419.0" y="2" width="16.0" height="15" fill="#ec4899"/>
-    <rect x="435.0" y="2" width="44.0" height="15" rx="2" fill="#06b6d4"/>
-    <text x="485.0" y="14" fill="#60a5fa" font-size="11.5" font-weight="700">76 (B)</text>
-    <text x="708" y="13.5" fill="#94a3b8" font-size="10.5" text-anchor="end">$8纯Web对话/无API</text>
-  </g>
-  <g transform="translate(0, 506)">
-    <text x="166" y="14" fill="#f8fafc" font-size="11.5" font-weight="600" text-anchor="end">14. Mistral Vibe</text>
-    <rect x="175.0" y="2" width="72.0" height="15" rx="2" fill="#3b82f6"/>
-    <rect x="247.0" y="2" width="56.0" height="15" fill="#10b981"/>
-    <rect x="303.0" y="2" width="52.0" height="15" fill="#8b5cf6"/>
-    <rect x="355.0" y="2" width="36.0" height="15" fill="#f59e0b"/>
-    <rect x="391.0" y="2" width="28.0" height="15" fill="#ec4899"/>
-    <rect x="419.0" y="2" width="56.0" height="15" rx="2" fill="#06b6d4"/>
+    <rect x="419.0" y="2" width="12.0" height="15" fill="#ec4899"/>
+    <rect x="431.0" y="2" width="44.0" height="15" rx="2" fill="#06b6d4"/>
     <text x="481.0" y="14" fill="#60a5fa" font-size="11.5" font-weight="700">75 (B)</text>
-    <text x="708" y="13.5" fill="#94a3b8" font-size="10.5" text-anchor="end">$14.99/GDPR+DPA</text>
+    <text x="708" y="13.5" fill="#94a3b8" font-size="10.5" text-anchor="end">$8纯Web对话/无API</text>
   </g>
   <g transform="translate(0, 534)">
     <text x="166" y="14" fill="#f8fafc" font-size="11.5" font-weight="600" text-anchor="end">15. CodingPass</text>
@@ -304,7 +303,6 @@
     <text x="178" y="14" fill="#94a3b8" font-size="11">已取消所有月付订阅（原 75 分）· 现转为纯按量 + GPU 按秒计费，移出本榜</text>
   </g>
 
-  <!-- RIGHT PANEL -->
   <rect x="736" y="98" width="520" height="740" rx="10" fill="#0b1120" stroke="#1e293b" stroke-width="1"/>
   <text x="754" y="122" fill="#e2e8f0" font-size="14" font-weight="600">二、月付起步价 vs 六维综合得分象限图（22 家在售）</text>
 
@@ -343,8 +341,8 @@
   <text x="1074" y="274" fill="#3b82f6" font-size="10.5" font-weight="600" text-anchor="start">Atlas Cloud (82)</text>
   <circle cx="1053" cy="268" r="5.5" fill="#60a5fa" stroke="#0f172a" stroke-width="1"/>
   <text x="1043" y="272" fill="#60a5fa" font-size="10.5" font-weight="600" text-anchor="end">Kilo Pass (82)</text>
-  <circle cx="1064" cy="285" r="5.5" fill="#10b981" stroke="#0f172a" stroke-width="1"/>
-  <text x="1074" y="297" fill="#10b981" font-size="10.5" font-weight="600" text-anchor="start">Augment Code (80)</text>
+  <circle cx="1064" cy="277" r="5.5" fill="#10b981" stroke="#0f172a" stroke-width="1"/>
+  <text x="1074" y="289" fill="#10b981" font-size="10.5" font-weight="600" text-anchor="start">Augment Code (81)</text>
   <circle cx="891" cy="285" r="5.5" fill="#3b82f6" stroke="#0f172a" stroke-width="1"/>
   <text x="881" y="289" fill="#3b82f6" font-size="10.5" font-weight="600" text-anchor="end">Synthetic (80)</text>
   <circle cx="902" cy="293" r="5.5" fill="#60a5fa" stroke="#0f172a" stroke-width="1"/>
@@ -356,11 +354,11 @@
   <circle cx="795" cy="310" r="5.5" fill="#60a5fa" stroke="#0f172a" stroke-width="1"/>
   <text x="805" y="314" fill="#60a5fa" font-size="10.5" font-weight="600" text-anchor="start">Warp Free (77)</text>
   <circle cx="945" cy="318" r="5.5" fill="#8b5cf6" stroke="#0f172a" stroke-width="1"/>
-  <text x="955" y="320" fill="#8b5cf6" font-size="10.5" font-weight="600" text-anchor="start">NanoGPT (76)</text>
-  <circle cx="881" cy="318" r="5.5" fill="#8b5cf6" stroke="#0f172a" stroke-width="1"/>
-  <text x="871" y="330" fill="#8b5cf6" font-size="10.5" font-weight="600" text-anchor="end">T3 Chat (76)</text>
-  <circle cx="1010" cy="327" r="5.5" fill="#8b5cf6" stroke="#0f172a" stroke-width="1"/>
-  <text x="1020" y="339" fill="#8b5cf6" font-size="10.5" font-weight="600" text-anchor="start">Mistral Vibe (75)</text>
+  <text x="955" y="316" fill="#8b5cf6" font-size="10.5" font-weight="600" text-anchor="start">NanoGPT (76)</text>
+  <circle cx="1010" cy="318" r="5.5" fill="#8b5cf6" stroke="#0f172a" stroke-width="1"/>
+  <text x="1020" y="328" fill="#8b5cf6" font-size="10.5" font-weight="600" text-anchor="start">Mistral Vibe (76)</text>
+  <circle cx="881" cy="327" r="5.5" fill="#8b5cf6" stroke="#0f172a" stroke-width="1"/>
+  <text x="871" y="339" fill="#8b5cf6" font-size="10.5" font-weight="600" text-anchor="end">T3 Chat (75)</text>
   <circle cx="1144" cy="343" r="5.5" fill="#8b5cf6" stroke="#0f172a" stroke-width="1"/>
   <text x="1134" y="339" fill="#8b5cf6" font-size="10.5" font-weight="600" text-anchor="end">CodingPass (73)</text>
   <circle cx="1064" cy="360" r="5.5" fill="#8b5cf6" stroke="#0f172a" stroke-width="1"/>
@@ -379,9 +377,9 @@
   <text x="1206" y="639" fill="#ef4444" font-size="10.5" font-weight="600" text-anchor="end">Charm Hyper (37·避坑)</text>
 
   <g transform="translate(754, 738)" fill="#94a3b8" font-size="11">
-    <text x="0" y="0" fill="#e2e8f0" font-weight="600">📌 2026-12-13 选型速记：</text>
+    <text x="0" y="0" fill="#e2e8f0" font-weight="600">📌 2026-12-13 统一重评速记：</text>
     <text x="0" y="20">• 个人 $10 甜点：OpenCode Go (85) · Zed Pro (83) · Qoder Intl (79·日领100)</text>
-    <text x="0" y="38">• 团队/严格合规：Augment Code ($20/50席·禁训练) · Ollama Cloud (严格ZDR)</text>
+    <text x="0" y="38">• 团队/严格合规：Augment Code (81·$20/50席·禁训练) · Ollama Cloud (82·严格ZDR)</text>
     <text x="0" y="56">• $0 免费接入：Zed Free / Warp Free (均支持个人BYOK直连外部网关)</text>
     <text x="0" y="74">• 避坑警示：TRAE Intl (涨至$20+训练条款) · Flowith (口径冲突) · OpenKodo (清零)</text>
   </g>

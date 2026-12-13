@@ -9,7 +9,7 @@
   <rect width="1280" height="686" rx="14" fill="url(#bgGrad)"/>
   <rect x="1" y="1" width="1278" height="684" rx="13" fill="none" stroke="#334155" stroke-width="1.5"/>
 
-  <text x="28" y="36" fill="#f8fafc" font-size="19" font-weight="700">国内 13 家 Coding Plan / Token Plan 独立六维评分看板（2026-12-13 · 含 IDE 配套加分）</text>
+  <text x="28" y="36" fill="#f8fafc" font-size="19" font-weight="700">国内 13 家 Coding Plan / Token Plan 独立六维统一重评看板（2026-12-13）</text>
   <text x="28" y="57" fill="#94a3b8" font-size="12">总分 100 = 续费杠杆(25) + 模型代际(20) + 限流透明(20) + 工具兼容(15) + 条款合规(10) + 生态/IDE配套(10) · 与海外 22 家双轨独立评分</text>
 
   <g transform="translate(28, 72)" font-size="11.5" fill="#cbd5e1">
@@ -90,15 +90,15 @@
   <g transform="translate(0, 229)">
     <text x="28" y="18" fill="#f8fafc" font-size="12.5" font-weight="600">4. 华为云码道 CodeArts</text>
     <rect x="192" y="4" width="38" height="20" rx="5" fill="#10b981" fill-opacity="0.2" stroke="#10b981"/>
-    <text x="211" y="18" fill="#34d399" font-size="11" font-weight="700" text-anchor="middle">A-</text>
+    <text x="211" y="18" fill="#34d399" font-size="11" font-weight="700" text-anchor="middle">A</text>
     <g transform="translate(245, 3)">
       <rect x="0.0" y="0" width="90.0" height="20" rx="2" fill="#3b82f6"/>
       <rect x="90.0" y="0" width="76.5" height="20" fill="#10b981"/>
-      <rect x="166.5" y="0" width="63.0" height="20" fill="#f59e0b"/>
-      <rect x="229.5" y="0" width="54.0" height="20" fill="#8b5cf6"/>
-      <rect x="283.5" y="0" width="40.5" height="20" fill="#06b6d4"/>
-      <rect x="324.0" y="0" width="40.5" height="20" rx="2" fill="#ec4899"/>
-      <text x="373.5" y="15" fill="#f8fafc" font-size="13" font-weight="700">81</text>
+      <rect x="166.5" y="0" width="67.5" height="20" fill="#f59e0b"/>
+      <rect x="234.0" y="0" width="54.0" height="20" fill="#8b5cf6"/>
+      <rect x="288.0" y="0" width="40.5" height="20" fill="#06b6d4"/>
+      <rect x="328.5" y="0" width="40.5" height="20" rx="2" fill="#ec4899"/>
+      <text x="378.0" y="15" fill="#f8fafc" font-size="13" font-weight="700">82</text>
     </g>
     <text x="685" y="18" fill="#cbd5e1" font-size="11.5">体验 ¥0(日50积分)/轻享 ¥39/优享 ¥198 · 鸿蒙/AgentTeam</text>
   </g>
