@@ -2,7 +2,7 @@
 
 # 💎 第三方订阅制 Coding Plan 详表（12 家在售 + 避坑/停售归档）
 
-[![Last Reviewed](https://img.shields.io/badge/数据复核-2026--12--12-2563eb?style=for-the-badge)](../changelog.md#2026-12-12-复核)
+[![Last Reviewed](https://img.shields.io/badge/数据复核-2026--12--13-2563eb?style=for-the-badge)](../changelog.md#2026-12-13-复核)
 [![Scope](https://img.shields.io/badge/分类-高性价比主推%20vs%20避坑警示-ea580c?style=for-the-badge)](#三-避坑--缩水--低性价比警示专区)
 
 [↩ 返回首页](../README.md) · [📊 6 家全量模型对照](./models-matrix.md) · [OpenDesign](#21-opendesignopen-designai设计-agent--编码混合-39) · [OpenCode Go](#22-opencode-console-goopencodeai最透明的额度矩阵-45) · [CodingPass](#24-codingpasscodingpassaiclaude-旗舰中心) · [🆕 海外增补 4 家](#四海外新兴高性价比-coding--agent-订阅4-家在售--chutes-停售归档) · [⚠️ 避坑专区（含 FreeBuff/DeepAI/OpenKodo）](#三-避坑--缩水--低性价比警示专区)
@@ -10,7 +10,7 @@
 </div>
 
 > [!IMPORTANT]
-> **12/08 选型核心速报**（完整变更与条款证据见 [changelog.md](../changelog.md#2026-12-08-复核)）
+> **12/08 选型历史快照**，最新排名见[首页](../README.md)（完整变更与条款证据见 [changelog.md](../changelog.md#2026-12-08-复核)）
 > - **第一梯队排序（暂无 S 级）**：`OpenCode Go (85)` > `Ollama Cloud (82)` = `Atlas Cloud (82)` = `Kilo Pass (82)` > `Synthetic (80)` > `OpenDesign (78, B)` > `NanoGPT Pro (76, B)` > `CodingPass (73, B)` > `CommandCode (63, C 级)`。
 > - **本轮重算关键扣分**：`OpenCode` 补 Console 泄密/`01` 月封号史；`CommandCode` Terms 明文只保 `1:1`/不结转/赠额随时撤销；`CodingPass` 隐实体/默认启 OpenAI 像素追踪；`OpenDesign` 全天固定费率且标准 Flash 周仅 `$30`；`FreeBuff (58)` / `DeepAI (56)` / `OpenKodo (🚫)` 均已入避坑，`Chutes.ai` 停订阅移出。
 
@@ -71,7 +71,7 @@
 
 ### 2.2 OpenCode Console Go（opencode.ai）—「最透明的额度矩阵」⭐ 4.5★
 
-**官网复核 2026-12-12** ｜ [Go 套餐表](https://opencode.ai/console/go)：同档模型扣同一个共享用量；美元数是仅使用对应模型的等效上限，5h 请求数为估算。[5h 窗口](https://opencode.ai/docs/console/go/#usage-limits)从首次使用额度起算，限月额度 20%；周上限为月额度 50%，每周一 08:00（北京）重置；触限可开启 Extra Usage 从余额继续使用，或用合规的免费模型。客户端支持 OpenCode / Claude Code / Codex / Pi / Hermes。
+**官网复核 2026-12-13** ｜ [Go 套餐表](https://opencode.ai/console/go)：同档模型扣同一个共享用量；美元数是仅使用对应模型的等效上限，5h 请求数为估算。[5h 窗口](https://opencode.ai/docs/console/go/#usage-limits)从首次使用额度起算，限月额度 20%；周上限为月额度 50%，每周一 08:00（北京）重置；触限可开启 Extra Usage 从余额继续使用，或用合规的免费模型。客户端支持 OpenCode / Claude Code / Codex / Pi / Hermes。
 
 | 档位 | 月价 | 说明 |
 | :--- | ---: | :--- |
@@ -82,6 +82,7 @@
 - **关键额度（Go / Plus）**：标准版 DS-V4.1-Flash 1017 43,300 次 / 5h（Plus 86,700）、月额度 **$100/$200**；GLM-5.4 $15/$60；MiniMax M4 $15/$60；Kimi K3 $15/$60；Kimi K3.1 Pro **$60/$120**（5h 588/1,180）；Qwen4 Max $15/$60；GLM-5.3 **$200/$400**；MiMo-V2.6-Flash 30,100 次 / 5h；LongCat 2.5（已转付费）5h 11,400/45,700、月 $60/$240。
 - **目录（12/09 官网套餐表 30 款）**：此前 `12/05` 快照为 31 款；现不列 `Hy4 preview` 与 `Hy3`，新增 `SubQ Savant 1.4 Free`（限时、独立每日上限）。`GLM-5.4` 与 `MiniMax M4` 仍标 `New`；Console 免费模型不是通用 API 中转。
 - **目录（12/12 官网套餐表 31 款）**：新增限时 `DeepSeek V4.1 Flash Fast`，Go / Plus 的 5h 估算为 `4,330 / 17,300` 次，单独使用时月等效 `$20 / $80`。与标准版共用套餐额度，未公布截止日。
+- **目录（12/13 英文套餐表 30 款）**：[官网](https://opencode.ai/console/go)不再列 Flash Fast，不据此推断端点停服。Beam、Iceman、SubQ 仍标限时；`∞` 指不占共享用量，另有每日上限。
 - **[个人订阅周期](https://opencode.ai/docs/console/go/#billing-cycles)**：`3 / 6 / 12` 个月总价分别为 Go `$28.50 / $55.50 / $108`、Plus `$114 / $222 / $432`，用量仍按月重置。Teams 仅月付。
 - **Step 5 限时加量**：[Go 套餐表](https://opencode.ai/console/go)显示 Go / Plus 月等效 `$60/$180`，5h 估算 `1,700/5,110` 次，仍扣原共享额度；[活动公告](https://x.com/StepFun_ai/status/2129999710362718286)期限至 `12/22 00:00`（北京），到期后未公布。
 - **Console 免费预览**：[Muse Ember 1.1 Free](https://opencode.ai/docs/console/models/#free-models)限地区、独立日上限；不用于训练，留存 30 天，不等同 Go 付费权益。
@@ -137,19 +138,21 @@
 
 ### 2.5 CommandCode（commandcode.ai）—「激进低价 + 充值结转」⭐ 3.5★（`63 / 3.2★ · C 级/观察`）
 
-**复核 2026-12-11（commandcode.ai/pricing + Terms `2026-10-29` 原文核实）** ｜ 计量：官网宣传月度美元额度 + 超额充值，实查官网 Terms 后发现多项条款与宣传页存在实质落差；全档均加 **`+ processing fee`**、GO `$1` 仅 **`Limited usage analytics`**（`24h` 滚动窗）。
+**复核 2026-12-13（[套餐与用量](https://commandcode.ai/docs/resources/pricing-limits)；Terms 沿用 `12/11` 核对的 `2026-10-29` 版本）** ｜ 计量：官网宣传月度美元额度 + 超额充值，实查官网 Terms 后发现多项条款与宣传页存在实质落差；全档均加 **`+ processing fee`**、GO `$1` 仅 **`Limited usage analytics`**（`24h` 滚动窗）。
 
 | 档位 | 月价（均另加 `+ processing fee`） | 额度 | 请求估算 | 模型范围 |
 | :--- | ---: | :--- | ---: | :--- |
-| **GO** | $1 | $10（优惠后 ~$15） | ≈9K | 开源 + 精选闭源；[Provider API](https://commandcode.ai/docs/provider) 只用额外 Credits，不扣此档月池；⚠️ 仅 `Limited usage analytics` |
+| **GO** | $1 | 最高 $10 | ≈9K | 开源 + 精选闭源；[Provider API](https://commandcode.ai/docs/provider) 只用额外赠送或购买的 Credits，不扣本档月池；没有额外余额返回 `403 upgrade_required` |
 | **GOAT** | $10 | 最高 $100 | ≈75K | + Ling 3.1 Flash / DS-V4.1-Flash / GLM-5.3 Flash 各 $100；**Provider API 按本档 Credits 及模型权限计量** |
-| **Pro** | $20 | $110 | ≈100K | **解锁全部旗舰 + Claude Opus 4.8** |
-| **Max** | $100 | $150（优惠后 ~$300） | ≈219K | 全部模型 + 更高速率 + 优先支持 |
-| **Max 10× / 20×** | $100 / $200 | $150 / $300 | ≈219K / 437K | 速率限制更高 |
+| **Pro** | $20 | 最高 $110 | ≈100K | 按模型设限，**不含 [GPT-6.3 Astra](https://commandcode.ai/models/gpt-6-3-astra)** |
+| **Max 10×** | $100 | 标准 $150 / 高级 $100 | ≈230K | [GPT-6.3 Astra](https://commandcode.ai/docs/plans/max) 月上限 $100；套餐 5h / 周窗 $45 / $90 |
+| **Max 20×** | $200 | 标准 $300 / 高级 $200 | ≈370K | GPT-6.3 Astra 月上限 $200；套餐 5h / 周窗 $90 / $180 |
 | **MOAT** | $10/月 或 $60/年 | PAYG 折扣会员 | — | `GLM-5.3 Flash` 70% off、`GLM-5.3` 65% off、`DS V4.1 Flash` 60% off（`12/11` 核实，原 `Provider API $15` 已下线） |
 | **Teams** | $40 | 共享额度池 | ≈35K/月 | 团队协作 + API + 优先支持 |
 
-- [Provider API 免费模型](https://commandcode.ai/docs/provider)：Glyph Cluster、Flint 1.1 各上限 `1,000 次/日`；SubQ Savant 1.4 上限 `2,000 次/日`，至 **12/13 08:00（北京）**；Muse Ember 1.1 免费路由 `meta/muse-ember-1.1:free` 不扣点数、无每日请求上限，至 **12/15**（未公布具体时刻与时区）。无日限不等于不限速；限免不计为 GO 套餐权益，未复测实际扣费或该路由 ZDR。
+- **额度口径**：请求数是混合用量估算，不是 Astra 保证次数。估算 Astra 用量时只看 Max 高级上限，不加标准额度；GOAT、Pro、Max 的 Provider API 依本档模型权限计量。
+- **[限免与日限](https://commandcode.ai/docs/resources/pricing-limits)**：Glyph Cluster、Flint 1.1、Beam 1.0 Contributor 各 `1,000 次/日`，Crux Alpha `400 次/日`；Beam 与 Crux 可能留存并训练。SubQ Savant 1.4 的 `2,000 次/日` 活动已于 `12/13 08:00`（北京）截止。
+- **Muse Ember 1.1**：`meta/muse-ember-1.1:free` 输入、输出及缓存读取均为 `$0`，至 **12/15**（未注明时刻、时区），无日限不等于不限速。启动 CLI 会话需有 `$1` 点数余额，不是每次收费 `$1`。官方称支持 `CMD_ZDR=1`；[Provider API](https://commandcode.ai/docs/provider) 须显式设 `x-cmd-zdr: 1`，无合规上游则返回 `422`。未实测。
 - ⚠️ **实测提醒与 `12/08` Terms 法律条款核实（`72 → 63 / C 级`）**：
   1. **Terms 推翻高倍杠杆宣传**：`commandcode.ai/terms` 明文写明 **订阅最多只保证 `1:1` API 额度**（*"do not guarantee any ratio greater than 1:1"*），所有额外/促销/赠额（Additional Credits）**按“售完即止”提供，公司可随时不经通知削减、撤销或使其过期**。
   2. **“不退款、不结转” vs “永不过期”口径打架**：Terms 明确 `All fees are final, non-refundable` 且 **`unused credits and capacity do not roll over to any subsequent period`**（未用订阅月额度随账单周期清零，仅部分额外 Top-Up 说明称不随周期过期）。
@@ -250,6 +253,8 @@
 > **12/11 核对官方生效口径**：[12 月计费条款](https://openkodo.ai/docs/billing#changes-in-december-2026)载明，视频自 **12/06** 起所有账户只扣钱包；图像改扣钱包，以及 DeepSeek V4 Pro、GLM-5.3 FlashX、GPT / Claude 旗舰月上限下调，对老订户在 **12/12（含）以后首次续费**时生效。条款未给时刻和时区，不替代下方历史实测。
 >
 > **12/12 官方 CLI**：`ok usage --percent` 可查套餐月度、5h 与 7d 用量。窗口重置描述与 API 文档冲突，详见[附录口径](../openkodo-models.md#5-更新与巡检提示)；不视作套餐加量或历史计费异常已修复。
+>
+> **12/13 Astra**：[套餐页](https://openkodo.ai/pricing)标半价至 `12/15`，GPT 旗舰从 Pro 起；[接口快照](../openkodo-models.md)另列 Go 额度，不能据此确认 Go 可用。
 
 | 套餐 | 月付 | 年付 | 月度池 | 5h 上限 | 周上限 | Key | 并发 | 模型限制（`12/07` 实测） |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | :--- |
@@ -319,6 +324,13 @@
 | **Enterprise** | 定制 | 定制 | 定制 | — | 定制 | 模型权限控制、单用户/Key 预算上限、专属 Slack 支持 |
 
 - **全量 `26` 款云端模型单价（含 `DS 4.1 Flash / V4 Pro` Off-Peak 半价）**见 👉 **[models-matrix.md §6](./models-matrix.md#6-ollama-cloud26-款云端模型全量单价表含-off-peak-半价)**。
+
+### 4.2 榜外观察（12/13 · 不计入评分）
+
+| 平台 | 月付与额度 | 计量 / 风险 |
+| :--- | :--- | :--- |
+| [**dl.new**](https://dl.new/pricing) | Standard：Starter / Plus / Max `$7 / $20 / $60`，每周约 `62M / 300M / 1B` DeepSeek V4.1 Flash 等效 tokens；Plus / Max 另有 Kimi `1.5M / 4M` | 周一 `08:00`（北京）重置，不结转。DeepSeek / Hy4 / GLM 共享周池，按 `1× / 0.667× / 3.33×` 扣。标称量假设缓存输入占 `95.5%`，缓存只计 `2%`，其余全计；[安全摘要留 90 天，上游可能训练](https://dl.new/privacy) |
+| [**Zro · MoonMath**](https://zro.moonmath.ai/docs/plans) | Pro / Max / Ultra `$20 / $60 / $100`，月池 `$40 / $120 / $200`；`2026/10` 调整前持续订阅者 Pro / Max 保留 `$60 / $300` | [搜索与抓取](https://zro.moonmath.ai/pricing)另按次扣同一池；付费请求不训练、不留正文（短时缓存除外），免费日池不适用 |
 
 ---
 

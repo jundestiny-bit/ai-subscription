@@ -102,8 +102,10 @@
 | :--- | :--- | :--- |
 | **FreeBuff** *(⚠️ 避坑)* | **30 小时/天**（名义最慷慨） | ⚠️ **无 ZDR**：Prompt+击键用于广告、`GitHub` 人工评估、VPN 训练且可售卖数据，**严禁传任何敏感/商业代码** |
 | **DeepAI** *(⚠️ 避坑)* | 250 Theos/天（≈5 次 Astra 或 16 次 Opus） | ⚠️ 免费含广告且非私密，数据可授权第三方训练 AI；`DeepAI Code` 不含 API |
-| **OpenCode** | 4 款不限量免费模型（Beam / HungerG / Hy4 flash / Iceman） | ⚠️ **仅限 OpenCode 客户端**（外部调用返回 `403`） |
-| **CommandCode** | Glyph Cluster / Flint，各 up to 1,000 req/天 | 另设 $1 GO 试水档 |
+| **OpenCode** | [Go 套餐表](https://opencode.ai/console/go)限时列 Beam / Iceman / SubQ Savant 1.4；[Console](https://opencode.ai/docs/console/models/#free-models) 另列 Muse Ember 1.1 Free | 各有日限，部分限地区；`∞` 不代表永久不限量。Hy4 flash 已转付费 |
+| **CommandCode** | [Glyph Cluster / Flint 1.1 / Beam 1.0 Contributor](https://commandcode.ai/docs/resources/pricing-limits) 各 `1,000 次/日`，Crux Alpha `400 次/日` | Ember 限免至 `12/15`；`$1` GO 月池不含 [Provider API](https://commandcode.ai/docs/provider) |
+| **[dl.new](https://dl.new/pricing)**（榜外） | GitHub 登录免绑卡，DeepSeek V4.1 Flash 标称 `10M/周`（缓存输入占 `95.5%`） | [条款](https://dl.new/terms)仍写一次性试用，不保证每周恢复 |
+| **[Zro · MoonMath](https://zro.moonmath.ai/pricing)**（榜外） | DeepSeek V4.1 Flash 每日重置，未公布具体数额 | 免费请求可能保留内容和日志，不能沿用付费隐私承诺 |
 | **Charm Hyper** | 100 credits/月（注册赠 ≈$5） | ⚠️ **存续性待核**（docs Plans 表已不列 Free 档） |
 | **GitHub Copilot** | Free 2,000 次补全/月 | 常驻免费层 |
 | **AWS Kiro** | **50 credits/月**永久免费（免绑卡）+ **首升 Pro 赠当月剩余免费与 500 trial credits**（12 个月内有效） | 含开源权重与限量 Claude Sonnet |
