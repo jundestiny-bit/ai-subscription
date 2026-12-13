@@ -3,10 +3,10 @@
 ![Snapshot](https://img.shields.io/badge/数据复核-2026--12--13-blue?style=flat-square)
 ![Coverage](https://img.shields.io/badge/对照平台-6%20大主流-10b981?style=flat-square)
 
-> **快速跳转**：[↩ 返回首页](../README.md) · [💎 套餐详表](./coding-plans.md) · [🔥 热门模型跨平台横向对照](#-热门模型跨-6-家平台横向对照表) · [1. OpenCode Go (31款)](#1-opencode-go31-款实采目录全量额度矩阵) · [2. CodingPass (28款)](#2-codingpass28-款全量额度与-5h-上限表) · [3. Atlas Cloud (17款)](#3-atlas-cloud17-款纯开源全量-token-倍率表) · [4. OpenDesign (14 Coding + 22 旗舰)](#4-opendesign14-款-coding--22-款旗舰分档额度表) · [5. OpenKodo (46款 · 🚫 不推荐)](../openkodo-models.md) · [6. Ollama Cloud (26款)](#6-ollama-cloud26-款云端模型全量单价表含-off-peak-半价)
+> **快速跳转**：[↩ 返回首页](../README.md) · [💎 套餐详表](./coding-plans.md) · [🔥 热门模型跨平台横向对照](#-热门模型跨-6-家平台横向对照表) · [1. OpenCode Go (30款)](#1-opencode-go30-款实采目录全量额度矩阵) · [2. CodingPass (28款)](#2-codingpass28-款全量额度与-5h-上限表) · [3. Atlas Cloud (17款)](#3-atlas-cloud17-款纯开源全量-token-倍率表) · [4. OpenDesign (14 Coding + 22 旗舰)](#4-opendesign14-款-coding--22-款旗舰分档额度表) · [5. OpenKodo (46款 · 🚫 不推荐)](../openkodo-models.md) · [6. Ollama Cloud (26款)](#6-ollama-cloud26-款云端模型全量单价表含-off-peak-半价)
 
 > [!NOTE]
-> 本页于 **2026-12-12** 定向更新 OpenCode Go（官网套餐表 `31` 款）与 CodingPass（Go / Plus / Pro `15 / 22 / 28` 款）；**2026-12-13** 复核：OpenKodo 实时接口维持 `46` 款（移除 `subq-savant-1.4`、新增 `gpt-6.3-astra`，仍 🚫 不推荐购买，详见 [openkodo-models.md](../openkodo-models.md)）；`GPT-6.3 Astra` 已陆续进入 ChatGPT Work/Codex、GitHub Copilot（usage-based 按量）与 Grok Build（第三方预付点数）。
+> 本页于 **2026-12-12** 定向更新 OpenCode Go（官网套餐表 `31` 款）与 CodingPass（Go / Plus / Pro `15 / 22 / 28` 款）；**2026-12-13** 复核：OpenCode Go 英文套餐表改列 `30` 款；OpenKodo [公开目录](https://openkodo.ai/models)列 `38` 款，接口维持 `46` 款（移除 `subq-savant-1.4`、新增 `gpt-6.3-astra`，仍 🚫 不推荐购买，详见 [openkodo-models.md](../openkodo-models.md)）；`GPT-6.3 Astra` 已陆续进入 ChatGPT Work/Codex、GitHub Copilot（usage-based 按量）与 Grok Build（第三方预付点数）。
 
 ---
 
@@ -25,13 +25,13 @@
 | **Claude Opus 5.5** | 旗舰池（Plus `$20` / Pro `$120`） | ❌ 未收录 | ❌ 纯开源（无 Claude） | 🚫 Go `402`；**Pro 上限暴砍 `-88%`（仅 `$25`）** | Plus `$200`（5h: `570` · Go 锁死不可用 · 4并发） | ❌ 未收录 | **CodingPass Plus（`$200` 池）**；OpenKodo Pro 仅 `$25` 远不如前者 |
 | **Claude Sonnet 5.5** | 旗舰池（Plus `$20` / Pro `$120`） | ❌ 未收录 | ❌ 纯开源（无 Claude） | 🚫 Go `402`；**Pro 上限暴砍 `-88%`（仅 `$25`）** | Go `$60` / Plus `$200`（5h: `342` / `1,140`） | ❌ 未收录 | **CodingPass**（Go `$60`/Plus `$200`）；OpenKodo 仅 `$25` |
 | **Claude Haiku 5.5** | 小档 `$15` / `$20`（Go 可用） | `$15` / `$60`（5h: `3,850` / `15,400`） | ❌ 纯开源（无 Claude） | ⚠️ `12/07` 回架即带 **`4.69×` 暗倍率**（`$0.47/$2.34`）；Go `$20`/Pro `$50` | Go `$60` / Plus `$200`（5h: `5,180` / `17,300`） | ❌ 未收录 | **CodingPass**（`$60` 池）· **OpenDesign Go** · **OpenCode Go** |
-| **GPT-6.2 Sol / Astra** | 旗舰池含 `GPT-6.2 Astra / Sol` | ❌ 仅 `GPT-6 Luna` | ❌ 仅 `gpt-oss:120b/20b` | ⚠️ Go 曾于 `12/07` 返回 `402`，`12/10` 账号实测 Astra / Sol 回归但扣费异常；现行账户权益未实测 | Sol Plus `$200` · Astra Pro `$500` | ❌ 未收录 | **OpenDesign / CodingPass**（OpenKodo 套餐档位与实扣需分开核对） |
+| **GPT-6.2 Sol / Astra** | 旗舰池含 `GPT-6.2 Astra / Sol` | ❌ 仅 `GPT-5.6 / 6 Luna` | ❌ 仅 `gpt-oss:120b/20b` | ⚠️ Go 曾于 `12/07` 返回 `402`，`12/10` 账号实测 Astra / Sol 回归但扣费异常；现行账户权益未实测 | Sol Plus `$200` · Astra Pro `$500` | ❌ 未收录 | **OpenDesign / CodingPass**（OpenKodo 套餐档位与实扣需分开核对） |
 
 ---
 
-## 1. OpenCode Go（31 款实采目录）全量额度矩阵
+## 1. OpenCode Go（30 款实采目录）全量额度矩阵
 
-> 数据源：[OpenCode Go 官网套餐表](https://opencode.ai/console/go)（2026-12-12 定向复核，以套餐表而非 `/models` 端点返回条目为准）。Go `$10/月`、Go Plus `$40/月`；同档模型扣共享用量，表中美元数是仅用该模型时的等效上限，不是每款独立余额或统一 `$60` 月池。**5h = 月 20%，周 = 月 50%**；5h 请求数为估算；免费模型的 `∞` 不代表不限速，另有每日请求、客户端及模型限制。
+> 数据源：[OpenCode Go 官网套餐表](https://opencode.ai/console/go)（2026-12-13 英文页复核，以套餐表而非 `/models` 端点返回条目为准）。Go `$10/月`、Go Plus `$40/月`；同档模型扣共享用量，表中美元数是仅用该模型时的等效上限，不是每款独立余额或统一 `$60` 月池。**5h = 月 20%，周 = 月 50%**；5h 请求数为估算；免费模型的 `∞` 不代表不限速，另有每日请求、客户端及模型限制。
 
 | # | 模型 | Go 5h 估算请求 | Go Plus 5h 估算请求 | Go 月上限 | Go Plus 月上限 | 备注 |
 | :---: | :--- | ---: | ---: | ---: | ---: | :--- |
@@ -58,14 +58,16 @@
 | 21 | `LongCat-2.5` | 11,400 | 45,700 | $60 | $240 | — |
 | 22 | `MiMo-V2.6-Flash` | 30,100 | 60,200 | $60 | $120 | — |
 | 23 | `DeepSeek V4.1 Flash 1017` | 43,300 | 86,700 | $100 | $200 | — |
-| 24 | `DeepSeek V4.1 Flash Fast` | 4,330 | 17,300 | $20 | $80 | [限时](https://opencode.ai/docs/console/go/#usage-limits)，截止日未公布；非标准版 |
-| 25 | `MiniMax M4` | 790 | 3,160 | $15 | $60 | 🆕 New |
-| 26 | `Muse Spark 1.2` | 45,300 | 90,600 | $60 | $120 | Contributor · 限区 |
-| 27 | `Muse Spark 1.3` | 45,300 | 90,600 | $60 | $120 | Contributor · 限区 |
-| 28 | `Hy4 flash` | 60,700 | 121,000 | $100 | $200 | New（当前表内已转付费） |
-| 29 | `Beam` | ∞ | ∞ | ∞ | ∞ | Contributor New · 限区 · 限时 |
-| 30 | `Iceman` | ∞ | ∞ | ∞ | ∞ | **Free** · Contributor · 限时 |
-| 31 | `SubQ Savant 1.4 Free` | — | — | 免费 | 免费 | 限时；独立日上限；不训练但上游可为滥用审查留存，非 ZDR |
+| 24 | `MiniMax M4` | 790 | 3,160 | $15 | $60 | 🆕 New |
+| 25 | `Muse Spark 1.2` | 45,300 | 90,600 | $60 | $120 | Contributor · 限区 |
+| 26 | `Muse Spark 1.3` | 45,300 | 90,600 | $60 | $120 | Contributor · 限区 |
+| 27 | `Hy4 flash` | 60,700 | 121,000 | $100 | $200 | New（当前表内已转付费） |
+| 28 | `Beam` | ∞ | ∞ | ∞ | ∞ | Contributor New · 限区 · 限时 |
+| 29 | `Iceman` | ∞ | ∞ | ∞ | ∞ | **Free** · Contributor · 限时 |
+| 30 | `SubQ Savant 1.4 Free` | ∞ | ∞ | ∞ | ∞ | 限时；独立日上限；不训练但上游可为滥用审查留存，非 ZDR |
+
+> **12/13 目录变化**：英文套餐表不再列 `DeepSeek V4.1 Flash Fast`。其 [12/12 快照](./coding-plans.md#22-opencode-console-goopencodeai最透明的额度矩阵-45)不计入现表，不据此判定端点停服；标准版 `1017` 仍在。
+>
 > [Console 免费模型](https://opencode.ai/docs/console/models/#free-models)另列 `Muse Ember 1.1 Free`，不计入上表的 Go 套餐目录；限地区、独立日上限，不训练但留存 30 天。
 ---
 
