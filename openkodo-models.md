@@ -4,8 +4,8 @@
 
 **基于 `openkodo.dev` 公开接口 `api/public/plans` 的全量模型定价、限额与倍率快照**
 
-[![Snapshot](https://img.shields.io/badge/快照日期-2026--12--13-2563eb?style=flat-square)](./openkodo-models.md)
-[![API Updated](https://img.shields.io/badge/接口更新-2026--12--13%20实查-0891b2?style=flat-square)](https://api.openkodo.dev/api/public/plans)
+[![Snapshot](https://img.shields.io/badge/快照日期-2026--12--14-2563eb?style=flat-square)](./openkodo-models.md)
+[![API Updated](https://img.shields.io/badge/接口更新-2026--12--14%20实查-0891b2?style=flat-square)](https://api.openkodo.dev/api/public/plans)
 [![Models](https://img.shields.io/badge/在售模型-46%20款-16a34a?style=flat-square)](#1-聊天模型19-款含-1207--1210-实测倍率与真实单价对照)
 [![Status](https://img.shields.io/badge/推荐状态-🚫%20不推荐购买-dc2626?style=flat-square)](#1-聊天模型19-款含-1207--1210-实测倍率与真实单价对照)
 
@@ -25,7 +25,7 @@
 >
 > **GPT-6.3 Astra 半价**：[官方公告](https://x.com/OpenKodo/status/2131745336968561129)列出每百万输入 / 输出 `$4 / $20`，[套餐页](https://openkodo.ai/pricing)标至 `12/15`（未注明时刻、时区）。[计费页](https://openkodo.ai/docs/billing)注明 **Max / Ultra** 可锁当期半价。原公告仅明确 Max：窗口内新购、升级或续费 Max 可锁定当期（月付 1 个月、年付 12 个月），已付费 Max 自动享至当期结束。Max 每月最多相当于原价 `$250` 的用量，不与接口 `$125` 相加；不据此推定 Ultra 也有相同上限或 Max 首月折扣。未验证实际扣费。
 >
-> **12/13 晚间 · [Ultra](https://x.com/OpenKodo/status/2132033814168023445)**：[官网](https://openkodo.ai/pricing)第五档 `$500/月`，`500` 并发、`250` Key。按独用单一模型的官方标价折算，Flash 1017 / Hunyuan 4 Flash 最高 `$6,250`、Flash Eco `$2,500`、GLM-5.3 `$4,375`，分别为 Max 的 `5× / 2× / 3.5×`。混用按比例共享，`5h / 7d` 与 Max 同为各模型月上限的 `32% / 50%`，例如纯 Eco 对应 `$800 / $1,250`。不改写以下旧接口快照。
+> **12/14 09:28 实时接口复核**：`api/public/plans` 已正式写入第 5 档 **`ultra`**（官网 `$500/月`·月池 `$6,250`·`250` Keys），各模型硬上限为 Max 的 `2×–5×`（`DS V4.1 Flash 1017` `$6,250`、`GLM-5.3` `$4,375`、`DS Flash Eco` `$2,500`、`MiniMax-M4` `$750`、`Astra/Opus/Sonnet/Fable` `$625`）；`46` 款模型标价与 `allowances_enforced: true` 均无变动。
 
 > [!CAUTION]
 > **🚫 明确不推荐购买（`2026-12-07 01:13` 实测确认）**：

@@ -1,12 +1,12 @@
 # 📊 主流 Coding Plan 全量模型价目与额度对照表
 
-![Snapshot](https://img.shields.io/badge/数据复核-2026--12--13-blue?style=flat-square)
+![Snapshot](https://img.shields.io/badge/数据复核-2026--12--14-blue?style=flat-square)
 ![Coverage](https://img.shields.io/badge/对照平台-6%20大主流-10b981?style=flat-square)
 
 > **快速跳转**：[↩ 返回首页](../README.md) · [💎 套餐详表](./coding-plans.md) · [🔥 热门模型跨平台横向对照](#-热门模型跨-6-家平台横向对照表) · [1. OpenCode Go (30款)](#1-opencode-go30-款实采目录全量额度矩阵) · [2. CodingPass (28款)](#2-codingpass28-款全量额度与-5h-上限表) · [3. Atlas Cloud (17款)](#3-atlas-cloud17-款纯开源全量-token-倍率表) · [4. OpenDesign (14 Coding + 22 旗舰)](#4-opendesign14-款-coding--22-款旗舰分档额度表) · [5. OpenKodo (46款 · 🚫 不推荐)](../openkodo-models.md) · [6. Ollama Cloud (26款)](#6-ollama-cloud26-款云端模型全量单价表含-off-peak-半价)
 
 > [!NOTE]
-> 本页于 **2026-12-12** 定向更新 OpenCode Go（官网套餐表 `31` 款）与 CodingPass（Go / Plus / Pro `15 / 22 / 28` 款）；**2026-12-13** 复核：OpenCode Go 英文套餐表改列 `30` 款；OpenKodo [公开目录](https://openkodo.ai/models)列 `38` 款，接口维持 `46` 款（移除 `subq-savant-1.4`、新增 `gpt-6.3-astra`，仍 🚫 不推荐购买，详见 [openkodo-models.md](../openkodo-models.md)）；`GPT-6.3 Astra` 已陆续进入 ChatGPT Work/Codex、GitHub Copilot（usage-based 按量）与 Grok Build（第三方预付点数）。
+> 本页于 **2026-12-14** 复核：OpenCode Go 官网套餐表确认回升至 `31` 款（含 `Step 5`、`GLM-5.4`、`MiniMax M4`、`Hy4 flash` 及 4 款限免/Contributor）；CodingPass 维持 `15 / 22 / 28` 款；OpenKodo 实时接口维持 `46` 款并已正式写入 `Ultra ($500)` 档（仍 🚫 不推荐购买，详见 [openkodo-models.md](../openkodo-models.md)）。
 >
 > **OpenKodo Ultra**：[官网](https://openkodo.ai/pricing)新增 `$500/月` 档。仅用一种模型时，Flash 1017 / Hunyuan 4 Flash、Flash Eco、GLM-5.3 的月上限分别为 Max 的 `5× / 2× / 3.5×`；[共用套餐额度](../openkodo-models.md)，并非所有模型均为 `5×`。
 

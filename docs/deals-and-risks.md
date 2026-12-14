@@ -37,7 +37,7 @@
 | **12/12（北京，分批推出）** | **ChatGPT Work / Codex** | [GPT-6.3 Astra 发布](https://openai.com/index/introducing-gpt-6-3-astra/)覆盖符合资格的 Plus / Pro / Business / Enterprise / Edu，不等于各账户同时可选；Business 须在同一工作区分别查看 Work 与 Codex 模型选择器，ChatGPT 登录的 Codex CLI 至少 `0.177.1` |
 | **12/08 01:00 至 12/13 00:00（北京·已到期）** | **Qoder 国际版 MiniMax M4** | [活动规则](https://docs.qoder.com/events/minimax-m4-discount)：每日免费池（0×）已于 `12/13 00:00` 按期结束，`0.16×` 是活动期内用尽当日免费池后的倍率；期后是否延续待核 |
 | **12/13 08:00（北京·已到期）** | **CommandCode Provider API · SubQ** | [官方文档](https://commandcode.ai/docs/provider)：Savant 1.4 限免截止，最多 `2,000 次/日`；不是 OpenKodo 同模型活动 |
-| **12/14** | **GitHub Copilot** | [官方公告](https://blog.github.com/changelog/2026-11-13-upcoming-deprecation-of-selected-github-copilot-models-in-december/)下线 Fable 5 / Haiku 4.5 / Gemini 3.8 Flash / Argon / Grok 4.6 / Kimi K3（个人年付保留 Haiku 4.5） |
+| **12/14（今日生效）** | **GitHub Copilot** | [官方公告](https://blog.github.com/changelog/2026-11-13-upcoming-deprecation-of-selected-github-copilot-models-in-december/)按期下线 Fable 5 / Haiku 4.5（个人年付保留）/ Gemini 3.8 Flash / Argon / Grok 4.6 / Kimi K3（截至 `12/14` `Kimi K3` 仍标 `To be announced` 无替补） |
 | **12/15 12:00（北京）** | **腾讯云个人 Token Plan** | 12/04 起指定模型积分折扣结束：通用/Hy 版 Hy4 5 折、Hy4 Flash 8.8 折；通用版托管 1017 3 折等（原厂直供 1017 不参与） |
 | **12/15（时刻 / 时区未公布）** | **CommandCode Provider API · Ember** | [官方文档](https://commandcode.ai/docs/provider)：Muse Ember 1.1 免费路由不扣点数、无每日请求上限；不等于不限速 |
 | **12/15（时刻 / 时区未公布）** | **OpenKodo · GPT-6.3 Astra** | [套餐页](https://openkodo.ai/pricing)及[活动公告](https://x.com/OpenKodo/status/2131745336968561129)：输入 / 输出每百万 `$4 / $20`。[计费页](https://openkodo.ai/docs/billing)标明 Max / Ultra 可锁当期半价。原公告中已付费 Max 自动享至当期结束、每月最多原价 `$250` 的规则不外推至 Ultra。Go 权限[待核](../openkodo-models.md) |
@@ -198,6 +198,7 @@
 | 12.07 | **OpenKodo 🚫 不推荐购买** | 启用 `allowances_enforced: true`（硬限额全面回滚）；Go 踢出 GPT 三款 + `FlashX`（`402`），Pro 主力模型上限暴砍 `67%–88%`；`Haiku 5.5` 回架即带 `4.69×`、`M4` `1.44×`；全部 `24` 款视频改为 `wallet_only`；新增 `Lite $4.99` 与 `Max` 首促 8 折 |
 | 12.12–12.13 | **GPT-6.3 Astra 多端落地 & `12/13` 窗口到期** | **GitHub Copilot** 上线 `GPT-6.3 Astra`（按原厂标价 usage-based 计费）与 `Decision Models` 公测；**Grok Build** 上线 `GPT-6.3 Astra` 替代 `6.2 Astra`（扣第三方预付点数/`Other Models` 池）；**NanoGPT** 新增按量 `openai/gpt-6.3-astra`（`$8/$40`）；**OpenKodo** `12/13` 实时接口移除 `subq-savant-1.4` 并新增 `gpt-6.3-astra`；**Qoder Intl M4** 免费池于 `12/13 00:00` 按期到期；**腾讯 QClaw** 公告 `12/24 00:00` 停服 |
 | 12.13 | **全网扩展并入、权重校准与晚间增量** | ① 海外 6 维校准为 `杠杆35+生态含新模型试用12`；② 全量审计修正 14 项并标记 `🔍 待核`；③ 晚间增量：**MiniMax M Plan** 官宣接入自部署 `DeepSeek Flash`；**Atlas Cloud** 横幅切为 `Alibaba HappyWan`（10% off，`$0.045/s` 起）；**`dl.new`** 核实 `10M/周` 免费池并上线 Ultra Fast 三档；**CommandCode** 移除已到期的 `subq-savant-1.4:free` |
+| 12.14 | **年终大促、Copilot 退役生效与 OpenKodo Ultra 接口落地** | **OpenDesign** 上线 `Year-End Sale up to 60% off`（`Pro/Max/Ultra` 无限量窗延至 `14d/30d/365d`）；**OpenCode Go** 确认 `31` 款；**GitHub Copilot** 今日正式下线 6 款模型（`Kimi K3` 仍无替代）；**FreeBuff** 明确 `2026-12` 默认免费切为 `DS V4.1 Flash`（仍 ⚠️ 避坑）；**OpenKodo** `api/public/plans` 正式写入 `Ultra ($500)` 档 |
 
 </details>
 

@@ -2,7 +2,7 @@
 
 # 💎 第三方订阅制 Coding Plan 详表（22 家在售 + 避坑/停售归档）
 
-[![Last Reviewed](https://img.shields.io/badge/数据复核-2026--12--13-2563eb?style=for-the-badge)](../changelog.md#2026-12-13-复核)
+[![Last Reviewed](https://img.shields.io/badge/数据复核-2026--12--14-2563eb?style=for-the-badge)](../changelog.md#2026-12-14-复核)
 [![Scope](https://img.shields.io/badge/分类-高性价比主推%20vs%20避坑警示-ea580c?style=for-the-badge)](#三-避坑--缩水--低性价比警示专区)
 
 [↩ 返回首页](../README.md) · [📊 6 家全量模型对照](./models-matrix.md) · [OpenDesign](#21-opendesignopen-designai设计-agent--编码混合-39) · [OpenCode Go](#22-opencode-console-goopencodeai最透明的额度矩阵-45) · [CodingPass](#24-codingpasscodingpassaiclaude-旗舰中心) · [🆕 海外增补 4 家](#四海外新兴高性价比-coding--agent-订阅4-家在售--chutes-停售归档) · [⚠️ 避坑专区（含 FreeBuff/DeepAI/OpenKodo）](#三-避坑--缩水--低性价比警示专区)
@@ -31,16 +31,17 @@
 
 ### 2.1 OpenDesign（open-design.ai）—「设计 Agent + 编码混合」🥉 3.9★
 
-**官网复核 2026-12-08（评分由 `87 / 4.4★` 下调至 `78 / 3.9★`）** ｜ 计量：每月模型用量额度池，Go 同时受 5 小时 / 7 天窗口限制，不结转；以工作空间订阅，**不限成员数、不收席位费**；仅支持升档 / 月转年，不可降档。官方页档位名义为 Go / **Go Plus** / **Go Pro** / **Go Max**（下文简写 Plus / Pro / Max）。
+**官网复核 2026-12-14（上线 `Year-End Sale up to 60% off`；`82 / 4.1★`）** ｜ 计量：每月模型用量额度池，Go 同时受 5 小时 / 7 天窗口限制，不结转；以工作空间订阅，**不限成员数、不收席位费**；仅支持升档 / 月转年，不可降档。官方页档位为 Go / **Go Plus** / **Go Pro** / **Go Max** / **Go Ultra**（含 `All 57` 款模型）。
 
-- **Coding Plan 使用窗口**（[官方计费说明](https://open-design.ai/help/billing/) · [额度与重置规则](https://open-design.ai/model-credits/)）：Go 的常规 **DeepSeek V4.1 Flash 1017** 最高 **$10 / 5h、$30 / 7d**；**Flash Eco** 最高 **$18 / 5h、$55 / 7d**。两者是共享池内按模型折算的用量上限，不是可叠加的赠金；OpenDesign 站内与 API 共用额度和窗口。新订阅的 7 天窗口从订阅时刻起算。Plus / Pro / Max 的 Coding Plan 仅有 7 天窗口，Top Model Credits 不受这两个窗口限制。
+- **Coding Plan 使用窗口**（[官方计费说明](https://open-design.ai/help/billing/) · [额度与重置规则](https://open-design.ai/model-credits/)）：Go 的常规 **DeepSeek V4.1 Flash 1017** 最高 **$10 / 5h、$30 / 7d**；**Flash Eco** 最高 **$18 / 5h、$55 / 7d**。两者是共享池内按模型折算的用量上限，不是可叠加的赠金；OpenDesign 站内与 API 共用额度和窗口。`12/14` 年终大促期间，`GLM-5.4 / MiniMax M4 / Muse Ember 1.1 / DS V4.1 Flash & Eco` 等在 Pro / Max / Ultra 的无限量窗口提升为 **`14d / 30d / 365d unlimited`**。
 
-| 档位 | 月付 | 首月 | 年付 | 总额度 | 构成 | 并发 |
+| 档位 | 原月付 | 年终折后月付 | 年付（折合/月） | 总额度 | 构成 | 并发 |
 | :--- | ---: | ---: | ---: | ---: | :--- | ---: |
 | **Go** | $10 | $8 | $84（$7/月） | **$220** | 仅 Coding Plan（无旗舰） | 10 |
 | **Plus** | $20 | $16 | $168（$14/月） | $310 | Coding $290 + 旗舰 $20 | 20 |
-| **Pro（最受欢迎）** | $100 | $80 | $840（$70/月） | $780 | Coding $660 + 旗舰 $120 | 30 |
-| **Max** | $200 | $160 | $1,680（$140/月） | $1,410 | Coding $1,110 + 旗舰 $300 | 50 |
+| **Pro（最受欢迎）** | $100 | $80 | $720（$60/月） | $780 | Coding $660 + 旗舰 $120 | 30 |
+| **Max** | $200 | $160 | $1,200（$100/月） | $1,410 | Coding $1,110 + 旗舰 $300 | 50 |
+| **Ultra** *(新增)* | $1,000 | $600 | $4,800（$400/月） | 最高 $8,000 | Coding + 旗舰池（`365d unlimited`） | — |
 
 **Coding Plan（14 款；另列 1 条历史活动，Go / Plus / Pro / Max）**：
 
@@ -284,7 +285,7 @@
 > [!CAUTION]
 > **⚠️ `2026-12-08` 隐私条款与服务条款实查（`68 → 58 / 2.9★` · 移入避坑专区）**：免费层虽达 `30h/天`，但 [Privacy Policy](https://freebuff.com/privacy-policy) 与 [Terms of Service](https://freebuff.com/terms-of-service) 包含极重度的代码隐私与数据变现条款——**任何商业代码、密钥或闭源项目严禁使用**。
 
-**复核 2026-12-08** ｜ 计量：**小时**（1 session = 1 小时、会话内消息无限；3 倍率模型 1 小时扣 3 小时）；每日额度本地午夜重置，不结转；广告（标 Sponsored）支付模型成本。
+**复核 2026-12-14** ｜ 计量：**小时**（1 session = 1 小时、会话内消息无限；3 倍率模型 1 小时扣 3 小时）；每日额度本地午夜重置，不结转；广告（标 Sponsored）支付模型成本。`2026-12` 更新明确以 **`DeepSeek V4.1 Flash`**（1M 上下文）为默认免费无限量模型（搭配 `Solar Pro 4` / `Solar Mini 4.5` / `Gemini 3.1 Flash Lite`），并已扩展至 macOS/Windows/Linux 桌面端、浏览器 `/app`、Website Builder（免费托管最多 6 站）与 iOS/Android 客户端。
 
 | 套餐 | 月价 | 每日补充额度 | 月赠 |
 | :--- | ---: | ---: | ---: |

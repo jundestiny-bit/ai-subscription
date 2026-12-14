@@ -4,6 +4,16 @@
 
 ---
 
+## 2026-12-14 复核
+
+| 平台 / 模块 | 时间戳 / 来源 | 本轮真实变化 | 影响 |
+| :--- | :--- | :--- | :--- |
+| **OpenDesign（`Year-End Sale` 大促）** | `2026-12-14 09:35`（[open-design.ai/pricing](https://open-design.ai/pricing/)） | 官网上线 `Year-End Sale up to 60% off`（含 Go `$8/mo`、Plus `$16/mo`、Pro `$80/mo`、Max `$160/mo`、Ultra `$600/mo`）；Pro/Max/Ultra 无限量模型窗延至 **`14d / 30d / 365d`**；全站 `All 57` 款 | 已同步 [docs/coding-plans.md](./docs/coding-plans.md) 与 [README.md](./README.md) |
+| **GitHub Copilot（`12/14` 退役生效）** | `2026-12-14`（[退役公告](https://blog.github.com/changelog/2026-11-13-upcoming-deprecation-of-selected-github-copilot-models-in-december/)） | 今日正式下线 `Claude Fable 5`、`Claude Haiku 4.5`（个人年付保留）、`Gemini 3.8 Flash`、`Gemini 4 Argon`、`Grok 4.6`、`Kimi K3`（仍标 `To be announced` 无官方替补） | 已更新 [deals-and-risks.md](./docs/deals-and-risks.md) |
+| **OpenCode Go / FreeBuff / OpenKodo** | `2026-12-14 09:28–09:35`（[opencode.ai/console/go](https://opencode.ai/console/go) · [freebuff.com](https://freebuff.com/blog/freebuff-launch) · [api/public/plans](https://api.openkodo.dev/api/public/plans)） | ① **OpenCode Go** 官网套餐表确认回升至 `31` 款；② **FreeBuff** `2026-12` 默认免费切为 `DeepSeek V4.1 Flash`（1M）并扩展至桌面/Web/移动端（仍 ⚠️ 避坑）；③ **OpenKodo** `api/public/plans` 正式写入 `Ultra ($500)` 档及逐模型上限（`46` 款标价未变） | 已同步更新各对应文档与 [openkodo-models.md](./openkodo-models.md) |
+
+---
+
 ## 2026-12-13 复核
 
 | 平台 / 模块 | 时间戳 / 来源 | 本轮真实变化 | 影响 |

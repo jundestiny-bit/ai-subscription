@@ -4,7 +4,7 @@
 
 **双轨独立追踪「海外 Coding Plan（22+2 家）」与「国内 Coding Plan / Token Plan（13 家）」真实定价、6 维客观评分与避坑红黑榜**
 
-[![Last Reviewed](https://img.shields.io/badge/数据复核-2026--12--13-2563eb?style=for-the-badge)](./changelog.md#2026-12-13-复核)
+[![Last Reviewed](https://img.shields.io/badge/数据复核-2026--12--14-2563eb?style=for-the-badge)](./changelog.md#2026-12-14-复核)
 [![Dual Track](https://img.shields.io/badge/双轨独立评分-海外22%2B2%20%7C%20国内13家-10b981?style=for-the-badge)](#️-双轨评判体系说明为什么国内外不混评)
 [![Avoid Pitfalls](https://img.shields.io/badge/避坑专栏-缩水与暗倍率预警-dc2626?style=for-the-badge)](./docs/coding-plans.md#三-避坑--缩水--低性价比警示专区)
 
@@ -13,12 +13,11 @@
 </div>
 
 > [!IMPORTANT]
-> **2026-12-13 核心速报**（逐项实查与扣分明细见 [changelog.md](./changelog.md#2026-12-13-复核)）
-> - 🌍 **海外 22+2 家（满分 100 · 新权重 杠杆35+生态含新模型试用12）**：`OpenCode Go (89·S级)` 领跑（`20×`+新模型试点）> `OpenDesign (82·A级)` > `Atlas Cloud (80)` = `CodingPass (80·6.7×旗舰池)` > `Qoder Intl (79)` > `Ollama (78)` = `Kilo (78)` > `Synthetic (77)` > `Abacus (76)` > `NanoGPT (74)` > `Zed Pro (73)` > `CommandCode (72·高杠杆/条款警示)` = `Augment (72·50席团队神价)`；**OpenKodo（接口 `46` 款 / [公开目录](https://openkodo.ai/models) `38` 款 · 🚫 清零）** `12/13` 移除 `subq-savant-1.4` 并新增 `gpt-6.3-astra`。
+> **2026-12-14 核心速报**（逐项实查与扣分明细见 [changelog.md](./changelog.md#2026-12-14-复核)）
+> - 🌍 **海外 22+2 家（满分 100 · 新权重 杠杆35+生态含新模型试用12）**：`OpenCode Go (89·S级)` 领跑（`31` 款 + `20×`）> `OpenDesign (82·A级, Year-End Sale 最高60% off)` > `Atlas Cloud (80)` = `CodingPass (80·6.7×旗舰池)` > `Qoder Intl (79)` > `Ollama (78)` = `Kilo (78)` > `Synthetic (77)` > `Abacus (76)` > `NanoGPT (74)` > `Zed Pro (73)` > `CommandCode (72·高杠杆/条款警示)` = `Augment (72·50席团队神价)`；**OpenKodo（接口 `46` 款 / `Ultra $500` 已入接口 · 🚫 清零）** `allowances_enforced: true` 未松动。
 > - 🇨🇳 **国内 13 家独立体系（满分 100 · 含 IDE 配套加分）**：`智谱 GLM (85)` 领跑 > `阿里云百炼 (84)` = `小米 MiMo (84)` > `华为云码道 CodeArts (82, 体验版日赠50积分)` > `腾讯云 (79)` = `阶跃 Step (79)` > `Kimi Code (78)` = `MiniMax M Plan (78, 12/13接入DS Flash)` > `火山方舟 (77)` > `PPIO 派欧云 (76)` > `七牛云 (74)` > `百度千帆 (70)` > `华为云 MaaS 个人版 (68, 缓存1:1扣额避坑)`。
-> - 🟢 **近期重要窗口**：**`12/13` 已到期** Qoder Intl MiniMax M4 免费池（期后倍率待核）& OpenKodo `subq-savant-1.4`（已下线接口）& Atlas Cloud `Seed Audio 1.5` 70% off · **`12/14`（明日）** GitHub Copilot 停用 6 款模型 · `12/15 12:00` 腾讯云个人折抵 · **`12/18 20:00`（北京）** Kimi Code 两个旧别名下线 · **`12/24`** 腾讯 QClaw 停服（可迁移 WorkBuddy 领 `1,000` 积分） · `12/25` CodingPass 涨价截止 · `12/31` Copilot Fusion 30% off / 腾讯云 Hy4。
-> - 🆕 **本轮订阅变动**：[GPT-6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra/) 扩展至 **GitHub Copilot**（Pro+/Max/Business/Enterprise，按原厂标价 usage-based 计费）、**Grok Build（原 Cursor）**（替代 6.2 成默认 Astra，扣第三方预付点数/Other Models 池）、**NanoGPT**（按量上架 `$8/$40`）、**CommandCode**（[Max 起](https://commandcode.ai/models/gpt-6-3-astra)）及 **OpenKodo**（[半价至 `12/15`，Max / Ultra 可锁当期，Go 权限待核](./openkodo-models.md)）；**MiniMax M Plan** `12/13 16:12` 新增自部署 **`DeepSeek Flash`**（对齐官方峰谷价并叠加倍率）；**Atlas Cloud** 上线 `Alibaba HappyWan` 首促 9 折（`$0.045/s` 起）；`dl.new` 确认免绑卡 `10M/周` 并新增 Ultra Fast 三档。
-> - ✨ **全网并入与权重校准（`2026-12-13`）**：海外轨将「杠杆性价比」提至 **35 分**（严格拉开 `6×–20×` 与 `1×` 订阅量级）、将「新模型免费试用/常驻免费池」纳入「生态与福利（12 分）」，并重算全部 `22` 家排名。
+> - 🟢 **近期重要窗口**：**`12/14`（今日生效）** GitHub Copilot 正式停用 6 款模型（`Kimi K3` 仍无替代） · `12/15 12:00` 腾讯云个人折抵 & CommandCode `muse-ember-1.1:free` / OpenKodo `gpt-6.3-astra` 半价截止 · **`12/18 20:00`（北京）** Kimi Code 两个旧别名下线 · **`12/24`** 腾讯 QClaw 停服（可迁移 WorkBuddy 领 `1,000` 积分） · `12/25` CodingPass 涨价截止 · `12/31` Copilot Fusion 30% off / 腾讯云 Hy4。
+> - 🆕 **本轮订阅变动**：**OpenDesign** 上线 `Year-End Sale`（最高 `60% off`，`Pro/Max/Ultra` 无限量窗口延至 `14d/30d/365d`，全站 `57` 款）；**OpenCode Go** 官网套餐表回升至 `31` 款；**FreeBuff** `2026-12` 默认免费模型切为 `DeepSeek V4.1 Flash`（仍 ⚠️ 避坑）；**OpenKodo** `Ultra ($500)` 已写入 `api/public/plans`；**MiniMax M Plan** `12/13` 接入自部署 `DeepSeek Flash`。
 
 ---
 
