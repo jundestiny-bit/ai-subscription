@@ -6,7 +6,7 @@
 > **快速跳转**：[↩ 返回首页](../README.md) · [💎 套餐详表](./coding-plans.md) · [🔥 热门模型跨平台横向对照](#-热门模型跨-6-家平台横向对照表) · [1. OpenCode Go (30款)](#1-opencode-go30-款实采目录全量额度矩阵) · [2. CodingPass (28款)](#2-codingpass28-款全量额度与-5h-上限表) · [3. Atlas Cloud (17款)](#3-atlas-cloud17-款纯开源全量-token-倍率表) · [4. OpenDesign (14 Coding + 22 旗舰)](#4-opendesign14-款-coding--22-款旗舰分档额度表) · [5. OpenKodo (46款 · 🚫 不推荐)](../openkodo-models.md) · [6. Ollama Cloud (26款)](#6-ollama-cloud26-款云端模型全量单价表含-off-peak-半价)
 
 > [!NOTE]
-> 本页于 **2026-12-14** 复核：OpenCode Go 官网套餐表确认回升至 `31` 款（含 `Step 5`、`GLM-5.4`、`MiniMax M4`、`Hy4 flash` 及 4 款限免/Contributor）；CodingPass 维持 `15 / 22 / 28` 款；OpenKodo 实时接口维持 `46` 款并已正式写入 `Ultra ($500)` 档（仍 🚫 不推荐购买，详见 [openkodo-models.md](../openkodo-models.md)）。
+> 本页于 **2026-12-14** 复核：OpenCode Go 早间快照 `31` 款，下午英文套餐表 `30` 行（以本页明细为准，不据此判断端点停服）；CodingPass 维持 `15 / 22 / 28` 款；OpenKodo 实时接口维持 `46` 款并已正式写入 `Ultra ($500)` 档（仍 🚫 不推荐购买，详见 [openkodo-models.md](../openkodo-models.md)）。
 >
 > **OpenKodo Ultra**：[官网](https://openkodo.ai/pricing)新增 `$500/月` 档。仅用一种模型时，Flash 1017 / Hunyuan 4 Flash、Flash Eco、GLM-5.3 的月上限分别为 Max 的 `5× / 2× / 3.5×`；[共用套餐额度](../openkodo-models.md)，并非所有模型均为 `5×`。
 
@@ -33,7 +33,7 @@
 
 ## 1. OpenCode Go（30 款实采目录）全量额度矩阵
 
-> 数据源：[OpenCode Go 官网套餐表](https://opencode.ai/console/go)（2026-12-13 英文页复核，以套餐表而非 `/models` 端点返回条目为准）。Go `$10/月`、Go Plus `$40/月`；同档模型扣共享用量，表中美元数是仅用该模型时的等效上限，不是每款独立余额或统一 `$60` 月池。**5h = 月 20%，周 = 月 50%**；5h 请求数为估算；免费模型的 `∞` 不代表不限速，另有每日请求、客户端及模型限制。
+> 数据源：[OpenCode Go 官网套餐表](https://opencode.ai/console/go)（2026-12-14 英文页复核，以套餐表而非 `/models` 端点返回条目为准）。Go `$10/月`、Go Plus `$40/月`；同档模型扣共享用量，表中美元数是仅用该模型时的等效上限，不是每款独立余额或统一 `$60` 月池。**5h = 月 20%，周 = 月 50%**；5h 请求数为估算；免费模型的 `∞` 不代表不限速，另有每日请求、客户端及模型限制。
 
 | # | 模型 | Go 5h 估算请求 | Go Plus 5h 估算请求 | Go 月上限 | Go Plus 月上限 | 备注 |
 | :---: | :--- | ---: | ---: | ---: | ---: | :--- |
@@ -70,7 +70,7 @@
 
 > **12/13 目录变化**：英文套餐表不再列 `DeepSeek V4.1 Flash Fast`。其 [12/12 快照](./coding-plans.md#22-opencode-console-goopencodeai最透明的额度矩阵-45)不计入现表，不据此判定端点停服；标准版 `1017` 仍在。
 >
-> [Console 免费模型](https://opencode.ai/docs/console/models/#free-models)另列 `Muse Ember 1.1 Free`，不计入上表的 Go 套餐目录；限地区、独立日上限，不训练但留存 30 天。
+> [Console 限时免费](https://opencode.ai/docs/console/models/#free-models)另列 `muse-ember-1.1-free`（限区、独立日限、不训练、留存 30 天）与 `hy4-flash-free`（供应商零留存、不训练）。后者与第 27 行付费路由不同；[免费聊天只支持 OpenCode](https://opencode.ai/docs/console/api/inference/#authentication)，不另计入上表。
 ---
 
 ## 2. CodingPass（28 款全量）额度与 5h 上限表
@@ -140,7 +140,7 @@
 
 ## 4. OpenDesign（14 款 Coding + 22 款旗舰）分档额度表
 
-> 数据源：`https://open-design.ai/pricing`（2026-12-06 官网复核）。Go `$10`（纯 Coding）、Plus `$20`（Coding `$290` + 旗舰 `$20`）、Pro `$100`（Coding `$660` + 旗舰 `$120`）、Max `$200`（Coding `$1,110` + 旗舰 `$300`）。
+> 数据源：`https://open-design.ai/pricing`（2026-12-06 官网复核）。Go `$10`（纯 Coding）、Plus `$20`（Coding `$290` + 旗舰 `$20`）、Pro `$100`（Coding `$660` + 旗舰 `$120`）、Max `$200`（Coding `$1,110` + 旗舰 `$300`）。 [12/14 年终活动与 Ultra 三档](./coding-plans.md#21-opendesignopen-designai设计-agent--编码混合-39)另列，以下四档常规额度不含限时不限量权益。
 
 ### 4.1 Coding Plan（14 款，另有 1 条限时活动行）
 
