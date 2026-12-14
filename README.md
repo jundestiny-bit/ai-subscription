@@ -13,12 +13,11 @@
 </div>
 
 > [!IMPORTANT]
-> **2026-12-14 核心速报**（逐项实查与扣分明细见 [changelog.md](./changelog.md#2026-12-14-复核)）
-> - 🌍 **海外 28+2 家（满分 100 · 新权重 杠杆35+生态含新模型试用12）**：`OpenCode Go (89·S级)` 领跑（早间 `31` 款 + `20×`）> `OpenDesign (82·A级)` > `Atlas Cloud (80)` = `CodingPass (80)` > `Qoder Intl (79)` > `Ollama (78)` = `Kilo (78)` > `Synthetic (77)` > `Abacus (76)` > `NanoGPT (74)` > `Zed Pro (73)` > `CommandCode (72)` = `Augment (72)` > **`Google Antigravity (71)`** = **`NVIDIA NIM (71)`** > `Warp (69)` > **`Poe (68)`** > `Mistral (67)` > `T3 (65)` > `Factory (62)` > `Flowith (61)` > **`Puter.js / Bolt.new / v0 (60)`**；**OpenKodo（⚠️ `42 / 2.1★`）** `astra 5.24×–10×` 阴阳账单仍在。
-> - 🇨🇳 **国内 19 家独立体系（满分 100 · 含 IDE 配套加分）**：`智谱 GLM (85)` 领跑 > `阿里云百炼 (84)` = `小米 MiMo (84)` > `华为云码道 (82)` > `腾讯云 (79)` = `阶跃 Step (79)` > `Kimi Code (78)` = `MiniMax M Plan (78·M4+DS Flash真倍率)` > `火山方舟 (77)` > `PPIO 派欧云 (76)` > `七牛云 (74)` > **`天翼云·星辰 TokenHub (73·倍率待核)`** > `百度千帆 (70)` = **`摩尔线程 (70·约3×但仅GLM-4.7)`** > **`联通云·元景/星罗 (69·¥2.5/1M近按量)`** = **`讯飞星辰 (69·¥199起)`** > `华为云 MaaS (68)` > **`魔搭魔粒 (66·¥0纯开源)`** > **`商汤日日新 (62·公测¥0未开付费)`**。
-> - 🟢 **近期重要窗口**：**`12/14`（计划）** GitHub Copilot 计划退役 6 款模型（个人年付保留 Haiku 4.5，`Kimi K3` 仍无替代） · `12/15 12:00`（北京）腾讯云个人折抵截止 · `12/15`（时区未公布）CommandCode `muse-ember-1.1:free` 限免 / OpenKodo `gpt-6.3-astra` 半价截止 · **`12/18 20:00`（北京）** Kimi Code 两个旧别名下线 · **`12/24`** 腾讯 QClaw 停服（可迁移 WorkBuddy 领 `1,000` 积分） · `12/25` CodingPass 涨价截止 · `12/31` Copilot Fusion 30% off / 腾讯云 Hy4。
-> - 🆕 **本轮新增收录与变动**：全网补录 **12 家**并直接并入双轨主榜（海外 `Google Antigravity / Poe / NVIDIA NIM / Puter.js / Bolt.new / v0`；国内 `天翼云 / 联通云 / 魔搭魔粒 / 摩尔线程 / 商汤日日新 / 讯飞星辰`）；**OpenDesign** 上线 `Year-End Sale`（最高 `60% off`，[Ultra 三档](https://go.open-design.ai/#faq)指定模型月付不限量 `14/30/30` 天、年付 `90/180/365` 天，全站 `57` 款）；**OpenCode Go** 早间 `31` 款，英文表复核 `30` 行；**FreeBuff** `2026-12` 默认免费切为 `DS V4.1 Flash`（`1017`·可能 `Q8_0` 量化，仍 ⚠️ 避坑）；**OpenKodo** `Ultra ($500)` 已写入 `api/public/plans` 并恢复中立评分 `42 / 2.1★`。
-> - 🧬 **DS V4.1 Flash（`1017` vs `1214`）晚间核查**：DeepSeek 官方 `12/14` 发布 `1214` 并切换官方 API；截至晚间实查，海外（OpenCode Go/CodingPass/Ollama/OpenKodo/Kilo/Synthetic/NanoGPT/FreeBuff `Q8_0`/dl.new/Zro/NIM）与国内主流托管（百炼/腾讯托管/火山/华为MaaS/PPIO/七牛/千帆/魔搭API）**仍以 `1017` 为主**，仅 **OpenDesign（官方直连无量化）**、**腾讯云原厂直供**（`1214` 静默升级待核）与 **MiniMax M Plan（`DeepInfer` 自建全精度·版本未标）** 有望随官方/自建链路跟进，全量明细见 [models-matrix.md](./docs/models-matrix.md#-deepseek-v41-flash-版本快照1017-vs-1214与部署精度专项对照2026-12-14)。
+> **2026-12-14 核心速报**（全量排名见下方双轨主榜，明细见 [changelog.md](./changelog.md#2026-12-14-复核)）
+> - 🌍 **海外 Top 5（28+2 家）**：`OpenCode Go (89·S)` 领跑 > `OpenDesign (82·A)` > `Atlas Cloud (80)` = `CodingPass (80)` > `Qoder Intl (79)`；**OpenKodo（`42 / 2.1★`）** `astra` 阴阳账单仍在。
+> - 🇨🇳 **国内 Top 5（19 家）**：`智谱 GLM (85)` > `阿里云百炼 (84)` = `小米 MiMo (84)` > `华为云码道 (82)` > `腾讯云 (79)` = `阶跃 Step (79)`；**MiniMax M Plan (78)** 真倍率领先新晋各家。
+> - 🟢 **近期窗口与变动**：`12/15` 腾讯云折抵 & CommandCode/OpenKodo 限免截止 · `12/18` Kimi 旧别名下线 · `12/24` QClaw 停服 · `12/25` CodingPass 涨价；本轮补录 **12 家新品**并入主榜，OpenDesign 上线 `Year-End Sale`。
+> - 🧬 **DS V4.1 Flash（`1017` vs `1214`）**：官方 `12/14` 已切 `1214`，目前国内外托管仍以 **`1017`** 为主（FreeBuff 提示可能 `Q8_0` 量化），仅 **OpenDesign（官方直连无量化）**、**腾讯云原厂直供**（`1214` 待核）与 **MiniMax（`DeepInfer` 自建全精度）** 链路占优，详见 [models-matrix.md](./docs/models-matrix.md#-deepseek-v41-flash-版本快照1017-vs-1214与部署精度专项对照2026-12-14)。
 
 ---
 
