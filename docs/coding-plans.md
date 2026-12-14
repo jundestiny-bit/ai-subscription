@@ -346,7 +346,7 @@
 | :--- | :--- | :--- |
 | [**dl.new**](https://dl.new/pricing) | Standard：Starter / Plus / Max `$7 / $20 / $60`，每周约 `62M / 300M / 1B` DeepSeek V4.1 Flash 等效 tokens；Plus / Max 另有 Kimi `1.5M / 4M` | 周一 `08:00`（北京）重置，不结转。DeepSeek / Hy4 / GLM 共享周池，按 `1× / 0.667× / 3.33×` 扣。标称量假设缓存输入占 `95.5%`，缓存只计 `2%`，其余全计；[安全摘要留 90 天，上游可能训练](https://dl.new/privacy) |
 | [**Zro · MoonMath**](https://zro.moonmath.ai/docs/plans) | Pro / Max / Ultra `$20 / $60 / $100`，月池 `$40 / $120 / $200`；`2026/10` 调整前持续订阅者 Pro / Max 保留 `$60 / $300` | [搜索与抓取](https://zro.moonmath.ai/pricing)另按次扣同一池；付费请求不训练、不留正文（短时缓存除外），免费日池不适用 |
-| [**DevPass · LLM Gateway**](https://devpass.llmgateway.io/pricing) | Lite / Pro / Max `$29 / $79 / $179`，月池 `$58 / $158 / $358`，续订最多结转 `$29 / $79 / $179` | [按当期额度（含结转）计算](https://docs.llmgateway.io/learn/model-categories)：全模型 24h 上限 `8% / 9% / 10%`；高价模型（公开折后每百万输入 ≥$5 或输出 ≥$15）另限 `10% / 12% / 15%`，首个高价请求起算 7 天。Reset Pass 只重置周限；开启 PAYG Overflow 且有余额时，触限后可继续扣余额 |
+| [**DevPass · LLM Gateway**](https://devpass.llmgateway.io/pricing) | Lite / Pro / Max `$29 / $79 / $179`，月池 `$58 / $158 / $358`，续订最多结转 `$29 / $79 / $179` | [按当期额度（含结转）计算](https://docs.llmgateway.io/learn/model-categories)：全模型 24h 上限 `8% / 9% / 10%`；高价模型（公开折后每百万输入 ≥$5 或输出 ≥$15）另限 `10% / 12% / 15%`，首个高价请求起算 7 天。Reset Pass 只重置周限；开启 PAYG Overflow 且有余额时，触限后可继续扣余额。[条款](https://devpass.llmgateway.io/legal/terms)：仅限个人通过获准工具交互式开发，不含 API 自动化、定时研究或模型评测；符合账单后台资格的付款须在 14 天内申请退款，且当期月池（含结转）用量严格低于 `10%` |
 
 ---
 
