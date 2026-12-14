@@ -76,8 +76,8 @@
 | ⚠️ **避坑** | [**TRAE International**](./docs/coding-plans.md#七海外-ide--agent--多模型扩展订阅10-家并入轨道一--2026-12-13) | **58 / 2.9★** | `SPRING (SG) PTE. LTD.`<br/><sub>字节新加坡</sub> | Free `$0` / Pro **`$20/月`** | ⚠️ **Pro 从 `$10` 涨至 `$20`（仅 `1:1` 用量）**；`2026-05` 隐私政策含 `train and improve`，无企业 ZDR |
 | ⚠️ **避坑** | [**FreeBuff**](./docs/coding-plans.md#35-freebufffreebuffcom-避坑无-zdr--广告画像--人工审查--数据可售卖58--29) | **54 / 2.7★** | `Freebuff, Inc.`<br/><sub>海外 YC 团队</sub> | Free `$0` / Starter `$8` | **30 小时/天**免费层；⚠️ Prompt+击键/焦点用于广告、`GitHub` 含人工审查、VPN 切训练档且数据可售卖 |
 | ⚠️ **避坑** | [**DeepAI**](./docs/coding-plans.md#32-deepaideepaicom-避坑数据可售卖给第三方训练-ai--deepai-code-无-api--不退款56--28) | **50 / 2.5★** | `Deep AI, Inc.`<br/><sub>海外老牌实体</sub> | Pro `$9.99/月` | 免费可碰旗舰；⚠️ 数据可授权第三方训练 AI 与定向广告/出售、Code 不含 API、严格不退款 |
+| ⚠️ **避坑** | [**OpenKodo**](./docs/coding-plans.md#34-openkodoopenkododev-避坑观察恢复评分-42--21) | **42 / 2.1★**<br/><sub>(12/14 恢复中立评分)</sub> | 未公开注册实体<br/><sub>疑似华人团队（`@yunna11` 认领）</sub> | Lite `$4.99` / Go `$9.9` / Pro `$19.9` / Max `$99` / Ultra `$500` | 目录稳于 `46` 款、Flash 系 (`0.98×–1.27×`) 与 `muse-ember-1.1` (`0 micros`) 稳定；⚠️ **风险提示：透明度(`2/18`)与稳定性(`2/13`)极低——`6.2-astra 10×`、`6.3-astra 5.24×`、`sol 5.88×`（存在后台与实扣阴阳账单），`gpt-6-luna 404`，老订户 `12/12` 砍额，注册实体空白** |
 | ⚠️ **避坑** | [**Charm Hyper**](./docs/coding-plans.md#31-charm-hyperhypercharmland--1改版同价缩水-7-倍) | **33 / 1.7★** | `Charmbracelet, Inc.`<br/><sub>海外开源厂商</sub> | Shred Diet `$10/周`（Free 已下线） | **10.16 改版缩水约 7 倍**、**Free 档已下线**、**Shred 档非 ZDR 且 `10/14` 起用于训练** |
-| 🚫 **避坑** | [**OpenKodo**](./docs/coding-plans.md#34-openkodoopenkododev-避坑硬限额回滚--暗倍率反弹已清空评分) | **— / 🚫 避坑**<br/><sub>(已清空评分·移入避坑专区)</sub> | 未公开注册实体<br/><sub>疑似华人团队（`@yunna11` 认领）</sub> | Lite `$4.99` / Go `$9.9` / Pro `$19.9` / Max `$99` / Ultra `$500` | 🚫 **明确不推荐购买**：`allowances_enforced: true` 硬限额回滚、Go 曾移除 GPT 与 FlashX、现 Astra 权限待核、Pro 砍 `67%–88%`、`Haiku 4.69×`、24 视频 `wallet_only` |
 | ⚫ **停售** | [**Chutes.ai**](./docs/coding-plans.md#四海外新兴高性价比-coding--agent-订阅4-家在售--chutes-停售归档) | **— / ⚫ 停售**<br/><sub>(原 75·已停月付订阅)</sub> | `Chutes Global Corp.`<br/><sub>去中心化算力</sub> | ~~Plus `$10` / Pro `$20`~~ → 纯 PAYG | ⚫ **已取消全部月付订阅制**：改为纯按 token 付费（无订阅/无最低消费）+ GPU 按秒计费 |
 
 <details>
@@ -102,7 +102,7 @@ flowchart LR
     Q1 -->|"$8–$15 入门高杠杆"| Low{"⚙️ 核心偏好"}
     Q1 -->|"$19–$30 旗舰 / 团队"| Mid{"🚀 主要需求"}
     Q1 -->|"IDE 原生 / 企业"| IDE["💻 Copilot (6.3 Astra按量) · AWS Kiro · Grok Build · Windsurf · Factory ($20)"]
-    Q1 -.->|"⚠️ 避坑 / 慎入"| WarnBox["🚫 OpenKodo(硬限额) · ⚠️ Charm(33) · DeepAI(50) · FreeBuff(54)<br/>⚠️ TRAE Intl(58·涨至$20/训练) · 🟡 Flowith(61·口径冲突)"]
+    Q1 -.->|"⚠️ 避坑 / 慎入"| WarnBox["⚠️ OpenKodo(42·阴阳账单/限额) · ⚠️ Charm(33) · DeepAI(50) · FreeBuff(54)<br/>⚠️ TRAE Intl(58·涨至$20/训练) · 🟡 Flowith(61·口径冲突)"]
 
     Low -->|"20×杠杆 + 矩阵全公开 + 免费试点"| OC["🥇 OpenCode Go · 89/4.5★ ($10)"]
     Low -->|"12×–22×杠杆 + 不限人数"| OD["🥈 OpenDesign Go · 82/4.1★ ($10)"]
