@@ -18,7 +18,7 @@
 
 | 热门模型 | OpenDesign<br/>(Go `$10` / Plus `$20`) | OpenCode Go<br/>(Go `$10` / Plus `$40`) | Ollama Cloud<br/>(Pro `$20`含`$60`池 · `3.3` 折) | OpenKodo（🚫 **不推荐购买**）<br/>(Go `$9.9` / Pro `$19.9` · 硬限额) | CodingPass<br/>(Go `$10` / Plus `$30`早鸟) | Atlas Cloud<br/>(倍率 In/Out) | 横向结论 |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **DeepSeek V4.1 Flash** | 主力档 `$120`（`$30/7d`·日常全天固定价）/ Eco `$220` | `$100` / `$200`（5h: `43.3K` / `86.7K`） | `$0.30/$1.20`（`Off-Peak` 半价 `$0.15/$0.60`，计入 `$60` 池） | Go `$100` / Pro `$250`：`Eco` 涨回 `0.30/1.20`，谷时 `0.47×`(`$0.14/$0.56`) | `$40` / `$125`（5h: `2,260` / `17,700`） | `0.500 / 1.980`（省 50%） | **OpenCode Go** · OpenDesign Go 标准 Flash 周仅 `$30`（宣传 `$220` 靠 `Eco`） |
+| **DeepSeek V4.1 Flash** | **`版本未标(待核)`·官方直连**<br/>主力 `$120`(`$30/7d`) / Eco `$220`*(低优队列·非量化)* | **`1017`·未知(待核)**<br/>`$100` / `$200`（5h: `43.3K` / `86.7K`） | **`1017`·自建(MXFP8/FP8)**<br/>`$0.30/$1.20`（`Off-Peak` `$0.15/$0.60`） | **`1017`·未知(待核)**<br/>Go `$100`/Pro `$250`：`Eco` 谷时 `0.47×` | **`1017`·未知(待核)**<br/>`$40` / `$125`（5h: `2,260`/`17,700`） | **`1017`(Provider)/未标(ID)·未知**<br/>`0.500 / 1.980` | **OpenDesign 官方原厂直连无量化**；OpenCode Go / Ollama / CodingPass / OpenKodo 截至 `12/14` 仍为 **`1017`** |
 | **DeepSeek V4 Pro** | 次档 `$60` / `$80` | `$15` / `$60`（5h: `1,040` / `4,180`） | `$1.32/$3.96`（`Off-Peak` 半价 `$0.66/$1.98`，计入 `$60` 池） | 硬上限：Go `$70` / Pro `$175`（参考 `~1.43×`） | ❌ 未收录 | `2.180 / 6.530`（省 50%） | **OpenDesign / OpenCode Go / Ollama Cloud** |
 | **GLM-5.3** | ❌ 未收录（仅 Flash） | **`$200` / `$400`**（5h: `2,640` / `5,280`） | **`GLM-5.4` & `5.3`** 均 `$1.40/$4.40`（`3.3` 折后等效 `$0.47/$1.47`） | 硬上限：Go `$100` / Pro `$250` | ❌ 未收录 | ❌ 仅至 GLM-5.2 | **OpenCode Go**（`$200` 池极稳）· **Ollama Cloud**（含 `5.4` + ZDR） |
 | **GLM-5.3-Flash** | 次档 `$60` / `$80` | `$60` / `$180`（5h: `6,320` / `18,900`） | `$0.15/$0.50`（等效 `$0.05/$0.17`） | 硬上限：Go `$70` / Pro `$175`（实测 **`1.31×`**） | `$40` / `$125`（5h: `1,690` / `5,270`） | `0.400 / 3.960`（省 20%） | **OpenCode Go / OpenDesign / Ollama** |
@@ -28,6 +28,49 @@
 | **Claude Sonnet 5.5** | 旗舰池（Plus `$20` / Pro `$120`） | ❌ 未收录 | ❌ 纯开源（无 Claude） | 🚫 Go `402`；**Pro 上限暴砍 `-88%`（仅 `$25`）** | Go `$60` / Plus `$200`（5h: `342` / `1,140`） | ❌ 未收录 | **CodingPass**（Go `$60`/Plus `$200`）；OpenKodo 仅 `$25` |
 | **Claude Haiku 5.5** | 小档 `$15` / `$20`（Go 可用） | `$15` / `$60`（5h: `3,850` / `15,400`） | ❌ 纯开源（无 Claude） | ⚠️ `12/07` 回架即带 **`4.69×` 暗倍率**（`$0.47/$2.34`）；Go `$20`/Pro `$50` | Go `$60` / Plus `$200`（5h: `5,180` / `17,300`） | ❌ 未收录 | **CodingPass**（`$60` 池）· **OpenDesign Go** · **OpenCode Go** |
 | **GPT-6.2 Sol / Astra** | 旗舰池含 `GPT-6.2 Astra / Sol` | ❌ 仅 `GPT-5.6 / 6 Luna` | ❌ 仅 `gpt-oss:120b/20b` | ⚠️ Go 曾于 `12/07` 返回 `402`，`12/10` 账号实测 Astra / Sol 回归但扣费异常；现行账户权益未实测 | Sol Plus `$200` · Astra Pro `$500` | ❌ 未收录 | **OpenDesign / CodingPass**（OpenKodo 套餐档位与实扣需分开核对） |
+
+---
+
+## 🔍 DeepSeek V4.1 Flash 版本快照（`1017` vs `1214`）与部署精度专项对照（2026-12-14）
+
+> **背景实证**：DeepSeek 官方于 **2026-12-14** 发布 **`DeepSeek-V4.1-Flash-1214`**（NVIDIA GPU 与华为昇腾 950DT 联合训练），官方网页端与 API（`deepseek-flash`）已同步切至 `1214`。下表严格按官方公告与接口实证区分 **`1017`**、**`1214`**、**`版本未标(待核)`** 与 **官方原厂直连 / 自建全精度 / 量化 / 未知(待核)**。
+
+### 海外订阅（14 项路由）
+
+| 平台 | 版本快照 | 部署与精度属性 | 实证依据与关键说明 |
+| :--- | :---: | :---: | :--- |
+| **OpenDesign（主力 `V4.1 Flash`）** | `版本未标(待核)` | **官方原厂直连**（无量化） | [FAQ](https://open-design.ai/help/faq/) 声明 `Routes directly to the official API at standard priority` 且无量化；若直连 `deepseek-flash` 可能随原厂自动切 `1214`（官网待确认） |
+| **OpenDesign（`Eco` 档）** | `版本未标(待核)` | **官方原厂直连 · 低优先级队列（非量化）** | [FAQ](https://open-design.ai/help/faq/) 明确无量化/无降质，仅通过低优先级队列换取低倍率（`0.27×`） |
+| **OpenCode Go** | **`1017`** | **未知(待核)** | [官网套餐表](https://opencode.ai/console/go)与 `12/14` 社区实查仍标 `DeepSeek V4.1 Flash 1017` |
+| **CodingPass** | **`1017`** | **未知(待核)** | [模型目录](https://codingpass.ai/zh/models)明示 `DeepSeek V4.1 Flash 1017`（聚合中转未披露底层精度） |
+| **Atlas Cloud** | **`1017`** *(Provider)* / `版本未标(待核)` *(Coding)* | **未知(待核)** | [Provider 页](https://www.atlascloud.ai/providers/deepseek-ai)标 `1017`，`/coding-plan` ID 无日期后缀；统一 API 接入未披露精度 |
+| **Ollama Cloud** | **`1017`** | **自建 / 美欧 NCP（MXFP8/FP8）** | [模型库](https://ollama.com/library/deepseek-v4.1-flash)标注底座 `DeepSeek-V4.1-Flash-1017`（`1017-cloud` / `mxfp8`），美欧 NCP 自建 |
+| **OpenKodo（主力 / `economy`）** | **`1017`** | **未知(待核)** *(含 `economy` 降本)* | `12/14` `api/public/plans` 返回 `deepseek-v4.1-flash-1017` 与 `deepseek-v4.1-flash-economy` |
+| **Kilo Pass** | **`1017`** | **未知(待核)** | [模型页](https://kilo.ai/models/deepseek-deepseek-v4-1-flash-1017)列 `kilo/deepseek/deepseek-v4.1-flash-1017`（多上游网关） |
+| **Synthetic** | **`1017`** | **未知(待核)** | [模型列表](https://synthetic.new/pricing/models)解析至 `hf:deepseek-ai/DeepSeek-V4.1-Flash-1017` |
+| **NanoGPT Pro** | **`1017`** | **未知(待核)** | [模型页](https://nano-gpt.com/models/text/deepseek/deepseek-v4.1-flash-1017)锁定 `1017`（多上游自动路由） |
+| **FreeBuff** *(⚠️ 避坑)* | **`1017`** | **量化降本（可能 `Q8_0`）** | [官方博客](https://freebuff.com/perspectives/free-coding-agents-give-strong-models-not-weak-ones)标 `1017`；[GitHub](https://github.com/CodebuffAI/freebuff) 明示 `may serve from a quantized (Q8_0) build` |
+| **dl.new** | **`1017`** | **未知(待核)** | [接入文档](https://dl.new/cline)指定 `deepseek/deepseek-v4.1-flash-1017` |
+| **Zro · MoonMath** | **`1017`** | **自建 / 原生 FP8** | [HF 卡](https://huggingface.co/MoonMath-ai/DeepSeek-V4.1-Flash-1017-uncensored)明确基于 `1017` 原生 FP8 美国集群自建；标准版未见切 `1214` 公告 |
+| **NVIDIA NIM** | **`1017`** | **官方/自部署参考容器（SGLang NIM）** | [NIM 文档](https://docs.nvidia.com/nim/large-language-models/2.1.4/get-started/advanced/get-started-deepseek-v4-1-flash-1017)提供 `1017` 容器配方与免费原型接口（~40 RPM） |
+
+### 国内订阅（13 项路由）
+
+| 平台 | 版本快照 | 部署与精度属性 | 实证依据与关键说明 |
+| :--- | :---: | :---: | :--- |
+| **阿里云百炼 Token Plan** | **`1017`** | **自建 / 云厂商托管** | [百炼文档](https://help.aliyun.com/zh/model-studio/deepseek-v4-1-flash)确认 `deepseek-v4.1-flash-1017` 由百炼提供推理服务；`12/18` 调整闲时策略，暂未公告 `1214` |
+| **腾讯云（托管版）** | **`1017`** | **自建 / 云厂商托管** | [个人积分活动](https://cloud.tencent.com/document/product/1823/140042)明确为托管 `deepseek-v4.1-flash-1017`（3 折优惠） |
+| **腾讯云（原厂直供 `deepseek/deepseek-flash`）** | **`1017`** *(截至 12/11)* / **`1214` 待核** | **官方原厂直连** | [迁移公告 2568](https://cloud.tencent.com/announce/detail/2568)确认原厂直供；`12/14` 原厂切 `1214` 后是否已静默同步待官方公告 |
+| **MiniMax M Plan** | `版本未标(待核)` | **自建全精度（`DeepInfer` 引擎）** | `12/13` 官宣自部署 `DeepSeek Flash`（基于开源 `DeepInfer` 优化，非外部转售）；未标注 `1017` 或 `1214` |
+| **火山引擎方舟（标准 / `economy`）** | **`1017`** *(标准)* / `economy` | **自建 / 云厂商托管** | [活动页](https://www.volcengine.com/activity/codingplan)明示 `DeepSeek-V4.1-Flash-1017`（3 折）及 `economy`（5 折降本通道） |
+| **华为云 MaaS 个人版** | **`1017`** | **自建 / 昇腾算力托管** | [模型列表](https://support.huaweicloud.com/model-list-maas/model_list_0001.html)（12/10）明示 `DeepSeek-V4.1-Flash-1017` |
+| **PPIO 派欧云** | **`1017`** | **自建 / 分布式算力托管** | [模型页](https://ppio.com/model/deepseek/deepseek-v4.1-flash?fromUrl=%2Fai-computing%2Fllm-api)明示 `DeepSeek V4.1 Flash 1017` |
+| **七牛云 Token Plan** | **`1017`** | **未知(待核)** *(聚合托管)* | [模型详情](https://www.qiniu.com/ai/model/deepseek/deepseek-v4.1-flash-1017)确认 `deepseek-flash` 后端对应 `1017`，精度未披露 |
+| **百度千帆 Token Plan** | **`1017`** | **自建 / 云厂商托管** | [百度智能云指南](https://cloud.baidu.com/article/12528052)（12/07）围绕 `DeepSeek-V4.1-Flash-1017` 接入 |
+| **天翼云·星辰 TokenHub** | `版本未标(待核)` *(文档见 `0731`)* | **自建 / 云厂商托管** | [天翼云文档](https://www.ctyun.cn/document/11061839/11095143)仅见 `V4-Flash-0731`，Token Plan 是否纳入 `1017/1214` 待核 |
+| **联通云·元景 / 星罗** | `版本未标(待核)` | **未知(待核)** | [官网](https://www.cucloud.cn/product/tokenplan.html)未披露 `DeepSeek V4.1 Flash` 日期快照与推理精度 |
+| **科大讯飞·讯飞星辰** | `版本未标(待核)` | **未知(待核)** | [文档](https://www.xfyun.cn/doc/spark/CodingPlan.html)未公布外部 DeepSeek 版本快照与精度 |
+| **魔搭社区 ModelScope（魔粒）** | **`1017`** *(API)* / **`1214` 已开源权重** | **开源托管（含原版及社区量化）** | 免费 API-Inference 实测仍跑 `1017`；`12/14` `DeepSeek-V4.1-Flash-1214` MIT 权重已上架，API 通道是否切换 `1214` 待核 |
 
 ---
 

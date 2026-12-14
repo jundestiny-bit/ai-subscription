@@ -136,7 +136,7 @@
 | 9 | **OpenKodo 峰谷时段定义** | 接口未返回；此前工作日 UTC 01:00–04:00、06:00–10:00 仅历史参考，勿据此自动切换 |
 | ~~10~~ | ~~dl.new 免费额度~~ | **✅ 12/13 已核实**：直采 `dl.new/pricing` 与 `terms` 确认现行 Free 为免绑卡 **`10M tokens/周`**（每周一 `00:00 UTC` 重置，首次触顶赠 `50M`）；Launch 首月 5 折已于 `12/12 PT` 结束，新增 Ultra Fast 三档 |
 | 11 | **海外隐私与地区拦截项（`🔍 待核`）** | `Qoder Intl`（完整 ZDR 及 M4 期后倍率）、`Poe`（完整企业 ZDR 细则）、`T3 Chat`（未登录官网原表与 ZDR）、`Flowith`（运营主体与 ZDR）、`Abacus.AI`（个人版严格 ZDR 原文）、`FreeBuff`（四档小时数与条款原文）、`Synthetic`（隐私子页与 Terms 实体） |
-| 12 | **国内动态页与高档售价（`🔍 待核`）** | `火山方舟`（`Lite ¥49/Pro ¥200` 及 `2027/01/31` 模型折扣正文因文档拦截未直采）、`Kimi Code`（动态页人民币五档数字）、`腾讯 WorkBuddy`（国内 JS 空壳人民币定价）、`MiniMax M Plan`（国内 `Build/Scale` 人民币售价）、`七牛云`（调用内容留存策略）、`天翼云 TokenHub`（每百万 Token 积分折算倍率）、`联通云星罗`（`5h/周` 限额与各模型扣次倍率）、`讯飞星辰`（各模型扣次倍率）、`魔搭社区魔粒`（API-Inference 留存与商用边界） |
+| 12 | **国内动态页与高档售价（`🔍 待核`）** | `火山方舟`（`Lite ¥49/Pro ¥200` 及 `2027/01/31` 模型折扣正文因文档拦截未直采）、`Kimi Code`（动态页人民币五档数字）、`腾讯 WorkBuddy`（国内 JS 空壳人民币定价）、`MiniMax M Plan`（国内 `Build/Scale` 人民币售价 & 自建 DS Flash 1017/1214 快照）、`七牛云`（调用内容留存策略与推理精度）、`腾讯云原厂直供`（`deepseek/deepseek-flash` 是否已同步 `1214`）、`天翼云 TokenHub`（每百万 Token 积分折算倍率 & 是否纳 `1017/1214`）、`联通云星罗`（`5h/周` 限额、模型倍率与 DS 快照）、`讯飞星辰`（模型扣次倍率与 DS 快照）、`魔搭社区魔粒`（API-Inference 留存/商用边界 & 是否切 `1214`） |
 
 ---
 
@@ -199,7 +199,7 @@
 | 12.12–12.13 | **GPT-6.3 Astra 多端落地 & `12/13` 窗口到期** | **GitHub Copilot** 上线 `GPT-6.3 Astra`（按原厂标价 usage-based 计费）与 `Decision Models` 公测；**Grok Build** 上线 `GPT-6.3 Astra` 替代 `6.2 Astra`（扣第三方预付点数/`Other Models` 池）；**NanoGPT** 新增按量 `openai/gpt-6.3-astra`（`$8/$40`）；**OpenKodo** `12/13` 实时接口移除 `subq-savant-1.4` 并新增 `gpt-6.3-astra`；**Qoder Intl M4** 免费池于 `12/13 00:00` 按期到期；**腾讯 QClaw** 公告 `12/24 00:00` 停服 |
 | 12.13 | **全网扩展并入、权重校准与晚间增量** | ① 海外 6 维校准为 `杠杆35+生态含新模型试用12`；② 全量审计修正 14 项并标记 `🔍 待核`；③ 晚间增量：**MiniMax M Plan** 官宣接入自部署 `DeepSeek Flash`；**Atlas Cloud** 横幅切为 `Alibaba HappyWan`（10% off，`$0.045/s` 起）；**`dl.new`** 核实 `10M/周` 免费池并上线 Ultra Fast 三档；**CommandCode** 移除已到期的 `subq-savant-1.4:free` |
 | 12.14 | **年终大促、Copilot 退役生效与全网 12 家新品并入** | **全网发现并并入 12 家**（海外 `Antigravity/Poe/NVIDIA NIM/Puter.js/Bolt.new/v0`，国内 `天翼云/联通云/魔搭/摩尔线程/商汤/讯飞`）；**OpenDesign** 上线 `Year-End Sale up to 60% off`（`Pro/Max/Ultra` 无限量窗延至 `14d/30d/365d`）；**OpenCode Go** 确认 `31` 款（英文表复核 `30` 行）；**GitHub Copilot** 公告退役 6 款模型；**FreeBuff** 明确 `2026-12` 默认免费切为 `DS V4.1 Flash`（仍 ⚠️ 避坑）；**OpenKodo** `api/public/plans` 正式写入 `Ultra ($500)` 档并中立恢复 `42 / 2.1★` 评分 |
-| 12.14 | **下午补核** | [OpenDesign](https://go.open-design.ai/#faq) 上述天数为各档年付最长窗口；[Copilot](https://docs.github.com/en/copilot/reference/ai-models/supported-models) 为公告退役日，未确认全量下线；[OpenCode Go](https://opencode.ai/console/go) 英文表本轮 `30` 行，早间 `31` 款保留作快照 |
+| 12.14 | **晚间 DS 4.1 Flash（`1017` vs `1214`）专题核查** | DeepSeek `12/14` 发布 `V4.1-Flash-1214` 并切换官方 API；实查全仓 27 项含 DS Flash 路由：海外仅 OpenDesign 为官方原厂直连（Eco 为低优先级队列非量化）、Ollama/Zro 为 `1017` 自建全精度、FreeBuff 明示可能 `Q8_0` 量化，其余多为 `1017` 未知聚合；国内百炼/腾讯托管/火山/华为MaaS/PPIO/千帆均为 `1017` 云托管，MiniMax 为 `DeepInfer` 自建全精度（版本未标），腾讯云原厂直供与魔搭 API 是否切 `1214` 标 `🔍 待核` |
 
 </details>
 
