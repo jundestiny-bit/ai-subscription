@@ -2,22 +2,22 @@
 
 # ⚡ ai-subscription — 高性价比 AI 订阅制精选榜
 
-**双轨独立追踪「海外 Coding Plan（22+2 家）」与「国内 Coding Plan / Token Plan（13 家）」真实定价、6 维客观评分与避坑红黑榜**
+**双轨独立追踪「海外 Coding Plan（28+2 家）」与「国内 Coding Plan / Token Plan（19 家）」真实定价、6 维客观评分与避坑红黑榜**
 
 [![Last Reviewed](https://img.shields.io/badge/数据复核-2026--12--14-2563eb?style=for-the-badge)](./changelog.md#2026-12-14-复核)
-[![Dual Track](https://img.shields.io/badge/双轨独立评分-海外22%2B2%20%7C%20国内13家-10b981?style=for-the-badge)](#️-双轨评判体系说明为什么国内外不混评)
+[![Dual Track](https://img.shields.io/badge/双轨独立评分-海外28%2B2%20%7C%20国内19家-10b981?style=for-the-badge)](#️-双轨评判体系说明为什么国内外不混评)
 [![Avoid Pitfalls](https://img.shields.io/badge/避坑专栏-缩水与暗倍率预警-dc2626?style=for-the-badge)](./docs/coding-plans.md#三-避坑--缩水--低性价比警示专区)
 
-[🌍 海外 22+2 家榜](#-轨道一海外-22-家在售-coding-plan-2-家停售清零避坑) · [🇨🇳 国内 13 家榜](#-轨道二国内-13-家-coding-plan--token-plan含-ide-配套加分) · [⚖️ 双轨标准](#-双轨评判体系说明为什么国内外不混评) · [📊 6 家模型矩阵](./docs/models-matrix.md) · [🛡️ 活动与避坑](./docs/deals-and-risks.md) · [📝 变更记录](./changelog.md)
+[🌍 海外 28+2 家榜](#-轨道一海外-28-家在售-coding-plan-2-家停售清零避坑) · [🇨🇳 国内 19 家榜](#-轨道二国内-19-家-coding-plan--token-plan含-ide-配套加分) · [⚖️ 双轨标准](#-双轨评判体系说明为什么国内外不混评) · [📊 6 家模型矩阵](./docs/models-matrix.md) · [🛡️ 活动与避坑](./docs/deals-and-risks.md) · [📝 变更记录](./changelog.md)
 
 </div>
 
 > [!IMPORTANT]
 > **2026-12-14 核心速报**（逐项实查与扣分明细见 [changelog.md](./changelog.md#2026-12-14-复核)）
-> - 🌍 **海外 22+2 家（满分 100 · 新权重 杠杆35+生态含新模型试用12）**：`OpenCode Go (89·S级)` 领跑（早间 `31` 款 + `20×`）> `OpenDesign (82·A级, Year-End Sale 最高60% off)` > `Atlas Cloud (80)` = `CodingPass (80·6.7×旗舰池)` > `Qoder Intl (79)` > `Ollama (78)` = `Kilo (78)` > `Synthetic (77)` > `Abacus (76)` > `NanoGPT (74)` > `Zed Pro (73)` > `CommandCode (72·高杠杆/条款警示)` = `Augment (72·50席团队神价)`；**OpenKodo（接口 `46` 款 / `Ultra $500` 已入接口 · ⚠️ `42 / 2.1★` 中立恢复评分）** `12/14 09:32` 实测开源 Flash 稳但 `astra 5.24×–10×` 阴阳账单仍在。
-> - 🇨🇳 **国内 13 家独立体系（满分 100 · 含 IDE 配套加分）**：`智谱 GLM (85)` 领跑 > `阿里云百炼 (84)` = `小米 MiMo (84)` > `华为云码道 CodeArts (82, 体验版日赠50积分)` > `腾讯云 (79)` = `阶跃 Step (79)` > `Kimi Code (78)` = `MiniMax M Plan (78, 12/13接入DS Flash)` > `火山方舟 (77)` > `PPIO 派欧云 (76)` > `七牛云 (74)` > `百度千帆 (70)` > `华为云 MaaS 个人版 (68, 缓存1:1扣额避坑)`。
+> - 🌍 **海外 28+2 家（满分 100 · 新权重 杠杆35+生态含新模型试用12）**：`OpenCode Go (89·S级)` 领跑（早间 `31` 款 + `20×`）> `OpenDesign (82·A级)` = **`Google Antigravity (82·A级, Free无限Tab+Pro$19.99)`** > **`Poe (81·A-级, Web/API共享池)`** > `Atlas Cloud (80)` = `CodingPass (80)` > `Qoder Intl (79)` > `Ollama (78)` = `Kilo (78)` > `Synthetic (77)` > `Abacus (76)` = **`NVIDIA NIM (76·Free 40RPM)`** > `NanoGPT (74)` > `Zed Pro (73)` = **`Puter.js (73·$0开发端)`** > `CommandCode (72)` = `Augment (72)` > **`Bolt.new (70)`** > `Warp (69)` = **`v0 by Vercel (69)`**；**OpenKodo（接口 `46` 款 / `Ultra $500` 已入接口 · ⚠️ `42 / 2.1★` 中立恢复评分）** `12/14 09:32` 实测开源 Flash 稳但 `astra 5.24×–10×` 阴阳账单仍在。
+> - 🇨🇳 **国内 19 家独立体系（满分 100 · 含 IDE 配套加分）**：`智谱 GLM (85)` 领跑 > `阿里云百炼 (84)` = `小米 MiMo (84)` > `华为云码道 (82)` = **`天翼云·星辰 TokenHub (82·¥29起双协议)`** > `腾讯云 (79)` = `阶跃 Step (79)` = **`联通云·元景/星罗 (79·¥15起)`** > `Kimi Code (78)` = `MiniMax M Plan (78)` > `火山方舟 (77)` > `PPIO 派欧云 (76)` > `七牛云 (74)` > **`魔搭 ModelScope (72·日赠200魔粒)`** > **`摩尔线程 (71·¥120/季)`** > `百度千帆 (70)` = **`商汤日日新 (70·公测¥0)`** = **`讯飞星辰 Astron (70·¥199起)`** > `华为云 MaaS 个人版 (68)`。
 > - 🟢 **近期重要窗口**：**`12/14`（计划）** GitHub Copilot 计划退役 6 款模型（个人年付保留 Haiku 4.5，`Kimi K3` 仍无替代） · `12/15 12:00`（北京）腾讯云个人折抵截止 · `12/15`（时区未公布）CommandCode `muse-ember-1.1:free` 限免 / OpenKodo `gpt-6.3-astra` 半价截止 · **`12/18 20:00`（北京）** Kimi Code 两个旧别名下线 · **`12/24`** 腾讯 QClaw 停服（可迁移 WorkBuddy 领 `1,000` 积分） · `12/25` CodingPass 涨价截止 · `12/31` Copilot Fusion 30% off / 腾讯云 Hy4。
-> - 🆕 **本轮订阅变动**：**OpenDesign** 上线 `Year-End Sale`（最高 `60% off`，[Ultra 三档](https://go.open-design.ai/#faq)指定模型月付不限量 `14/30/30` 天、年付 `90/180/365` 天，全站 `57` 款）；**OpenCode Go** 早间 `31` 款，英文表复核 `30` 行，另有 Console 限免；**FreeBuff** `2026-12` 默认免费模型切为 `DeepSeek V4.1 Flash`（仍 ⚠️ 避坑）；**OpenKodo** `Ultra ($500)` 已写入 `api/public/plans`；**MiniMax M Plan** `12/13` 接入自部署 `DeepSeek Flash`。
+> - 🆕 **本轮新增收录与变动**：全网补录 **12 家**并直接并入双轨主榜（海外 `Google Antigravity / Poe / NVIDIA NIM / Puter.js / Bolt.new / v0`；国内 `天翼云 / 联通云 / 魔搭魔粒 / 摩尔线程 / 商汤日日新 / 讯飞星辰`）；**OpenDesign** 上线 `Year-End Sale`（最高 `60% off`，[Ultra 三档](https://go.open-design.ai/#faq)指定模型月付不限量 `14/30/30` 天、年付 `90/180/365` 天，全站 `57` 款）；**OpenCode Go** 早间 `31` 款，英文表复核 `30` 行；**FreeBuff** `2026-12` 默认免费切为 `DS V4.1 Flash`（仍 ⚠️ 避坑）；**OpenKodo** `Ultra ($500)` 已写入 `api/public/plans` 并恢复中立评分 `42 / 2.1★`。
 
 ---
 
@@ -25,7 +25,7 @@
 
 > **重要声明：海外榜与国内榜采用两套不同的 6 维评分标尺（满分均为 100 分），分值仅代表各自赛道内的相对排序，不可跨榜直接等价对比。**
 
-| 对比维度 | 🌍 海外 22+2 家评判标准 | 🇨🇳 国内 13 家独立评判标准 |
+| 对比维度 | 🌍 海外 28+2 家评判标准 | 🇨🇳 国内 19 家独立评判标准 |
 | :--- | :--- | :--- |
 | **定价货币与主流形态** | 美元固定月费（`$9–$30/月`），比拼等效 API 美元杠杆 | 人民币阶梯月包（`¥39–¥1,399`），普遍转向 **Token Plan（积分 / Credits / 月池）** |
 | **6 维权重分配** | **杠杆(35)** + 透明(18) + 稳定(13) + 覆盖(12) + **生态与新模型试用(12)** + 主体合规(10) | **续费杠杆(25)** + 模型代际(20) + **限流与峰谷透明(20)** + 工具兼容(15) + 条款合规(10) + **生态/IDE 配套(10)** |
@@ -34,9 +34,9 @@
 
 ---
 
-## 🌍 轨道一：海外 22 家在售 Coding Plan（+ 2 家停售/清零避坑）
+## 🌍 轨道一：海外 28 家在售 Coding Plan（+ 2 家停售/清零避坑）
 
-![22 家 Coding Plan 6 维度评分与价格象限](./assets/coding-plan-scores.svg)
+![28 家 Coding Plan 6 维度评分与价格象限](./assets/coding-plan-scores.svg)
 
 <details>
 <summary><b>📐 展开查看：海外 6 维度客观评分体系（满分 100 分，折算 1★–5★）</b></summary>
@@ -57,18 +57,24 @@
 | :---: | :--- | :---: | :--- | :--- | :--- |
 | 🥇 **S 级** *(领跑)* | [**OpenCode Go**](./docs/coding-plans.md#22-opencode-console-goopencodeai最透明的额度矩阵-45) | **89 / 4.5★** | `Anomaly Innovations, Inc.`<br/><sub>海外开源生态</sub> | Go `$10/月` / Plus `$40/月` / Teams `$20/人·月`（1 席起） | **`20×` 杠杆**（GLM-5.3 `$200` 池）+ 矩阵全公开 + **新模型限免试点加分（另有日限）**；⚠️ `10/17` 泄密史、`01` 月 OAuth 封号、缺 session 缓存失效 |
 | 🥈 **A 级** | [**OpenDesign**](./docs/coding-plans.md#21-opendesignopen-designai设计-agent--编码混合-39) | **82 / 4.1★** | `Powerformer, Inc.`<br/><sub>上海 VC 背书</sub> | Go `$10/月`（年付 `$7/月`） | **`12×–22×` 杠杆**（Flash `$120`/Eco `$220`）+ 不限人数 + 上海实体；⚠️ 模型页与 FAQ 冲突、标准 Flash 周仅 `$30` |
+| 🥈 **A 级** | [**Google Antigravity**](./docs/coding-plans.md#七海外-ide--agent--多模型扩展订阅16-家并入轨道一) | **82 / 4.1★** | `Google LLC`<br/><sub>美国·官方 IDE+CLI</sub> | Free `$0` / AI Pro **`$19.99/月`**（年 `$199.99`）/ Ultra `$99.99–$199.99` | **Free 档无限 Tab/Command + 周 Agent 额**；Pro/Ultra 享 5h 刷新 + 周上限（Gemini 4 + Claude 5.5）；限官方 IDE/`agy` CLI 内用 |
+| 🥈 **A- 级** | [**Poe Subscription**](./docs/coding-plans.md#七海外-ide--agent--多模型扩展订阅16-家并入轨道一) | **81 / 4.1★** | `Quora, Inc.`<br/><sub>美国商业实体</sub> | Starter `$49.99/年` / Premium **`$19.99/月`**（660K pts）/ Plus `$49.99` | **Web 与 OpenAI/Anthropic 兼容 API 共享积分池**（可接入 Claude Code/Cline），加量包 `$30/1M` 1 年有效；需按积分换算消耗 |
 | 🥈 **A- 级** | [**Atlas Cloud**](./docs/coding-plans.md#26-atlas-cloud-coding-planatlascloudai机制最像主打四家的竞品) | **80 / 4.0★** | `Atlas Cloud AI Inc.`<br/><sub>华人出海/纽约实体</sub> | Lite `$20/月` | **全站唯一公开全部 token 倍率表（含 Cache 读写倍率）** + 20+ 客户端 + 纽约实体；BF 加赠已下线、周一 `00:00 UTC` 双帽不结转 |
 | 🥈 **A- 级** | [**CodingPass**](./docs/coding-plans.md#24-codingpasscodingpassaiclaude-旗舰中心) | **80 / 4.0★** | 未公开注册实体<br/><sub>海外第三方转售</sub> | Plus 早鸟 `$30/月` | **`6.7×` 旗舰池**（`$200` Claude/Kimi 池 + `15/22/28` 款 + Astra 限 Pro+）；⚠️ 隐实体、OpenAI 广告像素、单模型帽 `$24`、**`12/25` 早鸟涨价截止** |
 | 🥉 **B+ 级** | [**Qoder International**](./docs/coding-plans.md#七海外-ide--agent--多模型扩展订阅10-家并入轨道一--2026-12-13) | **79 / 4.0★** | `Bright Zenith Pte. Ltd.`<br/><sub>新加坡（阿里系）</sub> | Lite `$10`（首月 `$4.9`）/ Pro `$20` | 付费档**每日可手领 `100 Credits`**（月增 `3,000`）+ **新模型免费池福利加分**；`12/13` M4 免费池已结束、1 Credit≠1 次 |
 | 🥉 **B+ 级** | [**Ollama Cloud**](./docs/coding-plans.md#四海外新兴高性价比-coding--agent-订阅4-家在售--chutes-停售归档) | **78 / 3.9★** | `Ollama Inc.`<br/><sub>美国实体（NCP 托管）</sub> | Pro `$20/月`（年付 `$16.67`） | **`3×` 额度（`$20→$60`）+ 严格 ZDR + 本地免费无限** + 谷时半价；仅 `26` 款开源、Pro `3` 并发 |
 | 🥉 **B+ 级** | [**Kilo Pass**](./docs/coding-plans.md#四海外新兴高性价比-coding--agent-订阅4-家在售--chutes-停售归档) | **78 / 3.9★** | `Kilo Code Inc.`<br/><sub>海外商业实体</sub> | Starter `$19/月` | **无速率限制** + 最高 40–50% 续订加赠 + 500+ 模型；收 `5%` 手续费、赠额当月过期 |
 | 🥉 **B 级** | [**Synthetic**](./docs/coding-plans.md#四海外新兴高性价比-coding--agent-订阅4-家在售--chutes-停售归档) | **77 / 3.9★** | 实体未披露（Terms JS）<br/><sub>海外独立团队</sub> | Go `$9/月` / Standard `$30/月` | 周再生 + `5×` 并发 + Web 搜索；⚠️ 实查最长 `14 天` 日志留存（非 0 秒 ZDR）、`~3.4h +2%` 慢速再生 |
-| 🥉 **B 级** | [**Abacus.AI**](./docs/coding-plans.md#七海外-ide--agent--多模型扩展订阅10-家并入轨道一--2026-12-13) | **76 / 3.8★** | `Abacus.AI`<br/><sub>美国旧金山</sub> | Basic `$10`（首 `$7`）/ Pro `$20` | **100+ 旗舰+图像视频+CodeLLM IDE/CLI**；Credits 扣减黑箱且无对外通用 API |
+| 🥉 **B 级** | [**Abacus.AI**](./docs/coding-plans.md#七海外-ide--agent--多模型扩展订阅16-家并入轨道一) | **76 / 3.8★** | `Abacus.AI`<br/><sub>美国旧金山</sub> | Basic `$10`（首 `$7`）/ Pro `$20` | **100+ 旗舰+图像视频+CodeLLM IDE/CLI**；Credits 扣减黑箱且无对外通用 API |
+| 🥉 **B 级** | [**NVIDIA NIM**](./docs/coding-plans.md#七海外-ide--agent--多模型扩展订阅16-家并入轨道一) | **76 / 3.8★** | `NVIDIA Corp.`<br/><sub>美国芯片原厂</sub> | Developer Program **`$0`** | **零付费 `nvapi-` OpenAI 兼容接口**，直连主流开源代码/推理模型（社区实测 `~40 RPM`）；仅限非生产原型开发，不含 Claude/GPT |
 | 🥉 **B 级** | [**NanoGPT Pro**](./docs/coding-plans.md#四海外新兴高性价比-coding--agent-订阅4-家在售--chutes-停售归档) | **74 / 3.7★** | `NanoGPT LLC`<br/><sub>海外商业实体</sub> | Pro `$12/月` | **60M/周**开源池 + 100 图/天；⚠️ 缓存输入全额计入额度、**`18` 款模型按 `2×` 计费** |
-| 🥉 **B 级** | [**Zed Pro**](./docs/coding-plans.md#七海外-ide--agent--多模型扩展订阅10-家并入轨道一--2026-12-13) | **73 / 3.7★** | `Zed Industries, Inc.`<br/><sub>美国·开源编辑器</sub> | Personal `$0` / Pro **`$10/月`** | 试用限 GPT-6 Luna，14 天或 `$5` 先到为止 + 无限编辑预测 + 托管按 **API 原价 `+10%`** 计费 + Personal 无限 BYOK；⚠️ **仅含 `$5`（`0.5×`）托管额**（[托管 ZDR 有安全例外](https://zed.dev/docs/ai/privacy-and-security)） |
+| 🥉 **B 级** | [**Zed Pro**](./docs/coding-plans.md#七海外-ide--agent--多模型扩展订阅16-家并入轨道一) | **73 / 3.7★** | `Zed Industries, Inc.`<br/><sub>美国·开源编辑器</sub> | Personal `$0` / Pro **`$10/月`** | 试用限 GPT-6 Luna，14 天或 `$5` 先到为止 + 无限编辑预测 + 托管按 **API 原价 `+10%`** 计费 + Personal 无限 BYOK；⚠️ **仅含 `$5`（`0.5×`）托管额**（[托管 ZDR 有安全例外](https://zed.dev/docs/ai/privacy-and-security)） |
+| 🥉 **B 级** | [**Puter.js**](./docs/coding-plans.md#七海外-ide--agent--多模型扩展订阅16-家并入轨道一) | **73 / 3.7★** | `Puter Technologies Inc.`<br/><sub>海外开源前端云</sub> | **`$0`（开发者零账单）** | **User-Pays 架构**免开发者 Key 接 70+ 厂商/400+ 模型；需走 JS/Node SDK 由终端用户买单，无独立 CLI API Key |
 | 🥉 **B- 级** | [**CommandCode**](./docs/coding-plans.md#25-commandcodecommandcodeai激进低价--充值结转-3563--32--c-级观察) | **72 / 3.6★** | `Langbase, Inc.`<br/><sub>海外创业公司</sub> | GO `$1` / GOAT `$10` / Pro `$20` / Max `$100–200` | **`5.5×–15×` 高杠杆** + **Provider API 新模型限免（Ember/Glyph/Beam）加分**；⚠️ **Terms 仅保 `1:1`、赠额可撤、不结转、`/internal/usage` 失真** |
-| 🥉 **B- 级** | [**Augment Code**](./docs/coding-plans.md#七海外-ide--agent--多模型扩展订阅10-家并入轨道一--2026-12-13) | **72 / 3.6★** | `Augment, Inc.` *(Harness 旗下)*<br/><sub>美国·SOC 2 + 禁训练</sub> | Standard **`$20/月`** / Biz `$100` | **不按人头收费（最多 50 席共享池！）+ 满分零训练合规**；个人仅 **`1×` 额度**且 LLM 推理**另收 40% 服务费** |
-| 🟡 **C+ 级** | [**Warp**](./docs/coding-plans.md#七海外-ide--agent--多模型扩展订阅10-家并入轨道一--2026-12-13) | **69 / 3.5★** | `Warp Dev, Inc.`<br/><sub>美国·AI 终端·Provider ZDR</sub> | Free `$0` / Build `$20`（年 `$18`） | **2026 Free 档开放个人 BYOK + 自定义端点**且全档含 Provider ZDR；自身无高倍 token 池且 Add-on 规则多变 |
+| 🥉 **B- 级** | [**Augment Code**](./docs/coding-plans.md#七海外-ide--agent--多模型扩展订阅16-家并入轨道一) | **72 / 3.6★** | `Augment, Inc.` *(Harness 旗下)*<br/><sub>美国·SOC 2 + 禁训练</sub> | Standard **`$20/月`** / Biz `$100` | **不按人头收费（最多 50 席共享池！）+ 满分零训练合规**；个人仅 **`1×` 额度**且 LLM 推理**另收 40% 服务费** |
+| 🥉 **B- 级** | [**Bolt.new**](./docs/coding-plans.md#七海外-ide--agent--多模型扩展订阅16-家并入轨道一) | **70 / 3.5★** | `StackBlitz, Inc.`<br/><sub>美国实体</sub> | Free `$0`（`1M/月`）/ Pro **`$25/月`**（`10M`）/ Teams `$30/人` | **浏览器 WebContainers 全栈建站 + 免费 `1M/月`（`300K/日`）**；仅限浏览器全栈生成，不提供本地 CLI API |
+| 🟡 **C+ 级** | [**Warp**](./docs/coding-plans.md#七海外-ide--agent--多模型扩展订阅16-家并入轨道一) | **69 / 3.5★** | `Warp Dev, Inc.`<br/><sub>美国·AI 终端·Provider ZDR</sub> | Free `$0` / Build `$20`（年 `$18`） | **2026 Free 档开放个人 BYOK + 自定义端点**且全档含 Provider ZDR；自身无高倍 token 池且 Add-on 规则多变 |
+| 🟡 **C+ 级** | [**v0 by Vercel**](./docs/coding-plans.md#七海外-ide--agent--多模型扩展订阅16-家并入轨道一) | **69 / 3.5★** | `Vercel Inc.`<br/><sub>美国云大厂</sub> | Free `$0` / Plus **`$30/人·月`** / Biz `$100/人` | **Plus 含 `$30` 池 + 每日登录赠 `$2`**（Biz 默认不训练）；垂直 UI/全栈生成，非通用多模型 CLI 杠杆池 |
 | 🟡 **C+ 级** | [**Mistral Vibe**](./docs/coding-plans.md#七海外-ide--agent--多模型扩展订阅10-家并入轨道一--2026-12-13) | **67 / 3.4★** | `Mistral AI`<br/><sub>法国巴黎·GDPR+DPA</sub> | Free `$0` / Pro **`$14.99/月`** | 欧洲合规强（GDPR+DPA）、Fair Usage 编码 Agent；仅限 Mistral 自研模型、无高倍池 |
 | 🟡 **C+ 级** | [**T3 Chat**](./docs/coding-plans.md#七海外-ide--agent--多模型扩展订阅10-家并入轨道一--2026-12-13) | **65 / 3.3★** | `Ping Labs`<br/><sub>美国·纯 Web 对话</sub> | Free `$0` / Pro **`$8/月`** | 全网最低门槛之一（每 4h 补额 + 月限），极速多模型问答；无 API/CLI/IDE 接入 |
 | 🟡 **C 级** | [**Factory Droid**](./docs/coding-plans.md#七海外-ide--agent--多模型扩展订阅10-家并入轨道一--2026-12-13) | **62 / 3.1★** | `Factory AI, Inc.`<br/><sub>美国·自主工程 Agent</sub> | Pro `$20` / Plus `$100` / Max `$200` | 全链路工程 Agent；公开定价页未写明精确 Token 池与杠杆倍数 |
@@ -98,11 +104,16 @@
 flowchart LR
     Start(["🎯 海外预算入口"]) --> Q1{"💰 月度预算"}
 
-    Q1 -->|"$0 零成本 / 限免试水"| Free["🆓 Zed Free (无限BYOK) · Warp Free (BYOK端点) · CommandCode GO ($1·高杠杆/新模型限免)<br/>OpenCode 限时免费(有日限) · AWS Kiro Free · Ollama 本地"]
+    Q1 -->|"$0 零成本 / 限免试水"| Free["🆓 Antigravity Free (无限Tab/周Agent) · NVIDIA NIM (~40RPM开源) · Puter.js (User-Pays)<br/>Zed/Warp Free (BYOK) · Bolt Free (1M/月) · OpenCode/CommandCode($1)/Kiro/Ollama"]
     Q1 -->|"$8–$15 入门高杠杆"| Low{"⚙️ 核心偏好"}
     Q1 -->|"$19–$30 旗舰 / 团队"| Mid{"🚀 主要需求"}
+<<<<<<< HEAD
     Q1 -->|"IDE 原生 / 企业"| IDE["💻 Copilot (6.3 Astra按量) · AWS Kiro · Grok Build · Windsurf · Factory ($20)"]
     Q1 -.->|"⚠️ 避坑 / 慎入"| WarnBox["⚠️ OpenKodo(42·阴阳账单/限额) · ⚠️ Charm(33) · DeepAI(50) · FreeBuff(54)<br/>⚠️ TRAE Intl(58·涨至$20/训练) · 🟡 Flowith(61·口径冲突)"]
+=======
+    Q1 -->|"IDE 原生 / 全栈"| IDE["💻 Antigravity Pro ($19.99) · Bolt Pro ($25) · v0 Plus ($30)<br/>Copilot · AWS Kiro · Grok Build · Windsurf · Factory ($20)"]
+    Q1 -.->|"⚠️ 避坑 / 慎入"| WarnBox["🚫 OpenKodo(硬限额) · ⚠️ Charm(33) · DeepAI(50) · FreeBuff(54)<br/>⚠️ TRAE Intl(58·涨至$20/训练) · 🟡 Flowith(61·口径冲突)"]
+>>>>>>> 6564ad4 (feat: add 12 newly discovered overseas/domestic subscriptions into dual tracks (2026-12-14))
 
     Low -->|"20×杠杆 + 矩阵全公开 + 免费试点"| OC["🥇 OpenCode Go · 89/4.5★ ($10)"]
     Low -->|"12×–22×杠杆 + 不限人数"| OD["🥈 OpenDesign Go · 82/4.1★ ($10)"]
@@ -110,7 +121,7 @@ flowchart LR
     Low -->|"14天留存 / 100+模型 / 60M开源"| SYNAB["🥉 Synthetic(77) · Abacus(76) · NanoGPT(74)"]
     Low -->|"0.5×托管 + 无限预测 + API+10%"| ZED["🥉 Zed Pro · 73/3.7★ ($10)"]
 
-    Mid -->|"6.7× Claude+Gemini4 旗舰(12/25前锁$30)"| CP["🥈 CodingPass · 80/4.0★ ($30早鸟)"]
+    Mid -->|"Web+兼容API共享池 / 6.7×旗舰"| CP["🥈 Poe · 81/4.1★ ($19.99) / CodingPass · 80 ($30早鸟)"]
     Mid -->|"精算倍率 + 纽约实体"| AC["🥈 Atlas Cloud · 80/4.0★ ($20)"]
     Mid -->|"严格ZDR + 3×池 / 无速限500+模型"| OLLKILO["🥉 Ollama Cloud(78) · Kilo Pass(78)"]
     Mid -->|"50人免席位 + 零训练(1×池)"| AUG["🥉 Augment Code · 72/3.6★ ($20/50席)"]
@@ -134,9 +145,9 @@ flowchart LR
 
 ---
 
-## 🇨🇳 轨道二：国内 13 家 Coding Plan / Token Plan（含 IDE 配套加分）
+## 🇨🇳 轨道二：国内 19 家 Coding Plan / Token Plan（含 IDE 配套加分）
 
-![国内 13 家 Coding Plan 独立 6 维评分对比](./assets/domestic-coding-plan-scores.svg)
+![国内 19 家 Coding Plan 独立 6 维评分对比](./assets/domestic-coding-plan-scores.svg)
 
 <details>
 <summary><b>📐 展开查看：国内专属 6 维度评分体系（满分 100 分，含自研 IDE 配套加分）</b></summary>
@@ -158,15 +169,21 @@ flowchart LR
 | **2** | [**阿里云百炼 Token Plan**](./docs/ide-and-domestic.md#22-各-plan旗舰--主力--实惠三层模型额度与限制对照) | **A / 84** | `Lite ¥39 / Essential ¥79 / Standard ¥139 / Pro ¥312` | 首发 **`Qwen4-Max`**（系数最高），Pro `6–8` 并发、月 `200,000 Credits`；[可另购用量包](https://help.aliyun.com/zh/model-studio/token-plan-personal-overview) `¥100 / 20,000 Credits`；**须配 `sk-sp-` 专属 Key** | **通义灵码 + Qoder (`Quest`)** |
 | **3** | [**小米 MiMo Token Plan**](./docs/ide-and-domestic.md#22-各-plan旗舰--主力--实惠三层模型额度与限制对照) | **A / 84** | `Lite ¥39 (41亿) – Max ¥659 (820亿)`（首购/年 88 折） | **无 5h 限流**；`ultraspeed`（10× Pro）**限时开放给 Pro/Max**；`0–8点` `0.8×`；**耗尽即停不扣余额** | 兼容 Claude Code / OpenCode |
 | **4** | [**华为云码道 CodeArts**](./docs/ide-and-domestic.md#22-各-plan旗舰--主力--实惠三层模型额度与限制对照) | **A / 82** | `体验 ¥0 / 轻享 ¥39 / 畅享 ¥98 / 优享 ¥198 / 尊享 ¥898` | **体验版每日赠 `50` 积分（1,500/月）**；优享版旗舰不限次 + 25 云端并发；日赠积分当日有效不结转 | **CodeArts 代码智能体**（鸿蒙/AgentTeam） |
-| **5** | [**腾讯云 Token Plan**](./docs/ide-and-domestic.md#22-各-plan旗舰--主力--实惠三层模型额度与限制对照) | **B+ / 79** | 通用 `¥39–¥599` / Hy `¥28–¥468` | [个人版按套餐积分抵扣](https://cloud.tencent.com/document/product/1823/130060/)；活动至 `12/15 12:00（北京）`，Hy4 5 折 / 托管 DS Flash 3 折；⚠️ **个人版仅限 1 个 API Key** | **CodeBuddy + WorkBuddy** 生态协同 (`10/10`)，不等于与 TokenHub 积分互通 |
-| **6** | [**阶跃星辰 Step Plan**](./docs/ide-and-domestic.md#22-各-plan旗舰--主力--实惠三层模型额度与限制对照) | **B+ / 79** | `Plus ¥99 (1,600M) / Pro ¥199 / Max ¥399` Credit | `1元=1M` 月池；**`Step 5` 工作日高峰 `2×`**；原 `Mini` 与 `¥699` 停新购；加油包 `¥49/¥99` | StepFun Studio / API |
-| **7** | [**Kimi Code（Coding Plan）**](./docs/ide-and-domestic.md#22-各-plan旗舰--主力--实惠三层模型额度与限制对照) | **B+ / 78** | `Plus ¥99 / Pro ¥199 / Max ¥699 / Ultra ¥1,399` | **`Go ¥49` 不含 Kimi Code**；取消周限改 **`5h + 共享月池`**；Ultra `28×` Agent 额度与 4 并发 | 原生 **Kimi Code** 工具链 |
-| **8** | [**MiniMax M Plan**](./docs/ide-and-domestic.md#22-各-plan旗舰--主力--实惠三层模型额度与限制对照) | **B+ / 78** | 海外 `$22 / $55 / $132 / $200`（国内 `Go ¥49 / Explore ¥119` · 高档 `🔍 待核`） | **全模态（M4+H3视频）+ `12/13` 接入自部署 `DeepSeek Flash`**（100% 对齐官方峰谷价+叠加倍率）；`Explore/Build` 核心不计 `5h`、`Scale` 全模型无 `5h` 限 | **MiniMax Code** 多端 |
-| **9** | [**火山引擎方舟 Coding Plan**](./docs/ide-and-domestic.md#22-各-plan旗舰--主力--实惠三层模型额度与限制对照) | **B / 77** | `Lite ¥49（首月 ¥9.9）/ Pro ¥200（首月 ¥49.9）` | 含 Auto 调度；**社区历史实测（非当前保证）：Doubao `1×` · DeepSeek `2×` · GLM/Kimi 旗舰 `5×`** | **字节 TRAE CN 有免费档** |
-| **10** | [**PPIO 派欧云企业版**](./docs/ide-and-domestic.md#22-各-plan旗舰--主力--实惠三层模型额度与限制对照) | **B / 76** | `Basic ¥1,598 / Pro ¥4,798 / Max ¥13,998/月` | **明确区分缓存命中/未命中输入/输出**；16 亿–140 亿 Token、200 席位、3 个月加量包 `¥999–¥15,999` | OpenAI 兼容 API（Claude Code/Cline） |
-| **11** | [**七牛云 Token Plan**](./docs/ide-and-domestic.md#22-各-plan旗舰--主力--实惠三层模型额度与限制对照) | **B / 74** | 企业 `S ¥2,999(认证¥1,999) / M ¥4,999 / B ¥9,999/月` · 个人 `¥79/¥99起` | 单 Key 覆盖 16 款国产模型；**自然周刷新 + 超额自动停服封顶**（留存策略 `🔍 待核`） | OpenAI 兼容 API（国内直连） |
-| **12** | [**百度千帆 Token Plan**](./docs/ide-and-domestic.md#22-各-plan旗舰--主力--实惠三层模型额度与限制对照) | **B- / 70** | 原价 `Mini ¥9.9 / Lite ¥40 / Pro ¥200 / Max ¥600`（首月 `¥4.9/19.9/99.9/299.9`） | Token + 积分双轨、无周硬帽；首月大促与常驻原价落差极大 | **文心快码 Comate（标准免费）** |
-| **13** | [**华为云 MaaS 个人版**](./docs/ide-and-domestic.md#22-各-plan旗舰--主力--实惠三层模型额度与限制对照) | **C+ / 68** | `Lite ¥59 (50M) / Std ¥149 (130M) / Pro ¥399 / Max ¥799` | 仅 `GLM-5.3` & `DS-V4.1-Flash-1017`；⚠️ **避坑：通用 Token 不区分输入/输出/缓存命中（缓存 `1:1` 全额扣额）**，每日限量限购 | Claude Code / CodeArts / OpenClaw |
+| **5** | [**天翼云·星辰 TokenHub**](./docs/ide-and-domestic.md#21-国内-19-家独立-6-维评分总表满分-100--含-ide-配套加分) | **A / 82** | `¥29 (3K) / ¥89 (10K) / ¥199 (25K) / ¥399 (50K) / ¥699 (100K)` | **央企云 `¥29/月` 低门槛**：涵盖 DS-V4-Pro/Flash、GLM-5.2/5.1、Kimi-K2.6、MiniMax-M3 | **OpenAI + Anthropic 双协议直连**（Claude Code/Cline） |
+| **6** | [**腾讯云 Token Plan**](./docs/ide-and-domestic.md#22-各-plan旗舰--主力--实惠三层模型额度与限制对照) | **B+ / 79** | 通用 `¥39–¥599` / Hy `¥28–¥468` | [个人版按套餐积分抵扣](https://cloud.tencent.com/document/product/1823/130060/)；活动至 `12/15 12:00（北京）`，Hy4 5 折 / 托管 DS Flash 3 折；⚠️ **个人版仅限 1 个 API Key** | **CodeBuddy + WorkBuddy** 生态协同 (`10/10`)，不等于与 TokenHub 积分互通 |
+| **7** | [**阶跃星辰 Step Plan**](./docs/ide-and-domestic.md#22-各-plan旗舰--主力--实惠三层模型额度与限制对照) | **B+ / 79** | `Plus ¥99 (1,600M) / Pro ¥199 / Max ¥399` Credit | `1元=1M` 月池；**`Step 5` 工作日高峰 `2×`**；原 `Mini` 与 `¥699` 停新购；加油包 `¥49/¥99` | StepFun Studio / API |
+| **8** | [**联通云·元景 / 星罗**](./docs/ide-and-domestic.md#21-国内-19-家独立-6-维评分总表满分-100--含-ide-配套加分) | **B+ / 79** | Token `¥15/30/45`（6M–18M）；Coding `¥40 (1.8万次) / ¥200 (9万次)` | **`¥15/月` 个人入门极低门槛**；团队版 `¥198–¥1,398`；支持 DS V4 / GLM-5 / MiniMax / 元景 | OpenAI 兼容 + 星罗 Coding Plan |
+| **9** | [**Kimi Code（Coding Plan）**](./docs/ide-and-domestic.md#22-各-plan旗舰--主力--实惠三层模型额度与限制对照) | **B+ / 78** | `Plus ¥99 / Pro ¥199 / Max ¥699 / Ultra ¥1,399` | **`Go ¥49` 不含 Kimi Code**；取消周限改 **`5h + 共享月池`**；Ultra `28×` Agent 额度与 4 并发 | 原生 **Kimi Code** 工具链 |
+| **10** | [**MiniMax M Plan**](./docs/ide-and-domestic.md#22-各-plan旗舰--主力--实惠三层模型额度与限制对照) | **B+ / 78** | 海外 `$22 / $55 / $132 / $200`（国内 `Go ¥49 / Explore ¥119` · 高档 `🔍 待核`） | **全模态（M4+H3视频）+ `12/13` 接入自部署 `DeepSeek Flash`**（100% 对齐官方峰谷价+叠加倍率）；`Explore/Build` 核心不计 `5h`、`Scale` 全模型无 `5h` 限 | **MiniMax Code** 多端 |
+| **11** | [**火山引擎方舟 Coding Plan**](./docs/ide-and-domestic.md#22-各-plan旗舰--主力--实惠三层模型额度与限制对照) | **B / 77** | `Lite ¥49（首月 ¥9.9）/ Pro ¥200（首月 ¥49.9）` | 含 Auto 调度；**社区历史实测（非当前保证）：Doubao `1×` · DeepSeek `2×` · GLM/Kimi 旗舰 `5×`** | **字节 TRAE CN 有免费档** |
+| **12** | [**PPIO 派欧云企业版**](./docs/ide-and-domestic.md#22-各-plan旗舰--主力--实惠三层模型额度与限制对照) | **B / 76** | `Basic ¥1,598 / Pro ¥4,798 / Max ¥13,998/月` | **明确区分缓存命中/未命中输入/输出**；16 亿–140 亿 Token、200 席位、3 个月加量包 `¥999–¥15,999` | OpenAI 兼容 API（Claude Code/Cline） |
+| **13** | [**七牛云 Token Plan**](./docs/ide-and-domestic.md#22-各-plan旗舰--主力--实惠三层模型额度与限制对照) | **B / 74** | 企业 `S ¥2,999(认证¥1,999) / M ¥4,999 / B ¥9,999/月` · 个人 `¥79/¥99起` | 单 Key 覆盖 16 款国产模型；**自然周刷新 + 超额自动停服封顶**（留存策略 `🔍 待核`） | OpenAI 兼容 API（国内直连） |
+| **14** | [**魔搭社区 ModelScope（魔粒）**](./docs/ide-and-domestic.md#21-国内-19-家独立-6-维评分总表满分-100--含-ide-配套加分) | **B- / 72** | **`¥0`**（每日登录 `200` 魔粒 + 绑定阿里云 `+50/日`） | 免费开源模型 API-Inference 通道；**具体每日调用留存与商用边界 `🔍 待核`** | OpenAI 兼容 API（轻量编码/脚本） |
+| **15** | [**摩尔线程 AI Coding Plan**](./docs/ide-and-domestic.md#21-国内-19-家独立-6-维评分总表满分-100--含-ide-配套加分) | **B- / 71** | Free `¥0`（日限 100 名·扩容中）/ Lite **`¥120/季`**（折 `¥40/月`）/ Pro `¥600/季` / Max `¥1,200/季` | **国产 GPU 算力** + `5h` 窗口；仅 **`GLM-4.7`** 单一模型且**最低季付起步** | Claude Code / OpenCode 兼容 |
+| **16** | [**百度千帆 Token Plan**](./docs/ide-and-domestic.md#22-各-plan旗舰--主力--实惠三层模型额度与限制对照) | **B- / 70** | 原价 `Mini ¥9.9 / Lite ¥40 / Pro ¥200 / Max ¥600`（首月 `¥4.9/19.9/99.9/299.9`） | Token + 积分双轨、无周硬帽；首月大促与常驻原价落差极大 | **文心快码 Comate（标准免费）** |
+| **17** | [**商汤科技·日日新 SenseNova**](./docs/ide-and-domestic.md#21-国内-19-家独立-6-维评分总表满分-100--含-ide-配套加分) | **B- / 70** | 公测 **`Free ¥0/月`**（Lite/Pro 付费档待上线） | 公测 `¥0` 门槛、最多 `20` API Keys；**当前仅限商汤轻量多模态 `6.8 Flash / U1.6 Lite`** | OpenAI 兼容（多模态/轻量编码） |
+| **18** | [**科大讯飞·讯飞星辰 Astron**](./docs/ide-and-domestic.md#21-国内-19-家独立-6-维评分总表满分-100--含-ide-配套加分) | **B- / 70** | 高效版 **`¥199/月`** / 速通版 `¥999/月`（首月 `¥699`） | `5h 6K / 周 45K / 月 90K` 次；**原 `¥19` 无忧版已于 `2026-07` 下线**，个人起步门槛偏高 | OpenAI/Anthropic 兼容 |
+| **19** | [**华为云 MaaS 个人版**](./docs/ide-and-domestic.md#22-各-plan旗舰--主力--实惠三层模型额度与限制对照) | **C+ / 68** | `Lite ¥59 (50M) / Std ¥149 (130M) / Pro ¥399 / Max ¥799` | 仅 `GLM-5.3` & `DS-V4.1-Flash-1017`；⚠️ **避坑：通用 Token 不区分输入/输出/缓存命中（缓存 `1:1` 全额扣额）**，每日限量限购 | Claude Code / CodeArts / OpenClaw |
 
 ### 🇨🇳 国内 10 秒选型决策树（人民币 / Token Plan / IDE）
 
@@ -174,23 +191,24 @@ flowchart LR
 flowchart LR
     StartCN(["🎯 国内场景入口"]) --> Q_CN{"⚙️ 核心诉求"}
 
-    Q_CN -->|"¥0 零成本白嫖 IDE"| CN_Free["🆓 华为云码道 CodeArts (日50积分) · 字节 TRAE CN (500积分)<br/>文心快码 Comate · CodeBuddy CN · Qoder CN (300/月)"]
+    Q_CN -->|"¥0 零成本白嫖 IDE/API"| CN_Free["🆓 华为云码道 (日50积分) · 魔搭魔粒 (日200+50) · 商汤日日新 (公测¥0)<br/>字节 TRAE CN (500积分) · 文心快码 Comate · CodeBuddy · Qoder CN"]
     Q_CN -->|"规则透明 / 怕 5h 限流"| CN_Rule{"🔍 计费偏好"}
-    Q_CN -->|"大厂多模型 + 自研 IDE"| CN_Cloud{"☁️ 云厂生态"}
-    Q_CN -->|"重度 Agent / 企业团队"| CN_Agent{"🤖 专项强项"}
+    Q_CN -->|"大厂/运营商云 + 多模型"| CN_Cloud{"☁️ 云厂生态"}
+    Q_CN -->|"重度 Agent / 国产算力 / 企业"| CN_Agent{"🤖 专项强项"}
 
     CN_Rule -->|"官方公式 + GLM-5.4 1.5× + 谷时半价"| ZHIPU["🥇 智谱 GLM · 85 (¥118起 · 季8年7折)"]
     CN_Rule -->|"无 5h 限流 + 0-8点 0.8× + 用尽不扣费"| MIMO["🥈 小米 MiMo · 84 (¥39起 · 首购/年88折)"]
 
     CN_Cloud -->|"Qwen4-Max + 通义灵码/Qoder"| ALI["🥈 阿里云百炼 · 84 (¥39–¥312/月)"]
+    CN_Cloud -->|"双协议直连 + 运营商低价入门"| TELCO["🥈 天翼云 TokenHub · 82 (¥29起) / 联通云 · 79 (¥15起)"]
     CN_Cloud -->|"鸿蒙/AgentTeam + 轻享¥39"| CODEARTS["🥈 华为云码道 · 82 (¥0体验/¥39起)"]
     CN_Cloud -->|"WorkBuddy + CodeBuddy 满分协同"| TX["🥉 腾讯云 Token · 79 (¥28起 · 限1 Key)"]
-    CN_Cloud -->|"首月 ¥9.9 + TRAE CN 有免费档"| VOLC["🥉 火山方舟 · 77 (¥49起 · GLM-5.4 限时优惠)"]
-    CN_Cloud -->|"活动¥4.9起 / ⚠️ MaaS缓存1:1避坑"| BAIDUMAAS["🟡 百度千帆(70) · 华为MaaS(68·慎用)"]
+    CN_Cloud -->|"首月 ¥9.9 + TRAE CN 有免费档"| VOLC["🥉 火山方舟 · 77 (¥49起)"]
+    CN_Cloud -->|"活动¥4.9起 / 高门槛¥199 / ⚠️ MaaS避坑"| BAIDUMAAS["🟡 百度千帆(70) · 讯飞星辰(70) · 华为MaaS(68·慎用)"]
 
     CN_Agent -->|"Credit 月池(1元=1M) + Step 5"| STEP["🥉 阶跃 Step Plan · 79 (¥99起 · 高峰 2×)"]
     CN_Agent -->|"取消周限 + 28× Agent/4并发"| KIMI["🥉 Kimi Code · 78 (Plus ¥99起 · Go不含)"]
-    CN_Agent -->|"200席位缓存区分 / 周刷新硬封顶"| ENT["🥉 PPIO 派欧云(76) · 七牛云(74·¥1,999起)"]
+    CN_Agent -->|"200席位缓存区分 / 周刷新 / 国产GPU"| ENT["🥉 PPIO(76) · 七牛(74) · 摩尔线程(71·¥120/季)"]
     CN_Agent -->|"M4+H3全模态 + DS Flash + Scale无5h限"| MM["🥉 MiniMax M Plan · 78 (海外$22起/国内¥49起)"]
 
     classDef entry fill:#10b981,stroke:#059669,color:#ffffff,stroke-width:2px,rx:12,ry:12;
@@ -203,7 +221,7 @@ flowchart LR
     class StartCN entry;
     class Q_CN,CN_Rule,CN_Cloud,CN_Agent gate;
     class CN_Free free;
-    class ZHIPU,MIMO,ALI,CODEARTS top;
+    class ZHIPU,MIMO,ALI,TELCO,CODEARTS top;
     class TX,VOLC,STEP,KIMI,ENT,MM mid;
     class BAIDUMAAS warn;
 ```
@@ -214,8 +232,8 @@ flowchart LR
 
 | 文档 | 内容说明 | 适合场景 |
 | :--- | :--- | :--- |
-| **[docs/coding-plans.md](./docs/coding-plans.md)** | **海外 22 家在售 Coding Plan + 避坑/停售全量详表** | 查海外具体档位价格、5h/周/月上限、暗倍率预警、隐私条款陷阱与黑箱避坑 |
-| **[docs/ide-and-domestic.md](./docs/ide-and-domestic.md)** | **🇨🇳 国内 13 家独立 6 维体系 + 三层模型限制 + 国际 IDE 工具** | 查智谱 / 百炼 / 小米 MiMo / 华为云码道 / 腾讯 / 阶跃 / Kimi / 火山 / PPIO / MiniMax / 七牛 / 百度 / 华为 MaaS |
+| **[docs/coding-plans.md](./docs/coding-plans.md)** | **海外 28 家在售 Coding Plan + 避坑/停售全量详表** | 查海外具体档位价格、5h/周/月上限、暗倍率预警、隐私条款陷阱与黑箱避坑 |
+| **[docs/ide-and-domestic.md](./docs/ide-and-domestic.md)** | **🇨🇳 国内 19 家独立 6 维体系 + 三层模型限制 + 国际 IDE 工具** | 查智谱 / 百炼 / 小米 MiMo / 华为云码道 / 天翼云 / 联通云 / 腾讯 / 阶跃 / Kimi / MiniMax / 火山 / PPIO / 七牛 / 魔搭 / 摩尔线程 / 百度 / 商汤 / 讯飞 / 华为 MaaS |
 | **[docs/models-matrix.md](./docs/models-matrix.md)** | **海外主流 6 家全量模型价目与热门模型横向对照** | 一页对比 OpenDesign / OpenCode Go / CodingPass / Atlas Cloud / OpenKodo / Ollama Cloud 模型额度与倍率 |
 | **[docs/deals-and-risks.md](./docs/deals-and-risks.md)** | **活动时间线 · 选型矩阵 · 话术避坑 · 待核清单 · 历史缩水记录** | 盯紧截止日期、年付前查平台缩水黑历史、识别虚假黑五话术 |
 | **[openkodo-models.md](./openkodo-models.md)** | **附录：OpenKodo 全量模型价目与暗倍率对照表** | 查 OpenKodo 逐模型基准价、`credit_multiplier` 暗倍率与有效单价 |

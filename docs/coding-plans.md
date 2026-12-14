@@ -397,9 +397,9 @@
 
 ---
 
-## 七、海外 IDE / Agent / 多模型扩展订阅（10 家并入轨道一 · 2026-12-13）
+## 七、海外 IDE / Agent / 多模型扩展订阅（16 家并入轨道一）
 
-> 按海外 6 维体系初评（未核实字段均标注「待核」）。已排除：**Cerebras Code**（Pro `$50`/Max `$200` 售罄，仅余 `$10` 起纯 PAYG）、**Traycer AI**（个人永久免费 BYOA、推理纯 PAYG）、**Blackbox AI**（额度口径不透明）、**Replit / Devin**（高客单云环境/ACU）。
+> 按海外 6 维体系评判（未核实字段均标注「待核」）。已排除：**GitHub Models**（2026-07-30 退役并入 Copilot/Foundry）、**Roo Code Ext**（2026-05-15 退役，Roomote `$49+`）、**Supermaven**（2025-11 退役）、**OpenHands Cloud / Cerebras Code / SiliconCloud / Traycer AI**（纯 PAYG 为主）、**Perplexity Pro/Max**（API 独立按量）、**Requesty / Portkey / Helicone / Glama**（网关附加费 + PAYG）、**Lovable**（非开发者编程杠杆低）、**Blackbox AI**（额度口径不透明）、**Replit / Devin**（高客单云环境/ACU）。
 
 | 平台 | 6 维初评 | 主体与 ZDR 合规 | 各档价格与额度机制 | 核心模型与兼容 | 优缺点与避坑提示 |
 | :--- | :---: | :--- | :--- | :--- | :--- |
@@ -413,3 +413,9 @@
 | **[Factory Droid](https://factory.com/pricing)** | **62 / 3.1★**<br/>*(C 级)* | `Factory AI, Inc.`（美国；**ZDR/SSO/审计日志仅限 Business+**） | Pro `$20` / Plus `$100`（5×）/ Max `$200`（10×）/ Teams `$60+$40/人` | 多模型自主工程 Agent（CLI / Web / IDE） | ✅ 全链路工程 Agent；❌ 定价页未披露精确 Token 池与杠杆倍数 |
 | **[TRAE Intl](https://www.trae.ai/pricing)** | **58 / 2.9★**<br/>*(⚠️ 避坑)* | `SPRING (SG) PTE. LTD.`（字节新加坡；**`2026-05` 隐私含训练条款，无企业 ZDR**） | Free `$0`（一次性体验+5K 补全）；**Pro `$20/月`**（年付省 17%，含 `$20` 用量）/ Pro+ `$60` / Ultra `$200` | Auto + 全模型列表；TRAE 独立 IDE + 10–20 并发云任务 | ⚠️ **Pro 从 `$10` 涨至 `$20`（沦为 `1×` 额度）**且含训练条款，涉密代码慎用 |
 | **[Flowith](https://flowith.io/pricing/)** | **61 / 3.1★**<br/>*(C 级·警示)* | 运营主体与 ZDR 原文 `🔍 待核` | 入门 `$9` / Pro `$19`（正式 `$25`，20K+5K 编码）/ Ultimate `$44`（正式 `$60`）/ Infinite `$200–$500` | 标称 Claude Code / Codex 折扣 + 多模态视频 | ⚠️ **中英文折扣口径冲突（`-70%` vs `6 折`）且按视频非会员价注水**，切勿盲目年付 |
+| **[Google Antigravity](https://antigravity.google/pricing)** | **82 / 4.1★**<br/>*(A 级)* | `Google LLC`（美国·官方隐私遵循 Google AI 条款） | **Individual Free `$0`**（无限 Tab+Command，每周 Agent 额）；**AI Pro `$19.99/月`**（年 `$199.99`）/ Ultra 5x `$99.99` / Ultra 20x `$199.99`（5h 刷新+周限） | Gemini 4 Neon/Carbon/Hydrogen + Claude Sonnet/Opus 5.5 | ✅ Free 档无限补全+高配旗舰体验；❌ 限官方 IDE/`agy` CLI 内用，未开放外部通用 API Key |
+| **[Poe Subscription](https://poe.com/api)** | **81 / 4.1★**<br/>*(A- 级)* | `Quora, Inc.`（美国实体；完整企业 ZDR 细则 `🔍 待核`） | Starter `$49.99/年`（10K pts/日）/ **Premium `$19.99/月`**（660K pts）/ Plus `$49.99` / Pro `$99.99` / Max `$249.99`；加量 `$30/1M`（1年） | OpenAI/Anthropic 兼容 API + Web 共享积分池 | ✅ Web 与外部 CLI（Claude Code/Cline）共享订阅池；❌ 须按积分换算 Token 消耗 |
+| **[NVIDIA NIM](https://build.nvidia.com)** | **76 / 3.8★**<br/>*(B 级)* | `NVIDIA Corp.`（美国芯片原厂；开发试用条款限非生产原型） | **Developer Program `$0`**（`nvapi-` Key，社区实测约 `40 RPM`） | DeepSeek / Llama / Qwen / Mistral 等开源旗舰（OpenAI 兼容） | ✅ 零付费直连开源代码/推理接口；❌ 仅限非生产原型开发，不含 Claude/GPT |
+| **[Puter.js](https://developer.puter.com)** | **73 / 3.7★**<br/>*(B 级)* | `Puter Technologies Inc.`（海外开源前端云） | **`$0`（开发者零账单）**（User-Pays 模式由终端用户承担推理） | JS/Node SDK 接入 70+ 厂商 / 400+ 模型 | ✅ 开发者免 API Key 账单；❌ 无独立 CLI API Key，偏 Web 应用集成 |
+| **[Bolt.new](https://bolt.new/pricing)** | **70 / 3.5★**<br/>*(B- 级)* | `StackBlitz, Inc.`（美国实体） | **Free `$0`**（`1M tokens/月`·`300K/日`）；**Pro `$25/月`**（`10M/月`）；Teams `$30/人·月` | 浏览器 WebContainers 全栈建站（Claude/前沿编码模型） | ✅ 免费 `1M/月` 快速原型；❌ 仅限浏览器全栈，无本地 CLI API |
+| **[v0 by Vercel](https://v0.dev/pricing)** | **69 / 3.5★**<br/>*(C+ 级)* | `Vercel Inc.`（美国云大厂；Business 含训练排除） | **Free `$0`**（7 msgs/日）；**Plus `$30/人·月`**（`$30` 池 + 每日 `$2` 登录额）；Business `$100/人·月` | 垂直前端 UI / Next.js 全栈生成 | ✅ 每日登录赠额+Biz 默认不训练；❌ 垂直场景限流，非通用编码池 |
