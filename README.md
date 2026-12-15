@@ -4,7 +4,7 @@
 
 **双轨独立追踪「海外 Coding Plan（28+2 家）」与「国内 Coding Plan / Token Plan（19 家）」真实定价、6 维客观评分与避坑红黑榜**
 
-[![Last Reviewed](https://img.shields.io/badge/数据复核-2026--12--14-2563eb?style=for-the-badge)](./changelog.md#2026-12-14-复核)
+[![Last Reviewed](https://img.shields.io/badge/数据复核-2026--12--15-2563eb?style=for-the-badge)](./changelog.md#2026-12-15-复核)
 [![Dual Track](https://img.shields.io/badge/双轨独立评分-海外28%2B2%20%7C%20国内19家-10b981?style=for-the-badge)](#️-双轨评判体系说明为什么国内外不混评)
 [![Avoid Pitfalls](https://img.shields.io/badge/避坑专栏-缩水与暗倍率预警-dc2626?style=for-the-badge)](./docs/coding-plans.md#三-避坑--缩水--低性价比警示专区)
 
@@ -13,8 +13,8 @@
 </div>
 
 > [!IMPORTANT]
-> **2026-12-14 核心速报**（全量排名见下方双轨主榜，明细见 [changelog.md](./changelog.md#2026-12-14-复核)）
-> - 🌍 **海外 Top 5（28+2 家）**：`OpenCode Go (89·S)` 领跑 > `OpenDesign (82·A)` > `Atlas Cloud (80)` = `CodingPass (80)` > `Qoder Intl (79)`；**OpenKodo（`42 / 2.1★`）** `astra` 阴阳账单仍在。
+> **2026-12-15 核心速报**（全量排名见下方双轨主榜，明细见 [changelog.md](./changelog.md#2026-12-15-复核)）
+> - 🌍 **海外 Top 5（28+2 家）**：`OpenCode Go (89·S)` 领跑 > `OpenDesign (82·A)` > `Atlas Cloud (80)` = `CodingPass (80)` > `Qoder Intl (79)`；**OpenKodo（`42 / 2.1★` · `47` 款）**今晨新上 `DS Flash 1214`（`0.98×`），但 **`gpt-6.3-astra` 翻倍涨回 `10.00×`** 且 `plan_promo` 消失。
 > - 🇨🇳 **国内 Top 5（19 家）**：`智谱 GLM (85)` > `阿里云百炼 (84)` = `小米 MiMo (84)` > `华为云码道 (82)` > `腾讯云 (79)` = `阶跃 Step (79)`；**MiniMax M Plan (78)** 真倍率领先新晋各家。
 > - 🟢 **近期窗口与变动**：`12/15` 腾讯云折抵 & CommandCode/OpenKodo 限免截止 · `12/18` Kimi 旧别名下线 · `12/24` QClaw 停服 · `12/25` CodingPass 涨价；本轮补录 **12 家新品**并入主榜，OpenDesign 上线 `Year-End Sale`。
 > - 🧬 **DS V4.1 Flash（`1017` vs `1214`）**：官方 `12/14` 已切 `1214`，目前国内外托管仍以 **`1017`** 为主（FreeBuff 提示可能 `Q8_0` 量化），仅 **OpenDesign（官方直连无量化）**、**腾讯云原厂直供**（`1214` 待核）与 **MiniMax（`DeepInfer` 自建全精度）** 链路占优，详见 [models-matrix.md](./docs/models-matrix.md#-deepseek-v41-flash-版本快照1017-vs-1214与部署精度专项对照2026-12-14)。
