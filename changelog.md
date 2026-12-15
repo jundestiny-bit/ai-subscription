@@ -4,6 +4,18 @@
 
 ---
 
+## 2026-12-15 复核
+
+| 平台 / 模块 | 时间戳 / 来源 | 本轮真实变化 | 影响 |
+| :--- | :--- | :--- | :--- |
+| **OpenKodo** | `12/15 09:00` 北京 [套餐公告](https://x.com/OpenKodo/status/2132642004568051967) · [档位公告](https://x.com/OpenKodo/status/2132486061305831505) | `1214` 已从仅钱包转入全套餐，Lite / Go / Pro 列 `$40 / $100 / $250`；Max / Ultra 拟停售，已有订户不受影响 | 不推算高档 `1214` 上限或续订政策；[附录](./openkodo-models.md)保留 `12/14` 接口实测，另列公开目录 |
+| **OpenCode Go / OpenDesign** | [Go 目录](https://models.opencode.ai/providers/opencode-go/) · [OpenDesign 额度规则](https://open-design.ai/model-credits/) | Go 标准 Flash 已指向 `1214`，单用 `$100/月`；OpenDesign 标准 `1214` 为 `0.5×`，纳入指定档年终限时不限量 | 不外推到 Fast 或 Eco。详见[版本矩阵](./docs/models-matrix.md#-deepseek-v41-flash-版本快照1017-vs-1214与部署精度专项对照2026-12-15) |
+| **Ollama / Kilo / NanoGPT / CodingPass** | [Ollama](https://ollama.com/library/deepseek-v4.1-flash) · [Kilo](https://kilo.ai/models/deepseek-deepseek-v4-1-flash-1214) · [NanoGPT](https://nano-gpt.com/models/text/deepseek/deepseek-v4.1-flash-1214) · [CodingPass](https://codingpass.ai/usage-limits) | Ollama 云端两版并列；Kilo 目录、NanoGPT API 列 `1214`，CodingPass 套餐表仍标 `1017` | 不把目录上架、按量价或测评视为套餐升级；[早鸟截止次日](https://codingpass.ai/pricing)新购 Go / Plus 调价，Pro 不变 |
+| **腾讯云 / 百度千帆 / MiniMax** | [腾讯云](https://cloud.tencent.com/document/product/1823/130051) · [千帆](https://cloud.baidu.com/doc/qianfan/s/Kmh4stnjp) · [M Plan](https://platform.minimax.io/docs/m-plan/intro) | 腾讯云原厂直供已标 `1214`，托管 `1017` 另计；千帆列 `1214` 文本 API V2。海外 M Plan 四档 M4、DS Flash 只计周额度 | 千帆 Token Plan 待核；[分清 MiniMax 自家模型与 DS 闲时优惠](./docs/ide-and-domestic.md) |
+| **ChatGPT / Codex** | [12/14 起分批](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) · [共享额度](https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-shared-usage-limits) | 已切换的 Plus / Business Standard 同时受 `5h` 与周窗口限制，Pro / Business Premium 仅周窗口 | 高推理聊天与 Codex 共用，Instant 文字不扣；未推断个人余量 |
+
+---
+
 ## 2026-12-14 复核
 
 | 平台 / 模块 | 时间戳 / 来源 | 本轮真实变化 | 影响 |

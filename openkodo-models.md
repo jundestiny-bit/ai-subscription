@@ -6,7 +6,7 @@
 
 [![Snapshot](https://img.shields.io/badge/快照日期-2026--12--14-2563eb?style=flat-square)](./openkodo-models.md)
 [![API Updated](https://img.shields.io/badge/接口更新-2026--12--14%20实查-0891b2?style=flat-square)](https://api.openkodo.dev/api/public/plans)
-[![Models](https://img.shields.io/badge/在售模型-46%20款-16a34a?style=flat-square)](#1-聊天模型19-款含-1207--1210-实测倍率与真实单价对照)
+[![Models](https://img.shields.io/badge/接口快照-46%20款-16a34a?style=flat-square)](#1-聊天模型19-款含-1207--1210-实测倍率与真实单价对照)
 [![Status](https://img.shields.io/badge/推荐状态-🚫%20不推荐购买-dc2626?style=flat-square)](#1-聊天模型19-款含-1207--1210-实测倍率与真实单价对照)
 
 [🏠 仓库首页](./README.md) · [📊 6家全量模型对照](./docs/models-matrix.md) · [📝 变更记录](./changelog.md) · [↩️ 返回 OpenKodo 避坑专节](./docs/coding-plans.md#34-openkodoopenkododev-避坑观察恢复评分-42--21中立定性--风险提示)
@@ -16,6 +16,10 @@
 **本页目录**：[1. 聊天模型（19）](#1-聊天模型19-款含-1207--1210-实测倍率与真实单价对照) · [2. 图像模型（3 · 仅钱包）](#2-图像模型3-款1207-2344-回架仅-wallet_only) · [3. 视频模型（24）](#3-视频模型24-款1207-已全部移至-wallet_only) · [4. 嵌入模型（0）](#4-嵌入模型0-款1201-已全部下架) · [5. 更新与巡检提示](#5-更新与巡检提示)
 
 </div>
+
+> **12/15 公开目录与套餐补充（不覆盖 12/14 接口快照）**：[目录](https://openkodo.ai/models)列 `39` 款（聊天 `12`、图像 `3`、视频 `24`），`deepseek-v4.1-flash-1214` 与 `1017` 并列。`1214` 每百万输入 / 输出标价为标准 `$0.15 / $0.60`、峰时 `$0.30 / $1.20`，未实测扣费。
+>
+> **1214 从仅钱包改为套餐可用**：北京时间 `02:18` [首发仅钱包](https://x.com/OpenKodo/status/2132540763829657913)，`09:00` [官方更新为全套餐可用](https://x.com/OpenKodo/status/2132642004568051967)，列 Lite `$4.99→$40`、Go `$9.9→$100`、Pro `$19.9→$250`。这些是月费与套餐等效用量，不是独立赠金；未列 Max / Ultra 的 `1214` 上限。两档[拟停售](https://x.com/OpenKodo/status/2132486061305831505)，官方称现有订户不受影响，日期与续订细则待核。
 
 > **12/10 官方目录补充（不改写 12/09 接口快照）**：[目录](https://openkodo.ai/models)已列出 `subq-savant-1.4`，4M 上下文，支持图像、工具及结构化输出；[官方公告](https://x.com/OpenKodo/status/2130665239100485859)称免费至 12/13，未公布准确截止时刻。目录标价不等于账户实扣、套餐可用性或留存承诺；44 款仅为 12/09 接口快照，不按新增公告推算当前总数。
 >
