@@ -9,6 +9,8 @@
 | 平台 / 模块 | 时间戳 / 来源 | 本轮真实变化 | 影响 |
 | :--- | :--- | :--- | :--- |
 | **OpenKodo（`46 → 47` 款 · 维持 `42 / 2.1★` 避坑观察）** | `2026-12-15 10:35`（[api/public/plans](https://api.openkodo.dev/api/public/plans) + 真实 Key 实测） | ① **`08:52` 新上 `deepseek-v4.1-flash-1214`**（`$0.30 / $1.20 / $0.006`，谷时 `$0.15/$0.60`，Lite `$40` / Go `$100` / Pro `$250` / Max&Ultra 无单帽，实测非谷时 `0.98×`）；② **`gpt-6.3-astra` 翻倍涨回 `10.00×`**（半价窗口到期，实扣 `464 → 4,640 μ$`，等效 `$80/$400`）；③ **`plan_promo`（Max 20% off）接口变为 `None`**；④ `gpt-6-luna` 仍 `404`、`muse-ember-1.1` 仍 `0 micros` | 已同步 [openkodo-models.md](./openkodo-models.md) 与 [README.md](./README.md)，维持 `42 / 2.1★` 避坑观察 |
+| **DS V4.1 Flash（`1017` vs `1214`）12/15 跟进状态** | `2026-12-15 11:20`（官网/API 实采） | ① **OpenDesign**、**Ollama Cloud**（MXFP8/FP8 自建）、**OpenKodo**（`00:52Z` 入库，总模型 `46 → 47`）及 **阿里云百炼** 已确认上线 **`1214`**；② **OpenCode Go**、**CodingPass**、**Atlas Cloud**、**CommandCode** 官网仍列 **`1017`** | 已同步更新 [README.md](./README.md)、[models-matrix.md](./docs/models-matrix.md) 与 [openkodo-models.md](./openkodo-models.md) |
+| **腾讯云 Token Plan（`12/15 12:00` 活动到期）** | `2026-12-15 12:00`（[个人积分活动](https://cloud.tencent.com/document/product/1823/140042)） | `12/04–12/15 12:00（北京）` 限时优惠（Hy4 5 折 / Kimi K3.1 Pro 6.5 折 / 托管 DS Flash 3 折）按期结束，恢复标准积分抵扣价 | 已同步更新 [README.md](./README.md)、[ide-and-domestic.md](./docs/ide-and-domestic.md) 与 [deals-and-risks.md](./docs/deals-and-risks.md) |
 
 ---
 

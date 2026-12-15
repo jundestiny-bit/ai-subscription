@@ -16,8 +16,8 @@
 > **2026-12-15 核心速报**（全量排名见下方双轨主榜，明细见 [changelog.md](./changelog.md#2026-12-15-复核)）
 > - 🌍 **海外 Top 5（28+2 家）**：`OpenCode Go (89·S)` 领跑 > `OpenDesign (82·A)` > `Atlas Cloud (80)` = `CodingPass (80)` > `Qoder Intl (79)`；**OpenKodo（`42 / 2.1★` · `47` 款）**今晨新上 `DS Flash 1214`（`0.98×`），但 **`gpt-6.3-astra` 翻倍涨回 `10.00×`** 且 `plan_promo` 消失。
 > - 🇨🇳 **国内 Top 5（19 家）**：`智谱 GLM (85)` > `阿里云百炼 (84)` = `小米 MiMo (84)` > `华为云码道 (82)` > `腾讯云 (79)` = `阶跃 Step (79)`；**MiniMax M Plan (78)** 真倍率领先新晋各家。
-> - 🟢 **近期窗口与变动**：`12/15` 腾讯云折抵 & CommandCode/OpenKodo 限免截止 · `12/18` Kimi 旧别名下线 · `12/24` QClaw 停服 · `12/25` CodingPass 涨价；本轮补录 **12 家新品**并入主榜，OpenDesign 上线 `Year-End Sale`。
-> - 🧬 **DS V4.1 Flash（`1017` vs `1214`）**：官方 `12/14` 已切 `1214`，目前国内外托管仍以 **`1017`** 为主（FreeBuff 提示可能 `Q8_0` 量化），仅 **OpenDesign（官方直连无量化）**、**腾讯云原厂直供**（`1214` 待核）与 **MiniMax（`DeepInfer` 自建全精度）** 链路占优，详见 [models-matrix.md](./docs/models-matrix.md#-deepseek-v41-flash-版本快照1017-vs-1214与部署精度专项对照2026-12-14)。
+> - 🟢 **今日到期与窗口**：**`12/15 12:00`（北京）腾讯云个人积分折抵活动已结束**（恢复原价）；`12/18` Kimi 旧别名下线 & 百炼调整 DS 闲时；`12/24` QClaw 停服；`12/25` CodingPass 涨价。
+> - 🧬 **DS V4.1 Flash（`1017` vs `1214` · 12/15 追踪）**：**OpenDesign（官方直连无量化）**、**Ollama Cloud（自建 MXFP8）**、**OpenKodo（接口 `47` 款）** 与 **阿里云百炼（云托管）** 已确认上线 **`1214`**；OpenCode Go / CodingPass / Atlas / 火山 / 华为MaaS / PPIO / 七牛 / 千帆 / FreeBuff (`Q8_0`) 仍标 **`1017`**，详见 [models-matrix.md](./docs/models-matrix.md#-deepseek-v41-flash-版本快照1017-vs-1214与部署精度专项对照2026-12-15)。
 
 ---
 
@@ -164,7 +164,7 @@ flowchart LR
 | **2** | [**阿里云百炼 Token Plan**](./docs/ide-and-domestic.md#22-各-plan旗舰--主力--实惠三层模型额度与限制对照) | **A / 84** | `Lite ¥39 / Essential ¥79 / Standard ¥139 / Pro ¥312` | 首发 **`Qwen4-Max`**（系数最高），Pro `6–8` 并发、月 `200,000 Credits`；[可另购用量包](https://help.aliyun.com/zh/model-studio/token-plan-personal-overview) `¥100 / 20,000 Credits`；**须配 `sk-sp-` 专属 Key** | **通义灵码 + Qoder (`Quest`)** |
 | **3** | [**小米 MiMo Token Plan**](./docs/ide-and-domestic.md#22-各-plan旗舰--主力--实惠三层模型额度与限制对照) | **A / 84** | `Lite ¥39 (41亿) – Max ¥659 (820亿)`（首购/年 88 折） | **无 5h 限流**；`ultraspeed`（10× Pro）**限时开放给 Pro/Max**；`0–8点` `0.8×`；**耗尽即停不扣余额** | 兼容 Claude Code / OpenCode |
 | **4** | [**华为云码道 CodeArts**](./docs/ide-and-domestic.md#22-各-plan旗舰--主力--实惠三层模型额度与限制对照) | **A / 82** | `体验 ¥0 / 轻享 ¥39 / 畅享 ¥98 / 优享 ¥198 / 尊享 ¥898` | **体验版每日赠 `50` 积分（1,500/月）**；优享版旗舰不限次 + 25 云端并发；日赠积分当日有效不结转 | **CodeArts 代码智能体**（鸿蒙/AgentTeam） |
-| **5** | [**腾讯云 Token Plan**](./docs/ide-and-domestic.md#22-各-plan旗舰--主力--实惠三层模型额度与限制对照) | **B+ / 79** | 通用 `¥39–¥599` / Hy `¥28–¥468` | [个人版按套餐积分抵扣](https://cloud.tencent.com/document/product/1823/130060/)；活动至 `12/15 12:00（北京）`，Hy4 5 折 / 托管 DS Flash 3 折；⚠️ **个人版仅限 1 个 API Key** | **CodeBuddy + WorkBuddy** 生态协同 (`10/10`)，不等于与 TokenHub 积分互通 |
+| **5** | [**腾讯云 Token Plan**](./docs/ide-and-domestic.md#22-各-plan旗舰--主力--实惠三层模型额度与限制对照) | **B+ / 79** | 通用 `¥39–¥599` / Hy `¥28–¥468` | [个人版按套餐积分抵扣](https://cloud.tencent.com/document/product/1823/130060/)；`12/04–12/15 12:00` 折抵活动已结束（恢复标准积分价）；⚠️ **个人版仅限 1 个 API Key** | **CodeBuddy + WorkBuddy** 生态协同 (`10/10`)，不等于与 TokenHub 积分互通 |
 | **6** | [**阶跃星辰 Step Plan**](./docs/ide-and-domestic.md#22-各-plan旗舰--主力--实惠三层模型额度与限制对照) | **B+ / 79** | `Plus ¥99 (1,600M) / Pro ¥199 / Max ¥399` Credit | `1元=1M` 月池；**`Step 5` 工作日高峰 `2×`**；原 `Mini` 与 `¥699` 停新购；加油包 `¥49/¥99` | StepFun Studio / API |
 | **7** | [**Kimi Code（Coding Plan）**](./docs/ide-and-domestic.md#22-各-plan旗舰--主力--实惠三层模型额度与限制对照) | **B+ / 78** | `Plus ¥99 / Pro ¥199 / Max ¥699 / Ultra ¥1,399` | **`Go ¥49` 不含 Kimi Code**；取消周限改 **`5h + 共享月池`**；Ultra `28×` Agent 额度与 4 并发 | 原生 **Kimi Code** 工具链 |
 | **8** | [**MiniMax M Plan**](./docs/ide-and-domestic.md#22-各-plan旗舰--主力--实惠三层模型额度与限制对照) | **B+ / 78** | 海外 `$22 / $55 / $132 / $200`（国内 `Go ¥49 / Explore ¥119` · 高档 `🔍 待核`） | **全模态（M4+H3视频）+ `12/13` 接入自部署 `DeepSeek Flash`**（100% 对齐官方峰谷价+叠加倍率）；`Explore/Build` 核心不计 `5h`、`Scale` 全模型无 `5h` 限 | **MiniMax Code** 多端 |

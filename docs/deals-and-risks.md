@@ -200,6 +200,7 @@
 | 12.13 | **全网扩展并入、权重校准与晚间增量** | ① 海外 6 维校准为 `杠杆35+生态含新模型试用12`；② 全量审计修正 14 项并标记 `🔍 待核`；③ 晚间增量：**MiniMax M Plan** 官宣接入自部署 `DeepSeek Flash`；**Atlas Cloud** 横幅切为 `Alibaba HappyWan`（10% off，`$0.045/s` 起）；**`dl.new`** 核实 `10M/周` 免费池并上线 Ultra Fast 三档；**CommandCode** 移除已到期的 `subq-savant-1.4:free` |
 | 12.14 | **年终大促、Copilot 退役生效与全网 12 家新品并入** | **全网发现并并入 12 家**（海外 `Antigravity/Poe/NVIDIA NIM/Puter.js/Bolt.new/v0`，国内 `天翼云/联通云/魔搭/摩尔线程/商汤/讯飞`）；**OpenDesign** 上线 `Year-End Sale up to 60% off`（`Pro/Max/Ultra` 无限量窗延至 `14d/30d/365d`）；**OpenCode Go** 确认 `31` 款（英文表复核 `30` 行）；**GitHub Copilot** 公告退役 6 款模型；**FreeBuff** 明确 `2026-12` 默认免费切为 `DS V4.1 Flash`（仍 ⚠️ 避坑）；**OpenKodo** `api/public/plans` 正式写入 `Ultra ($500)` 档并中立恢复 `42 / 2.1★` 评分 |
 | 12.14 | **晚间 DS 4.1 Flash（`1017` vs `1214`）专题核查** | DeepSeek `12/14` 发布 `V4.1-Flash-1214` 并切换官方 API；实查全仓 27 项含 DS Flash 路由：海外仅 OpenDesign 为官方原厂直连（Eco 为低优先级队列非量化）、Ollama/Zro 为 `1017` 自建全精度、FreeBuff 明示可能 `Q8_0` 量化，其余多为 `1017` 未知聚合；国内百炼/腾讯托管/火山/华为MaaS/PPIO/千帆均为 `1017` 云托管，MiniMax 为 `DeepInfer` 自建全精度（版本未标），腾讯云原厂直供与魔搭 API 是否切 `1214` 标 `🔍 待核` |
+| 12.15 | **12/15 巡检：`1214` 四平台上新与腾讯云个人折抵到期** | ① **OpenDesign**、**Ollama Cloud**、**OpenKodo**（`00:52Z` 写入接口，总目录 `46 → 47` 款）及 **阿里云百炼** 确认上线 `DeepSeek-V4.1-Flash-1214`；② **OpenCode Go**、**CodingPass**、**Atlas Cloud**、**CommandCode** 官网仍标 `1017`；③ **腾讯云 Token Plan** 个人积分折抵活动于 `12/15 12:00（北京）` 按期结束并恢复标准积分价 |
 
 </details>
 
