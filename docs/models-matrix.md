@@ -48,10 +48,10 @@
 | **OpenKodo（`1214` / `1017` / `economy`）** | **`1017` + `1214`** *(12/15 新增)* | **未知(待核)** *(含 `economy` 降本)* | `12/15 00:52Z` `api/public/plans` 新增 `deepseek-v4.1-flash-1214`（`$0.30/$1.20`，谷时 `$0.15`），与 `1017` / `economy` 并存 |
 | **Kilo Pass** | **`1017`** | **未知(待核)** | [模型页](https://kilo.ai/models/deepseek-deepseek-v4-1-flash-1017)列 `kilo/deepseek/deepseek-v4.1-flash-1017`（多上游网关） |
 | **Synthetic** | **`1017`** | **未知(待核)** | [模型列表](https://synthetic.new/pricing/models)解析至 `hf:deepseek-ai/DeepSeek-V4.1-Flash-1017` |
-| **NanoGPT Pro** | **`1017`** | **未知(待核)** | [模型页](https://nano-gpt.com/models/text/deepseek/deepseek-v4.1-flash-1017)锁定 `1017`（多上游自动路由） |
+| **NanoGPT Pro** | **`1017` + `1214`** *(12/15 实采)* | **未知(待核)** | [模型页](https://nano-gpt.com/models/text/deepseek/deepseek-v4.1-flash-1017) `12/15` 实采已出现 `1214`（9 处）与 `1017`（160 处）并存；多上游自动路由 |
 | **FreeBuff** *(⚠️ 避坑)* | **`1017`** | **量化降本（可能 `Q8_0`）** | [官方博客](https://freebuff.com/perspectives/free-coding-agents-give-strong-models-not-weak-ones)标 `1017`；[GitHub](https://github.com/CodebuffAI/freebuff) 明示 `may serve from a quantized (Q8_0) build` |
-| **dl.new** | **`1017`** | **未知(待核)** | [接入文档](https://dl.new/cline)指定 `deepseek/deepseek-v4.1-flash-1017` |
-| **Zro · MoonMath** | **`1017`** | **自建 / 原生 FP8** | [HF 卡](https://huggingface.co/MoonMath-ai/DeepSeek-V4.1-Flash-1017-uncensored)明确基于 `1017` 原生 FP8 美国集群自建；标准版未见切 `1214` 公告 |
+| **dl.new** | **`1017`** | **未知(待核)** | [接入文档](https://dl.new/cline) `12/15` 实采仍指定 `deepseek/deepseek-v4.1-flash-1017` |
+| **Zro · MoonMath** | **`1214`** *(12/15 实采)* | **自建 / 原生 FP8** | [pricing 页](https://zro.moonmath.ai/pricing) `12/15` 实采已切至 **`1214`**（10 处 `1214`、`0` 处 `1017`） |
 | **NVIDIA NIM** | **`1017`** | **官方/自部署参考容器（SGLang NIM）** | [NIM 文档](https://docs.nvidia.com/nim/large-language-models/2.1.4/get-started/advanced/get-started-deepseek-v4-1-flash-1017)提供 `1017` 容器配方与免费原型接口（~40 RPM） |
 
 ### 国内订阅（13 项路由）
@@ -64,10 +64,10 @@
 | **MiniMax M Plan** | `版本未标(待核)` | **自建全精度（`DeepInfer` 引擎）** | `12/13` 官宣自部署 `DeepSeek Flash`（基于开源 `DeepInfer` 优化，非外部转售）；未标注 `1017` 或 `1214` |
 | **火山引擎方舟（标准 / `economy`）** | **`1017`** *(标准)* / `economy` | **自建 / 云厂商托管** | [活动页](https://www.volcengine.com/activity/codingplan)明示 `DeepSeek-V4.1-Flash-1017`（3 折）及 `economy`（5 折降本通道） |
 | **华为云 MaaS 个人版** | **`1017`** | **自建 / 昇腾算力托管** | [模型列表](https://support.huaweicloud.com/model-list-maas/model_list_0001.html)（12/10）明示 `DeepSeek-V4.1-Flash-1017` |
-| **PPIO 派欧云** | **`1017`** | **自建 / 分布式算力托管** | [模型页](https://ppio.com/model/deepseek/deepseek-v4.1-flash?fromUrl=%2Fai-computing%2Fllm-api)明示 `DeepSeek V4.1 Flash 1017` |
-| **七牛云 Token Plan** | **`1017`** | **未知(待核)** *(聚合托管)* | [模型详情](https://www.qiniu.com/ai/model/deepseek/deepseek-v4.1-flash-1017)确认 `deepseek-flash` 后端对应 `1017`，精度未披露 |
+| **PPIO 派欧云** | **`1017` + `1214`** *(平台已跟进)* | **自建 / 分布式算力托管** | `12/15` 联网显示 PPIO 已同步跟进 `1214`；原 [模型页](https://ppio.com/model/deepseek/deepseek-v4.1-flash)仍列 `1017` |
+| **七牛云 Token Plan** | **`1017` + `1214`** *(12/15 实采)* | **未知(待核)** *(聚合托管)* | [模型详情](https://www.qiniu.com/ai/model/deepseek/deepseek-v4.1-flash-1017) `12/15` 实采已出现 `1214` 引用（与 `1017` 并存），精度未披露 |
 | **百度千帆 Token Plan** | **`1017`** | **自建 / 云厂商托管** | [百度智能云指南](https://cloud.baidu.com/article/12528052)（12/07）围绕 `DeepSeek-V4.1-Flash-1017` 接入 |
-| **天翼云·星辰 TokenHub** | `版本未标(待核)` *(文档见 `0731`)* | **自建 / 云厂商托管** | [天翼云文档](https://www.ctyun.cn/document/11061839/11095143)仅见 `V4-Flash-0731`，Token Plan 是否纳入 `1017/1214` 待核 |
+| **天翼云·星辰 TokenHub** | **`1017`** *(12/15 文档实采)* | **自建 / 云厂商托管** | [天翼云文档](https://www.ctyun.cn/document/11061839/11095143) `12/15` 实采已明确含 `1017`（3 处），未见 `1214` |
 | **联通云·元景 / 星罗** | `版本未标(待核)` | **未知(待核)** | [官网](https://www.cucloud.cn/product/tokenplan.html)未披露 `DeepSeek V4.1 Flash` 日期快照与推理精度 |
 | **科大讯飞·讯飞星辰** | `版本未标(待核)` | **未知(待核)** | [文档](https://www.xfyun.cn/doc/spark/CodingPlan.html)未公布外部 DeepSeek 版本快照与精度 |
 | **魔搭社区 ModelScope（魔粒）** | **`1017`** *(API)* / **`1214` 已开源权重** | **开源托管（含原版及社区量化）** | 免费 API-Inference 实测仍跑 `1017`；`12/14` `DeepSeek-V4.1-Flash-1214` MIT 权重已上架，API 通道是否切换 `1214` 待核 |
