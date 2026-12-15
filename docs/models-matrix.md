@@ -18,7 +18,7 @@
 
 | 热门模型 | OpenDesign<br/>(Go `$10` / Plus `$20`) | OpenCode Go<br/>(Go `$10` / Plus `$40`) | Ollama Cloud<br/>(Pro `$20`含`$60`池 · `3.3` 折) | OpenKodo（🚫 **不推荐购买**）<br/>(Go `$9.9` / Pro `$19.9` · 硬限额) | CodingPass<br/>(Go `$10` / Plus `$30`早鸟) | Atlas Cloud<br/>(倍率 In/Out) | 横向结论 |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **DeepSeek V4.1 Flash** | **`1214`·官方直连**<br/>主力 `$120`(`$30/7d`) / Eco `$220`*(低优队列·非量化)* | **`1017`·未知(待核)**<br/>`$100` / `$200`（5h: `43.3K` / `86.7K`） | **`1017`+`1214`·自建(MXFP8/FP8)**<br/>`$0.30/$1.20`（`Off-Peak` `$0.15/$0.60`） | **`1017`+`1214`·未知(待核)**<br/>Go `$100`/Pro `$250`：`Eco` 谷时 `0.47×` | **`1017`·未知(待核)**<br/>`$40` / `$125`（5h: `2,260`/`17,700`） | **`1017`(Provider)/未标(ID)·未知**<br/>`0.500 / 1.980` | **OpenDesign（官方直连无量化）/ Ollama / OpenKodo 已上线 `1214`**；OpenCode Go / CodingPass / Atlas 截至 `12/15` 仍标 **`1017`** |
+| **DeepSeek V4.1 Flash** | **`1214`·官方直连**<br/>主力 `$120`(`$30/7d`) / Eco `$220`*(低优队列·非量化)* | **`1214`·未知(待核)**<br/>`$100` / `$200`（5h: `43.3K` / `86.7K`） | **`1017`+`1214`·自建(MXFP8/FP8)**<br/>`$0.30/$1.20`（`Off-Peak` `$0.15/$0.60`） | **`1017`+`1214`·未知(待核)**<br/>Go `$100`/Pro `$250`：`Eco` 谷时 `0.47×` | **`1017`** *(静态页)* / `后端待测`<br/>`$40` / `$125`（5h: `2,260`/`17,700`） | **`1017`** *(Provider)* / `未标(ID)`<br/>`0.500 / 1.980` | **OpenCode Go / OpenDesign / Ollama / OpenKodo 已上线 `1214`**；CodingPass / Atlas 静态页仍标 `1017`（后端待实测） |
 | **DeepSeek V4 Pro** | 次档 `$60` / `$80` | `$15` / `$60`（5h: `1,040` / `4,180`） | `$1.32/$3.96`（`Off-Peak` 半价 `$0.66/$1.98`，计入 `$60` 池） | 硬上限：Go `$70` / Pro `$175`（参考 `~1.43×`） | ❌ 未收录 | `2.180 / 6.530`（省 50%） | **OpenDesign / OpenCode Go / Ollama Cloud** |
 | **GLM-5.3** | ❌ 未收录（仅 Flash） | **`$200` / `$400`**（5h: `2,640` / `5,280`） | **`GLM-5.4` & `5.3`** 均 `$1.40/$4.40`（`3.3` 折后等效 `$0.47/$1.47`） | 硬上限：Go `$100` / Pro `$250` | ❌ 未收录 | ❌ 仅至 GLM-5.2 | **OpenCode Go**（`$200` 池极稳）· **Ollama Cloud**（含 `5.4` + ZDR） |
 | **GLM-5.3-Flash** | 次档 `$60` / `$80` | `$60` / `$180`（5h: `6,320` / `18,900`） | `$0.15/$0.50`（等效 `$0.05/$0.17`） | 硬上限：Go `$70` / Pro `$175`（实测 **`1.31×`**） | `$40` / `$125`（5h: `1,690` / `5,270`） | `0.400 / 3.960`（省 20%） | **OpenCode Go / OpenDesign / Ollama** |
@@ -41,7 +41,7 @@
 | :--- | :---: | :---: | :--- |
 | **OpenDesign（主力 `V4.1 Flash`）** | **`1214`** *(12/15 实采)* | **官方原厂直连**（无量化） | [模型页](https://go.open-design.ai/models/deepseek-v4-1-flash/) `12/15` 实采已含 `1214`（无 `1017`）；[FAQ](https://open-design.ai/help/faq/) 声明 `Routes directly to the official API` 无量化 |
 | **OpenDesign（`Eco` 档）** | `版本未标(待核)` *(同池跟进)* | **官方原厂直连 · 低优先级队列（非量化）** | [FAQ](https://open-design.ai/help/faq/) 明确无量化/无降质，仅通过低优先级队列换取低倍率（`0.27×`） |
-| **OpenCode Go** | **`1017`** | **未知(待核)** | [官网套餐表](https://opencode.ai/console/go) `12/15` 实采仍明确列 `DeepSeek V4.1 Flash 1017` |
+| **OpenCode Go** | **`1214`** *(12/15 实图确认)* | **未知(待核)** | 实测 Go 中文套餐页已明确标为 **`DeepSeek V4.1 Flash 1214 新`**（`43,300` / `$100`，匿名英文缓存曾滞留 `1017`）；底层推理精度未披露 |
 | **CodingPass** | **`1017`** | **未知(待核)** | [模型目录](https://codingpass.ai/zh/models) `12/15` 实采仍列 `DeepSeek V4.1 Flash 1017`（聚合中转未披露精度） |
 | **Atlas Cloud** | **`1017`** *(Provider)* / `版本未标(待核)` *(Coding)* | **未知(待核)** | [Provider 页](https://www.atlascloud.ai/providers/deepseek-ai) `12/15` 仍标 `1017`，`/coding-plan` ID 无日期后缀 |
 | **Ollama Cloud** | **`1017` + `1214`** *(12/15 实采)* | **自建 / 美欧 NCP（MXFP8/FP8）** | [模型库](https://ollama.com/library/deepseek-v4.1-flash) `12/15` 实采已新增 `1214` 标签，与 `1017` 并存 |
@@ -102,7 +102,7 @@
 | 20 | `GLM-5.3-Flash` | 6,320 | 18,900 | $60 | $180 | — |
 | 21 | `LongCat-2.5` | 11,400 | 45,700 | $60 | $240 | — |
 | 22 | `MiMo-V2.6-Flash` | 30,100 | 60,200 | $60 | $120 | — |
-| 23 | `DeepSeek V4.1 Flash 1017` | 43,300 | 86,700 | $100 | $200 | — |
+| 23 | `DeepSeek V4.1 Flash 1214` | 43,300 | 86,700 | $100 | $200 | 🆕 已切 `1214`（12/15 中文页实证） |
 | 24 | `MiniMax M4` | 790 | 3,160 | $15 | $60 | 🆕 New |
 | 25 | `Muse Spark 1.2` | 45,300 | 90,600 | $60 | $120 | Contributor · 限区 |
 | 26 | `Muse Spark 1.3` | 45,300 | 90,600 | $60 | $120 | Contributor · 限区 |
@@ -111,7 +111,7 @@
 | 29 | `Iceman` | ∞ | ∞ | ∞ | ∞ | **Free** · Contributor · 限时 |
 | 30 | `SubQ Savant 1.4 Free` | ∞ | ∞ | ∞ | ∞ | 限时；独立日上限；不训练但上游可为滥用审查留存，非 ZDR |
 
-> **12/13 目录变化**：英文套餐表不再列 `DeepSeek V4.1 Flash Fast`。其 [12/12 快照](./coding-plans.md#22-opencode-console-goopencodeai最透明的额度矩阵-45)不计入现表，不据此判定端点停服；标准版 `1017` 仍在。
+> **12/13–12/15 目录变化**：英文套餐表不再列 `DeepSeek V4.1 Flash Fast`。其 [12/12 快照](./coding-plans.md#22-opencode-console-goopencodeai最透明的额度矩阵-45)不计入现表，不据此判定端点停服；标准版已于 `12/15` 升级为 **`DeepSeek V4.1 Flash 1214`**。
 >
 > [Console 限时免费](https://opencode.ai/docs/console/models/#free-models)另列 `muse-ember-1.1-free`（限区、独立日限、不训练、留存 30 天）与 `hy4-flash-free`（供应商零留存、不训练）。后者与第 27 行付费路由不同；[免费聊天只支持 OpenCode](https://opencode.ai/docs/console/api/inference/#authentication)，不另计入上表。
 ---
