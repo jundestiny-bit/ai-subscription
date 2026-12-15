@@ -37,7 +37,7 @@
 
 > **背景实证**：DeepSeek 官方于 **2026-12-14** 发布 **`DeepSeek-V4.1-Flash-1214`**（NVIDIA GPU 与华为昇腾 950DT 联合训练），官方网页端与 API（`deepseek-flash`）已同步切至 `1214`。截至 **2026-12-15** 实时巡检，海外 **OpenDesign**、**Ollama Cloud**、**OpenKodo** 及国内 **阿里云百炼** 已确认上线 `1214`，其余多数托管路由仍标 `1017`。
 
-### 海外订阅（14 项路由）
+### 海外订阅（15 项路由）
 
 | 平台 | 版本快照 | 部署与精度属性 | 实证依据与关键说明 |
 | :--- | :---: | :---: | :--- |
@@ -52,6 +52,7 @@
 | **Synthetic** | **`1017` + `1214`*(Beta)*** *(12/15 浏览器实测)* | **未知(待核)** | [synthetic.new/pricing/models](https://synthetic.new/pricing/models) 真实浏览器实测已列 **`deepseek-ai/DeepSeek-V4.1-Flash-1214` (Beta)** 与 `1017` |
 | **NanoGPT Pro** | **`1017` + `1214`** *(12/15 实采)* | **未知(待核)** | [模型页](https://nano-gpt.com/models/text/deepseek/deepseek-v4.1-flash-1017) `12/15` 实采已出现 `1214`（9 处）与 `1017`（160 处）并存；多上游自动路由；[1214 按量价](https://nano-gpt.com/models/text/deepseek/deepseek-v4-1-flash-1214)输入 / 缓存 / 输出 `$0.15 / $0.003 / $0.60` 每百万，Pro 周池待核 |
 | **FreeBuff** *(⚠️ 避坑)* | **`1017`** | **量化降本（可能 `Q8_0`）** | [官方博客](https://freebuff.com/perspectives/free-coding-agents-give-strong-models-not-weak-ones)标 `1017`；[GitHub](https://github.com/CodebuffAI/freebuff) 明示 `may serve from a quantized (Q8_0) build` |
+| **FreeMilk** *(⚠️ 避坑)* | **`1214`** *(12/15 官网实采)* | **未知(待核)** *(无 ZDR·商业授权训练)* | [www.freemilk.ai](https://www.freemilk.ai) `12/15` 实采含 `1214`（6 处 `1214`、`0` 处 `1017`）；无 ZDR 且 Coding Sessions 默认对外商业授权训练 |
 | **dl.new** | **`1017`** | **未知(待核)** | [接入文档](https://dl.new/cline) `12/15` 实采仍指定 `deepseek/deepseek-v4.1-flash-1017` |
 | **Zro · MoonMath** | **`1214`** *(12/15 实采)* | **自建 / 原生 FP8** | [pricing 页](https://zro.moonmath.ai/pricing) `12/15` 实采已切至 **`1214`**（10 处 `1214`、`0` 处 `1017`） |
 | **NVIDIA NIM** | **`1017`** | **官方/自部署参考容器（SGLang NIM）** | [NIM 文档](https://docs.nvidia.com/nim/large-language-models/2.1.4/get-started/advanced/get-started-deepseek-v4-1-flash-1017)提供 `1017` 容器配方与免费原型接口（~40 RPM） |
@@ -72,7 +73,7 @@
 | **天翼云·星辰 TokenHub** | **`1017`** *(12/15 文档实采)* | **自建 / 云厂商托管** | [天翼云文档](https://www.ctyun.cn/document/11061839/11095143) `12/15` 实采已明确含 `1017`（3 处），未见 `1214` |
 | **联通云·元景 / 星罗** | `版本未标(待核)` | **未知(待核)** | [官网](https://www.cucloud.cn/product/tokenplan.html)未披露 `DeepSeek V4.1 Flash` 日期快照与推理精度 |
 | **科大讯飞·讯飞星辰** | `版本未标(待核)` | **未知(待核)** | [文档](https://www.xfyun.cn/doc/spark/CodingPlan.html)未公布外部 DeepSeek 版本快照与精度 |
-| **魔搭社区 ModelScope（魔粒）** | **`1017`** *(API)* / **`1214` 已开源权重** | **开源托管（含原版及社区量化）** | 免费 API-Inference 实测仍跑 `1017`；`12/14` `DeepSeek-V4.1-Flash-1214` MIT 权重已上架，API 通道是否切换 `1214` 待核 |
+| **魔搭社区 ModelScope（魔粒）** | **`1017` + `1214`** *(12/15)* | **开源托管（含原版及社区量化）** | `DeepSeek-V4.1-Flash-1214` MIT 权重与 ModelScope API-Inference 已上线 `1214`（旧免费路由仍保留 `1017`） |
 
 ---
 

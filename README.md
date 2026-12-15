@@ -17,7 +17,7 @@
 > - 🌍 **海外 Top 5（29+2 家）**：`OpenCode Go (89·S)` 领跑 > `OpenDesign (82·A)` > `Atlas Cloud (80)` = `CodingPass (80)` > `Qoder Intl (79)`；**OpenKodo（`42 / 2.1★` · `47` 款）**今晨新上 `DS Flash 1214`，`gpt-6.3-astra` 涨回 `10.00×`；新增 **FreeMilk（`55·⚠️ 避坑`）**。
 > - 🇨🇳 **国内 Top 5（19 家）**：`智谱 GLM (85)` > `阿里云百炼 (84)` = `小米 MiMo (84)` > `华为云码道 (82)` > `腾讯云 (79)` = `阶跃 Step (79)`；**MiniMax M Plan (78)** 真倍率领先新晋各家。
 > - 🟢 **今日到期与窗口**：**`12/15 12:00`（北京）腾讯云个人积分折抵活动已结束**（恢复原价）；`12/18` Kimi 旧别名下线 & 百炼调整 DS 闲时；`12/24` QClaw 停服；`12/25` CodingPass 早鸟截止，`12/26` 起仅新购 Go / Plus 涨价。
-> - 🧬 **DS V4.1 Flash（`1017` vs `1214` · 12/15 追踪）**：海外 **OpenCode Go**、**OpenDesign（官方直连无量化）**、**Zro·MoonMath（自建 FP8）**、**Ollama（云端精度待核）**、**Synthetic (Beta)**、**Kilo Pass (目录)**、**NanoGPT**、**OpenKodo** 及国内 **百炼 / PPIO / 七牛云** 已上线 **`1214`**；CodingPass / Atlas / dl.new / 天翼云 / 火山 / 华为MaaS / 千帆 / FreeBuff (`Q8_0`) 仍标 `1017`（未标日期 ID 后端待实测），另有腾讯云原厂直供与百度 API V2 的 `1214` 不外推到各自套餐。详见 [models-matrix.md](./docs/models-matrix.md#-deepseek-v41-flash-版本快照1017-vs-1214与部署精度专项对照2026-12-15)。
+> - 🧬 **DS V4.1 Flash（`1017` vs `1214` · 12/15 全仓核对）**：海外 **OpenCode Go**、**OpenDesign（官方直连无量化）**、**Zro·MoonMath（自建 FP8）**、**Ollama（云端精度待核）**、**Synthetic (Beta)**、**Kilo Pass (目录)**、**NanoGPT**、**OpenKodo**、**FreeMilk（⚠️ 避坑）** 及国内 **百炼 / 腾讯原厂直供 / PPIO / 七牛云 / 魔搭** 已上线 **`1214`**；CodingPass / Atlas / dl.new / 天翼云 / 火山 / 华为MaaS / 千帆 / FreeBuff (`Q8_0`) 仍标 `1017`（未标日期 ID 后端待实测），MiniMax（`DeepInfer` 自建全精度）版本未标，详见 [models-matrix.md](./docs/models-matrix.md#-deepseek-v41-flash-版本快照1017-vs-1214与部署精度专项对照2026-12-15)。
 
 ---
 
