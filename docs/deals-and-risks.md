@@ -205,6 +205,7 @@
 | 12.14 | **晚间 DS 4.1 Flash（`1017` vs `1214`）专题核查** | DeepSeek `12/14` 发布 `V4.1-Flash-1214` 并切换官方 API；实查全仓 27 项含 DS Flash 路由：海外仅 OpenDesign 为官方原厂直连（Eco 为低优先级队列非量化）、Ollama/Zro 为 `1017` 自建全精度、FreeBuff 明示可能 `Q8_0` 量化，其余多为 `1017` 未知聚合；国内百炼/腾讯托管/火山/华为MaaS/PPIO/千帆均为 `1017` 云托管，MiniMax 为 `DeepInfer` 自建全精度（版本未标），腾讯云原厂直供与魔搭 API 是否切 `1214` 标 `🔍 待核` |
 | 12.15 | **12/15 巡检：`1214` 四平台上新与腾讯云个人折抵到期** | ① **OpenDesign**、**Ollama Cloud**、**OpenKodo**（`00:52Z` 写入接口，总目录 `46 → 47` 款）及 **阿里云百炼** 确认上线 `DeepSeek-V4.1-Flash-1214`；② **CodingPass**、**Atlas Cloud**、**CommandCode** 官网仍标 `1017`；OpenCode Go 后续中文实图确认 `1214`；③ **腾讯云 Token Plan** 个人积分折抵活动于 `12/15 12:00（北京）` 按期结束并恢复标准积分价 |
 | 12.15 | **Flash 1214 分渠道复核** | OpenCode Go、OpenDesign 标准版、OpenKodo 套餐、Ollama `:1214-cloud` 及腾讯云原厂直供已明确；CodingPass 额度页仍标 `1017`，见[版本矩阵](./models-matrix.md#-deepseek-v41-flash-版本快照1017-vs-1214与部署精度专项对照2026-12-15) |
+| 12.15 | **补充收录 FreeMilk（⚠️ 避坑 `55 / 2.8★`）** | 实采 `www.freemilk.ai/terms` 与 `/privacy-policy`（`Milq Inc.`，iOS/Mac 免费广告赞助编码 Agent）：虽 `$0` 日刷（含 Opus 5.5 / DS V4.1 Flash），但明确无 ZDR、Coding Sessions 默认可对外商业授权训练（可构成 Sale）、Opt-out 不溯及既往且内嵌 `trygravity.ai` 广告像素，严禁用于商业或涉密代码 |
 
 </details>
 

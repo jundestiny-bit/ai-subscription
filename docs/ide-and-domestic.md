@@ -107,6 +107,7 @@
 | 平台 | 免费额度 | 备注 |
 | :--- | :--- | :--- |
 | **FreeBuff** *(⚠️ 避坑)* | **30 小时/天**（名义最慷慨） | ⚠️ **无 ZDR**：Prompt+击键用于广告、`GitHub` 人工评估、VPN 训练且可售卖数据，**严禁传任何敏感/商业代码** |
+| **FreeMilk** *(⚠️ 避坑)* | **`$0`（广告赞助·`00:00 UTC` 日刷）** | ⚠️ **无 ZDR**：`Milq Inc.`（iOS/Mac），Coding Sessions 默认对外商业授权训练（可构成 Sale）、Opt-out 不溯及既往、含 `trygravity.ai` 广告追踪，**严禁传敏感/商业代码** |
 | **DeepAI** *(⚠️ 避坑)* | 250 Theos/天（≈5 次 Astra 或 16 次 Opus） | ⚠️ 免费含广告且非私密，数据可授权第三方训练 AI；`DeepAI Code` 不含 API |
 | **OpenCode** | [Go 套餐表](https://opencode.ai/console/go)限时列 Beam / Iceman / SubQ Savant 1.4；[Console](https://opencode.ai/docs/console/models/#free-models) 另列限时 `muse-ember-1.1-free` / `hy4-flash-free` | 免费聊天有日限，部分限地区；[其他客户端带 Key 仍返回 `403`](https://opencode.ai/docs/console/api/inference/#authentication)。Go 表内 `Hy4 flash` 另扣共享用量 |
 | **[Google Antigravity](https://antigravity.google/docs/plans/)** | Free / Google AI Plus：Gemini 4 Hydrogen，每周刷新；Tab 补全不限量，不代表 Agent 无限 | 付费 Pro 与符合条件的设备捆绑试用每 5 小时刷新，仍有周限；普通免费和促销 Pro 试用额度更低、模型更少。Pro / Ultra 可设 `AI Credit Overages → Never`，避免自动消耗额外点数 |

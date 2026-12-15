@@ -1,14 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 961" width="100%" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'PingFang SC', 'Microsoft YaHei', sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 988" width="100%" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'PingFang SC', 'Microsoft YaHei', sans-serif">
   <defs>
     <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#0f172a"/>
       <stop offset="100%" stop-color="#1e293b"/>
     </linearGradient>
   </defs>
-  <rect width="1280" height="961" rx="14" fill="url(#bgGrad)"/>
-  <rect x="1" y="1" width="1278" height="959" rx="13" fill="none" stroke="#334155" stroke-width="1.5"/>
-  <text x="28" y="36" fill="#f8fafc" font-size="19" font-weight="700">海外 28+2 家 Coding Plan / IDE 订阅六维校准看板（2026-12-14 · 杠杆35+新模型试用12）</text>
-  <text x="28" y="57" fill="#94a3b8" font-size="12">总分 100 = 杠杆(35)+透明(18)+稳定(13)+覆盖(12)+生态与新模型试用(12)+合规(10) · 严格按 1×=10–15 标尺重评 6 家新品</text>
+  <rect width="1280" height="988" rx="14" fill="url(#bgGrad)"/>
+  <rect x="1" y="1" width="1278" height="986" rx="13" fill="none" stroke="#334155" stroke-width="1.5"/>
+  <text x="28" y="36" fill="#f8fafc" font-size="19" font-weight="700">海外 29+2 家 Coding Plan / IDE 订阅六维校准看板（2026-12-15 · 杠杆35+新模型试用12）</text>
+  <text x="28" y="57" fill="#94a3b8" font-size="12">总分 100 = 杠杆(35)+透明(18)+稳定(13)+覆盖(12)+生态与新模型试用(12)+合规(10) · 新增 FreeMilk 55（⚠️ 避坑）</text>
   <g transform="translate(28, 72)" font-size="11.5" fill="#cbd5e1">
     <rect x="0" y="0" width="11" height="11" rx="2" fill="#3b82f6"/><text x="16" y="10">杠杆性价比 (35)</text>
     <rect x="122" y="0" width="11" height="11" rx="2" fill="#10b981"/><text x="138" y="10">透明度 (18)</text>
@@ -18,18 +18,18 @@
     <rect x="598" y="0" width="11" height="11" rx="2" fill="#06b6d4"/><text x="614" y="10">主体合规 (10)</text>
   </g>
 
-  <line x1="540" y1="100" x2="540" y2="891" stroke="#334155" stroke-width="1" stroke-dasharray="3,3"/>
-  <text x="540" y="907" fill="#64748b" font-size="11" text-anchor="middle">50</text>
-  <line x1="600" y1="100" x2="600" y2="891" stroke="#334155" stroke-width="1" stroke-dasharray="3,3"/>
-  <text x="600" y="907" fill="#64748b" font-size="11" text-anchor="middle">60</text>
-  <line x1="660" y1="100" x2="660" y2="891" stroke="#334155" stroke-width="1" stroke-dasharray="3,3"/>
-  <text x="660" y="907" fill="#64748b" font-size="11" text-anchor="middle">70</text>
-  <line x1="720" y1="100" x2="720" y2="891" stroke="#334155" stroke-width="1" stroke-dasharray="3,3"/>
-  <text x="720" y="907" fill="#64748b" font-size="11" text-anchor="middle">80</text>
-  <line x1="780" y1="100" x2="780" y2="891" stroke="#334155" stroke-width="1" stroke-dasharray="3,3"/>
-  <text x="780" y="907" fill="#64748b" font-size="11" text-anchor="middle">90</text>
-  <line x1="840" y1="100" x2="840" y2="891" stroke="#334155" stroke-width="1" stroke-dasharray="3,3"/>
-  <text x="840" y="907" fill="#64748b" font-size="11" text-anchor="middle">100</text>
+  <line x1="540" y1="100" x2="540" y2="918" stroke="#334155" stroke-width="1" stroke-dasharray="3,3"/>
+  <text x="540" y="934" fill="#64748b" font-size="11" text-anchor="middle">50</text>
+  <line x1="600" y1="100" x2="600" y2="918" stroke="#334155" stroke-width="1" stroke-dasharray="3,3"/>
+  <text x="600" y="934" fill="#64748b" font-size="11" text-anchor="middle">60</text>
+  <line x1="660" y1="100" x2="660" y2="918" stroke="#334155" stroke-width="1" stroke-dasharray="3,3"/>
+  <text x="660" y="934" fill="#64748b" font-size="11" text-anchor="middle">70</text>
+  <line x1="720" y1="100" x2="720" y2="918" stroke="#334155" stroke-width="1" stroke-dasharray="3,3"/>
+  <text x="720" y="934" fill="#64748b" font-size="11" text-anchor="middle">80</text>
+  <line x1="780" y1="100" x2="780" y2="918" stroke="#334155" stroke-width="1" stroke-dasharray="3,3"/>
+  <text x="780" y="934" fill="#64748b" font-size="11" text-anchor="middle">90</text>
+  <line x1="840" y1="100" x2="840" y2="918" stroke="#334155" stroke-width="1" stroke-dasharray="3,3"/>
+  <text x="840" y="934" fill="#64748b" font-size="11" text-anchor="middle">100</text>
   <text x="28" y="124" fill="#e2e8f0" font-size="12.5" font-weight="600">01. OpenCode Go</text>
   <rect x="240" y="112" width="204" height="15" fill="#3b82f6" rx="2"/>
   <rect x="444" y="112" width="90" height="15" fill="#10b981" rx="2"/>
@@ -255,41 +255,50 @@
   <rect x="564" y="760" width="24" height="15" fill="#06b6d4" rx="2"/>
   <text x="598" y="772" fill="#ef4444" font-size="13" font-weight="700">58</text>
   <text x="628" y="772" fill="#94a3b8" font-size="11.5">$20 · 1×+训练</text>
-  <text x="28" y="799" fill="#e2e8f0" font-size="12.5" font-weight="600">26. FreeBuff</text>
+  <text x="28" y="799" fill="#e2e8f0" font-size="12.5" font-weight="600">26. FreeMilk</text>
   <rect x="240" y="787" width="132" height="15" fill="#3b82f6" rx="2"/>
   <rect x="372" y="787" width="54" height="15" fill="#10b981" rx="2"/>
   <rect x="426" y="787" width="48" height="15" fill="#8b5cf6" rx="2"/>
-  <rect x="474" y="787" width="48" height="15" fill="#f59e0b" rx="2"/>
-  <rect x="522" y="787" width="30" height="15" fill="#ec4899" rx="2"/>
-  <rect x="552" y="787" width="12" height="15" fill="#06b6d4" rx="2"/>
-  <text x="574" y="799" fill="#ef4444" font-size="13" font-weight="700">54</text>
-  <text x="604" y="799" fill="#94a3b8" font-size="11.5">$0/$8 · 广告/人工</text>
-  <text x="28" y="826" fill="#e2e8f0" font-size="12.5" font-weight="600">27. DeepAI</text>
-  <rect x="240" y="814" width="102" height="15" fill="#3b82f6" rx="2"/>
-  <rect x="342" y="814" width="60" height="15" fill="#10b981" rx="2"/>
-  <rect x="402" y="814" width="54" height="15" fill="#8b5cf6" rx="2"/>
-  <rect x="456" y="814" width="48" height="15" fill="#f59e0b" rx="2"/>
-  <rect x="504" y="814" width="24" height="15" fill="#ec4899" rx="2"/>
-  <rect x="528" y="814" width="12" height="15" fill="#06b6d4" rx="2"/>
-  <text x="550" y="826" fill="#ef4444" font-size="13" font-weight="700">50</text>
-  <text x="580" y="826" fill="#94a3b8" font-size="11.5">$9.99 · 售卖数据</text>
-  <text x="28" y="853" fill="#e2e8f0" font-size="12.5" font-weight="600">28. OpenKodo</text>
-  <rect x="240" y="841" width="120" height="15" fill="#3b82f6" rx="2"/>
-  <rect x="360" y="841" width="12" height="15" fill="#10b981" rx="2"/>
-  <rect x="372" y="841" width="12" height="15" fill="#8b5cf6" rx="2"/>
-  <rect x="384" y="841" width="48" height="15" fill="#f59e0b" rx="2"/>
-  <rect x="432" y="841" width="42" height="15" fill="#ec4899" rx="2"/>
-  <rect x="474" y="841" width="18" height="15" fill="#06b6d4" rx="2"/>
-  <text x="502" y="853" fill="#ef4444" font-size="13" font-weight="700">42</text>
-  <text x="532" y="853" fill="#94a3b8" font-size="11.5">$4.99-$500 · 阴阳账单</text>
-  <text x="28" y="880" fill="#e2e8f0" font-size="12.5" font-weight="600">29. Charm Hyper</text>
-  <rect x="240" y="868" width="42" height="15" fill="#3b82f6" rx="2"/>
-  <rect x="282" y="868" width="42" height="15" fill="#10b981" rx="2"/>
-  <rect x="324" y="868" width="24" height="15" fill="#8b5cf6" rx="2"/>
-  <rect x="348" y="868" width="42" height="15" fill="#f59e0b" rx="2"/>
-  <rect x="390" y="868" width="30" height="15" fill="#ec4899" rx="2"/>
-  <rect x="420" y="868" width="18" height="15" fill="#06b6d4" rx="2"/>
-  <text x="448" y="880" fill="#ef4444" font-size="13" font-weight="700">33</text>
-  <text x="478" y="880" fill="#94a3b8" font-size="11.5">$10/周 · 缩水7×</text>
-  <text x="28" y="943" fill="#64748b" font-size="11">注：Chutes.ai（⚫ 停售月付）移出计分条；OpenKodo 42（⚠️ 避坑观察）；Antigravity(71) / NIM(71) / Poe(68) / Puter(60) / Bolt(60) / v0(60)。</text>
+  <rect x="474" y="787" width="54" height="15" fill="#f59e0b" rx="2"/>
+  <rect x="528" y="787" width="30" height="15" fill="#ec4899" rx="2"/>
+  <rect x="558" y="787" width="12" height="15" fill="#06b6d4" rx="2"/>
+  <text x="580" y="799" fill="#ef4444" font-size="13" font-weight="700">55</text>
+  <text x="610" y="799" fill="#94a3b8" font-size="11.5">$0 · 商业授权训练</text>
+  <text x="28" y="826" fill="#e2e8f0" font-size="12.5" font-weight="600">27. FreeBuff</text>
+  <rect x="240" y="814" width="132" height="15" fill="#3b82f6" rx="2"/>
+  <rect x="372" y="814" width="54" height="15" fill="#10b981" rx="2"/>
+  <rect x="426" y="814" width="48" height="15" fill="#8b5cf6" rx="2"/>
+  <rect x="474" y="814" width="48" height="15" fill="#f59e0b" rx="2"/>
+  <rect x="522" y="814" width="30" height="15" fill="#ec4899" rx="2"/>
+  <rect x="552" y="814" width="12" height="15" fill="#06b6d4" rx="2"/>
+  <text x="574" y="826" fill="#ef4444" font-size="13" font-weight="700">54</text>
+  <text x="604" y="826" fill="#94a3b8" font-size="11.5">$0/$8 · 广告/人工</text>
+  <text x="28" y="853" fill="#e2e8f0" font-size="12.5" font-weight="600">28. DeepAI</text>
+  <rect x="240" y="841" width="102" height="15" fill="#3b82f6" rx="2"/>
+  <rect x="342" y="841" width="60" height="15" fill="#10b981" rx="2"/>
+  <rect x="402" y="841" width="54" height="15" fill="#8b5cf6" rx="2"/>
+  <rect x="456" y="841" width="48" height="15" fill="#f59e0b" rx="2"/>
+  <rect x="504" y="841" width="24" height="15" fill="#ec4899" rx="2"/>
+  <rect x="528" y="841" width="12" height="15" fill="#06b6d4" rx="2"/>
+  <text x="550" y="853" fill="#ef4444" font-size="13" font-weight="700">50</text>
+  <text x="580" y="853" fill="#94a3b8" font-size="11.5">$9.99 · 售卖数据</text>
+  <text x="28" y="880" fill="#e2e8f0" font-size="12.5" font-weight="600">29. OpenKodo</text>
+  <rect x="240" y="868" width="120" height="15" fill="#3b82f6" rx="2"/>
+  <rect x="360" y="868" width="12" height="15" fill="#10b981" rx="2"/>
+  <rect x="372" y="868" width="12" height="15" fill="#8b5cf6" rx="2"/>
+  <rect x="384" y="868" width="48" height="15" fill="#f59e0b" rx="2"/>
+  <rect x="432" y="868" width="42" height="15" fill="#ec4899" rx="2"/>
+  <rect x="474" y="868" width="18" height="15" fill="#06b6d4" rx="2"/>
+  <text x="502" y="880" fill="#ef4444" font-size="13" font-weight="700">42</text>
+  <text x="532" y="880" fill="#94a3b8" font-size="11.5">$4.99-$500 · 阴阳账单</text>
+  <text x="28" y="907" fill="#e2e8f0" font-size="12.5" font-weight="600">30. Charm Hyper</text>
+  <rect x="240" y="895" width="42" height="15" fill="#3b82f6" rx="2"/>
+  <rect x="282" y="895" width="42" height="15" fill="#10b981" rx="2"/>
+  <rect x="324" y="895" width="24" height="15" fill="#8b5cf6" rx="2"/>
+  <rect x="348" y="895" width="42" height="15" fill="#f59e0b" rx="2"/>
+  <rect x="390" y="895" width="30" height="15" fill="#ec4899" rx="2"/>
+  <rect x="420" y="895" width="18" height="15" fill="#06b6d4" rx="2"/>
+  <text x="448" y="907" fill="#ef4444" font-size="13" font-weight="700">33</text>
+  <text x="478" y="907" fill="#94a3b8" font-size="11.5">$10/周 · 缩水7×</text>
+  <text x="28" y="970" fill="#64748b" font-size="11">注：Chutes.ai（⚫ 停售月付）移出计分条；OpenKodo 42（⚠️ 避坑观察）；2026-12-15 新增 FreeMilk 55（⚠️ 商业授权训练/广告追踪）。</text>
 </svg>

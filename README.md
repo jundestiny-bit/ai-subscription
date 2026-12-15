@@ -2,19 +2,19 @@
 
 # ⚡ ai-subscription — 高性价比 AI 订阅制精选榜
 
-**双轨独立追踪「海外 Coding Plan（28+2 家）」与「国内 Coding Plan / Token Plan（19 家）」真实定价、6 维客观评分与避坑红黑榜**
+**双轨独立追踪「海外 Coding Plan（29+2 家）」与「国内 Coding Plan / Token Plan（19 家）」真实定价、6 维客观评分与避坑红黑榜**
 
 [![Last Reviewed](https://img.shields.io/badge/数据复核-2026--12--15-2563eb?style=for-the-badge)](./changelog.md#2026-12-15-复核)
-[![Dual Track](https://img.shields.io/badge/双轨独立评分-海外28%2B2%20%7C%20国内19家-10b981?style=for-the-badge)](#️-双轨评判体系说明为什么国内外不混评)
+[![Dual Track](https://img.shields.io/badge/双轨独立评分-海外29%2B2%20%7C%20国内19家-10b981?style=for-the-badge)](#️-双轨评判体系说明为什么国内外不混评)
 [![Avoid Pitfalls](https://img.shields.io/badge/避坑专栏-缩水与暗倍率预警-dc2626?style=for-the-badge)](./docs/coding-plans.md#三-避坑--缩水--低性价比警示专区)
 
-[🌍 海外 28+2 家榜](#-轨道一海外-28-家在售-coding-plan-2-家停售清零避坑) · [🇨🇳 国内 19 家榜](#-轨道二国内-19-家-coding-plan--token-plan含-ide-配套加分) · [⚖️ 双轨标准](#-双轨评判体系说明为什么国内外不混评) · [📊 6 家模型矩阵](./docs/models-matrix.md) · [🛡️ 活动与避坑](./docs/deals-and-risks.md) · [📝 变更记录](./changelog.md)
+[🌍 海外 29+2 家榜](#-轨道一海外-29-家在售-coding-plan-2-家停售清零避坑) · [🇨🇳 国内 19 家榜](#-轨道二国内-19-家-coding-plan--token-plan含-ide-配套加分) · [⚖️ 双轨标准](#-双轨评判体系说明为什么国内外不混评) · [📊 6 家模型矩阵](./docs/models-matrix.md) · [🛡️ 活动与避坑](./docs/deals-and-risks.md) · [📝 变更记录](./changelog.md)
 
 </div>
 
 > [!IMPORTANT]
 > **2026-12-15 核心速报**（全量排名见下方双轨主榜，明细见 [changelog.md](./changelog.md#2026-12-15-复核)）
-> - 🌍 **海外 Top 5（28+2 家）**：`OpenCode Go (89·S)` 领跑 > `OpenDesign (82·A)` > `Atlas Cloud (80)` = `CodingPass (80)` > `Qoder Intl (79)`；**OpenKodo（`42 / 2.1★` · `47` 款）**今晨新上 `DS Flash 1214`（`0.98×`），但 **`gpt-6.3-astra` 翻倍涨回 `10.00×`** 且 `plan_promo` 消失。
+> - 🌍 **海外 Top 5（29+2 家）**：`OpenCode Go (89·S)` 领跑 > `OpenDesign (82·A)` > `Atlas Cloud (80)` = `CodingPass (80)` > `Qoder Intl (79)`；**OpenKodo（`42 / 2.1★` · `47` 款）**今晨新上 `DS Flash 1214`，`gpt-6.3-astra` 涨回 `10.00×`；新增 **FreeMilk（`55·⚠️ 避坑`）**。
 > - 🇨🇳 **国内 Top 5（19 家）**：`智谱 GLM (85)` > `阿里云百炼 (84)` = `小米 MiMo (84)` > `华为云码道 (82)` > `腾讯云 (79)` = `阶跃 Step (79)`；**MiniMax M Plan (78)** 真倍率领先新晋各家。
 > - 🟢 **今日到期与窗口**：**`12/15 12:00`（北京）腾讯云个人积分折抵活动已结束**（恢复原价）；`12/18` Kimi 旧别名下线 & 百炼调整 DS 闲时；`12/24` QClaw 停服；`12/25` CodingPass 早鸟截止，`12/26` 起仅新购 Go / Plus 涨价。
 > - 🧬 **DS V4.1 Flash（`1017` vs `1214` · 12/15 追踪）**：海外 **OpenCode Go**、**OpenDesign（官方直连无量化）**、**Zro·MoonMath（自建 FP8）**、**Ollama（云端精度待核）**、**Synthetic (Beta)**、**Kilo Pass (目录)**、**NanoGPT**、**OpenKodo** 及国内 **百炼 / PPIO / 七牛云** 已上线 **`1214`**；CodingPass / Atlas / dl.new / 天翼云 / 火山 / 华为MaaS / 千帆 / FreeBuff (`Q8_0`) 仍标 `1017`（未标日期 ID 后端待实测），另有腾讯云原厂直供与百度 API V2 的 `1214` 不外推到各自套餐。详见 [models-matrix.md](./docs/models-matrix.md#-deepseek-v41-flash-版本快照1017-vs-1214与部署精度专项对照2026-12-15)。
@@ -25,7 +25,7 @@
 
 > **重要声明：海外榜与国内榜采用两套不同的 6 维评分标尺（满分均为 100 分），分值仅代表各自赛道内的相对排序，不可跨榜直接等价对比。**
 
-| 对比维度 | 🌍 海外 28+2 家评判标准 | 🇨🇳 国内 19 家独立评判标准 |
+| 对比维度 | 🌍 海外 29+2 家评判标准 | 🇨🇳 国内 19 家独立评判标准 |
 | :--- | :--- | :--- |
 | **定价货币与主流形态** | 美元固定月费（`$9–$30/月`），比拼等效 API 美元杠杆 | 人民币阶梯月包（`¥39–¥1,399`），普遍转向 **Token Plan（积分 / Credits / 月池）** |
 | **6 维权重分配** | **杠杆(35)** + 透明(18) + 稳定(13) + 覆盖(12) + **生态与新模型试用(12)** + 主体合规(10) | **续费杠杆(25)** + 模型代际(20) + **限流与峰谷透明(20)** + 工具兼容(15) + 条款合规(10) + **生态/IDE 配套(10)** |
@@ -80,6 +80,7 @@
 | 🟡 **C 级** | [**Bolt.new**](./docs/coding-plans.md#七海外-ide--agent--多模型扩展订阅16-家并入轨道一) | **60 / 3.0★** | `StackBlitz, Inc.`<br/><sub>美国实体</sub> | Free `$0`（`1M/月`）/ Pro **`$25/月`**（`10M`）/ Teams `$30/人` | **浏览器 WebContainers 全栈建站 + 免费 `1M/月`（`300K/日`）**；仅限浏览器全栈，无本地 CLI API |
 | 🟡 **C 级** | [**v0 by Vercel**](./docs/coding-plans.md#七海外-ide--agent--多模型扩展订阅16-家并入轨道一) | **60 / 3.0★** | `Vercel Inc.`<br/><sub>美国云大厂</sub> | Free `$0` / Plus **`$30/人·月`** / Biz `$100/人` | **Plus 含 `$30` (`1×`) + 每日登录赠 `$2`**（Biz 默认不训练）；垂直 UI/全栈，无通用 CLI 池 |
 | ⚠️ **避坑** | [**TRAE International**](./docs/coding-plans.md#七海外-ide--agent--多模型扩展订阅10-家并入轨道一--2026-12-13) | **58 / 2.9★** | `SPRING (SG) PTE. LTD.`<br/><sub>字节新加坡</sub> | Free `$0` / Pro **`$20/月`** | ⚠️ **Pro 从 `$10` 涨至 `$20`（仅 `1:1` 用量）**；`2026-05` 隐私政策含 `train and improve`，无企业 ZDR |
+| ⚠️ **避坑** | [**FreeMilk**](./docs/coding-plans.md#36-freemilkfreemilkai-避坑无-zdr--默认商业授权训练--可构成数据出售--广告追踪55--28) | **55 / 2.8★** | `Milq Inc.`<br/><sub>iOS/Mac 移动端</sub> | **`$0`（广告赞助）** | `00:00 UTC` 日刷额度（含 Opus 5.5 / DS V4.1 Flash）+ 支持 BYOS；⚠️ **无 ZDR：Coding Sessions 默认对外商业授权训练（可构成 Sale）、Opt-out 不溯及既往、内嵌 `trygravity.ai` 广告像素** |
 | ⚠️ **避坑** | [**FreeBuff**](./docs/coding-plans.md#35-freebufffreebuffcom-避坑无-zdr--广告画像--人工审查--数据可售卖58--29) | **54 / 2.7★** | `Freebuff, Inc.`<br/><sub>海外 YC 团队</sub> | Free `$0` / Starter `$8` | **30 小时/天**免费层；⚠️ Prompt+击键/焦点用于广告、`GitHub` 含人工审查、VPN 切训练档且数据可售卖 |
 | ⚠️ **避坑** | [**DeepAI**](./docs/coding-plans.md#32-deepaideepaicom-避坑数据可售卖给第三方训练-ai--deepai-code-无-api--不退款56--28) | **50 / 2.5★** | `Deep AI, Inc.`<br/><sub>海外老牌实体</sub> | Pro `$9.99/月` | 免费可碰旗舰；⚠️ 数据可授权第三方训练 AI 与定向广告/出售、Code 不含 API、严格不退款 |
 | ⚠️ **避坑** | [**OpenKodo**](./docs/coding-plans.md#34-openkodoopenkododev-避坑观察恢复评分-42--21) | **42 / 2.1★**<br/><sub>(12/14 恢复中立评分)</sub> | 未公开注册实体<br/><sub>疑似华人团队（`@yunna11` 认领）</sub> | Lite `$4.99` / Go `$9.9` / Pro `$19.9` / Max `$99` / Ultra `$500` | [1214 已纳入套餐](https://x.com/OpenKodo/status/2132642004568051967)；[Max / Ultra 拟停售](https://x.com/OpenKodo/status/2132486061305831505)，官方称现有订户不受影响；⚠️ **风险提示：透明度(`2/18`)与稳定性(`2/13`)极低——`6.2-astra 10×`、`6.3-astra 10.00×`（12/15 实测；12/14 为 `5.24×`）、`sol 5.88×`（存在后台与实扣阴阳账单），`gpt-6-luna 404`，老订户 `12/12` 砍额，注册实体空白** |
@@ -108,7 +109,7 @@ flowchart LR
     Q1 -->|"$8–$15 入门高杠杆"| Low{"⚙️ 核心偏好"}
     Q1 -->|"$19–$30 旗舰 / 团队"| Mid{"🚀 主要需求"}
     Q1 -->|"IDE 原生 / 浏览器全栈"| IDE["💻 Antigravity Pro (71·$19.99) · Bolt Pro (60·$25) · v0 Plus (60·$30)<br/>Puter.js (60·User-Pays) · Copilot · AWS Kiro · Grok Build · Factory (62)"]
-    Q1 -.->|"⚠️ 避坑 / 慎入"| WarnBox["⚠️ OpenKodo(42·阴阳账单/限额) · ⚠️ Charm(33) · DeepAI(50) · FreeBuff(54)<br/>⚠️ TRAE Intl(58·涨至$20/训练) · 🟡 Flowith(61·口径冲突)"]
+    Q1 -.->|"⚠️ 避坑 / 慎入"| WarnBox["⚠️ OpenKodo(42·阴阳账单/限额) · ⚠️ Charm(33) · DeepAI(50) · FreeBuff(54)<br/>⚠️ FreeMilk(55·商业授权训练) · TRAE Intl(58·涨至$20/训练) · 🟡 Flowith(61)"]
 
     Low -->|"20×杠杆 + 矩阵全公开 + 免费试点"| OC["🥇 OpenCode Go · 89/4.5★ ($10)"]
     Low -->|"12×–22×杠杆 + 不限人数"| OD["🥈 OpenDesign Go · 82/4.1★ ($10)"]

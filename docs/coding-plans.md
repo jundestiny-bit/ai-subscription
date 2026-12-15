@@ -318,6 +318,19 @@
 
 ---
 
+### 3.6 FreeMilk（freemilk.ai）—「⚠️ 避坑：无 ZDR + 默认商业授权训练 + 可构成数据出售 + 广告追踪」（`55 / 2.8★`）
+
+> [!CAUTION]
+> **⚠️ `2026-12-15` 隐私政策与服务条款实查（`55 / 2.8★` · 列入避坑专区）**：`Milq Inc.` 运营的免费移动端（iOS/Mac）AI 编程 Agent（App Store `id6767423666`），以 `$0` 广告赞助与 `00:00 UTC` 日刷额度（含 Opus 5.5、DeepSeek V4.1 Flash、GLM 等，支持自带 OpenAI 订阅）为卖点，但 [Terms of Service](https://www.freemilk.ai/terms) 与 [Privacy Policy](https://www.freemilk.ai/privacy-policy) 包含重度数据变现与训练条款——**严禁传入任何商业代码、密钥或闭源项目**。
+
+- **⚠️ `12/15` 实查四大隐私与风控雷区**：
+  1. **Coding Sessions 默认对外商业授权训练**：Terms 明文约定可将编码会话向第三方合作伙伴商业授权用于评估、开发和训练 AI 模型，且允许上游模型商保留并用于训练（*"lets model providers keep and use the requests"*）。
+  2. **可构成数据“出售/共享（Sale）”且 Opt-out 不溯及既往**：Privacy Policy 明确写明在适用法律下该授权可构成个人信息的出售或共享；即便后续选择退出（Opt-out），**此前已授权的 Coding Sessions 与已训练模型不受影响**。
+  3. **广告追踪与上下文广告**：网站内嵌 `trygravity.ai`（`gr-pix.js`）广告像素，并明文向广告合作方提供相关上下文用于投放广告。
+  4. **高阶模型耗额黑箱且无外部 API**：`Thirsty models`（如 Opus 5.5）消耗每日额度极快但未公开倍率表；仅限 iOS/Mac 客户端内使用，不提供外部通用 CLI API Key。
+
+---
+
 ## 四、海外新兴高性价比 Coding / Agent 订阅（4 家在售 + Chutes 停售归档）
 
 > **复核 2026-12-08（官方隐私与计费条款深挖更新）**：本节追踪海外开发者社区高频使用的 4 家在售开源/无速限方案（**Synthetic / Kilo Pass / Ollama Cloud / NanoGPT Pro**）；原 **Chutes.ai** 已全面停售月付订阅制，以下保留停售归档说明。
