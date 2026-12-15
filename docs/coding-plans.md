@@ -1,6 +1,6 @@
 <div align="center">
 
-# 💎 第三方订阅制 Coding Plan 详表（29 家在售 + 避坑/停售归档）
+# 💎 第三方订阅制 Coding Plan 详表（30 家在售 + 避坑/停售归档）
 
 [![Last Reviewed](https://img.shields.io/badge/数据复核-2026--12--15-2563eb?style=for-the-badge)](../changelog.md#2026-12-15-复核)
 [![Scope](https://img.shields.io/badge/分类-高性价比主推%20vs%20避坑警示-ea580c?style=for-the-badge)](#三-避坑--缩水--低性价比警示专区)
@@ -17,13 +17,13 @@
 <details>
 <summary><b>🔎 展开查看：计量口径、OpenKodo 03:05Z 差异与评分说明</b></summary>
 
-- 本页「订阅制」指按月/年付费换取固定额度池（美元 / credits / 小时），区别于按 token 后付费。外部星级（\*）来自 [AIPlanHub](https://github.com/HsMirage/AIPlanHub)，综合得分按本库 [6 维度评分体系](../README.md#-轨道一海外-29-家在售-coding-plan-2-家停售清零避坑) 独立评定。
+- 本页「订阅制」指按月/年付费换取固定额度池（美元 / credits / 小时），区别于按 token 后付费。外部星级（\*）来自 [AIPlanHub](https://github.com/HsMirage/AIPlanHub)，综合得分按本库 [6 维度评分体系](../README.md#-轨道一海外-30-家在售-coding-plan-2-家停售清零避坑) 独立评定。
 - **OpenKodo 03:05Z 口径差异**：`ai_event` 于 `12/03 02:44Z/03:05Z` 读取接口为 `32` 款（14 chat + 18 video），官网 `/models` 为 `36` 行（官网多出 `glm-5.2` 与 3 款 `MiniMax`），仅记录差异不推断下线；`Max $99` 仅官网列出。
 - **OpenDesign Go 窗口**：受 `5h` 与 `7d` 双窗口限制（Flash 1214 `$10/5h`·`$30/7d`；Flash Eco `$18/5h`·`$55/7d`），站内与 API 共用额度。
 
 </details>
 
-![29+2 家 Coding Plan 6 维度评分与价格象限](../assets/coding-plan-scores.svg)
+![30+2 家 Coding Plan 6 维度评分与价格象限](../assets/coding-plan-scores.svg)
 
 ---
 
@@ -414,7 +414,7 @@
 
 ---
 
-## 七、海外 IDE / Agent / 多模型扩展订阅（16 家并入轨道一）
+## 七、海外 IDE / Agent / 多模型扩展订阅（17 家并入轨道一）
 
 > 按海外 6 维体系评判（未核实字段均标注「待核」）。已排除：**GitHub Models**（2026-07-30 退役并入 Copilot/Foundry）、**Roo Code Ext**（2026-05-15 退役，Roomote `$49+`）、**Supermaven**（2025-11 退役）、**OpenHands Cloud / Cerebras Code / SiliconCloud / Traycer AI**（纯 PAYG 为主）、**Perplexity Pro/Max**（API 独立按量）、**Requesty / Portkey / Helicone / Glama**（网关附加费 + PAYG）、**Lovable**（非开发者编程杠杆低）、**Blackbox AI**（额度口径不透明）、**Replit / Devin**（高客单云环境/ACU）。
 
@@ -436,3 +436,4 @@
 | **[Puter.js](https://developer.puter.com)** | **60 / 3.0★**<br/>*(C 级)* | `Puter Technologies Inc.`（海外开源前端云） | **`$0`（开发者零账单）**（User-Pays 模式由终端用户承担推理） | JS/Node SDK 接入 70+ 厂商 / 400+ 模型 | ✅ 开发者免 API Key 账单；❌ 无独立 CLI API Key，偏 Web 应用集成 |
 | **[Bolt.new](https://bolt.new/pricing)** | **60 / 3.0★**<br/>*(C 级)* | `StackBlitz, Inc.`（美国实体） | **Free `$0`**（`1M tokens/月`·`300K/日`）；**Pro `$25/月`**（`10M/月`）；Teams `$30/人·月` | 浏览器 WebContainers 全栈建站（Claude/前沿编码模型） | ✅ 免费 `1M/月` 快速原型；❌ 仅限浏览器全栈，无本地 CLI API |
 | **[v0 by Vercel](https://v0.dev/pricing)** | **60 / 3.0★**<br/>*(C 级)* | `Vercel Inc.`（美国云大厂；Business 含训练排除） | **Free `$0`**（7 msgs/日）；**Plus `$30/人·月`**（`$30` `1×` 池 + 每日 `$2` 登录额）；Business `$100/人·月` | 垂直前端 UI / Next.js 全栈生成 | ✅ 每日登录赠额+Biz 默认不训练；❌ 垂直场景限流，非通用编码池 |
+| **[ClinePass](https://cline.bot/cline-pass)** | **72 / 3.6★**<br/>*(B- 级)* | `Cline Bot Inc.`（美国实体；全上游统一 ZDR `🔍 待核`） | **`$9.99/月`**（另收手续费；5h / 周 / 月滚动窗口，超额可切按量） | GLM 5.3/5.2、Kimi K3/K2.7、DS V4 Pro/Flash、MiniMax M3、MiMo、Qwen | ✅ `$9.99` 开源多模型捆绑 + 可导出 OpenAI 兼容 Key；❌ 精确倍率表与统一 ZDR `🔍 待核`，暂未含 GLM-5.4 / M4 |
