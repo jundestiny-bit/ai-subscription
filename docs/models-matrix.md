@@ -3,7 +3,7 @@
 ![Snapshot](https://img.shields.io/badge/数据复核-2026--12--15-blue?style=flat-square)
 ![Coverage](https://img.shields.io/badge/对照平台-6%20大主流-10b981?style=flat-square)
 
-> **快速跳转**：[↩ 返回首页](../README.md) · [💎 套餐详表](./coding-plans.md) · [🔥 热门模型跨平台横向对照](#-热门模型跨-6-家平台横向对照表) · [1. OpenCode Go (30款)](#1-opencode-go30-款实采目录全量额度矩阵) · [2. CodingPass (28款)](#2-codingpass28-款全量额度与-5h-上限表) · [3. Atlas Cloud (17款)](#3-atlas-cloud17-款纯开源全量-token-倍率表) · [4. OpenDesign (14 Coding + 22 旗舰)](#4-opendesign14-款-coding--22-款旗舰分档额度表) · [5. OpenKodo (12/15 接口 47款 · 🚫 不推荐)](../openkodo-models.md) · [6. Ollama Cloud (26款)](#6-ollama-cloud26-款云端模型全量单价表含-off-peak-半价)
+> **快速跳转**：[↩ 返回首页](../README.md) · [💎 套餐详表](./coding-plans.md) · [🔥 热门模型横向对照](#-热门模型跨-6-家平台横向对照表) · [🔍 DS 4.1 Flash 版本矩阵](#-deepseek-v41-flash-版本快照1017-vs-1214与部署精度专项对照2026-12-15) · [1. OpenCode Go (30款)](#1-opencode-go30-款实采目录全量额度矩阵) · [2. CodingPass (28款)](#2-codingpass28-款全量额度与-5h-上限表) · [3. Atlas Cloud (17款)](#3-atlas-cloud17-款纯开源全量-token-倍率表) · [4. OpenDesign (14+22款)](#4-opendesign14-款-coding--22-款旗舰分档额度表) · [5. OpenKodo (47款 · ⚠️ 42)](../openkodo-models.md) · [6. Ollama Cloud (26款)](#6-ollama-cloud26-款云端模型全量单价表含-off-peak-半价)
 
 > [!NOTE]
 > 本页于 **2026-12-15** 定向复核 `1214` 版本与权益；各平台全量表保留原采集日期。OpenKodo [公开目录](https://openkodo.ai/models)为 `39` 款，与 [12/15 10:35 接口快照](../openkodo-models.md)的 `47` 款口径不同，不推断下架数量。

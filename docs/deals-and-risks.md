@@ -11,8 +11,8 @@
 
 > [!IMPORTANT]
 > **12 月窗口与风控速报（截至 2026-12-15）**
-> - ⚠️ **避坑与计费陷阱**：`12/13` 校准权重后 `OpenCode Go (89·S级)` 领跑、`OpenDesign (82)`、`Atlas (80) = CodingPass (80)`；**CommandCode（`72` B-级）**Terms 只保 `1:1`/不结转；**TRAE Intl（`58`）/ FreeBuff（`54`）/ DeepAI（`50`）/ Charm Hyper（`33`）/ OpenKodo（🚫 Max / Ultra 拟停售，`1214` 已入套餐）**入避坑；**Chutes.ai** 停月付订阅。**新增计费提示**：`GPT-6.3 Astra` 在 **GitHub Copilot** 按原厂标价 usage-based 计费、在 **Grok Build** 扣第三方预付点数/`Other Models` 池（不计入基础订阅池）。
-> - 🟢 **近期节点**：**`12/13` 已到期** Qoder 国际 M4 免费池（期后倍率待核）、OpenKodo `subq-savant-1.4` 限免（已下线接口）、Atlas Cloud `Seed Audio 1.5` 70% off · `12/13 08:00` CommandCode SubQ 限免已截止 · **`12/14`** GitHub Copilot 计划退役 6 款模型 · `12/15 12:00` 腾讯云折抵 · `12/18 20:00` Kimi Code 两个旧别名下线 · `12/24 00:00` 腾讯 QClaw 停服（可迁移 WorkBuddy 领 `1,000` 积分）· `12/25` CodingPass 早鸟截止。
+> - ⚠️ **避坑与计费提示**：`OpenCode Go (89·S)` 领跑、`OpenDesign (82)`、`Atlas (80) = CodingPass (80)`；**CommandCode (`72`)** Terms 只保 `1:1`/不结转；**TRAE Intl (`58`) / FreeMilk (`55`) / FreeBuff (`54`) / DeepAI (`50`) / OpenKodo (`42`·Max/Ultra 拟停售) / Charm Hyper (`33`)** 入避坑；`GPT-6.3 Astra` 在 **Copilot** 按原厂标价计费、在 **Grok Build** 扣 `Other Models` 预付点数池。
+> - 🟢 **近期窗口**：**`12/15 12:00`（已结束）** 腾讯云个人折抵恢复原价 · `12/18 20:00` Kimi 旧别名下线 · `12/24` 腾讯 QClaw 停服（可迁移 WorkBuddy 领 `1,000` 积分）· `12/25` CodingPass 早鸟截止（`12/26` 新购 Go/Plus 涨价）。
 
 <details>
 <summary><b>🔎 展开查看：已过期窗口归档与风控核验边界</b></summary>
@@ -22,7 +22,7 @@
 
 </details>
 
-![12 家 Coding Plan 6 维度评分与价格象限](../assets/coding-plan-scores.svg)
+![29+2 家 Coding Plan 6 维度评分与价格象限](../assets/coding-plan-scores.svg)
 
 ---
 
@@ -41,7 +41,7 @@
 | **12/14 起（分批）** | **ChatGPT / Codex** | [发布说明](https://help.openai.com/en/articles/6825453-chatgpt-release-notes)与[共享额度规则](https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-shared-usage-limits)：已切换的工作区内，高推理聊天与 Codex 共用额度，Instant 文字聊天不扣。Plus / Business Standard 须同时有 `5h` 和周余量，Pro / Business Premium 仅周窗口；`5h` 重置不补周额 |
 | **12/14 22:41（北京）** | **OpenKodo · Max / Ultra** | [官方拟停售两档](https://x.com/OpenKodo/status/2132486061305831505)，称现有订户不受影响；具体日期及续订细则未公布，仍显示标价不等于可新购 |
 | **12/15 09:00（北京）** | **OpenKodo · Flash 1214** | 从[仅钱包](https://x.com/OpenKodo/status/2132540763829657913)改为[全套餐可用](https://x.com/OpenKodo/status/2132642004568051967)。公告只列 Lite / Go / Pro `$40 / $100 / $250`，不推算 Max / Ultra 单模型上限 |
-| **12/15 12:00（北京）** | **腾讯云个人 Token Plan** | [指定模型积分折扣](https://cloud.tencent.com/document/product/1823/140042)结束，跨活动期按请求发起时间判断：通用/Hy 版 Hy4 5 折、Hy4 Flash 8.8 折；通用版托管 1017 3 折等（[原厂直供 `1214`](https://cloud.tencent.com/document/product/1823/130051) 不适用该 3 折） |
+| **12/15 12:00（北京·已到期）** | **腾讯云个人 Token Plan** | [指定模型积分折扣](https://cloud.tencent.com/document/product/1823/140042)已按期结束并恢复标准积分价，跨活动期按请求发起时间判断（[原厂直供 `1214`](https://cloud.tencent.com/document/product/1823/130051) 不适用该 3 折） |
 | **12/15（时刻 / 时区未公布）** | **CommandCode Provider API · Ember** | [官方文档](https://commandcode.ai/docs/provider)：Muse Ember 1.1 免费路由不扣点数、无每日请求上限；不等于不限速 |
 | **12/15（时刻 / 时区未公布）** | **OpenKodo · GPT-6.3 Astra** | [套餐页](https://openkodo.ai/pricing)及[活动公告](https://x.com/OpenKodo/status/2131745336968561129)：输入 / 输出每百万 `$4 / $20`。[计费页](https://openkodo.ai/docs/billing)标明 Max / Ultra 可锁当期半价。原公告中已付费 Max 自动享至当期结束、每月最多原价 `$250` 的规则不外推至 Ultra。Go 权限[待核](../openkodo-models.md) |
 | **12/16（时刻 / 时区未公布）** | **OpenKodo · Ember** | [公开目录](https://openkodo.ai/models)将 Muse Ember 1.1 标为限时免费；[官方回复](https://x.com/OpenKodo/status/2132038351289201058)确认目前免费，积分制仍在设计，未公布费率或启用日；不代表不限速 |
