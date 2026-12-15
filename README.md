@@ -17,7 +17,7 @@
 > - 🌍 **海外 Top 5（29+2 家）**：`OpenCode Go (89·S)` 领跑 > `OpenDesign (82·A)` > `Atlas Cloud (80)` = `CodingPass (80)` > `Qoder Intl (79)`；**OpenKodo（`42 / 2.1★` · `47` 款）**今晨新上 `DS Flash 1214`，`gpt-6.3-astra` 涨回 `10.00×`；新增 **FreeMilk（`55·⚠️ 避坑`）**。
 > - 🇨🇳 **国内 Top 5（19 家）**：`智谱 GLM (85)` > `阿里云百炼 (84)` = `小米 MiMo (84)` > `华为云码道 (82)` > `腾讯云 (79)` = `阶跃 Step (79)`；**MiniMax M Plan (78)** 真倍率领先新晋各家。
 > - 🟢 **今日到期与窗口**：**`12/15 12:00`（北京）腾讯云个人积分折抵活动已结束**（恢复原价）；`12/18` Kimi 旧别名下线 & 百炼调整 DS 闲时；`12/24` QClaw 停服；`12/25` CodingPass 早鸟截止，`12/26` 起仅新购 Go / Plus 涨价。
-> - 🧬 **DS V4.1 Flash（`1017` vs `1214` · 12/15 全仓核对）**：海外 **OpenCode Go**、**OpenDesign（官方直连无量化）**、**Zro·MoonMath（自建 FP8）**、**Ollama（云端精度待核）**、**Synthetic (Beta)**、**Kilo Pass (目录)**、**NanoGPT**、**OpenKodo**、**FreeMilk（⚠️ 避坑）** 及国内 **百炼 / 腾讯原厂直供 / PPIO / 七牛云 / 魔搭** 已上线 **`1214`**；CodingPass / Atlas / dl.new / 天翼云 / 火山 / 华为MaaS / 千帆 / FreeBuff (`Q8_0`) 仍标 `1017`（未标日期 ID 后端待实测），MiniMax（`DeepInfer` 自建全精度）版本未标，详见 [models-matrix.md](./docs/models-matrix.md#-deepseek-v41-flash-版本快照1017-vs-1214与部署精度专项对照2026-12-15)。
+> - 🧬 **DS V4.1 Flash（`1017` vs `1214`）**：海外 **9 家**（OpenCode Go / OpenDesign 无量化直连 / Zro·MoonMath / Ollama / Synthetic Beta / Kilo 目录 / NanoGPT / OpenKodo / FreeMilk ⚠️）与国内 **5 家**（百炼 / 腾讯原厂直供 / PPIO / 七牛 / 魔搭）已上 **`1214`**；其余多标 `1017` 或未标，全量对照见 [models-matrix.md](./docs/models-matrix.md#-deepseek-v41-flash-版本快照1017-vs-1214与部署精度专项对照2026-12-15)。
 
 ---
 
@@ -34,9 +34,9 @@
 
 ---
 
-## 🌍 轨道一：海外 28 家在售 Coding Plan（+ 2 家停售/清零避坑）
+## 🌍 轨道一：海外 29 家在售 Coding Plan（+ 2 家停售/清零避坑）
 
-![28 家 Coding Plan 6 维度评分与价格象限](./assets/coding-plan-scores.svg)
+![29+2 家 Coding Plan 6 维度评分与价格象限](./assets/coding-plan-scores.svg)
 
 <details>
 <summary><b>📐 展开查看：海外 6 维度客观评分体系（满分 100 分，折算 1★–5★）</b></summary>
@@ -226,7 +226,7 @@ flowchart LR
 
 | 文档 | 内容说明 | 适合场景 |
 | :--- | :--- | :--- |
-| **[docs/coding-plans.md](./docs/coding-plans.md)** | **海外 28 家在售 Coding Plan + 避坑/停售全量详表** | 查海外具体档位价格、5h/周/月上限、暗倍率预警、隐私条款陷阱与黑箱避坑 |
+| **[docs/coding-plans.md](./docs/coding-plans.md)** | **海外 29 家在售 Coding Plan + 避坑/停售全量详表** | 查海外具体档位价格、5h/周/月上限、暗倍率预警、隐私条款陷阱与黑箱避坑 |
 | **[docs/ide-and-domestic.md](./docs/ide-and-domestic.md)** | **🇨🇳 国内 19 家独立 6 维体系 + 三层模型限制 + 国际 IDE 工具** | 查智谱 / 百炼 / 小米 MiMo / 华为云码道 / 天翼云 / 联通云 / 腾讯 / 阶跃 / Kimi / MiniMax / 火山 / PPIO / 七牛 / 魔搭 / 摩尔线程 / 百度 / 商汤 / 讯飞 / 华为 MaaS |
 | **[docs/models-matrix.md](./docs/models-matrix.md)** | **海外主流 6 家全量模型价目与热门模型横向对照** | 一页对比 OpenDesign / OpenCode Go / CodingPass / Atlas Cloud / OpenKodo / Ollama Cloud 模型额度与倍率 |
 | **[docs/deals-and-risks.md](./docs/deals-and-risks.md)** | **活动时间线 · 选型矩阵 · 话术避坑 · 待核清单 · 历史缩水记录** | 盯紧截止日期、年付前查平台缩水黑历史、识别虚假黑五话术 |

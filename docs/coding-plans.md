@@ -1,6 +1,6 @@
 <div align="center">
 
-# 💎 第三方订阅制 Coding Plan 详表（22 家在售 + 避坑/停售归档）
+# 💎 第三方订阅制 Coding Plan 详表（29 家在售 + 避坑/停售归档）
 
 [![Last Reviewed](https://img.shields.io/badge/数据复核-2026--12--15-2563eb?style=for-the-badge)](../changelog.md#2026-12-15-复核)
 [![Scope](https://img.shields.io/badge/分类-高性价比主推%20vs%20避坑警示-ea580c?style=for-the-badge)](#三-避坑--缩水--低性价比警示专区)
@@ -10,20 +10,20 @@
 </div>
 
 > [!IMPORTANT]
-> **12/13 校准权重速报**（杠杆 35 + 生态含新模型试用 12；完整变更见 [changelog.md](../changelog.md#2026-12-13-复核)）
-> - **第一梯队排序（S 级领跑）**：`OpenCode Go (89·S级)` > `OpenDesign (82·A级)` > `Atlas Cloud (80)` = `CodingPass (80)` > `Qoder Intl (79)` > `Ollama Cloud (78)` = `Kilo Pass (78)` > `Synthetic (77)` > `Abacus.AI (76)` > `NanoGPT Pro (74)` > `Zed Pro (73)` > `CommandCode (72·高杠杆/条款警示)` = `Augment Code (72)`。
-> - **12/13 审计修正要点**：OpenDesign 新增 `Go Ultra` 与首年续费原价说明（Coding 15 款）；Atlas Cloud 官网已逐模型列明 Cache 读写倍率；NanoGPT `2×` 模型增至 `18` 款；Charm Hyper Free 档已下线且 Shred 档用于训练。
+> **12/15 校准速报**（杠杆 35 + 生态含新模型试用 12；完整变更见 [changelog.md](../changelog.md#2026-12-15-复核)）
+> - **第一梯队（S/A/B+ 领跑）**：`OpenCode Go (89·S)` > `OpenDesign (82·A)` > `Atlas Cloud (80)` = `CodingPass (80)` > `Qoder Intl (79)` > `Ollama Cloud (78)` = `Kilo Pass (78)` > `Synthetic (77)` > `Abacus.AI (76)` > `NanoGPT Pro (74)` > `Zed Pro (73)` > `CommandCode (72)` = `Augment (72)` > `Antigravity (71)` = `NVIDIA NIM (71)`。
+> - **近期避坑与变动**：**OpenKodo（`42 / 2.1★`）** `12/15` 新增 `DS Flash 1214`（共 `47` 款），`gpt-6.3-astra` 涨回 `10.00×`；新增 **FreeMilk（`55·⚠️ 避坑`）**（默认商业授权训练 + 广告追踪）；**Charm Hyper** Free 档已下线。
 
 <details>
 <summary><b>🔎 展开查看：计量口径、OpenKodo 03:05Z 差异与评分说明</b></summary>
 
-- 本页「订阅制」指按月/年付费换取固定额度池（美元 / credits / 小时），区别于按 token 后付费。外部星级（\*）来自 [AIPlanHub](https://github.com/HsMirage/AIPlanHub)，综合得分按本库 [6 维度评分体系](../README.md#-轨道一海外-12-家在售-coding-plan-2-家停售清零避坑) 独立评定。
+- 本页「订阅制」指按月/年付费换取固定额度池（美元 / credits / 小时），区别于按 token 后付费。外部星级（\*）来自 [AIPlanHub](https://github.com/HsMirage/AIPlanHub)，综合得分按本库 [6 维度评分体系](../README.md#-轨道一海外-29-家在售-coding-plan-2-家停售清零避坑) 独立评定。
 - **OpenKodo 03:05Z 口径差异**：`ai_event` 于 `12/03 02:44Z/03:05Z` 读取接口为 `32` 款（14 chat + 18 video），官网 `/models` 为 `36` 行（官网多出 `glm-5.2` 与 3 款 `MiniMax`），仅记录差异不推断下线；`Max $99` 仅官网列出。
 - **OpenDesign Go 窗口**：受 `5h` 与 `7d` 双窗口限制（Flash 1214 `$10/5h`·`$30/7d`；Flash Eco `$18/5h`·`$55/7d`），站内与 API 共用额度。
 
 </details>
 
-![14 家 Coding Plan 6 维度评分与价格象限](../assets/coding-plan-scores.svg)
+![29+2 家 Coding Plan 6 维度评分与价格象限](../assets/coding-plan-scores.svg)
 
 ---
 
