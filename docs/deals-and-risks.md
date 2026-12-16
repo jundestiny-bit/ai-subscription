@@ -22,7 +22,7 @@
 
 </details>
 
-![39+2 家 Coding Plan 6 维度评分与价格象限](../assets/coding-plan-scores.svg)
+![40+2 家 Coding Plan 6 维度评分与价格象限](../assets/coding-plan-scores.svg)
 
 ---
 

@@ -1,6 +1,6 @@
 <div align="center">
 
-# 💎 第三方订阅制 Coding Plan 详表（39 家在售 + 避坑/停售归档）
+# 💎 第三方订阅制 Coding Plan 详表（40 家在售 + 避坑/停售归档）
 
 [![Last Reviewed](https://img.shields.io/badge/数据复核-2026--12--16-2563eb?style=for-the-badge)](../changelog.md#2026-12-16-复核)
 [![Scope](https://img.shields.io/badge/分类-高性价比主推%20vs%20避坑警示-ea580c?style=for-the-badge)](#三-避坑--缩水--低性价比警示专区)
@@ -17,13 +17,13 @@
 <details>
 <summary><b>🔎 展开查看：计量口径、OpenKodo 03:05Z 差异与评分说明</b></summary>
 
-- 本页「订阅制」指按月/年付费换取固定额度池（美元 / credits / 小时），区别于按 token 后付费。外部星级（\*）来自 [AIPlanHub](https://github.com/HsMirage/AIPlanHub)，综合得分按本库 [6 维度评分体系](../README.md#-轨道一海外-39-家在售-coding-plan-2-家停售清零避坑) 独立评定。
+- 本页「订阅制」指按月/年付费换取固定额度池（美元 / credits / 小时），区别于按 token 后付费。外部星级（\*）来自 [AIPlanHub](https://github.com/HsMirage/AIPlanHub)，综合得分按本库 [6 维度评分体系](../README.md#-轨道一海外-40-家在售-coding-plan-2-家停售清零避坑) 独立评定。
 - **OpenKodo 03:05Z 口径差异**：`ai_event` 于 `12/03 02:44Z/03:05Z` 读取接口为 `32` 款（14 chat + 18 video），官网 `/models` 为 `36` 行（官网多出 `glm-5.2` 与 3 款 `MiniMax`），仅记录差异不推断下线；`Max $99` 仅官网列出。
 - **OpenDesign Go 窗口**：受 `5h` 与 `7d` 双窗口限制（Flash 1214 `$10/5h`·`$30/7d`；Flash Eco `$18/5h`·`$55/7d`），站内与 API 共用额度。
 
 </details>
 
-![39+2 家 Coding Plan 6 维度评分与价格象限](../assets/coding-plan-scores.svg)
+![40+2 家 Coding Plan 6 维度评分与价格象限](../assets/coding-plan-scores.svg)
 
 ---
 
@@ -450,14 +450,15 @@
 
 ---
 
+<a id="七海外-ide--agent--多模型扩展订阅27-家并入轨道一"></a>
 <a id="七海外-ide--agent--多模型扩展订阅26-家并入轨道一"></a>
 <a id="七海外-ide--agent--多模型扩展订阅24-家并入轨道一"></a>
 <a id="七海外-ide--agent--多模型扩展订阅16-家并入轨道一"></a>
 <a id="七海外-ide--agent--多模型扩展订阅10-家并入轨道一--2026-12-13"></a>
 
-## 七、海外 IDE / Agent / 多模型扩展订阅（26 家并入轨道一）
+## 七、海外 IDE / Agent / 多模型扩展订阅（27 家并入轨道一）
 
-> 按海外 6 维体系评判（未核实字段均标注「待核」）。已排除：**GitHub Models**（2026-07-30 退役并入 Copilot/Foundry）、**Roo Code Ext**（2026-05-15 退役，Roomote `$49+`）、**Supermaven**（2025-11 退役）、**OpenHands Cloud / Cerebras Code / SiliconCloud / Traycer AI**（纯 PAYG 为主）、**Perplexity Pro/Max**（API 独立按量）、**Requesty / Portkey / Helicone / Glama**（网关附加费 + PAYG）、**Lovable**（非开发者编程杠杆低）、**Blackbox AI**（额度口径不透明）、**Replit / Devin**（高客单云环境/ACU）。
+> 按海外 6 维体系评判（未核实字段均标注「待核」）。已排除：**GitHub Models**（2026-07-30 退役并入 Copilot/Foundry）、**Roo Code Ext**（2026-05-15 退役，Roomote `$49+`）、**Supermaven**（2025-11 退役）、**OpenHands Cloud / Cerebras Code / SiliconCloud / Traycer AI**（纯 PAYG 为主）、**Perplexity Pro/Max**（API 独立按量）、**Requesty / Portkey / Helicone / Glama**（网关附加费 + PAYG）、**Featherless**（`$25` Chat 严禁编码 Agent，Developer `$50+` 为纯按量）、**Awan LLM**（仅 Llama 3/3.1 8B–70B）、**Lovable**（非开发者编程杠杆低）、**Blackbox AI**（额度口径不透明）、**Replit / Devin**（高客单云环境/ACU）。
 
 | 平台 | 6 维初评 | 主体与 ZDR 合规 | 各档价格与额度机制 | 核心模型与兼容 | 优缺点与避坑提示 |
 | :--- | :---: | :--- | :--- | :--- | :--- |
@@ -487,3 +488,4 @@
 | **[UplinkSwitch](https://uplinkswitch.ai/#pricing)** | **66 / 3.3★**<br/>*(C+ 级)* | `UplinkSwitch`（默认 ZDR 不存提示/响应；Opt-in Replay / 24h 缓存 / 30d 媒体除外；另含 iPhone App Store 月度订阅） | **Plus `$10→$20`** / **Pro `$25→$50`** / **Max `$100→$200`** / **Ultra `$250→$500`**（[直达购买 `/console/billing?buy=plus`](https://uplinkswitch.ai/console/billing?buy=plus)）；按量 `$3` 起；月度余量不结转 | 540 款模型 / 39 厂商（OpenAI / Anthropic / Gemini 兼容端点） | ✅ `2×` 月包+540 模型+默认 ZDR；⚠️ **中文 `/zh` 隐藏 `Monthly plans` 折叠入口且 `/zh/prepaid-llm-api` 矛盾称「没有订阅」**、银行卡默认勾自动充值 |
 | **[Standard Compute](https://standardcompute.com/pricing)** | **73 / 3.7★**<br/>*(B 级·EU 合规网关)* | `Standard Compute AS`（挪威奥斯陆 Org `938 498 806`；[隐私/ZDR页](https://standardcompute.com/data-privacy)：内存 ZDR 不存正文不训练、EU GDPR、可选 EU/US 推理规则） | Economy **`$39/月`** / Standard `$89` / Pro `$249`（`$0.25` 免卡试用；7 天首购按未用退款；Enterprise 平台 `$0`）；**0% 附加费，无 5h/周窗** | 覆盖 Claude 5.2 / GPT-6 / Gemini 4 / DS V4.1 Flash (`1017`) / GLM 5.3 / Kimi K3.1 Pro 等（可 pin 模型或智能路由） | ✅ 挪威实体+EU 合规+ZDR 强、无 5h/周暗限；❌ **本质为 `1×` 算力预算**，靠智能路由切开源省钱（锁定旗舰无高倍池） |
 | **[Canopy Wave](https://canopywave.com/pricing)** | **68 / 3.4★**<br/>*(C+ 级·无限降速)* | `Canopy Wave`（与 SAIHEAT 推进合并；**双 SOC 2 Type I & II + 冰岛/加拿大推理 + ZDR**） | **Unlimited* 50M `$15.99/月`** / 200M `$59.99` / 500M `$159.99`（超高速额后无限低速）；**Coding Plan Pro `$30/月`** | Unlimited 仅 **`Kimi K2.6` & `MiniMax M3`**；Coding Plan 含 `GLM-5.2 / Kimi K2.6 / MiniMax M3`（OpenAI 兼容） | ✅ `$15.99` 不断流无限低速+双 SOC 2 ZDR；❌ **包月池锁死旧代 2–3 款模型**（未含自家 `1214` / `K3.1 Pro` / `GLM-5.3`），降速并发未量化 |
+| **[DevPass (LLM Gateway)](https://devpass.llmgateway.io/pricing)** | **71 / 3.6★**<br/>*(B- 级·`2×`结转)* | `Polar Lights LLC`（美国特拉华；默认仅存元数据，Responses API 留 30d/滥用标记 90d；可选 `eu.llmgateway.io` EU 端点 + `No AI training`） | **Lite `$29/月`**（`$58`，日 `8%`/周旗舰 `10%`）/ **Pro `$79`**（`$158`，日 `9%`/周 `12%`）/ **Max `$179`**（`$358`，日 `10%`/周 `15%`）；**未使用额度最多结转 50%**；14 天 `<10%` 自助退款 | `140+` 编码模型（Claude / GPT / Gemini / GLM / Qwen / Kimi 等）；OpenAI & Anthropic 兼容（Claude Code / Codex / OpenCode / Cline 等） | ✅ `2×` 真实刊例杠杆+50% 结转+14 天自助退款；❌ **限白名单编码工具**（禁自有应用/非编码）、旗舰周上限 `10–15%`（`10/15` 曾从 `3×` 缩水至 `2×`） |
