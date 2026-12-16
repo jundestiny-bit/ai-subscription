@@ -131,4 +131,6 @@
 | **Bolt.new / v0** | **Bolt Free `$0`**（`1M tokens/月`·`300K/日`）；**v0 Free `$0`**（`7 msgs/日`） | 仅限浏览器端全栈生成 |
 | **魔搭 ModelScope / 商汤日日新** | **魔搭 `¥0`**（日登录 `200` 魔粒 + 绑定阿里云 `+50/日`）；**商汤公测 `¥0/月`**（限 `6.8 Flash/U1.6 Lite`） | 魔搭调用留存与商用边界 `🔍 待核` |
 | **摩尔线程 AI Coding Plan** | **Free Trial `¥0`**（30 天体验、每日限 100 名，当前扩容中） | 仅支持 `GLM-4.7` |
+| **Perch AI Free** | **`$0`（Starter `20,000 PT/月` + 无限 BYOK）** | 免费档限 `Laguna S 2.1` / `DS V4.1 Flash` / `GLM 5.3 Flash`；⚠️ Starter 默认开启模型训练需手动关闭，且无外部 API |
+| **Cindy Free** | **`$0`（`Apache-2.0` 开源桌面端 · 纯本地 BYOK）** | 上海心动公司（`02400.HK`）出品，原生集成微信/飞书/钉钉；Free 档仅本地直连自有 Key，托管月付为 `1:1`（8 折月卡） |
 | **OpenKodo** | 🚫 **明确不推荐购买**（无常设免费档；[公开接口](https://api.openkodo.dev/api/public/plans)已将 Ember 1.1 标为仅钱包） | `12/16` 套餐与模型上限见 [openkodo-models.md](../openkodo-models.md)；旧实测 `0 micros` 不代表当前免费 |
