@@ -12,14 +12,14 @@
 > [!IMPORTANT]
 > **12/16 校准速报**（杠杆 35 + 生态含新模型试用 12；完整变更见 [changelog.md](../changelog.md#2026-12-16-复核)）
 > - **第一梯队（S/A/B 领跑）**：`OpenCode Go (89·S)` > `OpenDesign (82·A)` > `Atlas Cloud (80)` = `CodingPass (80)` > `Qoder Intl (79)` > `Ollama Cloud (78)` = `Kilo Pass (78)` > `Synthetic (77)` > `Abacus.AI (76)` > `OpenScale (75)` = `Perch AI (75)` > `NanoGPT Pro (74)` > `Zed Pro (73)` > `CommandCode (72)` = `Augment (72)` = `ClinePass (72)` > `Antigravity (71)` = `NVIDIA NIM (71)`。
-> - **近期避坑与变动**：**OpenKodo（`42 / 2.1★`）** Go 月上限涨到 `$120`，7 天上限降至 `$30`，Ember 1.1 改为仅钱包；**CommandCode** 的 `$1` Go 不含 Provider API；**FreeMilk（`55·⚠️ 避坑`）** 默认商业授权训练 + 广告追踪；**Charm Hyper** Free 档已下线。
+> - **近期避坑与变动**：**OpenKodo（`42 / 2.1★`）** Go 月上限 `$120`，5h / 7 天 `$18 / $36`，Ember 1.1 已移出公开接口；**CommandCode** 的 `$1` Go 不含 Provider API；**FreeMilk（`55·⚠️ 避坑`）** 默认商业授权训练 + 广告追踪；**Charm Hyper** Free 档已下线。
 
 <details>
 <summary><b>🔎 展开查看：计量口径、OpenKodo 03:05Z 差异与评分说明</b></summary>
 
 - 本页「订阅制」指按月/年付费换取固定额度池（美元 / credits / 小时），区别于按 token 后付费。外部星级（\*）来自 [AIPlanHub](https://github.com/HsMirage/AIPlanHub)，综合得分按本库 [6 维度评分体系](../README.md#-轨道一海外-40-家在售-coding-plan-2-家停售清零避坑) 独立评定。
 - **OpenKodo 03:05Z 口径差异**：`ai_event` 于 `12/03 02:44Z/03:05Z` 读取接口为 `32` 款（14 chat + 18 video），官网 `/models` 为 `36` 行（官网多出 `glm-5.2` 与 3 款 `MiniMax`），仅记录差异不推断下线；`Max $99` 仅官网列出。
-- **OpenDesign Go 窗口**：受 `5h` 与 `7d` 双窗口限制（Flash 1214 `$10/5h`·`$30/7d`；Flash Eco `$18/5h`·`$55/7d`），站内与 API 共用额度。
+- **OpenDesign Go 窗口**：站内与 API 共用额度，受 `5h` 与 `7d` 双窗口限制。`1214` 的[限时倍率与帮助页旧口径](#21-opendesignopen-designai设计-agent--编码混合-39)分开看。
 
 </details>
 
@@ -29,14 +29,18 @@
 
 ## 二、高性价比主推阵营（7 家）
 
+<a id="21-opendesignopen-designai设计-agent--编码混合-39"></a>
+
 ### 2.1 OpenDesign（open-design.ai）—「设计 Agent + 编码混合」🥈 4.1★
 
 **官网复核 2026-12-14（上线 `Year-End Sale up to 60% off`；`82 / 4.1★`）** ｜ 计量：每月模型用量额度池，Go 同时受 5 小时 / 7 天窗口限制，不结转；以工作空间订阅，**不限成员数、不收席位费**；仅支持升档 / 月转年，不可降档。官方页档位为 Go / **Go Plus** / **Go Pro** / **Go Max** / **Go Ultra**（含 `All 57` 款模型）。
 
-- **Coding Plan 使用窗口**（[官方计费说明](https://open-design.ai/help/billing/#when-do-credit-limits-reset) · [按模型额度](https://go.open-design.ai/) · [定价卡片](https://open-design.ai/pricing/)）：标准 **Flash 1214** / **Flash Eco** 单用时，计费说明写 Go 的 5h 上限分别 `$10 / $18`、7 天 `$30 / $55`、月 `$120 / $220`（`12/16` 官网定价页实时卡片 `1214` 已标 **`$140 / $190`**），Plus 无 5h 窗，7 天 `$40 / $74`。两者按比例共享，首月 `$8 → $220` 仅按 Eco 计算。
+- **Flash 1214 月等效**：[中文定价表](https://open-design.ai/zh/pricing/)列 Go / Plus / Pro / Max **`$140 / $190 / $425 / $710`**，按单用该模型计算。Go 首月 `$8`、原月付 `$10`；`$220` 对应 Eco，不能与标准版相加。
+- **限时谷价**：同一张表另列活动周单用上限 **`$71.43 / $95.24 / $214.29 / $357.14`**。只是同一份额度能用得更多，不加赠、不改变重置时间，也不能用周额乘四估算月额。[倍率表](https://open-design.ai/model-credits/)谷价行列 `0.21×`，但提示仍写 10 月旧活动，不能据此确定本轮起止时间。
+- **文档差异**：[帮助页](https://open-design.ai/help/billing/#when-do-credit-limits-reset)未标 `1214`，仍按标准 `0.5×` 列 Go `$10/5h`、`$30/7d`，Plus `$40/7d`；Eco 分别为 Go `$18/5h`、`$55/7d`，Plus `$74/7d`。Plus 无 5h 窗。新版 `1214` 的 5h 等效与具体账户实扣未核实。
 - **重置与超额**：7 天从订阅激活时起算，站内与 API 共用。Go 触限须等重置；Plus / Pro / Max 先用 Coding 池，耗尽后自动转用剩余旗舰额度（无 5h / 7 天窗口），两池用完即停。转用已含额度不会扣银行卡，付费自动充值须另行授权。
 
-- **12/16 版本核对**：[标准版 `1214`](https://x.com/OpenDesignHQ/status/2132536131841671541) 直连原厂、未量化，按 [Coding Plan 规则](https://open-design.ai/model-credits/)扣除 `0.5×`；[Eco](https://go.open-design.ai/models/deepseek-v4-1-flash-eco/) 按 `0.27×`，模型页列多路由故障切换，不能据此确认固定直连或已升 `1214`。[API 模型页](https://go.open-design.ai/models/deepseek-v4-1-flash-1214/)展示的折扣单价不是套餐倍率，生效时间与实扣未核实。
+- **12/16 版本核对**：[标准版 `1214`](https://x.com/OpenDesignHQ/status/2132536131841671541) 直连原厂、未量化，按 [Coding Plan 规则](https://open-design.ai/model-credits/)所列限时倍率 `0.42×` 扣除；[Eco](https://go.open-design.ai/models/deepseek-v4-1-flash-eco/) 按 `0.27×`，模型页列多路由故障切换，不能据此确认固定直连或已升 `1214`。[API 模型页](https://go.open-design.ai/models/deepseek-v4-1-flash-1214/)展示的折扣单价不是套餐倍率，生效时间与实扣未核实。
 
 | 档位 | 原月付 | 年终首月 | 首年预付（折合/月） | 月额度上限 | 构成 | 并发 |
 | :--- | ---: | ---: | ---: | ---: | :--- | ---: |
@@ -51,11 +55,12 @@
 - **[年终活动](https://open-design.ai/model-credits/)**：活动期内符合条件的新购、升级或续订；升级或月转年替换旧窗口，不叠加。Go / Plus 不享不限量。指定 10 款（含 GLM-5.4、MiniMax M4、Muse Ember 1.1、DeepSeek V4.1 Flash 1214 / Eco）月付 / 年付不限量天数：Pro **7 / 14**，Max **7 / 30**，Ultra 按上表从低到高为 **14 / 90、30 / 180、30 / 365**。Claude / GPT 不在内，Pro / Max 优惠 `10% / 20%`，Ultra 分别优惠 `25% / 30% / 35%`。
 - **[额度规则](https://go.open-design.ai/)**：Ultra 的 Coding 池有 7 天上限、无 5 小时窗口；旗舰池不受这两个窗口限制。两池均为共享用量，不是现金。活动仍受公平使用、并发和规格限制，超规格扣额度；站内优惠不自动延伸至 API、MCP 或 CLI。
 
-**Coding Plan（15 款；另列 1 条历史活动，Go / Plus / Pro / Max）**：
+**Coding Plan（15 款；另列限时谷价与历史活动，Go / Plus / Pro / Max）**：
 
 | 档级 | 代表模型 | 额度（四档） |
 | :--- | :--- | :--- |
-| 主力 | DeepSeek V4.1 Flash 1214 | $120 / $160 / $360 / $600（常规 Go 145,600 次 / 7 天；不含活动加成） |
+| 主力 | DeepSeek V4.1 Flash 1214 | $140 / $190 / $425 / $710（月等效；Go 预估 173,333 次 / 7 天，非保底） |
+| 限时谷价 | 同一款 1214，活动周 | $71.43 / $95.24 / $214.29 / $357.14 每周等效（不叠加） |
 | 次档 | V4 Pro、Kimi K2.7 Code、GLM-5.3 Flash、MiniMax M3.1 Flash、Hunyuan 4 Flash、Hy4 Preview、DS V4 Flash、V4 Flash Vision Exp | $60 / $80 / $180 / $300 |
 | 小档 | MiMo V2.6 Pro / Flash、新增 Claude Haiku 5.5、新增 GPT-6 Luna | $15 / $20 / $45 / $75 |
 | 新增 | **MiniMax M4**（12/05 新增） | $60 / $80 / $180 / $300 |
@@ -73,7 +78,7 @@
 > - **黑五窗口正式结束（12/05 实采）**：官方 HTML 常量已清空为 `blackFridayEnd=""`（`start=2026-11-21T18:00+08:00` 保留），黑五倒计时已下线；12/06 卡面仍显示 30% 年付折扣及新月订首月 20% off，不能视为黑五延续。
 > - **Go 窗口与计费口径矛盾（`12/08` 实查核实）**：
 >   1. **“闲时半价”与“全天固定费率”直接矛盾**：`corouter` 模型目录页（`deepseek-v4-1-flash`）写明 *“闲时美元单价再降 50%（折后 `$0.033/$0.132`）”*，但官方 [帮助中心 FAQ](https://open-design.ai/zh/help/faq/) 明文规定 *“日常情况下，DeepSeek V4.1 Flash 采用**全天统一固定费率**，不区分高峰与闲时”*，仅「限时谷价」活动周才下调倍率；此外子域还残留黑五 `0天23:59:59` 假倒计时条幅。
->   2. **`$220` 月额度仅限 `Eco`，标准 `Flash` 周上限仅 `$30`**：Go 档 **`$10 / 5h`、`$30 / 7d`**（全月最高 **`$120`**）才是常规 `DeepSeek V4.1 Flash`，宣传页主打的 `$220`（`$18/5h`、`$55/7d`）对应高延迟/批处理档 `Flash Eco`；
+>   2. **`12/08` 历史口径**：`$220` 为 Eco 月等效；当时标准 Flash 为 `$10/5h`、`$30/7d`、`$120/月`，不作 `12/16` 标准 `1214` 活动额度。
 >   3. **结算进位粒度未披露（待核）**：模型页费用计算器展示 6 位小数（`$0.001188`），官网与 FAQ 均未说明真实结算精度，社区用户实测反馈后台仅保留 4 位小数且逢零头向上进一（如 `$0.00015 → $0.0002`）。
 
 ---
@@ -274,13 +279,13 @@
 
 | 套餐 | 月付 | 年付 | 月度池 | 5h 上限 | 周上限 | Key | 并发 | 模型限制（单用月上限） |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | :--- |
-| **Lite** | $4.99 | $49.90 | $60 | $10 | $15 | 5 | 5 | GLM-5.3 Flash `$45`、GLM-5.3 `$35`、V4 Pro `$5` |
-| **Go** | $9.90 | $99 | $120 | $20 | $30 | 10 | 15 | M4 `$40`、Haiku / Luna 各 `$25`、Eco `$20`、V4 Pro `$15`；无 GPT 旗舰 |
-| **Pro** | $19.90 | $199 | $250 | $40 | $60 | 20 | 30 | M4 `$80`、Sonnet `$50`、Astra 6.2 / 6.3 各 `$45`、Opus / Eco 各 `$40` |
+| **Lite** | $4.99 | $49.90 | $60 | $9 | $18 | 5 | 5 | GLM-5.3 Flash `$45`、GLM-5.3 `$35`、V4 Pro `$5` |
+| **Go** | $9.90 | $99 | $120 | $18 | $36 | 10 | 15 | M4 `$40`、Haiku / Luna 各 `$25`、Eco `$20`、V4 Pro `$15`；无 GPT 旗舰 |
+| **Pro** | $19.90 | $199 | $250 | $37.50 | $75 | 20 | 30 | M4 `$80`、Sonnet `$50`、Astra 6.2 / 6.3 各 `$45`、Opus / Eco 各 `$40` |
 
-- **窗口与混用**：Go 的月上限从 `$100` 升到 `$120`，但 5h / 7 天从 `$25 / $50` 降至 `$20 / $30`。各模型按比例共用；例如 M4 用掉 `$20` 即半池，Flash 最多还剩 `$60`。窗口按套餐起点分段重置，不是任意连续 7 天。
+- **窗口与混用**：新规的 5h / 7 天分别为月池的 `15% / 30%`。Go 旧规为 `$100/月、$25/5h、$50/7天`；`12/16` 早间记录的 `$120 / $20 / $30` 是过渡快照，晚间复核为 **`$120 / $18 / $36`**。各模型按比例共用；例如 M4 用掉 `$20` 即半池，Flash 最多还剩 `$60`。窗口按套餐起点分段重置，不是任意连续 7 天。
 - **存量订户**：Lite / Go / Pro 不操作则当期保留旧规，下次月度重置（含年付）自动切换。主动切换后 Lite / Go 即加 `$20`，收紧的单模上限和 5h / 7 天窗口从确认时在剩余月额度内重新计算。Max / Ultra 停止公开新购，现有有效订户可正常续订，含到期后 7 天宽限。
-- **目录与钱包**：[公开接口](https://api.openkodo.dev/api/public/plans)共 `46` 款（19 聊天 + 3 图像 + 24 视频），FlashX 已移除，Ember 1.1 标为 `wallet_only: true`。钱包按量、无套餐窗口、并发 60；超额转钱包是可选项。未重测扣费或旧账号权益。
+- **目录与钱包**：[公开接口](https://api.openkodo.dev/api/public/plans)早间 `46` 款（Ember 1.1 标为 `wallet_only: true`），[晚间快照](../openkodo-models.md)为 `45` 款（18 聊天 + 3 图像 + 24 视频），FlashX 和 Ember 1.1 均已移出该接口。钱包按量、无套餐窗口、并发 60；超额转钱包是可选项。未重测扣费或旧账号权益。
 
 <details>
 <summary><b>🕒 展开查看：12/07–12/15 旧套餐、目录与实测（不适用新上限）</b></summary>

@@ -41,10 +41,12 @@
 | **12/14 起（分批）** | **ChatGPT / Codex** | [发布说明](https://help.openai.com/en/articles/6825453-chatgpt-release-notes)与[共享额度规则](https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-shared-usage-limits)：已切换的工作区内，高推理聊天与 Codex 共用额度，Instant 文字聊天不扣。Plus / Business Standard 须同时有 `5h` 和周余量，Pro / Business Premium 仅周窗口；`5h` 重置不补周额 |
 | **12/14 22:41（北京）** | **OpenKodo · Max / Ultra** | [官方拟停售两档](https://x.com/OpenKodo/status/2132486061305831505)，称现有订户不受影响；[后续公告](https://openkodo.ai/announcements/plan-upgrade-2026-12)确认停止公开新购，有效订户保留权限，正常续订含到期后 7 天宽限 |
 | **12/15 09:00（北京）** | **OpenKodo · Flash 1214** | 从[仅钱包](https://x.com/OpenKodo/status/2132540763829657913)改为[全套餐可用](https://x.com/OpenKodo/status/2132642004568051967)。当时仅列 Lite / Go / Pro `$40 / $100 / $250`，仅作旧快照，不推算 Max / Ultra 单模型上限 |
-| **12/15 公告** | **OpenKodo · 新旧订户** | [Lite / Go / Pro](https://openkodo.ai/announcements/plan-upgrade-2026-12) 月上限 `$60 / $120 / $250`，7 天 `$15 / $30 / $60`。存量默认下次月度重置切换；主动切换则新窗口与调整的模型上限同时生效，不叠加旧额度 |
+| **12/15 公告（早期快照）** | **OpenKodo · 新旧订户** | [Lite / Go / Pro](https://openkodo.ai/announcements/plan-upgrade-2026-12) 月上限 `$60 / $120 / $250`，当时记 7 天 `$15 / $30 / $60`（已更新，见下）。存量默认下次月度重置切换；主动切换则新窗口与调整的模型上限同时生效，不叠加旧额度 |
 | **12/15（时刻 / 时区未公布）** | **CommandCode Provider API · Ember** | [官方文档](https://commandcode.ai/docs/provider)：Muse Ember 1.1 上期免费路由不扣点数、无每日请求上限；未核实续期，不继续按免费预算 |
 | **12/15（时刻 / 时区未公布）** | **OpenKodo · GPT-6.3 Astra** | [套餐页](https://openkodo.ai/pricing)及[活动公告](https://x.com/OpenKodo/status/2131745336968561129)：输入 / 输出每百万 `$4 / $20`。[计费页](https://openkodo.ai/docs/billing)标明 Max / Ultra 可锁当期半价。原公告中已付费 Max 自动享至当期结束、每月最多原价 `$250` 的规则不外推至 Ultra。[新规 Go 未列旗舰，Pro 单用 `$45`](../openkodo-models.md) |
 | **12/16 10:12（北京·复核）** | **OpenKodo · Ember** | [公开接口](https://api.openkodo.dev/api/public/plans)已标 `wallet_only: true`；[调整公告](https://openkodo.ai/announcements/plan-upgrade-2026-12)说明限免结束后走钱包。旧免费实测不代表当前扣款，实际切换时刻待核 |
+| **12/16 晚间复核** | **OpenKodo · 窗口更新** | [现行新规](https://openkodo.ai/docs/billing)以月池 `15% / 30%` 为 5h / 7 天上限。Go 月等效 `$120`，短窗 `$18 / $36`，`1017` 和 `1214` 混用不叠加 |
+| **12/16 晚间复核** | **OpenDesign · Flash 1214** | [Go / Plus 月等效](https://open-design.ai/zh/pricing/) `$140 / $190`，活动周谷价等效 `$71.43 / $95.24`。不加赠、不改变重置时间；起止待核，非 10 月 Motion Week |
 | **至 12/16 12:00（北京）** | **腾讯云个人 Token Plan** | [活动一](https://cloud.tencent.com/document/product/1823/140042)更正原 `12/15` 截止记录，含通用版托管 `1017` 3 折。以请求发起时间判断；托管 `1214` 见 `12/31`，原厂直供不适用 |
 | **至 12/17 16:00（北京）** | **CommandCode · SubQ** | [Savant 1.4 限免](https://commandcode.ai/docs/resources/pricing-limits)：每账户 `1,000 次/日`，北京 `08:00` 重置，启动会话须有 `$1` 余额。支持 `CMD_ZDR=1`，不沿用上期 `2,000 次/日` |
 | **12/18 20:00（北京）** | **Kimi Code Plan** | [官方模型公告](https://www.kimi.com/code/docs/kimi-code/models.html)：`k3` / `k3-256k` 下线，可切至 `k3.1-pro` 或其他可用模型；不外推到 Moonshot 公共 API |
@@ -88,8 +90,8 @@
 
 | 你的场景 | 推荐方案 | 备注 |
 | :--- | :--- | :--- |
-| **日常编码、开源模型为主、追求高杠杆** | **OpenCode Go**（$10/月，[套餐表 31 款](./models-matrix.md#1-opencode-go31-款实采目录全量额度矩阵)；**89/4.5★**）或 **OpenDesign Go**（$10→标准 Flash $30/7d，**82/4.1★**） | OpenCode 矩阵全公开，需留意 Console 历史泄密（纯 CLI 建议本地存 key）及会话标识兼容性；OpenDesign 标准 Flash 周仅 `$30` |
-| **🚫 OpenKodo（不推荐购买）** | **OpenKodo Lite / Go / Pro**（Max / Ultra 仅存量） | Go 月额提高但 7 天上限降至 `$30`，GPT 旗舰从 Pro 起；[历史 `402`、倍率实测与当前接口](../openkodo-models.md)分开看。替代可比较 **OpenCode Go / OpenDesign / CodingPass** |
+| **日常编码、开源模型为主、追求高杠杆** | **OpenCode Go**（$10/月，[套餐表 31 款](./models-matrix.md#1-opencode-go31-款实采目录全量额度矩阵)；**89/4.5★**）或 **OpenDesign Go**（$10→1214 限时月等效 $140，**82/4.1★**） | OpenCode 矩阵全公开，需留意 Console 历史泄密（纯 CLI 建议本地存 key）及会话标识兼容性；OpenDesign 的谷价周等效不能与月额叠加 |
+| **🚫 OpenKodo（不推荐购买）** | **OpenKodo Lite / Go / Pro**（Max / Ultra 仅存量） | Go 新规月额 `$120`，5h / 7 天 `$18 / $36`，GPT 旗舰从 Pro 起；[历史 `402`、倍率实测与当前接口](../openkodo-models.md)分开看。替代可比较 **OpenCode Go / OpenDesign / CodingPass** |
 | **重度依赖 Claude 旗舰** | **CodingPass Plus**（早鸟 $30，Opus 5.5 $200/月，**80/4.0★**） | 只要 Claude 可看纯 Claude plans（$25 起）；12/25 早鸟截止，注意隐实体/OAI 像素/[付款后 14 天内且首月共享额度用量 ≤5% 才可申请常规全退](https://codingpass.ai/refund-policy)与无个人 PAYG 充值 |
 | **需要旗舰 + 兼容 API 端点** | **OpenDesign Pro/Max** 或 **CommandCode**（按模型选档） | [CommandCode GPT-6.3 Astra](https://commandcode.ai/models/gpt-6-3-astra) 从 Max `$100` 起，不含在 Pro `$20`；Terms 只保 `1:1`、赠额可撤且未用不结转 |
 | **多人团队共享** | **OpenDesign**（工作空间不限人数）· **OpenCode Go Teams**（$20/人·月，1 席起，额度独立）· **CommandCode Teams**（$40）· **CodingPass Team**（$200/5 席） | OpenDesign 按工作空间不收席位费 |
