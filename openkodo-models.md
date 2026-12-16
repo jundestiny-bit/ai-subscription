@@ -4,23 +4,27 @@
 
 **基于 `openkodo.dev` 公开接口 `api/public/plans` 的全量模型定价、限额与倍率快照**
 
-[![Snapshot](https://img.shields.io/badge/快照日期-2026--12--15-2563eb?style=flat-square)](./openkodo-models.md)
-[![API Updated](https://img.shields.io/badge/接口更新-2026--12--15%2010%3A35-0891b2?style=flat-square)](https://api.openkodo.dev/api/public/plans)
-[![Models](https://img.shields.io/badge/在售模型-47%20款-16a34a?style=flat-square)](#1-聊天模型20-款含-1207--1215-实测倍率与真实单价对照)
-[![Status](https://img.shields.io/badge/推荐状态-⚠️%2042%20避坑观察-dc2626?style=flat-square)](#1-聊天模型20-款含-1207--1215-实测倍率与真实单价对照)
+[![Snapshot](https://img.shields.io/badge/快照日期-2026--12--16-2563eb?style=flat-square)](./openkodo-models.md)
+[![API Updated](https://img.shields.io/badge/接口复核-2026--12--16%2010%3A12-0891b2?style=flat-square)](https://api.openkodo.dev/api/public/plans)
+[![Models](https://img.shields.io/badge/接口模型-46%20款-16a34a?style=flat-square)](#1-聊天模型19-款单模型月上限与历史实测)
+[![Status](https://img.shields.io/badge/推荐状态-⚠️%2042%20避坑观察-dc2626?style=flat-square)](#1-聊天模型19-款单模型月上限与历史实测)
 
 [🏠 仓库首页](./README.md) · [📊 6家全量模型对照](./docs/models-matrix.md) · [📝 变更记录](./changelog.md) · [↩️ 返回 OpenKodo 避坑专节](./docs/coding-plans.md#34-openkodoopenkododev-避坑观察恢复评分-42--21中立定性--风险提示)
 
 ---
 
-**本页目录**：[1. 聊天模型（20）](#1-聊天模型20-款含-1207--1215-实测倍率与真实单价对照) · [2. 图像模型（3 · 仅钱包）](#2-图像模型3-款1207-2344-回架仅-wallet_only) · [3. 视频模型（24）](#3-视频模型24-款1207-已全部移至-wallet_only) · [4. 嵌入模型（0）](#4-嵌入模型0-款1201-已全部下架) · [5. 更新与巡检提示](#5-更新与巡检提示)
+**本页目录**：[1. 聊天模型（19）](#1-聊天模型19-款单模型月上限与历史实测) · [2. 图像模型（3 · 仅钱包）](#2-图像模型3-款1207-2344-回架仅-wallet_only) · [3. 视频模型（24）](#3-视频模型24-款1207-已全部移至-wallet_only) · [4. 嵌入模型（0）](#4-嵌入模型0-款1201-已全部下架) · [5. 更新与巡检提示](#5-更新与巡检提示)
 
 </div>
 
-> **12/15 10:35 实时接口与实测增量（`46 → 47` 款：`20` 聊天 + `3` 图像 + `24` 视频）**：① **`08:52` 新上 `deepseek-v4.1-flash-1214`**（`$0.30 / $1.20 / $0.006`，谷时 `$0.15 / $0.60`，`1M/64K`；[09:00 官宣全套餐可用](https://x.com/OpenKodo/status/2132642004568051967)：Lite `$40` / Go `$100` / Pro `$250` / Max&Ultra 无单模型帽；实测非谷时 **`0.98×`**）；② **`gpt-6.3-astra` 翻倍涨回 `10.00×`**（半价窗口到期，实测 `464 → 4,640 μ$`，等效 `$80/$400`）；③ **`plan_promo`（原 Max 20% off）接口已变为 `None`**，且 Max / Ultra [拟停售](https://x.com/OpenKodo/status/2132486061305831505)；④ `gpt-6-luna` 仍 `404`、`muse-ember-1.1` 仍 `0 micros`。
+> **12/16 10:12（北京）[公开接口](https://api.openkodo.dev/api/public/plans)：`47 → 46` 款**（`19` 聊天 + `3` 图像 + `24` 视频）。`GLM-5.3 FlashX` 已移除；`muse-ember-1.1` 已标 `wallet_only: true`，不再列入三档套餐。`plans` 仅列 Lite / Go / Pro；[官方公告](https://openkodo.ai/announcements/plan-upgrade-2026-12)确认 Max / Ultra 停止公开新购，现有有效订户可正常续订，含到期后 7 天续订宽限。
+>
+> **老订户**：Lite / Go / Pro 不操作则本期沿用旧规，下一次月度重置（含年付）自动切换。主动切换时新增额度与收紧的窗口一起生效。详见[套餐与窗口](./docs/coding-plans.md#34-openkodoopenkododev-避坑观察恢复评分-42--21中立定性--风险提示)。
 
 <details>
-<summary><b>🕒 展开查看：12/10 – 12/14 历史接口与公开目录快照</b></summary>
+<summary><b>🕒 展开查看：12/10 – 12/15 历史接口与公开目录快照</b></summary>
+
+> **12/15 10:35 实时接口与实测增量（`46 → 47` 款：`20` 聊天 + `3` 图像 + `24` 视频）**：① **`08:52` 新上 `deepseek-v4.1-flash-1214`**（`$0.30 / $1.20 / $0.006`，谷时 `$0.15 / $0.60`，`1M/64K`；[09:00 官宣全套餐可用](https://x.com/OpenKodo/status/2132642004568051967)：Lite `$40` / Go `$100` / Pro `$250` / Max&Ultra 无单模型帽；实测非谷时 **`0.98×`**）；② **`gpt-6.3-astra` 翻倍涨回 `10.00×`**（半价窗口到期，实测 `464 → 4,640 μ$`，等效 `$80/$400`）；③ **`plan_promo`（原 Max 20% off）接口已变为 `None`**，且 Max / Ultra [拟停售](https://x.com/OpenKodo/status/2132486061305831505)；④ `gpt-6-luna` 仍 `404`、`muse-ember-1.1` 仍 `0 micros`。
 
 - **12/15 公开目录补充**：[目录](https://openkodo.ai/models)列 `39` 款（聊天 `12`、图像 `3`、视频 `24`），`1214` 与 `1017` 并列；`02:18` 曾[首发仅钱包](https://x.com/OpenKodo/status/2132540763829657913)，`09:00` 改为全套餐可用。
 - **12/14 09:28 实时接口复核**：`api/public/plans` 正式写入第 5 档 **`ultra`**（官网 `$500/月`·月池 `$6,250`·`250` Keys），各模型硬上限为 Max 的 `2×–5×`（`DS V4.1 Flash 1017` `$6,250`、`GLM-5.3` `$4,375`、`DS Flash Eco` `$2,500`、`MiniMax-M4` `$750`、`Astra/Opus/Sonnet/Fable` `$625`）；`46` 款模型标价与 `allowances_enforced: true` 均无变动。
@@ -58,9 +62,43 @@
 
 ---
 
-## 1. 聊天模型（20 款，含 `12/07` & `12/15` 实测倍率与真实单价对照）
+<a id="1-聊天模型20-款含-1207--1215-实测倍率与真实单价对照"></a>
 
-> **读法**：**真实扣费单价 = 接口标价 × 实测倍率**。`allowances_enforced: true` 生效后，各档按 `model_allowances` 硬封顶，超额或无权限均返回 `402 wallet_required`。
+## 1. 聊天模型（19 款，单模型月上限与历史实测）
+
+> **12/16 [接口快照](https://api.openkodo.dev/api/public/plans)**：标价按未缓存输入 / 缓存读 / 输出排列（美元 / 百万 tokens，基础档；不含缓存写入、长上下文加价及谷时优惠）。右三列为 `model_allowances` 折算的单模型月上限；`—` 表示未列该档额度，不代表免费。混用按比例共享，不相加。
+
+| 模型 ID | 厂商 | 接口标价 ($/M) | Lite | Go | Pro |
+| :--- | :--- | ---: | ---: | ---: | ---: |
+| `claude-fable-5-2` | Anthropic | `8 / 0.20 / 40` | — | — | — |
+| `claude-opus-5-5` | Anthropic | `4 / 0.20 / 20` | — | — | $40 |
+| `claude-sonnet-5-5` | Anthropic | `2 / 0.10 / 10` | — | — | $50 |
+| `claude-haiku-5-5` | Anthropic | `0.10 / 0.01 / 0.50` | — | $25 | $50 |
+| `gpt-6.3-astra` | GPT | `8 / 0.40 / 40` | — | — | $45 |
+| `gpt-6.2-astra` | GPT | `8 / 0.40 / 40` | — | — | $45 |
+| `gpt-6.2-sol` | GPT | `2 / 0.10 / 10` | — | — | $60 |
+| `gpt-6.1-terra` | GPT | `1 / 0.05 / 5` | — | — | $60 |
+| `gpt-6-luna` | GPT | `0.10 / 0.01 / 0.50` | — | $25 | $60 |
+| `MiniMax-M4` | MiniMax | `0.80 / 0.05 / 3.10` | — | $40 | $80 |
+| `deepseek-v4-pro-0813` | DeepSeek | `1.32 / 0.044 / 3.96` | $5 | $15 | $30 |
+| `deepseek-v4.1-flash-1214` | DeepSeek | `0.30 / 0.006 / 1.20` | $60 | $120 | $250 |
+| `deepseek-v4.1-flash-1017` | DeepSeek | `0.30 / 0.006 / 1.20` | $60 | $120 | $250 |
+| `deepseek-v4.1-flash-economy` | DeepSeek | `0.30 / 0.006 / 1.20` | — | $20 | $40 |
+| `glm-5.3` | GLM | `1.40 / 0.26 / 4.40` | $35 | $75 | $150 |
+| `glm-5.3-flash` | GLM | `0.15 / 0.03 / 0.50` | $45 | $90 | $180 |
+| `hy4` | Hunyuan | `0.834 / 0.042 / 2.501` | $5 | $10 | $20 |
+| `hy4-flash` | Hunyuan | `0.07 / 0.003 / 0.281` | $5 | $10 | $20 |
+| `muse-ember-1.1` | Meta | `0.07 / 0.002 / 0.35` | — | — | — |
+
+- **DeepSeek**：[计费页](https://openkodo.ai/docs/billing#usage-allowance)列周一至周五北京时间 `09:00–12:00`、`14:00–18:00` 为峰时，其余时段及中国法定节假日半价；`1017`、`1214`、`economy` 谷时均为 `$0.15 / $0.003 / $0.60`。
+- **Ember 1.1**：接口 `updated_at` 为北京时间 `12/16 00:59:56`；公告称限免结束后按钱包计费。字段更新时间不等于首笔收费时间。`gpt-6-luna` 列有额度，也不证明此前的 `404` 已修复；本轮未发推理请求或核对账单。
+
+<details>
+<summary><b>🕒 展开历史快照：12/07–12/15 的 20 款聊天模型、权限与实测倍率</b></summary>
+
+**以下按原采集时间留档，不代表 12/16 新规下的实扣。**
+
+> **历史口径**：**真实扣费单价 = 接口标价 × 实测倍率**。`allowances_enforced: true` 生效后，各档按 `model_allowances` 硬封顶，超额或无权限均返回 `402 wallet_required`。
 
 | 模型 ID | 厂商 | 接口标价 ($/M) | `12/07` 实测倍率 | 真实扣费单价 ($/M) | 12/07 权限与单模型硬上限（Go / Pro / Max） |
 | :--- | :--- | ---: | :---: | ---: | :--- |
@@ -86,6 +124,8 @@
 | `muse-ember-1.1` | Meta (`Muse`) | `0.0700 / 0.3500` | **`0.00×`** *(12/11 10:08 实测)* | **`$0 / $0`** *(12/11 实测)* | 🆕 `Lite/Go/Pro/Max` 可用（`1M/512K`）；标价 `$0.07/$0.35` 但 `12/09–12/11` 实测均 `0 micros`；[目录](https://openkodo.ai/models)标免费至 `12/16`（未注明时刻、时区）；[官方回复](https://x.com/OpenKodo/status/2132038351289201058)确认当前免费，积分制仍在设计；[12/14 确认单并发](https://x.com/OpenKodo/status/2132175400457617774)，未说明按账户还是 Key |
 
 > **厂商分布（20 款聊天 · `12/15` 实时）**：Anthropic `4` / GPT **`5`** / DeepSeek **`4`**（新增 `deepseek-v4.1-flash-1214`） / GLM `3` / Hunyuan `2` / Meta `1` / MiniMax `1`。`allowances_enforced: true` 下，各档均按 `model_allowances` 硬封顶，不再按全月池共享任意比例。
+
+</details>
 
 ---
 
@@ -149,7 +189,7 @@
 
 ## 5. 更新与巡检提示
 
-- **官方 CLI（12/12 复核）**：[CLI 用量文档](https://openkodo.ai/docs/cli#usage)的 `ok usage --percent` 可查套餐月度、5 小时及 7 天用量，不发推理请求。CLI 将 5h/7d 描述为随用量到期逐步释放的滚动窗口；[同一用量端点的 API 文档](https://openkodo.ai/docs/api#subscription-usage-for-quota-plugins)则称按计费周期起点划分固定区间、到期恢复。实际重置行为未实测，不据倒计时承诺整池恢复。API 的旧 `*_micros` 字段是套餐用量单位，不是现金余额；查看实付仍以账单为准。
+- **官方 CLI（12/16 复核）**：[CLI 用量文档](https://openkodo.ai/docs/cli#usage)与 [API 文档](https://openkodo.ai/docs/api#subscription-usage-for-quota-plugins)现均说明，常规 `5h / 7d` 窗口从套餐周期起点分段，分别在 `resets_5h_at`、`resets_7d_at` 整窗恢复。可用 `ok usage --percent` 查看，不需推理请求。`12/12` 两份文档曾对滚动与固定窗口表述不同；实际账户重置与切换后的计时仍以控制台为准。
 
 > [!TIP]
 > **2026-12-07 历史复核与巡检要点（🚫 不推荐购买）**

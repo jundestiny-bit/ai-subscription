@@ -4,6 +4,20 @@
 
 ---
 
+## 2026-12-16 复核
+
+| 平台 / 模块 | 时间戳 / 来源 | 本轮真实变化 | 影响 |
+| :--- | :--- | :--- | :--- |
+| **OpenKodo** | 12/15 [套餐公告](https://openkodo.ai/announcements/plan-upgrade-2026-12) · 12/16 10:12（北京）[接口](https://api.openkodo.dev/api/public/plans) | Lite / Go / Pro 月上限 `$60 / $120 / $250`，5h `$10 / $20 / $40`，7 天 `$15 / $30 / $60`；FlashX 移除（`47 → 46`），Ember 1.1 仅钱包 | 老订户默认下次月度重置切换；Max / Ultra 停新购，存量可续订并有到期后 7 天宽限。[新限额与旧实测](./openkodo-models.md)分列 |
+| **OpenCode Go** | 12/16 [套餐表](https://opencode.ai/console/go) · [接口](https://opencode.ai/inference/go/v1/models) | 英文表 31 款含 Ember 1.1 Free；接口另列 `featured: false` 的 Fast。标准 / Fast 均为 `1214`，Go 单用月等效 `$100 / $20` | 同池不叠加；Go Plus `$200 / $80`、Teams 每人 `$105 / $25`。Console Free 独立核对 |
+| **OpenDesign** | 12/16 [额度规则](https://open-design.ai/help/billing/#when-do-credit-limits-reset) | Go 的标准 / Eco 单用月等效 `$120 / $220`、7 天 `$30 / $55`；Plus 为 `$160 / $290`、`$40 / $74` | 7 天从激活起算；Plus / Pro / Max 可自动扣剩余旗舰额度，不等于自动充值；Eco 版本待核 |
+| **CommandCode** | 12/16 [Provider API](https://commandcode.ai/docs/provider) · [限免](https://commandcode.ai/docs/resources/pricing-limits) | 更正 `$1` Go 权限：另有余额仍不可用 API。SubQ 每日 `1,000` 至 `12/17 16:00`，Crux 每日 `500` 至 `12/22 08:00`（北京） | 标准 Flash 模型卡列 `1214`，不外推至 Ultrafast。SubQ 与 Crux 的 ZDR 支持不同 |
+| **ClinePass** | 12/16 [订阅文档](https://docs.cline.bot/getting-started/clinepass) | `15` 个 ID；GLM 5.2、Kimi K2.6 / K2.7 Code、DeepSeek V4 Flash 已停。5h 滚动，周 / 月按自然周期 | `2–5×` 指相较标准 API 的用量；未确认无后缀 Flash 版本、具体限额或统一 ZDR |
+| **腾讯云个人通用 Token Plan** | 12/16 [活动](https://cloud.tencent.com/document/product/1823/140042) · [积分](https://cloud.tencent.com/document/product/1823/133811) | 更正上期 `12/15` 截止记录：托管 `1017` 3 折至 `12/16 12:00`；托管 `1214` 3 折及 Kimi K2.8 Preview 8 折至 `12/31 12:00`（北京） | 原厂直供 `deepseek/deepseek-flash` 同为 `1214`，不套托管优惠 |
+| **百炼 / MiniMax** | 12/15 [百炼](https://help.aliyun.com/zh/model-studio/token-plan-product-updates) · [MiniMax](https://x.com/MiniMax_AI/status/2132779897022206190) | 百炼个人 / 团队新增 `1214`，夜间限时 5 折；MiniMax 确认全档自部署 `1214` | 按量 API 时段与套餐分开；不推断旧 ID 已全量迁移，详见[版本矩阵](./docs/models-matrix.md#-deepseek-v41-flash-版本快照1017-vs-1214与部署精度专项对照2026-12-16) |
+
+---
+
 ## 2026-12-15 复核
 
 | 平台 / 模块 | 时间戳 / 来源 | 本轮真实变化 | 影响 |
