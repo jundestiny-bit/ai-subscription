@@ -16,7 +16,7 @@
 > **2026-12-16 核心速报**（全量排名见下方双轨主榜，明细见 [changelog.md](./changelog.md#2026-12-16-复核)）
 > - 🌍 **海外 Top 5（40+2 家）**：`OpenCode Go (89·S)` 领跑 > `OpenDesign (82·A)` > `Atlas Cloud (80)` = `CodingPass (80)` > `Qoder Intl (79)`；补录 `OpenScale (75·$29)`、`Perch AI (75·$10)`、`Standard Compute (73)`、**`DevPass (71·2×结转)`**、`Canopy Wave (68)`、`CoralBricks (68)`、`DeepRelay (68)`、`Cindy (66)`、`UplinkSwitch (66)`、`TokenRouter (61)`；**OpenKodo（`42 / 2.1★`）** Go 月上限 `$100 → $120`，7 天上限 `$50 → $30`。
 > - 🇨🇳 **国内 Top 5（19 家）**：`智谱 GLM (85)` > `阿里云百炼 (84)` = `小米 MiMo (84)` > `华为云码道 (82)` > `腾讯云 (79)` = `阶跃 Step (79)`；**MiniMax M Plan (78)** 真倍率领先新晋各家。
-> - 🟢 **近期窗口（北京）**：腾讯云个人通用版托管 Flash `1017` / `1214` 的 3 折分别至 **`12/16 12:00` / `12/31 12:00`**；CommandCode SubQ 限免至 `12/17 16:00`；`12/18` Kimi 旧别名下线，`12/24` QClaw 停服，`12/25` CodingPass 早鸟截止。
+> - 🟢 **近期窗口（北京）**：腾讯云个人通用版活动 1（含托管 `1017` 3 折）已于 **`12/16 12:00` 到期**，托管 `1214` 3 折与 Kimi K2.8 Preview 8 折至 **`12/31 12:00`**；CommandCode SubQ 限免至 `12/17 16:00`；`12/18` Kimi 旧别名下线，`12/24` QClaw 停服，`12/25` CodingPass 早鸟截止。
 > - 🧬 **DS V4.1 Flash（`1017` vs `1214`）**：OpenCode Go 标准版与 Fast 均指向 `1214`，单用月等效分别为 **`$100` / `$20`**，共用额度。MiniMax 已公告自部署，CommandCode 标准模型卡已列 `1214`，不外推至 Ultrafast。详见 [版本矩阵](./docs/models-matrix.md#-deepseek-v41-flash-版本快照1017-vs-1214与部署精度专项对照2026-12-16)。
 
 ---
