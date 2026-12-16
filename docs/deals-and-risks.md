@@ -142,7 +142,7 @@
 | 8 | **CommandCode Provider API** | **✅ 12/16 已核实**：[Go 即使另有 Credits 也无 API 权限](https://commandcode.ai/docs/provider)（`403 upgrade_required`）。GOAT / Pro / Max / Team 依本档权限计费，无订阅可按量；支持 `x-cmd-zdr: 1`；MOAT 老用户续费待核 |
 | ~~9~~ | ~~OpenKodo 峰谷时段定义~~ | **✅ 12/16 已核实**：[官方计费](https://openkodo.ai/docs/billing#usage-allowance)列 DeepSeek 峰时为周一至五北京 `09:00–12:00、14:00–18:00`；其余时段、周末及中国法定节假日按谷时半价，未实测账单 |
 | ~~10~~ | ~~dl.new 免费额度~~ | **✅ 12/13 已核实**：直采 `dl.new/pricing` 与 `terms` 确认现行 Free 为免绑卡 **`10M tokens/周`**（每周一 `00:00 UTC` 重置，首次触顶赠 `50M`）；Launch 首月 5 折已于 `12/12 PT` 结束，新增 Ultra Fast 三档 |
-| 11 | **海外隐私与地区拦截项（`🔍 待核`）** | `Qoder Intl`（完整 ZDR 及 M4 期后倍率）、`Poe`（完整企业 ZDR 细则）、`ClinePass`（统一 ZDR 承诺与精确倍率表）、`T3 Chat`（未登录官网原表与 ZDR）、`Flowith`（运营主体与 ZDR）、`Abacus.AI`（个人版严格 ZDR 原文）、`FreeBuff`（四档小时数与条款原文）、`Synthetic`（隐私子页与 Terms 实体）、`UplinkSwitch`（`/zh/subscriptions` 404，登录后 `2×` 月度套餐条款）、`Perch AI`（未披露运营主体；Ultra 含 `Claude Fable 5.2` 30 天保留+人工审查） |
+| 11 | **海外隐私与地区拦截项（`🔍 待核`）** | `Qoder Intl`（完整 ZDR 及 M4 期后倍率）、`Poe`（完整企业 ZDR 细则）、`ClinePass`（统一 ZDR 承诺与精确倍率表）、`T3 Chat`（未登录官网原表与 ZDR）、`Flowith`（运营主体与 ZDR）、`Abacus.AI`（个人版严格 ZDR 原文）、`FreeBuff`（四档小时数与条款原文）、`Synthetic`（隐私子页与 Terms 实体）、`Perch AI`（未披露运营主体；Ultra 含 `Claude Fable 5.2` 30 天保留+人工审查）；✅ `UplinkSwitch` 已实查确认（英文 `#pricing` → `Monthly plans` 直达 `/console/billing?buy=plus`） |
 | 12 | **国内动态页与高档售价（`🔍 待核`）** | `火山方舟`（`Lite ¥49/Pro ¥200` 及 `2027/01/31` 模型折扣正文因文档拦截未直采）、`Kimi Code`（动态页人民币五档数字）、`腾讯 WorkBuddy`（国内 JS 空壳人民币定价）、`MiniMax M Plan`（国内 `Build/Scale` 人民币售价 & 各地区旧 ID 切换时间；[自部署 `1214` 已官宣](https://x.com/MiniMax_Code/status/2132718605339136248)）、`七牛云`（调用内容留存策略与推理精度）、`天翼云 TokenHub`（每百万 Token 积分折算倍率 & 是否纳 `1017/1214`）、`联通云星罗`（`5h/周` 限额、模型倍率与 DS 快照）、`讯飞星辰`（模型扣次倍率与 DS 快照）、`魔搭社区魔粒`（API-Inference 留存/商用边界 & 是否切 `1214`） |
 
 ---
