@@ -8,6 +8,7 @@
 
 | 平台 / 模块 | 时间戳 / 来源 | 本轮真实变化 | 影响 |
 | :--- | :--- | :--- | :--- |
+| **从 ChainLLM 迁入 7 家包月方案** | `2026-12-16 12:45`（[ChainLLM](https://github.com/jundestiny-bit/ChainLLM) 归并） | 在 [coding-plans.md](./docs/coding-plans.md#62-补充api-网关与专精推理包月方案从-chainllm-迁入) 补录 **OpenScale Unlimited Lite (`$39/月`)**、**CoralBricks (`$9.99/月`)**、**UplinkSwitch 2× 月包**、**DeepRelay.ai (`$0.99/$4.99/月`)**、**TokenRouter.io**、**Perch AI** 与 **Cindy.app 托管月付** | 海外/国内包月订阅统一归口本仓库更新，ChainLLM 仅保留 OpenScale `$39/月` 作为 1B/2B/4B 封顶对照 |
 | **OpenKodo** | 12/15 [套餐公告](https://openkodo.ai/announcements/plan-upgrade-2026-12) · 12/16 10:12（北京）[接口](https://api.openkodo.dev/api/public/plans) | Lite / Go / Pro 月上限 `$60 / $120 / $250`，5h `$10 / $20 / $40`，7 天 `$15 / $30 / $60`；FlashX 移除（`47 → 46`），Ember 1.1 仅钱包 | 老订户默认下次月度重置切换；Max / Ultra 停新购，存量可续订并有到期后 7 天宽限。[新限额与旧实测](./openkodo-models.md)分列 |
 | **OpenCode Go** | 12/16 [套餐表](https://opencode.ai/console/go) · [接口](https://opencode.ai/inference/go/v1/models) | 英文表 31 款含 Ember 1.1 Free；接口另列 `featured: false` 的 Fast。标准 / Fast 均为 `1214`，Go 单用月等效 `$100 / $20` | 同池不叠加；Go Plus `$200 / $80`、Teams 每人 `$105 / $25`。Console Free 独立核对 |
 | **OpenDesign** | 12/16 [额度规则](https://open-design.ai/help/billing/#when-do-credit-limits-reset) | Go 的标准 / Eco 单用月等效 `$120 / $220`、7 天 `$30 / $55`；Plus 为 `$160 / $290`、`$40 / $74` | 7 天从激活起算；Plus / Pro / Max 可自动扣剩余旗舰额度，不等于自动充值；Eco 版本待核 |

@@ -445,6 +445,20 @@
 > 2. **未披露实体的个人/小团队中转站**（如 `OpenKodo`、`CodingPass`）绝不适合大额预充钱包，也严禁传 `.env` 密钥或核心涉密代码；
 > 3. **需要海外合规主体 + 严格 ZDR 时**，优先选择 `OpenGateway`（韩国 Sionic AI）、`OpenScale`（YC 背景）或 `Infron AI`（美国实体）。
 
+### 6.2 补充：API 网关与专精推理包月方案（从 ChainLLM 迁入）
+
+> 以下 7 家原收录于 [ChainLLM](https://github.com/jundestiny-bit/ChainLLM) 的包月/月包订阅方案，现统一归并至本仓库追踪（`OpenScale` 仍于 ChainLLM 保留作为 1B/2B/4B 封顶对照）：
+
+| 平台 | 主体与 ZDR 合规 | 包月档位与价格 | 核心额度与限制 | 来源 URL |
+| :--- | :--- | :--- | :--- | :--- |
+| **OpenScale Unlimited Lite** | `AFG Ventura Teknologi Pte Ltd`（新加坡·YC S22）；可启用 `Private + ZDR` | 首周 **`$8`**，7 天后 **`$39/月`** | **单人单 Agent 不限量**，无 token/5h/7d 限流；不可用于应用/共享 Key/Batch；相对自家按量（`$20.27/1B`）拐点约 `1.92B/月` | [OpenScale](https://openscale.ai/) |
+| **CoralBricks 无限订阅** | 海外推理云；称不训练正文，未见独立 ZDR 审计 | **`$9.99/月`**（另有新客 `$5` 赠金） | **个人单 Agent 无限量**（`91 tok/s` / 首字 `0.60s`，约为 OpenScale 的 1/4）；全档位已切 `1214`，另有 `Abliterated` 去审查版 | [CoralBricks](https://www.coralbricks.ai/) |
+| **UplinkSwitch 2× 杠杆月包** | 声明不存正文（Replay/24h 缓存与 CF 合规检测除外） | **Plus `$10→$20`** · **Pro `$25→$50`** · **Max `$100→$200`** · **Ultra `$250→$500`** | 2× 杠杆月包叠加 `1017` 基础价（`$0.0582/$0.1746`）等效 `~$7.63*–$9.61*/1B`；拒答/无效 JSON 自动退款（上限 `$5/天`） | [UplinkSwitch](https://uplinkswitch.ai/) |
+| **DeepRelay.ai 订阅包** | `Deeprelay, Inc.`（美国特拉华州空壳）；端到端 ZDR 未核实 | **Base `$0.99/月`** · **Plus `$4.99/月`** | Base `500M 入/50M 出`、Plus `2.5B 入/250M 出`；DS `1017` `1×`、GLM Flash `×1.75`、GLM `×12`、Kimi `×30`；⚠️ **包月额度内缓存输入全额扣额度** | [DeepRelay](https://deeprelay.ai/) |
+| **TokenRouter (`tokenrouter.io`)** | 商业网关（区别于 `.com`）；ZDR 透传底层厂商 | **固定月费订阅 + 0% Token 加价** | 原价透传底层模型，带预算硬上限与路由控制，适合高用量团队控预算 | [TokenRouter.io](https://tokenrouter.io/) |
+| **Perch AI** | 海外订阅通行证；不外推免费档或独立 API | **Unlimited DeepSeek 付费通行证** | 官方文档确认提供 `DeepSeek V4.1 Flash 1214` | [Perch AI Docs](https://www.perchai.app/docs/plans/unlimited-deepseek) |
+| **Cindy.app 托管月付** | 上海心动公司（`02400.HK`）；BYOK 开源（Apache-2.0） | FREE `$0`（`$10` 起充）· **PLUS `$16/月`**（送 `$20`）· **SUPER `$80`** · **ULTRA `$160`** | 循环月付等价托管 **8 折额度**；桌面端纯本地 BYOK 免费且 ZDR 完全可控 | [Cindy.app](https://cindy.app/) |
+
 ---
 
 <a id="七海外-ide--agent--多模型扩展订阅16-家并入轨道一"></a>
