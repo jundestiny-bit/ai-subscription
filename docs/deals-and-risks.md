@@ -88,16 +88,16 @@
 
 | 你的场景 | 推荐方案 | 备注 |
 | :--- | :--- | :--- |
-| **日常编码、开源模型为主、追求高杠杆** | **OpenCode Go**（$10/月，[套餐表 31 款](./models-matrix.md#1-opencode-go31-款实采目录全量额度矩阵)；85/4.3★）或 **OpenDesign Go**（$10→标准 Flash $30/7d，78/3.9★） | OpenCode 矩阵全公开，需留意 Console 历史泄密（纯 CLI 建议本地存 key）及会话标识兼容性；OpenDesign 标准 Flash 周仅 `$30` |
+| **日常编码、开源模型为主、追求高杠杆** | **OpenCode Go**（$10/月，[套餐表 31 款](./models-matrix.md#1-opencode-go31-款实采目录全量额度矩阵)；**89/4.5★**）或 **OpenDesign Go**（$10→标准 Flash $30/7d，**82/4.1★**） | OpenCode 矩阵全公开，需留意 Console 历史泄密（纯 CLI 建议本地存 key）及会话标识兼容性；OpenDesign 标准 Flash 周仅 `$30` |
 | **🚫 OpenKodo（不推荐购买）** | **OpenKodo Lite / Go / Pro**（Max / Ultra 仅存量） | Go 月额提高但 7 天上限降至 `$30`，GPT 旗舰从 Pro 起；[历史 `402`、倍率实测与当前接口](../openkodo-models.md)分开看。替代可比较 **OpenCode Go / OpenDesign / CodingPass** |
-| **重度依赖 Claude 旗舰** | **CodingPass Plus**（早鸟 $30，Opus 5.5 $200/月，73/3.7★） | 只要 Claude 可看纯 Claude plans（$25 起）；12/25 早鸟截止，注意隐实体/OAI 像素/[付款后 14 天内且首月共享额度用量 ≤5% 才可申请常规全退](https://codingpass.ai/refund-policy)与无个人 PAYG 充值 |
+| **重度依赖 Claude 旗舰** | **CodingPass Plus**（早鸟 $30，Opus 5.5 $200/月，**80/4.0★**） | 只要 Claude 可看纯 Claude plans（$25 起）；12/25 早鸟截止，注意隐实体/OAI 像素/[付款后 14 天内且首月共享额度用量 ≤5% 才可申请常规全退](https://codingpass.ai/refund-policy)与无个人 PAYG 充值 |
 | **需要旗舰 + 兼容 API 端点** | **OpenDesign Pro/Max** 或 **CommandCode**（按模型选档） | [CommandCode GPT-6.3 Astra](https://commandcode.ai/models/gpt-6-3-astra) 从 Max `$100` 起，不含在 Pro `$20`；Terms 只保 `1:1`、赠额可撤且未用不结转 |
 | **多人团队共享** | **OpenDesign**（工作空间不限人数）· **OpenCode Go Teams**（$20/人·月，1 席起，额度独立）· **CommandCode Teams**（$40）· **CodingPass Team**（$200/5 席） | OpenDesign 按工作空间不收席位费 |
 | **想精确核算每 token 成本** | **Atlas Cloud**（Lite $20，倍率表全公开） | 支持 20+ 编程客户端，仅含 17 款开源模型（周一 `00:00 UTC` 重置，算式未单列 cache 价） |
 | **国内工具 / GLM-5.4** | **Z.ai GLM Coding Plan**（年付 7 折）· **CodeBuddy** · **Trae** · **通义灵码** | Z.ai 谷时（非工作日 14:00–18:00 UTC+8）半价积分 |
 | **严格隐私 ZDR / 本地无限混合** | **Ollama Cloud Pro**（`$20→$60`，`82/4.1★`）· **Synthetic Go**（`$9/月`，`80/4.0★`） | **Ollama 严格 ZDR（不记录不训练）** + 本地无限；Synthetic 实为最长 14 天日志留存 + `3.4h +2%` 慢速再生；Chutes 已停订阅制 |
 | **开源大流量 / 无速限加赠** | **Kilo Pass**（`$19/月`起，`82/4.1★`）· **NanoGPT Pro**（`$12/月`，`76/3.8★`） | Kilo Pass 无速限（5% 手续费+赠额月过期）；NanoGPT 缓存全额计入 60M 周池且 `17` 款模型按 `2×` 计费 |
-| **零预算 / 白嫖** | **文心快码 Comate**（永久免费）· **OpenCode 限时免费**（有日限）· **AWS Kiro**（50/月） | ⚠️ **FreeBuff（`58/2.9★` 避坑）与 DeepAI（`56/2.8★` 避坑）含广告/AI训练授权条款，严禁传商业或敏感代码** |
+| **零预算 / 白嫖** | **文心快码 Comate**（永久免费）· **OpenCode 限时免费**（有日限）· **AWS Kiro**（50/月） | ⚠️ **FreeBuff（`54/2.7★` 避坑）与 DeepAI（`50/2.5★` 避坑）含广告/AI训练授权条款，严禁传商业或敏感代码** |
 
 ---
 

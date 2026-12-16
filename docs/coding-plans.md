@@ -29,11 +29,11 @@
 
 ## 二、高性价比主推阵营（7 家）
 
-### 2.1 OpenDesign（open-design.ai）—「设计 Agent + 编码混合」🥉 3.9★
+### 2.1 OpenDesign（open-design.ai）—「设计 Agent + 编码混合」🥈 4.1★
 
 **官网复核 2026-12-14（上线 `Year-End Sale up to 60% off`；`82 / 4.1★`）** ｜ 计量：每月模型用量额度池，Go 同时受 5 小时 / 7 天窗口限制，不结转；以工作空间订阅，**不限成员数、不收席位费**；仅支持升档 / 月转年，不可降档。官方页档位为 Go / **Go Plus** / **Go Pro** / **Go Max** / **Go Ultra**（含 `All 57` 款模型）。
 
-- **Coding Plan 使用窗口**（[官方计费说明](https://open-design.ai/help/billing/#when-do-credit-limits-reset) · [按模型额度](https://go.open-design.ai/)）：标准 **Flash 1214** / **Flash Eco** 单用时，Go 的 5h 上限分别 `$10 / $18`、7 天 `$30 / $55`、月 `$120 / $220`；Plus 无 5h 窗，7 天 `$40 / $74`、月 `$160 / $290`。两者按比例共享，首月 `$8 → $220` 仅按 Eco 计算。
+- **Coding Plan 使用窗口**（[官方计费说明](https://open-design.ai/help/billing/#when-do-credit-limits-reset) · [按模型额度](https://go.open-design.ai/) · [定价卡片](https://open-design.ai/pricing/)）：标准 **Flash 1214** / **Flash Eco** 单用时，计费说明写 Go 的 5h 上限分别 `$10 / $18`、7 天 `$30 / $55`、月 `$120 / $220`（`12/16` 官网定价页实时卡片 `1214` 已标 **`$140 / $190`**），Plus 无 5h 窗，7 天 `$40 / $74`。两者按比例共享，首月 `$8 → $220` 仅按 Eco 计算。
 - **重置与超额**：7 天从订阅激活时起算，站内与 API 共用。Go 触限须等重置；Plus / Pro / Max 先用 Coding 池，耗尽后自动转用剩余旗舰额度（无 5h / 7 天窗口），两池用完即停。转用已含额度不会扣银行卡，付费自动充值须另行授权。
 
 - **12/16 版本核对**：[标准版 `1214`](https://x.com/OpenDesignHQ/status/2132536131841671541) 直连原厂、未量化，按 [Coding Plan 规则](https://open-design.ai/model-credits/)扣除 `0.5×`；[Eco](https://go.open-design.ai/models/deepseek-v4-1-flash-eco/) 按 `0.27×`，模型页列多路由故障切换，不能据此确认固定直连或已升 `1214`。[API 模型页](https://go.open-design.ai/models/deepseek-v4-1-flash-1214/)展示的折扣单价不是套餐倍率，生效时间与实扣未核实。
@@ -140,7 +140,7 @@
 > **[全额退款](https://codingpass.ai/refund-policy)**：每笔付款后 `14 天内` 用账户邮箱申请，且后台用量不超过该笔款覆盖的**首个月共享额度的 `5%`**。年付也只按一个月算；[Go / Plus / Pro](https://codingpass.ai/pricing) 对应 `$3 / $10 / $25` 用量，不是退款金额。续费、促销和试用付款同样适用；重置卡、团队额外用量除外，错扣另处理。仅取消不退款；退款后订阅及剩余赠期终止，已退优惠不能重领或保留锁价。
 
 > [!CAUTION]
-> **隐私/实体/额度隐藏规则（`12/08` 官方条款实查，`75 → 73 / 3.7★`）**：
+> **隐私/实体/额度隐藏规则（`12/08` 官方条款实查，历史 `75 → 73 / 3.7★` · 现 `80 / 4.0★`）**：
 > - **注册主体与审计空白**：通篇 `about` / `terms` / `privacy` / `security` 均**未写注册公司法定名称**（`Company` 栏空白），**未获 SOC 2 审计（`SOC 2: not yet`）**、托管商隐藏在 DPA 中、**不提供中国大陆增值税发票（`fapiao`）**。
 > - **默认开启 OpenAI 广告像素回传购买行为**：源码实测嵌入 **`bzrcdn.openai.com/sdk/oaiq.min.js`**，在 EU/EEA/UK/瑞士以外地区**默认开启**；用户购买订阅或充值时，服务端主动向 OpenAI 发送 **套餐类型、消费金额以及邮箱/账户 ID 的 SHA-256 哈希**。
 > - **Go 子上限与并发算 Subagent**：名义 `$60/月` 共享池之内仍受上述单模型上限约束；`2/4/10` 并发配额 **把 Claude Code subagent 与后台调用全部算在内**，撞线直接 `429`。
@@ -149,7 +149,7 @@
 
 ---
 
-### 2.5 CommandCode（commandcode.ai）—「激进低价 + 充值结转」⭐ 3.5★（`63 / 3.2★ · C 级/观察`）
+### 2.5 CommandCode（commandcode.ai）—「激进低价 + 充值结转」🥉 3.6★（`72 / 3.6★ · B- 级`）
 
 **复核 2026-12-16（[套餐与用量](https://commandcode.ai/docs/resources/pricing-limits)；Terms 沿用 `12/11` 核对的 `2026-10-29` 版本）** ｜ 计量：官网宣传月度美元额度 + 超额充值，实查官网 Terms 后发现多项条款与宣传页存在实质落差；全档均加 **`+ processing fee`**、GO `$1` 仅 **`Limited usage analytics`**（`24h` 滚动窗）。
 
@@ -230,7 +230,7 @@
 
 <a id="32-deepaideepaicom-避坑数据可售卖给第三方训练-ai--deepai-code-无-api--不退款56--28"></a>
 
-### 3.2 DeepAI（deepai.com）—「⚠️ 避坑：数据可售卖给第三方训练 AI + DeepAI Code 无 API + 不退款」（`56 / 2.8★`）
+### 3.2 DeepAI（deepai.com）—「⚠️ 避坑：数据可售卖给第三方训练 AI + DeepAI Code 无 API + 不退款」（`50 / 2.5★`）
 
 **官网隐私与条款复核 2026-12-08** ｜ 计量：Theos 每 24h 刷新，不结转；按次扣费（GPT-6.2 Astra ≈50 Theos/次、Claude Opus 5.5 ≈15 Theos/次）；超额将 **`charged overage rates`**（从预付钱包/账单扣费）；承诺「价格永不上涨」，Pro **`Non-refundable`（严格不退款）**，标准年付 75 折（省 25%）。
 
@@ -241,7 +241,7 @@
 | **Mega** | $29.99 | $269.99 | 475 |
 | **Giga** | $99.99 | $899.99 | 500 |
 
-- **⚠️ `12/08` 隐私条款与定价陷阱实查（`64 → 56 / 2.8★`）**：
+- **⚠️ `12/08` 隐私条款与定价陷阱实查（现 `50 / 2.5★`）**：
   1. **数据授权第三方训练与出售（默认开启需手动退出）**：[Privacy Policy](https://deepai.org/privacy-policy) 明文授权可将用户输入数据**许可（licensed）给第三方用于训练 AI 模型**，并涉及定向广告与“共享/出售（sharing/selling）”条款；Free 档含广告且非私密会话。
   2. **编程不含 API & 超额扣费 & 不退款**：定价页明确 **`API access ... except DeepAI Code`**（Pro 不给代码功能开放通用 API），超出配额按超额费率收费，且严格 **`Non-refundable`** + 强制个体仲裁。
   3. **档位间编程额度几乎不涨**：从 `$9.99` 到 `$99.99`，每日 Theos 仅 `450 → 475 → 500`，Mega/Giga 纯买图像视频多媒体。
@@ -326,10 +326,10 @@
 
 <a id="35-freebufffreebuffcom-避坑无-zdr--广告画像--人工审查--数据可售卖58--29"></a>
 
-### 3.5 FreeBuff（freebuff.com）—「⚠️ 避坑：无 ZDR + 广告画像 + 人工审查 + 数据可售卖」（`58 / 2.9★`）
+### 3.5 FreeBuff（freebuff.com）—「⚠️ 避坑：无 ZDR + 广告画像 + 人工审查 + 数据可售卖」（`54 / 2.7★`）
 
 > [!CAUTION]
-> **⚠️ `2026-12-08` 隐私条款与服务条款实查（`68 → 58 / 2.9★` · 移入避坑专区）**：免费层虽达 `30h/天`，但 [Privacy Policy](https://freebuff.com/privacy-policy) 与 [Terms of Service](https://freebuff.com/terms-of-service) 包含极重度的代码隐私与数据变现条款——**任何商业代码、密钥或闭源项目严禁使用**。
+> **⚠️ `2026-12-08` 隐私条款与服务条款实查（现 `54 / 2.7★` · 移入避坑专区）**：免费层虽达 `30h/天`，但 [Privacy Policy](https://freebuff.com/privacy-policy) 与 [Terms of Service](https://freebuff.com/terms-of-service) 包含极重度的代码隐私与数据变现条款——**任何商业代码、密钥或闭源项目严禁使用**。
 
 **复核 2026-12-14** ｜ 计量：**小时**（1 session = 1 小时、会话内消息无限；3 倍率模型 1 小时扣 3 小时）；每日额度本地午夜重置，不结转；广告（标 Sponsored）支付模型成本。`2026-12` 更新明确以 **`DeepSeek V4.1 Flash`**（1M 上下文）为默认免费无限量模型（搭配 `Solar Pro 4` / `Solar Mini 4.5` / `Gemini 3.1 Flash Lite`），并已扩展至 macOS/Windows/Linux 桌面端、浏览器 `/app`、Website Builder（免费托管最多 6 站）与 iOS/Android 客户端。
 
@@ -480,12 +480,12 @@
 | **[v0 by Vercel](https://v0.dev/pricing)** | **60 / 3.0★**<br/>*(C 级)* | `Vercel Inc.`（美国云大厂；Business 含训练排除） | **Free `$0`**（7 msgs/日）；**Plus `$30/人·月`**（`$30` `1×` 池 + 每日 `$2` 登录额）；Business `$100/人·月` | 垂直前端 UI / Next.js 全栈生成 | ✅ 每日登录赠额+Biz 默认不训练；❌ 垂直场景限流，非通用编码池 |
 | **[ClinePass](https://cline.bot/cline-pass)** | **72 / 3.6★**<br/>*(B- 级)* | `Cline Bot Inc.`（美国实体；[托管遥测](https://docs.cline.bot/enterprise-solutions/monitoring/telemetry#code-and-prompts)可能含提示与回复，全上游统一 ZDR `🔍 待核`） | **`$9.99/月`**（可能另收手续费；5h 滚动、自然周 / 月，超额可另走按量） | [15 个 ID](https://docs.cline.bot/getting-started/clinepass)：GLM 5.3、Kimi K3 / K3.1 Pro、DS V4.1 Flash、MiniMax M3 等；GLM 5.2、Kimi K2.6 / K2.7 Code、DS V4 Flash 已停 | ✅ 支持 OpenAI 兼容 API；官方称约为标准 API 用量的 `2–5×`；❌ 非固定美元池，具体限额、重置时区待核 |
 | **[OpenScale Unlimited](https://openscale.so/unlimited)** | **75 / 3.8★**<br/>*(B 级)* | `AFG Ventura Teknologi Pte Ltd`（新加坡·YC S22 `Gery Nugraha`；[数据留存页](https://openscale.so/docs/data-retention)：默认 30 天加密不训练，**可选 Private + ZDR 零存储**） | **Lite `$29/月`**（首周 `$6`，官网实查已非旧传 `$39`）/ Plus `$59` / Pro `$119` / Crew `$239`；无限 Token，并发 `2 / 4 / 8 / 16` Agent | 专注 **`DeepSeek V4.1 Flash`**（OpenAI 兼容接口） | ✅ 无 5h/周上限且可选真 ZDR；❌ 仅单模型，Lite 限 `2` 并发 Agent（超额插槽降级排队） |
-| **[Perch AI](https://perchai.app/pricing)** | **75 / 3.8★**<br/>*(B 级)* | 运营主体未披露；Pro/Ultra/BYOK 不训练（Starter 默认开启训练可关）；**Ultra `Claude Fable 5.2` 保留 30 天并含人工审查** | Free `$0`（`20K PT`）；**Pro `$10/月`**（原 `$20`，`Roost` 最高 `$150` / 手动 `$75`）/ Ultra `$30/月`（最高 `$450` / 手动 `$225`）；无限 BYOK | Starter 限 3 款开源；Pro 含 `GPT-6.2 Sol` / `Claude 5.5` / `Gemini 4` 等 32+；Ultra 加 `Astra` / `Neon` / `Fable 5.2` | ✅ Pro 首推 `$10` 含高达 `15×` 弹性与全旗舰；❌ 无外部公开 API（仅 Perch Web/Desktop/CLI），主体未披露 |
+| **[Perch AI](https://perchai.app/pricing)** | **75 / 3.8★**<br/>*(B 级)* | 运营主体未披露；Pro/Ultra/BYOK 不训练（Starter 默认开启训练可关）；**Ultra `Claude Fable 5.2` 保留 30 天并含人工审查** | Free `$0`（`20K PT`）；**Pro `$10/月`**（原 `$20`，`Roost` 最高 `$150` / 手动 `$75`）/ Ultra `$30/月`（最高 `$450` / 手动 `$225`）；另售 **`Unlimited DeepSeek Pass`**（`$69.99/30天`·原 `$99.99`，无 5h/周限，无 API） | Starter 限 3 款开源（**已标 `DS V4.1 Flash 1214 is live`**）；Pro 含 `GPT-6.2 Sol` / `Claude 5.5` / `Gemini 4` 等 32+；Ultra 加 `Astra` / `Neon` / `Fable 5.2` | ✅ Pro 首推 `$10` 含高达 `15×` 弹性与全旗舰；❌ 无外部公开 API（仅 Perch Web/Desktop/CLI），主体未披露 |
 | **[CoralBricks](https://www.coralbricks.ai/subscriptions)** | **68 / 3.4★**<br/>*(C+ 级)* | `CoralBricks`（[隐私页](https://www.coralbricks.ai/privacy)：不训练，默认留存 30 天，**控制台可开 ZDR / 无元数据**） | **`$9.99/月`**（无限 Token；`One agent, no bill to watch`） | 5 款开源模型：`DS V4.1 Flash` / `Amazon Ergo 1.0` / `Qwen4 35B A3B` 及两款 Abliterated | ✅ `$9.99` 无限开源推理且支持控制台 ZDR；❌ **严格限制同时仅 `1` 个请求（不可多 Agent 并发）**、`/pricing` 接口 404 |
 | **[DeepRelay.ai](https://deeprelay.ai/pricing)** | **68 / 3.4★**<br/>*(C+ 级)* | 特拉华州 `Deeprelay, Inc.`（未披露自然人创始人；[隐私页](https://deeprelay.ai/privacy)宣称内存 ZDR，Batch 30d/风控日志 90d 例外） | Base **`$0.99/月`**（`500M` 输 / `50M` 出，周 `125M/12.5M`）/ Plus **`$4.99/月`**（`2.5B` 输 / `250M` 出，周 `625M/62.5M`）；超额按量 | 订阅池仅 5 款：`DS V4.1 Flash 1×`、`GLM 5.3 Flash 1.75×`、`GLM 5.3/5.4 12×`、`Kimi K3.1 Pro 30×` | ✅ `$0.99` 极低门槛试水；❌ **缓存输入 100% 按模型倍率计入额度**、`12×–30×` 扣量剧烈 |
 | **[Cindy](https://cindy.app)** | **66 / 3.3★**<br/>*(C+ 级)* | `上海心动公司`（XD Inc. 港股 `02400`，`Apache-2.0` 开源；官方网关含自动风控与 `180` 天元数据日志） | Free `$0`（纯本地 BYOK）；海外 Plus `$16/月`（送 `$20`）/ Super `$80` / Ultra `$160`；国区 **`¥80/月`**（单月 `¥100`）/ `¥400` / `¥800` | 国区网关共 `44` 款（DS/Kimi/GLM/Qwen/MiniMax/Step/MiMo）；桌面端可 BYOK | ✅ 大厂上市主体稳+原生集成微信/飞书/钉钉；❌ **托管为 `1:1` 额度（仅 8 折月付折扣，结转 ≤50%）**，无编码杠杆 |
 | **[TokenRouter.io](https://www.tokenrouter.io/pricing)** | **61 / 3.1★**<br/>*(C 级·纯网关)* | `TokenRouter.io`（**默认零留存**，仅留元数据；可选开 7/30/90 天加密捕获） | Free `$0`（1K 请求）/ **Starter `$29/月`**（100 万请求）/ Team `$99`（1,000 万请求） | 支持 13 家主流上游（BYOK 零加价路由 + 硬预算熔断 + 自动故障切换） | ✅ 合规团队多模型路由与预算管控强；❌ **不含任何 LLM Token（用户仍需 100% 自付上游 API）**，个人编码无杠杆 |
 | **[UplinkSwitch](https://uplinkswitch.ai/#pricing)** | **66 / 3.3★**<br/>*(C+ 级)* | `UplinkSwitch`（默认 ZDR 不存提示/响应；Opt-in Replay / 24h 缓存 / 30d 媒体除外；另含 iPhone App Store 月度订阅） | **Plus `$10→$20`** / **Pro `$25→$50`** / **Max `$100→$200`** / **Ultra `$250→$500`**（[直达购买 `/console/billing?buy=plus`](https://uplinkswitch.ai/console/billing?buy=plus)）；按量 `$3` 起；月度余量不结转 | 540 款模型 / 39 厂商（OpenAI / Anthropic / Gemini 兼容端点） | ✅ `2×` 月包+540 模型+默认 ZDR；⚠️ **中文 `/zh` 隐藏 `Monthly plans` 折叠入口且 `/zh/prepaid-llm-api` 矛盾称「没有订阅」**、银行卡默认勾自动充值 |
-| **[Standard Compute](https://standardcompute.com/pricing)** | **73 / 3.7★**<br/>*(B 级·EU 合规网关)* | `Standard Compute AS`（挪威奥斯陆 Org `938 498 806`；[隐私/ZDR页](https://standardcompute.com/data-privacy)：内存 ZDR 不存正文不训练、EU GDPR、可选 EU/US 推理规则） | Economy **`$39/月`** / Standard `$89` / Pro `$249`（`$0.25` 免卡试用；7 天首购按未用退款；Enterprise 平台 `$0`）；**0% 附加费，无 5h/周窗** | 覆盖 Claude 5.2 / GPT-6 / Gemini 4 / DS V4.1 Flash (`1017`) / GLM 5.3 / Kimi K3.1 Pro 等（可 pin 模型或智能路由） | ✅ 挪威实体+EU 合规+ZDR 强、无 5h/周暗限；❌ **本质为 `1×` 算力预算**，靠智能路由切开源省钱（锁定旗舰无高倍池） |
+| **[Standard Compute](https://standardcompute.com/pricing)** | **73 / 3.7★**<br/>*(B 级·EU 合规网关)* | `Standard Compute AS`（挪威奥斯陆 Org `938 498 806`；[隐私/ZDR页](https://standardcompute.com/data-privacy)：内存 ZDR 不存正文不训练、EU GDPR、可选 EU/US 推理规则） | Starter **`$19/月`**（首月 `$30`·1 并发）/ Economy **`$39/月`** / Standard `$89` / Pro `$249`（`$0.25` 免卡试用；7 天首购按未用退款；Enterprise 平台 `$0`；另设 `standardcompute.cyou` 并存域名） | 覆盖 Claude 5.2 / GPT-6 / Gemini 4 / DS V4.1 Flash (`1017`) / GLM 5.3 / Kimi K3.1 Pro 等（可 pin 模型或智能路由） | ✅ 挪威实体+EU 合规+ZDR 强、无 5h/周暗限；❌ **本质为 `1×` 算力预算**，靠智能路由切开源省钱（锁定旗舰无高倍池） |
 | **[Canopy Wave](https://canopywave.com/pricing)** | **68 / 3.4★**<br/>*(C+ 级·无限降速)* | `Canopy Wave`（与 SAIHEAT 推进合并；**双 SOC 2 Type I & II + 冰岛/加拿大推理 + ZDR**） | **Unlimited* 50M `$15.99/月`** / 200M `$59.99` / 500M `$159.99`（超高速额后无限低速）；**Coding Plan Pro `$30/月`** | Unlimited 仅 **`Kimi K2.6` & `MiniMax M3`**；Coding Plan 含 `GLM-5.2 / Kimi K2.6 / MiniMax M3`（OpenAI 兼容） | ✅ `$15.99` 不断流无限低速+双 SOC 2 ZDR；❌ **包月池锁死旧代 2–3 款模型**（未含自家 `1214` / `K3.1 Pro` / `GLM-5.3`），降速并发未量化 |
 | **[DevPass (LLM Gateway)](https://devpass.llmgateway.io/pricing)** | **71 / 3.6★**<br/>*(B- 级·`2×`结转)* | `Polar Lights LLC`（美国特拉华；默认仅存元数据，Responses API 留 30d/滥用标记 90d；可选 `eu.llmgateway.io` EU 端点 + `No AI training`） | **Lite `$29/月`**（`$58`，日 `8%`/周旗舰 `10%`）/ **Pro `$79`**（`$158`，日 `9%`/周 `12%`）/ **Max `$179`**（`$358`，日 `10%`/周 `15%`）；**未使用额度最多结转 50%**；14 天 `<10%` 自助退款 | `140+` 编码模型（Claude / GPT / Gemini / GLM / Qwen / Kimi 等）；OpenAI & Anthropic 兼容（Claude Code / Codex / OpenCode / Cline 等） | ✅ `2×` 真实刊例杠杆+50% 结转+14 天自助退款；❌ **限白名单编码工具**（禁自有应用/非编码）、旗舰周上限 `10–15%`（`10/15` 曾从 `3×` 缩水至 `2×`） |

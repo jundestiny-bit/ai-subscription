@@ -6,18 +6,18 @@
 
 [![Snapshot](https://img.shields.io/badge/快照日期-2026--12--16-2563eb?style=flat-square)](./openkodo-models.md)
 [![API Updated](https://img.shields.io/badge/接口复核-2026--12--16%2010%3A12-0891b2?style=flat-square)](https://api.openkodo.dev/api/public/plans)
-[![Models](https://img.shields.io/badge/接口模型-46%20款-16a34a?style=flat-square)](#1-聊天模型19-款单模型月上限与历史实测)
+[![Models](https://img.shields.io/badge/接口模型-45%20款-16a34a?style=flat-square)](#1-聊天模型19-款单模型月上限与历史实测)
 [![Status](https://img.shields.io/badge/推荐状态-⚠️%2042%20避坑观察-dc2626?style=flat-square)](#1-聊天模型19-款单模型月上限与历史实测)
 
 [🏠 仓库首页](./README.md) · [📊 6家全量模型对照](./docs/models-matrix.md) · [📝 变更记录](./changelog.md) · [↩️ 返回 OpenKodo 避坑专节](./docs/coding-plans.md#34-openkodoopenkododev-避坑观察恢复评分-42--21中立定性--风险提示)
 
 ---
 
-**本页目录**：[1. 聊天模型（19）](#1-聊天模型19-款单模型月上限与历史实测) · [2. 图像模型（3 · 仅钱包）](#2-图像模型3-款1207-2344-回架仅-wallet_only) · [3. 视频模型（24）](#3-视频模型24-款1207-已全部移至-wallet_only) · [4. 嵌入模型（0）](#4-嵌入模型0-款1201-已全部下架) · [5. 更新与巡检提示](#5-更新与巡检提示)
+**本页目录**：[1. 聊天模型（18）](#1-聊天模型19-款单模型月上限与历史实测) · [2. 图像模型（3 · 仅钱包）](#2-图像模型) · [3. 视频模型（24）](#3-视频模型) · [4. 嵌入模型（0）](#4-嵌入模型0-款1201-已全部下架) · [5. 更新与巡检提示](#5-更新与巡检提示)
 
 </div>
 
-> **12/16 10:12（北京）[公开接口](https://api.openkodo.dev/api/public/plans)：`47 → 46` 款**（`19` 聊天 + `3` 图像 + `24` 视频）。`GLM-5.3 FlashX` 已移除；`muse-ember-1.1` 已标 `wallet_only: true`，不再列入三档套餐。`plans` 仅列 Lite / Go / Pro；[官方公告](https://openkodo.ai/announcements/plan-upgrade-2026-12)确认 Max / Ultra 停止公开新购，现有有效订户可正常续订，含到期后 7 天续订宽限。
+> **12/16 晚间复核[公开接口](https://api.openkodo.dev/api/public/plans)：`46 → 45` 款**（`18` 聊天 + `3` 图像 + `24` 视频）。`GLM-5.3 FlashX` 与 `muse-ember-1.1` 均已从公开接口移除。`plans` 仅列 Lite / Go / Pro；[官方公告](https://openkodo.ai/announcements/plan-upgrade-2026-12)确认 Max / Ultra 停止公开新购，现有有效订户可正常续订，含到期后 7 天续订宽限。
 >
 > **老订户**：Lite / Go / Pro 不操作则本期沿用旧规，下一次月度重置（含年付）自动切换。主动切换时新增额度与收紧的窗口一起生效。详见[套餐与窗口](./docs/coding-plans.md#34-openkodoopenkododev-避坑观察恢复评分-42--21中立定性--风险提示)。
 
@@ -129,6 +129,8 @@
 
 ---
 
+<a id="2-图像模型"></a>
+
 ## 2. 图像模型（3 款，`12/07 23:44` 回架，仅 `wallet_only`）
 
 > 此前 `12/01` 下架的 `4` 款图像中，有 `3` 款于 `2026-12-07T15:44Z`（北京 `23:44`）重新上架，但全部标 **`wallet_only: true`**（不走任何套餐额度）；`qwen-image-3.0-pro` 仍缺席。
@@ -140,6 +142,8 @@
 | `wan2.7-image-pro` | Alibaba | `0.074963` | `0.18 / 0.72` | 支持 `4k` · `wallet_only` |
 
 ---
+
+<a id="3-视频模型"></a>
 
 ## 3. 视频模型（24 款，12/07 已全部移至 `wallet_only`）
 
