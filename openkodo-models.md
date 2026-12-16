@@ -19,6 +19,8 @@
 
 > **12/16 晚间复核[公开接口](https://api.openkodo.dev/api/public/plans)：`46 → 45` 款**（`18` 聊天 + `3` 图像 + `24` 视频）。`GLM-5.3 FlashX` 与 `muse-ember-1.1` 均已从公开接口移除。`plans` 仅列 Lite / Go / Pro；[官方公告](https://openkodo.ai/announcements/plan-upgrade-2026-12)确认 Max / Ultra 停止公开新购，现有有效订户可正常续订，含到期后 7 天续订宽限。
 >
+> **12/16 新规窗口**：[官方计费](https://openkodo.ai/docs/billing)列 Lite / Go / Pro 月上限 `$60 / $120 / $250`，5h 为 `15%`（`$9 / $18 / $37.50`），7 天为 `30%`（`$18 / $36 / $75`）。`1017` 与 `1214` 共用，不能叠加。
+>
 > **老订户**：Lite / Go / Pro 不操作则本期沿用旧规，下一次月度重置（含年付）自动切换。主动切换时新增额度与收紧的窗口一起生效。详见[套餐与窗口](./docs/coding-plans.md#34-openkodoopenkododev-避坑观察恢复评分-42--21中立定性--风险提示)。
 
 <details>
