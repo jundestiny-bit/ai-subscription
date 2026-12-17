@@ -37,9 +37,11 @@
 
 ---
 
-## 🌍 轨道一：海外 40 家在售 Coding Plan（+ 2 家停售/清零避坑）
+<a id="-轨道一海外-41-家在售-coding-plan-3-家停售--避坑"></a>
 
-![海外 40 家在售方案六维评分，ClinePass 仅展示历史分，Chutes.ai 已移出评分](./assets/coding-plan-scores.svg)
+## 🌍 轨道一：海外 41 家在售 Coding Plan（+ 3 家停售 / 避坑）
+
+![海外 41 家在售方案六维评分，ClinePass 仅展示历史分，Chutes.ai 已移出评分](./assets/coding-plan-scores.svg)
 
 <details>
 <summary><b>📐 展开查看：海外 6 维度客观评分体系（满分 100 分，折算 1★–5★）</b></summary>

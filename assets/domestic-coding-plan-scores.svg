@@ -1,14 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 704" width="100%" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'PingFang SC', 'Microsoft YaHei', sans-serif">
-  <defs>
-    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#0f172a"/>
-      <stop offset="100%" stop-color="#1e293b"/>
-    </linearGradient>
-  </defs>
-  <rect width="1280" height="704" rx="14" fill="url(#bgGrad)"/>
-  <rect x="1" y="1" width="1278" height="702" rx="13" fill="none" stroke="#334155" stroke-width="1.5"/>
-  <text x="28" y="36" fill="#f8fafc" font-size="19" font-weight="700">国内 19 家 Coding Plan / Token Plan 独立六维评分看板（2026-12-14）</text>
-  <text x="28" y="57" fill="#94a3b8" font-size="12">总分 100 = 续费杠杆(25) + 模型代际(20) + 限流透明(20) + 工具兼容(15) + 条款合规(10) + 生态/IDE配套(10) · 按真实 Token 倍率重评</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 815" width="100%" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'PingFang SC', 'Microsoft YaHei', sans-serif">
+  <defs><linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#0f172a"/><stop offset="100%" stop-color="#1e293b"/></linearGradient></defs>
+  <rect width="1280" height="815" rx="14" fill="url(#bgGrad)"/>
+  <rect x="1" y="1" width="1278" height="813" rx="13" fill="none" stroke="#334155" stroke-width="1.5"/>
+  <text x="28" y="36" fill="#f8fafc" font-size="19" font-weight="700">国内 23 家 Coding Plan / Token Plan 独立六维评分看板（2026-12-17）</text>
+  <text x="28" y="57" fill="#94a3b8" font-size="12">总分 100 = 续费杠杆(25) + 模型代际(20) + 限流透明(20) + 工具兼容(15) + 条款合规(10) + 生态/IDE配套(10) · 新增方舟Agent/超算/优云/京东</text>
   <g transform="translate(28, 72)" font-size="11.5" fill="#cbd5e1">
     <rect x="0" y="0" width="11" height="11" rx="2" fill="#3b82f6"/><text x="16" y="10">续费杠杆 (25)</text>
     <rect x="115" y="0" width="11" height="11" rx="2" fill="#10b981"/><text x="131" y="10">模型代际 (20)</text>
@@ -18,18 +13,18 @@
     <rect x="575" y="0" width="11" height="11" rx="2" fill="#ec4899"/><text x="591" y="10">生态/IDE配套 (10)</text>
   </g>
 
-  <line x1="550" y1="100" x2="550" y2="640" stroke="#334155" stroke-width="1" stroke-dasharray="3,3"/>
-  <text x="550" y="656" fill="#64748b" font-size="11" text-anchor="middle">50</text>
-  <line x1="610" y1="100" x2="610" y2="640" stroke="#334155" stroke-width="1" stroke-dasharray="3,3"/>
-  <text x="610" y="656" fill="#64748b" font-size="11" text-anchor="middle">60</text>
-  <line x1="670" y1="100" x2="670" y2="640" stroke="#334155" stroke-width="1" stroke-dasharray="3,3"/>
-  <text x="670" y="656" fill="#64748b" font-size="11" text-anchor="middle">70</text>
-  <line x1="730" y1="100" x2="730" y2="640" stroke="#334155" stroke-width="1" stroke-dasharray="3,3"/>
-  <text x="730" y="656" fill="#64748b" font-size="11" text-anchor="middle">80</text>
-  <line x1="790" y1="100" x2="790" y2="640" stroke="#334155" stroke-width="1" stroke-dasharray="3,3"/>
-  <text x="790" y="656" fill="#64748b" font-size="11" text-anchor="middle">90</text>
-  <line x1="850" y1="100" x2="850" y2="640" stroke="#334155" stroke-width="1" stroke-dasharray="3,3"/>
-  <text x="850" y="656" fill="#64748b" font-size="11" text-anchor="middle">100</text>
+  <line x1="550" y1="100" x2="550" y2="751" stroke="#334155" stroke-width="1" stroke-dasharray="3,3"/>
+  <text x="550" y="767" fill="#64748b" font-size="11" text-anchor="middle">50</text>
+  <line x1="610" y1="100" x2="610" y2="751" stroke="#334155" stroke-width="1" stroke-dasharray="3,3"/>
+  <text x="610" y="767" fill="#64748b" font-size="11" text-anchor="middle">60</text>
+  <line x1="670" y1="100" x2="670" y2="751" stroke="#334155" stroke-width="1" stroke-dasharray="3,3"/>
+  <text x="670" y="767" fill="#64748b" font-size="11" text-anchor="middle">70</text>
+  <line x1="730" y1="100" x2="730" y2="751" stroke="#334155" stroke-width="1" stroke-dasharray="3,3"/>
+  <text x="730" y="767" fill="#64748b" font-size="11" text-anchor="middle">80</text>
+  <line x1="790" y1="100" x2="790" y2="751" stroke="#334155" stroke-width="1" stroke-dasharray="3,3"/>
+  <text x="790" y="767" fill="#64748b" font-size="11" text-anchor="middle">90</text>
+  <line x1="850" y1="100" x2="850" y2="751" stroke="#334155" stroke-width="1" stroke-dasharray="3,3"/>
+  <text x="850" y="767" fill="#64748b" font-size="11" text-anchor="middle">100</text>
   <text x="28" y="124" fill="#e2e8f0" font-size="12.5" font-weight="600">01. 智谱 GLM Coding Plan</text>
   <rect x="250" y="112" width="126" height="15" fill="#3b82f6" rx="2"/>
   <rect x="376" y="112" width="108" height="15" fill="#10b981" rx="2"/>
@@ -66,140 +61,176 @@
   <rect x="688" y="196" width="54" height="15" fill="#ec4899" rx="2"/>
   <text x="752" y="208" fill="#38bdf8" font-size="13" font-weight="700">82</text>
   <text x="780" y="208" fill="#94a3b8" font-size="11.5">A · ¥0体验(日50) / ¥198旗舰不限次</text>
-  <text x="28" y="236" fill="#e2e8f0" font-size="12.5" font-weight="600">05. 腾讯云 Token Plan</text>
-  <rect x="250" y="224" width="114" height="15" fill="#3b82f6" rx="2"/>
-  <rect x="364" y="224" width="102" height="15" fill="#10b981" rx="2"/>
-  <rect x="466" y="224" width="90" height="15" fill="#f59e0b" rx="2"/>
-  <rect x="556" y="224" width="60" height="15" fill="#8b5cf6" rx="2"/>
-  <rect x="616" y="224" width="48" height="15" fill="#06b6d4" rx="2"/>
-  <rect x="664" y="224" width="60" height="15" fill="#ec4899" rx="2"/>
-  <text x="734" y="236" fill="#10b981" font-size="13" font-weight="700">79</text>
-  <text x="762" y="236" fill="#94a3b8" font-size="11.5">B+ · ¥28起 / WorkBuddy协同 / 限1 Key</text>
-  <text x="28" y="264" fill="#e2e8f0" font-size="12.5" font-weight="600">06. 阶跃星辰 Step Plan</text>
-  <rect x="250" y="252" width="126" height="15" fill="#3b82f6" rx="2"/>
-  <rect x="376" y="252" width="102" height="15" fill="#10b981" rx="2"/>
-  <rect x="478" y="252" width="96" height="15" fill="#f59e0b" rx="2"/>
-  <rect x="574" y="252" width="72" height="15" fill="#8b5cf6" rx="2"/>
-  <rect x="646" y="252" width="42" height="15" fill="#06b6d4" rx="2"/>
-  <rect x="688" y="252" width="36" height="15" fill="#ec4899" rx="2"/>
+  <text x="28" y="236" fill="#e2e8f0" font-size="12.5" font-weight="600">05. 字节·方舟 Agent Plan</text>
+  <rect x="250" y="224" width="120" height="15" fill="#3b82f6" rx="2"/>
+  <rect x="370" y="224" width="108" height="15" fill="#10b981" rx="2"/>
+  <rect x="478" y="224" width="96" height="15" fill="#f59e0b" rx="2"/>
+  <rect x="574" y="224" width="78" height="15" fill="#8b5cf6" rx="2"/>
+  <rect x="652" y="224" width="48" height="15" fill="#06b6d4" rx="2"/>
+  <rect x="700" y="224" width="42" height="15" fill="#ec4899" rx="2"/>
+  <text x="752" y="236" fill="#38bdf8" font-size="13" font-weight="700">82</text>
+  <text x="780" y="236" fill="#94a3b8" font-size="11.5">A · ¥40–¥1,000 / 首月¥9.9 / M4 8折</text>
+  <text x="28" y="264" fill="#e2e8f0" font-size="12.5" font-weight="600">06. 腾讯云 Token Plan</text>
+  <rect x="250" y="252" width="114" height="15" fill="#3b82f6" rx="2"/>
+  <rect x="364" y="252" width="102" height="15" fill="#10b981" rx="2"/>
+  <rect x="466" y="252" width="90" height="15" fill="#f59e0b" rx="2"/>
+  <rect x="556" y="252" width="60" height="15" fill="#8b5cf6" rx="2"/>
+  <rect x="616" y="252" width="48" height="15" fill="#06b6d4" rx="2"/>
+  <rect x="664" y="252" width="60" height="15" fill="#ec4899" rx="2"/>
   <text x="734" y="264" fill="#10b981" font-size="13" font-weight="700">79</text>
-  <text x="762" y="264" fill="#94a3b8" font-size="11.5">B+ · ¥99起 / 1元=1M / 高峰2×</text>
-  <text x="28" y="292" fill="#e2e8f0" font-size="12.5" font-weight="600">07. Kimi Code</text>
-  <rect x="250" y="280" width="108" height="15" fill="#3b82f6" rx="2"/>
-  <rect x="358" y="280" width="102" height="15" fill="#10b981" rx="2"/>
-  <rect x="460" y="280" width="102" height="15" fill="#f59e0b" rx="2"/>
-  <rect x="562" y="280" width="72" height="15" fill="#8b5cf6" rx="2"/>
-  <rect x="634" y="280" width="42" height="15" fill="#06b6d4" rx="2"/>
-  <rect x="676" y="280" width="42" height="15" fill="#ec4899" rx="2"/>
-  <text x="728" y="292" fill="#10b981" font-size="13" font-weight="700">78</text>
-  <text x="756" y="292" fill="#94a3b8" font-size="11.5">B+ · Plus ¥99起 / 取消周限(Go不含)</text>
-  <text x="28" y="320" fill="#e2e8f0" font-size="12.5" font-weight="600">08. MiniMax M Plan</text>
+  <text x="762" y="264" fill="#94a3b8" font-size="11.5">B+ · ¥28起 / WorkBuddy协同 / 限1 Key</text>
+  <text x="28" y="292" fill="#e2e8f0" font-size="12.5" font-weight="600">07. 阶跃星辰 Step Plan</text>
+  <rect x="250" y="280" width="126" height="15" fill="#3b82f6" rx="2"/>
+  <rect x="376" y="280" width="102" height="15" fill="#10b981" rx="2"/>
+  <rect x="478" y="280" width="96" height="15" fill="#f59e0b" rx="2"/>
+  <rect x="574" y="280" width="72" height="15" fill="#8b5cf6" rx="2"/>
+  <rect x="646" y="280" width="42" height="15" fill="#06b6d4" rx="2"/>
+  <rect x="688" y="280" width="36" height="15" fill="#ec4899" rx="2"/>
+  <text x="734" y="292" fill="#10b981" font-size="13" font-weight="700">79</text>
+  <text x="762" y="292" fill="#94a3b8" font-size="11.5">B+ · ¥99起 / 1元=1M / 高峰2×</text>
+  <text x="28" y="320" fill="#e2e8f0" font-size="12.5" font-weight="600">08. 国家超算互联网 Token Plan</text>
   <rect x="250" y="308" width="114" height="15" fill="#3b82f6" rx="2"/>
-  <rect x="364" y="308" width="108" height="15" fill="#10b981" rx="2"/>
-  <rect x="472" y="308" width="90" height="15" fill="#f59e0b" rx="2"/>
-  <rect x="562" y="308" width="72" height="15" fill="#8b5cf6" rx="2"/>
-  <rect x="634" y="308" width="42" height="15" fill="#06b6d4" rx="2"/>
-  <rect x="676" y="308" width="42" height="15" fill="#ec4899" rx="2"/>
-  <text x="728" y="320" fill="#10b981" font-size="13" font-weight="700">78</text>
-  <text x="756" y="320" fill="#94a3b8" font-size="11.5">B+ · ¥49起 / M4+H3+DS Flash真倍率</text>
-  <text x="28" y="348" fill="#e2e8f0" font-size="12.5" font-weight="600">09. 火山引擎方舟</text>
-  <rect x="250" y="336" width="114" height="15" fill="#3b82f6" rx="2"/>
-  <rect x="364" y="336" width="102" height="15" fill="#10b981" rx="2"/>
-  <rect x="466" y="336" width="78" height="15" fill="#f59e0b" rx="2"/>
-  <rect x="544" y="336" width="72" height="15" fill="#8b5cf6" rx="2"/>
-  <rect x="616" y="336" width="42" height="15" fill="#06b6d4" rx="2"/>
-  <rect x="658" y="336" width="54" height="15" fill="#ec4899" rx="2"/>
-  <text x="722" y="348" fill="#94a3b8" font-size="13" font-weight="700">77</text>
-  <text x="750" y="348" fill="#94a3b8" font-size="11.5">B · ¥49(首月¥9.9) / TRAE CN免费档</text>
-  <text x="28" y="376" fill="#e2e8f0" font-size="12.5" font-weight="600">10. PPIO 派欧云企业版</text>
-  <rect x="250" y="364" width="96" height="15" fill="#3b82f6" rx="2"/>
-  <rect x="346" y="364" width="102" height="15" fill="#10b981" rx="2"/>
-  <rect x="448" y="364" width="96" height="15" fill="#f59e0b" rx="2"/>
-  <rect x="544" y="364" width="78" height="15" fill="#8b5cf6" rx="2"/>
-  <rect x="622" y="364" width="48" height="15" fill="#06b6d4" rx="2"/>
-  <rect x="670" y="364" width="36" height="15" fill="#ec4899" rx="2"/>
-  <text x="716" y="376" fill="#94a3b8" font-size="13" font-weight="700">76</text>
-  <text x="744" y="376" fill="#94a3b8" font-size="11.5">B · ¥1,598起 / 区分缓存 / 200席位</text>
-  <text x="28" y="404" fill="#e2e8f0" font-size="12.5" font-weight="600">11. 七牛云 Token Plan</text>
-  <rect x="250" y="392" width="90" height="15" fill="#3b82f6" rx="2"/>
-  <rect x="340" y="392" width="102" height="15" fill="#10b981" rx="2"/>
-  <rect x="442" y="392" width="96" height="15" fill="#f59e0b" rx="2"/>
-  <rect x="538" y="392" width="72" height="15" fill="#8b5cf6" rx="2"/>
-  <rect x="610" y="392" width="48" height="15" fill="#06b6d4" rx="2"/>
-  <rect x="658" y="392" width="36" height="15" fill="#ec4899" rx="2"/>
-  <text x="704" y="404" fill="#94a3b8" font-size="13" font-weight="700">74</text>
-  <text x="732" y="404" fill="#94a3b8" font-size="11.5">B · ¥1,999起(个人¥79) / 周刷新封顶</text>
-  <text x="28" y="432" fill="#e2e8f0" font-size="12.5" font-weight="600">12. 天翼云·星辰 TokenHub</text>
-  <rect x="250" y="420" width="102" height="15" fill="#3b82f6" rx="2"/>
-  <rect x="352" y="420" width="96" height="15" fill="#10b981" rx="2"/>
-  <rect x="448" y="420" width="78" height="15" fill="#f59e0b" rx="2"/>
-  <rect x="526" y="420" width="78" height="15" fill="#8b5cf6" rx="2"/>
-  <rect x="604" y="420" width="48" height="15" fill="#06b6d4" rx="2"/>
-  <rect x="652" y="420" width="36" height="15" fill="#ec4899" rx="2"/>
-  <text x="698" y="432" fill="#94a3b8" font-size="13" font-weight="700">73</text>
-  <text x="726" y="432" fill="#94a3b8" font-size="11.5">B · ¥29起 / 积分折算倍率待核</text>
-  <text x="28" y="460" fill="#e2e8f0" font-size="12.5" font-weight="600">13. 百度千帆 Token Plan</text>
-  <rect x="250" y="448" width="108" height="15" fill="#3b82f6" rx="2"/>
-  <rect x="358" y="448" width="90" height="15" fill="#10b981" rx="2"/>
-  <rect x="448" y="448" width="72" height="15" fill="#f59e0b" rx="2"/>
-  <rect x="520" y="448" width="66" height="15" fill="#8b5cf6" rx="2"/>
-  <rect x="586" y="448" width="36" height="15" fill="#06b6d4" rx="2"/>
-  <rect x="622" y="448" width="48" height="15" fill="#ec4899" rx="2"/>
-  <text x="680" y="460" fill="#94a3b8" font-size="13" font-weight="700">70</text>
-  <text x="708" y="460" fill="#94a3b8" font-size="11.5">B- · 原¥40起(首¥4.9) / Comate免费</text>
-  <text x="28" y="488" fill="#e2e8f0" font-size="12.5" font-weight="600">14. 摩尔线程 Coding Plan</text>
-  <rect x="250" y="476" width="108" height="15" fill="#3b82f6" rx="2"/>
-  <rect x="358" y="476" width="72" height="15" fill="#10b981" rx="2"/>
-  <rect x="430" y="476" width="84" height="15" fill="#f59e0b" rx="2"/>
-  <rect x="514" y="476" width="72" height="15" fill="#8b5cf6" rx="2"/>
-  <rect x="586" y="476" width="48" height="15" fill="#06b6d4" rx="2"/>
-  <rect x="634" y="476" width="36" height="15" fill="#ec4899" rx="2"/>
-  <text x="680" y="488" fill="#94a3b8" font-size="13" font-weight="700">70</text>
-  <text x="708" y="488" fill="#94a3b8" font-size="11.5">B- · ¥120/季(约3×) / 仅GLM-4.7</text>
-  <text x="28" y="516" fill="#e2e8f0" font-size="12.5" font-weight="600">15. 联通云·元景 / 星罗</text>
-  <rect x="250" y="504" width="90" height="15" fill="#3b82f6" rx="2"/>
-  <rect x="340" y="504" width="90" height="15" fill="#10b981" rx="2"/>
-  <rect x="430" y="504" width="78" height="15" fill="#f59e0b" rx="2"/>
-  <rect x="508" y="504" width="72" height="15" fill="#8b5cf6" rx="2"/>
-  <rect x="580" y="504" width="48" height="15" fill="#06b6d4" rx="2"/>
-  <rect x="628" y="504" width="36" height="15" fill="#ec4899" rx="2"/>
-  <text x="674" y="516" fill="#f59e0b" font-size="13" font-weight="700">69</text>
-  <text x="702" y="516" fill="#94a3b8" font-size="11.5">C+ · ¥15/6M(¥2.5/1M近1×) / 倍率待核</text>
-  <text x="28" y="544" fill="#e2e8f0" font-size="12.5" font-weight="600">16. 科大讯飞·讯飞星辰</text>
-  <rect x="250" y="532" width="78" height="15" fill="#3b82f6" rx="2"/>
-  <rect x="328" y="532" width="96" height="15" fill="#10b981" rx="2"/>
-  <rect x="424" y="532" width="84" height="15" fill="#f59e0b" rx="2"/>
-  <rect x="508" y="532" width="72" height="15" fill="#8b5cf6" rx="2"/>
-  <rect x="580" y="532" width="48" height="15" fill="#06b6d4" rx="2"/>
-  <rect x="628" y="532" width="36" height="15" fill="#ec4899" rx="2"/>
-  <text x="674" y="544" fill="#f59e0b" font-size="13" font-weight="700">69</text>
-  <text x="702" y="544" fill="#94a3b8" font-size="11.5">C+ · ¥199起(¥19已下线) / 倍率待核</text>
-  <text x="28" y="572" fill="#e2e8f0" font-size="12.5" font-weight="600">17. 华为云 MaaS 个人版</text>
-  <rect x="250" y="560" width="78" height="15" fill="#3b82f6" rx="2"/>
-  <rect x="328" y="560" width="90" height="15" fill="#10b981" rx="2"/>
-  <rect x="418" y="560" width="78" height="15" fill="#f59e0b" rx="2"/>
-  <rect x="496" y="560" width="72" height="15" fill="#8b5cf6" rx="2"/>
-  <rect x="568" y="560" width="48" height="15" fill="#06b6d4" rx="2"/>
-  <rect x="616" y="560" width="42" height="15" fill="#ec4899" rx="2"/>
-  <text x="668" y="572" fill="#f59e0b" font-size="13" font-weight="700">68</text>
-  <text x="696" y="572" fill="#94a3b8" font-size="11.5">C+ · ¥59起 / 缓存1:1扣额避坑</text>
-  <text x="28" y="600" fill="#e2e8f0" font-size="12.5" font-weight="600">18. 魔搭社区 ModelScope</text>
-  <rect x="250" y="588" width="96" height="15" fill="#3b82f6" rx="2"/>
-  <rect x="346" y="588" width="90" height="15" fill="#10b981" rx="2"/>
-  <rect x="436" y="588" width="66" height="15" fill="#f59e0b" rx="2"/>
-  <rect x="502" y="588" width="66" height="15" fill="#8b5cf6" rx="2"/>
-  <rect x="568" y="588" width="42" height="15" fill="#06b6d4" rx="2"/>
-  <rect x="610" y="588" width="36" height="15" fill="#ec4899" rx="2"/>
-  <text x="656" y="600" fill="#f59e0b" font-size="13" font-weight="700">66</text>
-  <text x="684" y="600" fill="#94a3b8" font-size="11.5">C+ · ¥0(日200+50魔粒) / 无付费高倍</text>
-  <text x="28" y="628" fill="#e2e8f0" font-size="12.5" font-weight="600">19. 商汤·日日新 SenseNova</text>
-  <rect x="250" y="616" width="90" height="15" fill="#3b82f6" rx="2"/>
-  <rect x="340" y="616" width="66" height="15" fill="#10b981" rx="2"/>
-  <rect x="406" y="616" width="66" height="15" fill="#f59e0b" rx="2"/>
-  <rect x="472" y="616" width="66" height="15" fill="#8b5cf6" rx="2"/>
-  <rect x="538" y="616" width="48" height="15" fill="#06b6d4" rx="2"/>
-  <rect x="586" y="616" width="36" height="15" fill="#ec4899" rx="2"/>
-  <text x="632" y="628" fill="#f59e0b" font-size="13" font-weight="700">62</text>
-  <text x="660" y="628" fill="#94a3b8" font-size="11.5">C · 公测¥0(仅轻量多模态/未开付费)</text>
-  <text x="28" y="686" fill="#64748b" font-size="11">注：2026-12-14 按真实倍率重评：MiniMax M Plan(78) 领先新晋各家；天翼云(73·倍率待核)、摩尔线程(70)、联通云(69)、讯飞(69)、魔搭(66)、商汤(62)。</text>
+  <rect x="364" y="308" width="102" height="15" fill="#10b981" rx="2"/>
+  <rect x="466" y="308" width="90" height="15" fill="#f59e0b" rx="2"/>
+  <rect x="556" y="308" width="84" height="15" fill="#8b5cf6" rx="2"/>
+  <rect x="640" y="308" width="54" height="15" fill="#06b6d4" rx="2"/>
+  <rect x="694" y="308" width="30" height="15" fill="#ec4899" rx="2"/>
+  <text x="734" y="320" fill="#60a5fa" font-size="13" font-weight="700">79</text>
+  <text x="762" y="320" fill="#94a3b8" font-size="11.5">B+ · 特惠¥30起 / 双协议19款</text>
+  <text x="28" y="348" fill="#e2e8f0" font-size="12.5" font-weight="600">09. Kimi Code</text>
+  <rect x="250" y="336" width="108" height="15" fill="#3b82f6" rx="2"/>
+  <rect x="358" y="336" width="102" height="15" fill="#10b981" rx="2"/>
+  <rect x="460" y="336" width="102" height="15" fill="#f59e0b" rx="2"/>
+  <rect x="562" y="336" width="72" height="15" fill="#8b5cf6" rx="2"/>
+  <rect x="634" y="336" width="42" height="15" fill="#06b6d4" rx="2"/>
+  <rect x="676" y="336" width="42" height="15" fill="#ec4899" rx="2"/>
+  <text x="728" y="348" fill="#10b981" font-size="13" font-weight="700">78</text>
+  <text x="756" y="348" fill="#94a3b8" font-size="11.5">B+ · Plus ¥99起 / 取消周限(Go不含)</text>
+  <text x="28" y="376" fill="#e2e8f0" font-size="12.5" font-weight="600">10. MiniMax M Plan</text>
+  <rect x="250" y="364" width="114" height="15" fill="#3b82f6" rx="2"/>
+  <rect x="364" y="364" width="108" height="15" fill="#10b981" rx="2"/>
+  <rect x="472" y="364" width="90" height="15" fill="#f59e0b" rx="2"/>
+  <rect x="562" y="364" width="72" height="15" fill="#8b5cf6" rx="2"/>
+  <rect x="634" y="364" width="42" height="15" fill="#06b6d4" rx="2"/>
+  <rect x="676" y="364" width="42" height="15" fill="#ec4899" rx="2"/>
+  <text x="728" y="376" fill="#10b981" font-size="13" font-weight="700">78</text>
+  <text x="756" y="376" fill="#94a3b8" font-size="11.5">B+ · ¥49起 / M4+H3+DS Flash真倍率</text>
+  <text x="28" y="404" fill="#e2e8f0" font-size="12.5" font-weight="600">11. 火山引擎方舟</text>
+  <rect x="250" y="392" width="114" height="15" fill="#3b82f6" rx="2"/>
+  <rect x="364" y="392" width="102" height="15" fill="#10b981" rx="2"/>
+  <rect x="466" y="392" width="78" height="15" fill="#f59e0b" rx="2"/>
+  <rect x="544" y="392" width="72" height="15" fill="#8b5cf6" rx="2"/>
+  <rect x="616" y="392" width="42" height="15" fill="#06b6d4" rx="2"/>
+  <rect x="658" y="392" width="54" height="15" fill="#ec4899" rx="2"/>
+  <text x="722" y="404" fill="#94a3b8" font-size="13" font-weight="700">77</text>
+  <text x="750" y="404" fill="#94a3b8" font-size="11.5">B · ¥49(首月¥9.9) / TRAE CN免费档</text>
+  <text x="28" y="432" fill="#e2e8f0" font-size="12.5" font-weight="600">12. PPIO 派欧云企业版</text>
+  <rect x="250" y="420" width="96" height="15" fill="#3b82f6" rx="2"/>
+  <rect x="346" y="420" width="102" height="15" fill="#10b981" rx="2"/>
+  <rect x="448" y="420" width="96" height="15" fill="#f59e0b" rx="2"/>
+  <rect x="544" y="420" width="78" height="15" fill="#8b5cf6" rx="2"/>
+  <rect x="622" y="420" width="48" height="15" fill="#06b6d4" rx="2"/>
+  <rect x="670" y="420" width="36" height="15" fill="#ec4899" rx="2"/>
+  <text x="716" y="432" fill="#94a3b8" font-size="13" font-weight="700">76</text>
+  <text x="744" y="432" fill="#94a3b8" font-size="11.5">B · ¥1,598起 / 区分缓存 / 200席位</text>
+  <text x="28" y="460" fill="#e2e8f0" font-size="12.5" font-weight="600">13. 七牛云 Token Plan</text>
+  <rect x="250" y="448" width="90" height="15" fill="#3b82f6" rx="2"/>
+  <rect x="340" y="448" width="102" height="15" fill="#10b981" rx="2"/>
+  <rect x="442" y="448" width="96" height="15" fill="#f59e0b" rx="2"/>
+  <rect x="538" y="448" width="72" height="15" fill="#8b5cf6" rx="2"/>
+  <rect x="610" y="448" width="48" height="15" fill="#06b6d4" rx="2"/>
+  <rect x="658" y="448" width="36" height="15" fill="#ec4899" rx="2"/>
+  <text x="704" y="460" fill="#94a3b8" font-size="13" font-weight="700">74</text>
+  <text x="732" y="460" fill="#94a3b8" font-size="11.5">B · ¥1,999起(个人¥79) / 周刷新封顶</text>
+  <text x="28" y="488" fill="#e2e8f0" font-size="12.5" font-weight="600">14. 优云智算 Coding Plan</text>
+  <rect x="250" y="476" width="114" height="15" fill="#3b82f6" rx="2"/>
+  <rect x="364" y="476" width="84" height="15" fill="#10b981" rx="2"/>
+  <rect x="448" y="476" width="96" height="15" fill="#f59e0b" rx="2"/>
+  <rect x="544" y="476" width="78" height="15" fill="#8b5cf6" rx="2"/>
+  <rect x="622" y="476" width="48" height="15" fill="#06b6d4" rx="2"/>
+  <rect x="670" y="476" width="24" height="15" fill="#ec4899" rx="2"/>
+  <text x="704" y="488" fill="#60a5fa" font-size="13" font-weight="700">74</text>
+  <text x="732" y="488" fill="#94a3b8" font-size="11.5">B · ¥49.9起 / 每日0点刷新+按量包</text>
+  <text x="28" y="516" fill="#e2e8f0" font-size="12.5" font-weight="600">15. 天翼云·星辰 TokenHub</text>
+  <rect x="250" y="504" width="102" height="15" fill="#3b82f6" rx="2"/>
+  <rect x="352" y="504" width="96" height="15" fill="#10b981" rx="2"/>
+  <rect x="448" y="504" width="78" height="15" fill="#f59e0b" rx="2"/>
+  <rect x="526" y="504" width="78" height="15" fill="#8b5cf6" rx="2"/>
+  <rect x="604" y="504" width="48" height="15" fill="#06b6d4" rx="2"/>
+  <rect x="652" y="504" width="36" height="15" fill="#ec4899" rx="2"/>
+  <text x="698" y="516" fill="#94a3b8" font-size="13" font-weight="700">73</text>
+  <text x="726" y="516" fill="#94a3b8" font-size="11.5">B · ¥29起 / 积分折算倍率待核</text>
+  <text x="28" y="544" fill="#e2e8f0" font-size="12.5" font-weight="600">16. 百度千帆 Token Plan</text>
+  <rect x="250" y="532" width="108" height="15" fill="#3b82f6" rx="2"/>
+  <rect x="358" y="532" width="90" height="15" fill="#10b981" rx="2"/>
+  <rect x="448" y="532" width="72" height="15" fill="#f59e0b" rx="2"/>
+  <rect x="520" y="532" width="66" height="15" fill="#8b5cf6" rx="2"/>
+  <rect x="586" y="532" width="36" height="15" fill="#06b6d4" rx="2"/>
+  <rect x="622" y="532" width="48" height="15" fill="#ec4899" rx="2"/>
+  <text x="680" y="544" fill="#94a3b8" font-size="13" font-weight="700">70</text>
+  <text x="708" y="544" fill="#94a3b8" font-size="11.5">B- · 原¥40起(首¥4.9) / Comate免费</text>
+  <text x="28" y="572" fill="#e2e8f0" font-size="12.5" font-weight="600">17. 摩尔线程 Coding Plan</text>
+  <rect x="250" y="560" width="108" height="15" fill="#3b82f6" rx="2"/>
+  <rect x="358" y="560" width="72" height="15" fill="#10b981" rx="2"/>
+  <rect x="430" y="560" width="84" height="15" fill="#f59e0b" rx="2"/>
+  <rect x="514" y="560" width="72" height="15" fill="#8b5cf6" rx="2"/>
+  <rect x="586" y="560" width="48" height="15" fill="#06b6d4" rx="2"/>
+  <rect x="634" y="560" width="36" height="15" fill="#ec4899" rx="2"/>
+  <text x="680" y="572" fill="#94a3b8" font-size="13" font-weight="700">70</text>
+  <text x="708" y="572" fill="#94a3b8" font-size="11.5">B- · ¥120/季(约3×) / 仅GLM-4.7</text>
+  <text x="28" y="600" fill="#e2e8f0" font-size="12.5" font-weight="600">18. 联通云·元景 / 星罗</text>
+  <rect x="250" y="588" width="90" height="15" fill="#3b82f6" rx="2"/>
+  <rect x="340" y="588" width="90" height="15" fill="#10b981" rx="2"/>
+  <rect x="430" y="588" width="78" height="15" fill="#f59e0b" rx="2"/>
+  <rect x="508" y="588" width="72" height="15" fill="#8b5cf6" rx="2"/>
+  <rect x="580" y="588" width="48" height="15" fill="#06b6d4" rx="2"/>
+  <rect x="628" y="588" width="36" height="15" fill="#ec4899" rx="2"/>
+  <text x="674" y="600" fill="#f59e0b" font-size="13" font-weight="700">69</text>
+  <text x="702" y="600" fill="#94a3b8" font-size="11.5">C+ · ¥15/6M(¥2.5/1M近1×) / 倍率待核</text>
+  <text x="28" y="628" fill="#e2e8f0" font-size="12.5" font-weight="600">19. 科大讯飞·讯飞星辰</text>
+  <rect x="250" y="616" width="78" height="15" fill="#3b82f6" rx="2"/>
+  <rect x="328" y="616" width="96" height="15" fill="#10b981" rx="2"/>
+  <rect x="424" y="616" width="84" height="15" fill="#f59e0b" rx="2"/>
+  <rect x="508" y="616" width="72" height="15" fill="#8b5cf6" rx="2"/>
+  <rect x="580" y="616" width="48" height="15" fill="#06b6d4" rx="2"/>
+  <rect x="628" y="616" width="36" height="15" fill="#ec4899" rx="2"/>
+  <text x="674" y="628" fill="#f59e0b" font-size="13" font-weight="700">69</text>
+  <text x="702" y="628" fill="#94a3b8" font-size="11.5">C+ · ¥199起(¥19已下线) / 倍率待核</text>
+  <text x="28" y="656" fill="#e2e8f0" font-size="12.5" font-weight="600">20. 华为云 MaaS 个人版</text>
+  <rect x="250" y="644" width="78" height="15" fill="#3b82f6" rx="2"/>
+  <rect x="328" y="644" width="90" height="15" fill="#10b981" rx="2"/>
+  <rect x="418" y="644" width="78" height="15" fill="#f59e0b" rx="2"/>
+  <rect x="496" y="644" width="72" height="15" fill="#8b5cf6" rx="2"/>
+  <rect x="568" y="644" width="48" height="15" fill="#06b6d4" rx="2"/>
+  <rect x="616" y="644" width="42" height="15" fill="#ec4899" rx="2"/>
+  <text x="668" y="656" fill="#f59e0b" font-size="13" font-weight="700">68</text>
+  <text x="696" y="656" fill="#94a3b8" font-size="11.5">C+ · ¥59起 / 缓存1:1扣额避坑</text>
+  <text x="28" y="684" fill="#e2e8f0" font-size="12.5" font-weight="600">21. 京东云 Token Plan</text>
+  <rect x="250" y="672" width="96" height="15" fill="#3b82f6" rx="2"/>
+  <rect x="346" y="672" width="90" height="15" fill="#10b981" rx="2"/>
+  <rect x="436" y="672" width="72" height="15" fill="#f59e0b" rx="2"/>
+  <rect x="508" y="672" width="78" height="15" fill="#8b5cf6" rx="2"/>
+  <rect x="586" y="672" width="48" height="15" fill="#06b6d4" rx="2"/>
+  <rect x="634" y="672" width="24" height="15" fill="#ec4899" rx="2"/>
+  <text x="668" y="684" fill="#fbbf24" font-size="13" font-weight="700">68</text>
+  <text x="696" y="684" fill="#94a3b8" font-size="11.5">C+ · ¥69–¥999 / 细则待核</text>
+  <text x="28" y="712" fill="#e2e8f0" font-size="12.5" font-weight="600">22. 魔搭社区 ModelScope</text>
+  <rect x="250" y="700" width="96" height="15" fill="#3b82f6" rx="2"/>
+  <rect x="346" y="700" width="90" height="15" fill="#10b981" rx="2"/>
+  <rect x="436" y="700" width="66" height="15" fill="#f59e0b" rx="2"/>
+  <rect x="502" y="700" width="66" height="15" fill="#8b5cf6" rx="2"/>
+  <rect x="568" y="700" width="42" height="15" fill="#06b6d4" rx="2"/>
+  <rect x="610" y="700" width="36" height="15" fill="#ec4899" rx="2"/>
+  <text x="656" y="712" fill="#f59e0b" font-size="13" font-weight="700">66</text>
+  <text x="684" y="712" fill="#94a3b8" font-size="11.5">C+ · ¥0(日200+50魔粒) / 无付费高倍</text>
+  <text x="28" y="740" fill="#e2e8f0" font-size="12.5" font-weight="600">23. 商汤·日日新 SenseNova</text>
+  <rect x="250" y="728" width="90" height="15" fill="#3b82f6" rx="2"/>
+  <rect x="340" y="728" width="66" height="15" fill="#10b981" rx="2"/>
+  <rect x="406" y="728" width="66" height="15" fill="#f59e0b" rx="2"/>
+  <rect x="472" y="728" width="66" height="15" fill="#8b5cf6" rx="2"/>
+  <rect x="538" y="728" width="48" height="15" fill="#06b6d4" rx="2"/>
+  <rect x="586" y="728" width="36" height="15" fill="#ec4899" rx="2"/>
+  <text x="632" y="740" fill="#f59e0b" font-size="13" font-weight="700">62</text>
+  <text x="660" y="740" fill="#94a3b8" font-size="11.5">C · 公测¥0(仅轻量多模态/未开付费)</text>
+  <text x="28" y="803" fill="#64748b" font-size="11">注：本图与海外 42+2 榜独立评分，不可跨榜直接对比分值；2026-12-17 扩至 23 家（含方舟 Agent Plan / 超算互联网 / 优云智算 / 京东云）。</text>
 </svg>

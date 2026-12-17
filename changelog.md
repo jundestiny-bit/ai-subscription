@@ -8,6 +8,9 @@
 
 | 平台 / 模块 | 时间戳 / 来源 | 本轮真实变化 | 影响 |
 | :--- | :--- | :--- | :--- |
+| **海外新增 `CheapestInference (80)` & `Plugsky (70)`（`41+3`）** | `2026-12-17` `ego-browser` 官网与隐私页实查 | ① **`CheapestInference`**（`80 / 4.0★`·A- 级）：旧金山实体、自有开源集群内存 ZDR + SOC 2 Type II + ISO 27001，按每日固定 8h 时段无限 Token（Core `$22–$26`/Frontier `$71–$80`/Flagship `$199–$220`、锁价只降不涨，单 Key 限 1 并发）；② **`Plugsky`**（`70 / 3.5★`·B- 级）：美国特拉华实体，Builder `$60`/Scale `$120` 无月限+高并发，但实际底层仅 `Nemotron 550B / MiniMax 428B / Mistral 1T`；另核查 `Vora Compute` 超时待核、`Helmcode`（`€399/月`）与 `Giotto.ai` 排除 | 海外轨道含 `ClinePass` 停售归档共 `41+3`（第 7 节扩至 `29` 家），同步重绘 `assets/coding-plan-scores.svg`（`42` 行） |
+| **国内新增 4 家主力（`19 → 23` 家）** | `2026-12-17` `wmpeng/codingplan` 12/16 快照 + 官网汇总核验 | 补录 **`字节·方舟 Agent Plan`（`82`·A 级）**（4 档 AFP `¥40–¥1,000`，M4 8 折至 `12/21`）、**`国家超算互联网 Token Plan`（`79`·B+ 级）**（特惠 `¥30–¥764`，双协议 19 款）、**`优云智算 Coding Plan`（`74`·B 级）**（`¥49.9–¥499` 日 0 点刷新 + 永久按量包）、**`京东云 Token Plan`（`68`·C+ 级，细则 `🔍 待核`）**；`TaoToken` 与 `移动云` 列入排除说明 | 国内轨道扩至 `23` 家，同步重绘 `assets/domestic-coding-plan-scores.svg`（`23` 行）与国内决策树 |
+| **2026-12-17 已收录平台实时更新** | `2026-12-17` 官网与公开接口实采 | ① **`OpenCode Go`**：`/console/go` 英文表正式标出 `DeepSeek V4.1 Flash 1214 New`，`Step 5` 移除 `New`；② **`OpenDesign`**：主横幅与卡片确认 `1214` Go `$140` / Plus `$190`；③ **`CommandCode`**：`glm-5.3` 调为 `$10/$60/$70`、`kimi-k3.1-pro` 调为 `$60/$70`、目录 `120 → 118`，`subq-savant-1.4:free` 于今日 `16:00`（北京）截止；④ **`百度千帆`**：双十二延至 `12/21 23:59`；**`讯飞星辰`**：公告 `M2.5 / Spark-X2-Flash` `12/16` 下线（`🔍 待核`） | 主榜、模型矩阵与时间线同步更新 |
 | **ClinePass 停售** | 12/17 复核 [Cline 公告](https://cline.bot/) · [官方时间表](https://docs.cline.bot/joining-replit#timeline) | 自 2026-12-16 停止新购、自动续费和积分充值；存量订阅与积分至 2027-01-15，届时登录与账户面板停用 | 移出在售梯队、选型树，原 `$9.99/月` 和 `72 / 3.6★` 仅作[历史记录](./docs/coding-plans.md#clinepass-archive)。开源客户端仍可接入其他提供商 |
 
 ---
