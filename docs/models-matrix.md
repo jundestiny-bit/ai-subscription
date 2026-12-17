@@ -58,7 +58,7 @@
 | **Zro · MoonMath** | **`1214`** *(12/15 实采)* | **自建 / 原生 FP8** | [pricing 页](https://zro.moonmath.ai/pricing) `12/15` 实采已切至 **`1214`**（10 处 `1214`、`0` 处 `1017`） |
 | **NVIDIA NIM** | **`1017`** | **官方/自部署参考容器（SGLang NIM）** | [NIM 文档](https://docs.nvidia.com/nim/large-language-models/2.1.4/get-started/advanced/get-started-deepseek-v4-1-flash-1017)提供 `1017` 容器配方与免费原型接口（~40 RPM） |
 | **CommandCode** | **`1214`**（标准模型卡） | **精度待核** | [模型卡](https://commandcode.ai/models/deepseek-v4-1-flash-1214)标 `1214`，沿用 `deepseek/deepseek-v4.1-flash`，不外推至 [Ultrafast](https://commandcode.ai/models/deepseek-v4-1-flash-ultrafast) 或所有账户 |
-| **ClinePass** | `1017` + `未标(ID)` | **精度待核** | [官方文档](https://docs.cline.bot/getting-started/clinepass)并列 `cline-pass/deepseek-v4.1-flash-1017` 和无后缀 `cline-pass/deepseek-v4.1-flash`，未确认后者为 `1214` |
+| **[ClinePass（已停售）](./coding-plans.md#clinepass-archive)** | `1017` + `未标(ID)` | **精度待核** | 存量至 `2027-01-15`。原[官方文档](https://docs.cline.bot/getting-started/clinepass)并列 `cline-pass/deepseek-v4.1-flash-1017` 和无后缀 `cline-pass/deepseek-v4.1-flash`，未确认后者为 `1214` |
 
 ### 国内订阅（13 项路由）
 

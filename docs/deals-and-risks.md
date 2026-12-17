@@ -2,7 +2,7 @@
 
 # 🛡️ 订阅制活动时间线、选型指南与避坑档案
 
-[![Last Reviewed](https://img.shields.io/badge/数据复核-2026--12--16-2563eb?style=for-the-badge)](../changelog.md#2026-12-16-复核)
+[![Last Reviewed](https://img.shields.io/badge/数据复核-2026--12--17-2563eb?style=for-the-badge)](../changelog.md#2026-12-17-复核)
 [![Focus](https://img.shields.io/badge/专题-活动窗口%20%2F%20话术避坑%20%2F%20历史缩水-dc2626?style=for-the-badge)](#3-易误读话术避坑表)
 
 [↩ 返回首页](../README.md) · [1. 活动时间线](#1-订阅制活动时间线) · [2. 横向选型](#2-按预算--场景横向选型) · [3. 话术避坑](#3-易误读话术避坑表) · [4. 待核清单](#4-订阅制待核清单) · [5. 历史缩水](#5-历史缩水与变更记录年付前必查)
@@ -10,9 +10,10 @@
 </div>
 
 > [!IMPORTANT]
-> **12 月窗口与风控速报（截至 2026-12-16）**
+> **12 月窗口与风控速报（截至 2026-12-17）**
+> - **[ClinePass 已停售](./coding-plans.md#clinepass-archive)**：现有订阅和积分至 `2027-01-15`，请提前切换模型提供商或按需申请退款。
 > - ⚠️ **避坑与计费提示**：`OpenCode Go (89·S)` 领跑、`OpenDesign (82)`、`Atlas (80) = CodingPass (80)`；**CommandCode (`72`)** Terms 只保 `1:1`/不结转；**TRAE Intl (`58`) / FreeMilk (`55`) / FreeBuff (`54`) / DeepAI (`50`) / OpenKodo (`42`·Max/Ultra 停止公开新购) / Charm Hyper (`33`)** 入避坑；`GPT-6.3 Astra` 在 **Copilot** 按原厂标价计费、在 **Grok Build** 扣 `Other Models` 预付点数池。
-> - 🟢 **近期窗口**：（北京）`12/16 12:00` 腾讯云托管 `1017` 3 折截止（托管 `1214` 至 `12/31 12:00`）· `12/17 16:00` CommandCode SubQ 限免截止 · `12/18 20:00` Kimi 旧别名下线 · `12/24` 腾讯 QClaw 停服（可迁移 WorkBuddy 领 `1,000` 积分）· `12/25` CodingPass 早鸟截止（`12/26` 新购 Go/Plus 涨价）。
+> - 🟢 **近期窗口**：（北京）`12/16 12:00` 腾讯云托管 `1017` 3 折已结束（托管 `1214` 至 `12/31 12:00`）· `12/17 16:00` CommandCode SubQ 限免截止 · `12/18 20:00` Kimi 旧别名下线 · `12/24` 腾讯 QClaw 停服（可迁移 WorkBuddy 领 `1,000` 积分）· `12/25` CodingPass 早鸟截止（`12/26` 新购 Go/Plus 涨价）。
 
 <details>
 <summary><b>🔎 展开查看：已过期窗口归档与风控核验边界</b></summary>
@@ -22,7 +23,7 @@
 
 </details>
 
-![40+2 家 Coding Plan 6 维度评分与价格象限](../assets/coding-plan-scores.svg)
+![海外 40 家在售方案六维评分，ClinePass 仅展示历史分，Chutes.ai 已移出评分](../assets/coding-plan-scores.svg)
 
 ---
 
@@ -48,6 +49,7 @@
 | **12/16 晚间复核** | **OpenKodo · 窗口更新** | [现行新规](https://openkodo.ai/docs/billing)以月池 `15% / 30%` 为 5h / 7 天上限。Go 月等效 `$120`，短窗 `$18 / $36`，`1017` 和 `1214` 混用不叠加 |
 | **12/16 晚间复核** | **OpenDesign · Flash 1214** | [Go / Plus 月等效](https://open-design.ai/zh/pricing/) `$140 / $190`，活动周谷价等效 `$71.43 / $95.24`。不加赠、不改变重置时间；起止待核，非 10 月 Motion Week |
 | **至 12/16 12:00（北京）** | **腾讯云个人 Token Plan** | [活动一](https://cloud.tencent.com/document/product/1823/140042)更正原 `12/15` 截止记录，含通用版托管 `1017` 3 折。以请求发起时间判断；托管 `1214` 见 `12/31`，原厂直供不适用 |
+| **2026-12-16 → 2027-01-15** | **ClinePass · 停售与迁移** | [官方时间表](https://docs.cline.bot/joining-replit#timeline)：停止新购、续费和自动充值；存量订阅和积分到期后，原有任务需改用其他模型提供商。开源客户端不会一并停用 |
 | **至 12/17 16:00（北京）** | **CommandCode · SubQ** | [Savant 1.4 限免](https://commandcode.ai/docs/resources/pricing-limits)：每账户 `1,000 次/日`，北京 `08:00` 重置，启动会话须有 `$1` 余额。支持 `CMD_ZDR=1`，不沿用上期 `2,000 次/日` |
 | **12/18 20:00（北京）** | **Kimi Code Plan** | [官方模型公告](https://www.kimi.com/code/docs/kimi-code/models.html)：`k3` / `k3-256k` 下线，可切至 `k3.1-pro` 或其他可用模型；不外推到 Moonshot 公共 API |
 | **至 12/21 23:59:59** | **火山方舟 Agent Plan 个人版** | [MiniMax M4 活动](https://docs.volcengine.com/docs/ark/agent-plan-personal-model-discount?lang=zh)：12/08 起抵扣系数 `2 → 1.6`，不是 Coding Plan 的请求倍率 |
@@ -144,7 +146,7 @@
 | 8 | **CommandCode Provider API** | **✅ 12/16 已核实**：[Go 即使另有 Credits 也无 API 权限](https://commandcode.ai/docs/provider)（`403 upgrade_required`）。GOAT / Pro / Max / Team 依本档权限计费，无订阅可按量；支持 `x-cmd-zdr: 1`；MOAT 老用户续费待核 |
 | ~~9~~ | ~~OpenKodo 峰谷时段定义~~ | **✅ 12/16 已核实**：[官方计费](https://openkodo.ai/docs/billing#usage-allowance)列 DeepSeek 峰时为周一至五北京 `09:00–12:00、14:00–18:00`；其余时段、周末及中国法定节假日按谷时半价，未实测账单 |
 | ~~10~~ | ~~dl.new 免费额度~~ | **✅ 12/13 已核实**：直采 `dl.new/pricing` 与 `terms` 确认现行 Free 为免绑卡 **`10M tokens/周`**（每周一 `00:00 UTC` 重置，首次触顶赠 `50M`）；Launch 首月 5 折已于 `12/12 PT` 结束，新增 Ultra Fast 三档 |
-| 11 | **海外隐私与地区拦截项（`🔍 待核`）** | `Qoder Intl`（完整 ZDR 及 M4 期后倍率）、`Poe`（完整企业 ZDR 细则）、`ClinePass`（统一 ZDR 承诺与精确倍率表）、`T3 Chat`（未登录官网原表与 ZDR）、`Flowith`（运营主体与 ZDR）、`Abacus.AI`（个人版严格 ZDR 原文）、`FreeBuff`（四档小时数与条款原文）、`Synthetic`（隐私子页与 Terms 实体）、`Perch AI`（未披露运营主体；Ultra 含 `Claude Fable 5.2` 30 天保留+人工审查）；✅ `UplinkSwitch` 已实查确认（英文 `#pricing` → `Monthly plans` 直达 `/console/billing?buy=plus`） |
+| 11 | **海外隐私与地区拦截项（`🔍 待核`）** | `Qoder Intl`（完整 ZDR 及 M4 期后倍率）、`Poe`（完整企业 ZDR 细则）、[ClinePass 存量订阅](./coding-plans.md#clinepass-archive)（统一 ZDR 承诺与精确倍率表）、`T3 Chat`（未登录官网原表与 ZDR）、`Flowith`（运营主体与 ZDR）、`Abacus.AI`（个人版严格 ZDR 原文）、`FreeBuff`（四档小时数与条款原文）、`Synthetic`（隐私子页与 Terms 实体）、`Perch AI`（未披露运营主体；Ultra 含 `Claude Fable 5.2` 30 天保留+人工审查）；✅ `UplinkSwitch` 已实查确认（英文 `#pricing` → `Monthly plans` 直达 `/console/billing?buy=plus`） |
 | 12 | **国内动态页与高档售价（`🔍 待核`）** | `火山方舟`（`Lite ¥49/Pro ¥200` 及 `2027/01/31` 模型折扣正文因文档拦截未直采）、`Kimi Code`（动态页人民币五档数字）、`腾讯 WorkBuddy`（国内 JS 空壳人民币定价）、`MiniMax M Plan`（国内 `Build/Scale` 人民币售价 & 各地区旧 ID 切换时间；[自部署 `1214` 已官宣](https://x.com/MiniMax_Code/status/2132718605339136248)）、`七牛云`（调用内容留存策略与推理精度）、`天翼云 TokenHub`（每百万 Token 积分折算倍率 & 是否纳 `1017/1214`）、`联通云星罗`（`5h/周` 限额、模型倍率与 DS 快照）、`讯飞星辰`（模型扣次倍率与 DS 快照）、`魔搭社区魔粒`（API-Inference 留存/商用边界 & 是否切 `1214`） |
 
 ---
@@ -213,6 +215,7 @@
 | 12.15 | **Flash 1214 分渠道复核** | OpenCode Go、OpenDesign 标准版、OpenKodo 套餐、Ollama `:1214-cloud` 及腾讯云原厂直供已明确；CodingPass 额度页仍标 `1017`，见[版本矩阵](./models-matrix.md#-deepseek-v41-flash-版本快照1017-vs-1214与部署精度专项对照2026-12-15) |
 | 12.15 | **补充收录 FreeMilk（⚠️ 避坑 `55 / 2.8★`）与 ClinePass（`72 / 3.6★`）** | ① **FreeMilk**：实采 `www.freemilk.ai/terms` 与 `/privacy-policy`，含 `DS V4.1 Flash 1214`，但默认商业授权训练/可构成 Sale/含 `trygravity.ai` 广告追踪；② **ClinePass**：`cline.bot/cline-pass` 官宣 `$9.99/月`（另收手续费），覆盖 GLM 5.3/Kimi K3/DS V4/M3/Qwen 并支持导出 OpenAI 兼容 Key |
 | 12.16 | **套餐与活动更正** | [腾讯云](https://cloud.tencent.com/document/product/1823/140042)托管 `1017` 3 折改至 `12/16` 中午，`1214` 另至 `12/31` 中午；[OpenKodo](https://openkodo.ai/announcements/plan-upgrade-2026-12)上调 Lite / Go 月额但收紧周窗，Ember 改钱包；[ClinePass](https://docs.cline.bot/getting-started/clinepass) 5h 滚动、自然周 / 月，手续费为可能另收。更多见[当日复核](../changelog.md#2026-12-16-复核) |
+| 12.17 | **ClinePass 停售归档** | [Cline 公告](https://cline.bot/)确认不再续费。[迁移说明](./coding-plans.md#clinepass-archive)列出账户、积分和客户端的处理方式。 |
 
 </details>
 
