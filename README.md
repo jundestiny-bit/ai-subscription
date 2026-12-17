@@ -4,7 +4,7 @@
 
 **双轨独立追踪「海外 Coding Plan（40+2 家）」与「国内 Coding Plan / Token Plan（19 家）」真实定价、6 维客观评分与避坑红黑榜**
 
-[![Last Reviewed](https://img.shields.io/badge/数据复核-2026--12--16-2563eb?style=for-the-badge)](./changelog.md#2026-12-16-复核)
+[![Last Reviewed](https://img.shields.io/badge/数据复核-2026--12--17-2563eb?style=for-the-badge)](./changelog.md#2026-12-17-复核)
 [![Dual Track](https://img.shields.io/badge/双轨独立评分-海外40%2B2%20%7C%20国内19家-10b981?style=for-the-badge)](#-双轨评判体系说明为什么国内外不混评)
 [![Avoid Pitfalls](https://img.shields.io/badge/避坑专栏-缩水与暗倍率预警-dc2626?style=for-the-badge)](./docs/coding-plans.md#三-避坑--缩水--低性价比警示专区)
 
@@ -13,7 +13,8 @@
 </div>
 
 > [!IMPORTANT]
-> **2026-12-16 核心速报**（全量排名见下方双轨主榜，明细见 [changelog.md](./changelog.md#2026-12-16-复核)）
+> **2026-12-17 核心速报**（全量排名见下方双轨主榜，明细见 [changelog.md](./changelog.md#2026-12-17-复核)）
+> - **[ClinePass 已停售](./docs/coding-plans.md#clinepass-archive)**：12/16 起不再接受新订阅，也不再自动续费。现有订阅和积分可用至 **2027-01-15**。开源客户端仍可接入其他模型服务。
 > - 🌍 **海外 Top 5（40+2 家）**：`OpenCode Go (89·S)` 领跑 > `OpenDesign (82·A)` > `Atlas Cloud (80)` = `CodingPass (80)` > `Qoder Intl (79)`；补录 `OpenScale (75·$29)`、`Perch AI (75·$10)`、`Standard Compute (73)`、**`DevPass (71·2×结转)`**、`Canopy Wave (68)`、`CoralBricks (68)`、`DeepRelay (68)`、`Cindy (66)`、`UplinkSwitch (66)`、`TokenRouter (61)`；**OpenKodo（`42 / 2.1★`）** Go [新规](https://openkodo.ai/docs/billing)月上限 `$120`，5h / 7 天为 `$18 / $36`。
 > - 🇨🇳 **国内 Top 5（19 家）**：`智谱 GLM (85)` > `阿里云百炼 (84)` = `小米 MiMo (84)` > `华为云码道 (82)` > `腾讯云 (79)` = `阶跃 Step (79)`；**MiniMax M Plan (78)** 真倍率领先新晋各家。
 > - 🟢 **近期窗口（北京）**：腾讯云个人通用版活动 1（含托管 `1017` 3 折）已于 **`12/16 12:00` 到期**，托管 `1214` 3 折与 Kimi K2.8 Preview 8 折至 **`12/31 12:00`**；CommandCode SubQ 限免至 `12/17 16:00`；`12/18` Kimi 旧别名下线，`12/24` QClaw 停服，`12/25` CodingPass 早鸟截止。
@@ -38,7 +39,7 @@
 
 ## 🌍 轨道一：海外 40 家在售 Coding Plan（+ 2 家停售/清零避坑）
 
-![40+2 家 Coding Plan 6 维度评分与价格象限](./assets/coding-plan-scores.svg)
+![海外 40 家在售方案六维评分，ClinePass 仅展示历史分，Chutes.ai 已移出评分](./assets/coding-plan-scores.svg)
 
 <details>
 <summary><b>📐 展开查看：海外 6 维度客观评分体系（满分 100 分，折算 1★–5★）</b></summary>
@@ -73,7 +74,6 @@
 | 🥉 **B 级** | [**Standard Compute**](./docs/coding-plans.md#七海外-ide--agent--多模型扩展订阅27-家并入轨道一) | **73 / 3.7★** | `Standard Compute AS`<br/><sub>挪威奥斯陆·EU GDPR+ZDR</sub> | Starter **`$19`** / Economy **`$39`** / Standard `$89` / Pro `$249`（`$0.25` 免卡试用） | **0% 附加费 + 无 5h/周窗 + 内存 ZDR + EU/US 区域规则**（Enterprise 平台 `$0`）；⚠️ 本质为 **`1×` 算力预算**，靠智能路由切开源省钱（锁定旗舰无杠杆） |
 | 🥉 **B- 级** | [**CommandCode**](./docs/coding-plans.md#25-commandcodecommandcodeai激进低价--充值结转-3563--32--c-级观察) | **72 / 3.6★** | `Langbase, Inc.`<br/><sub>海外创业公司</sub> | GO `$1` / GOAT `$10` / Pro `$20` / Max `$100–200` | **`5.5×–15×` 高杠杆** + **新模型限免（SubQ / Glyph / Beam）加分**；⚠️ Go 不含 Provider API；**Terms 仅保 `1:1`、赠额可撤、不结转、`/internal/usage` 失真** |
 | 🥉 **B- 级** | [**Augment Code**](./docs/coding-plans.md#七海外-ide--agent--多模型扩展订阅27-家并入轨道一) | **72 / 3.6★** | `Augment, Inc.` *(Harness 旗下)*<br/><sub>美国·SOC 2 + 禁训练</sub> | Standard **`$20/月`** / Biz `$100` | **不按人头收费（最多 50 席共享池！）+ 满分零训练合规**；个人仅 **`1×` 额度**且 LLM 推理**另收 40% 服务费** |
-| 🥉 **B- 级** | [**ClinePass**](./docs/coding-plans.md#七海外-ide--agent--多模型扩展订阅27-家并入轨道一) | **72 / 3.6★** | `Cline Bot Inc.`<br/><sub>美国·Cline 官方</sub> | **`$9.99/月`** *(可能另收手续费)* | **官方称用量约为标准 API 的 `2–5×`**；5h 滚动、自然周 / 月，支持 OpenAI 兼容 API；⚠️ 托管遥测可含提示与回复，统一 ZDR `🔍 待核` |
 | 🥉 **B- 级** | [**Google Antigravity**](./docs/coding-plans.md#七海外-ide--agent--多模型扩展订阅27-家并入轨道一) | **71 / 3.6★** | `Google LLC`<br/><sub>美国·官方 IDE+CLI</sub> | Free `$0` / AI Pro **`$19.99/月`**（年 `$199.99`）/ Ultra `$99.99–$199.99` | **Free 档无限 Tab/Command + 周 Agent 额**；Pro/Ultra 享 5h 刷新 + 周上限（Gemini 4 + Claude 5.5）；限官方 IDE/`agy` CLI 内用，无公开 token 杠杆表与通用外部 API |
 | 🥉 **B- 级** | [**NVIDIA NIM**](./docs/coding-plans.md#七海外-ide--agent--多模型扩展订阅27-家并入轨道一) | **71 / 3.6★** | `NVIDIA Corp.`<br/><sub>美国芯片原厂</sub> | Developer Program **`$0`** | **零付费 `nvapi-` OpenAI 兼容接口**（社区实测 `~40 RPM`）；仅限非生产原型开发，不含 Claude/GPT |
 | 🥉 **B- 级** | [**DevPass (LLM Gateway)**](./docs/coding-plans.md#七海外-ide--agent--多模型扩展订阅27-家并入轨道一) | **71 / 3.6★** | `Polar Lights LLC`<br/><sub>美国特拉华·默认元数据</sub> | Lite **`$29/月`** / Pro `$79` / Max `$179` | **`2×` 额度 + 最高 50% 结转 + 14 天 `<10%` 自助退款** + EU 端点/`No AI training`；⚠️ **限白名单编码工具**（禁自有应用/非编码）、旗舰周限 `10–15%`（`10/15` 曾从 `3×` 缩至 `2×`） |
@@ -98,6 +98,7 @@
 | ⚠️ **避坑** | [**DeepAI**](./docs/coding-plans.md#32-deepaideepaicom-避坑数据可售卖给第三方训练-ai--deepai-code-无-api--不退款56--28) | **50 / 2.5★** | `Deep AI, Inc.`<br/><sub>海外老牌实体</sub> | Pro `$9.99/月` | 免费可碰旗舰；⚠️ 数据可授权第三方训练 AI 与定向广告/出售、Code 不含 API、严格不退款 |
 | ⚠️ **避坑** | [**OpenKodo**](./docs/coding-plans.md#34-openkodoopenkododev-避坑观察恢复评分-42--21) | **42 / 2.1★**<br/><sub>(12/14 恢复中立评分)</sub> | 未公开注册实体<br/><sub>疑似华人团队（`@yunna11` 认领）</sub> | Lite `$4.99` / Go `$9.9` / Pro `$19.9` （Max / Ultra 仅存量） | [新规](https://openkodo.ai/announcements/plan-upgrade-2026-12)：Flash `1017` / `1214` 单用月上限 `$60 / $120 / $250`，Go 5h / 7 天 `$18 / $36`，原订户默认下个月度周期切换；⚠️ **风险提示：透明度(`2/18`)与稳定性(`2/13`)极低——历史实测 `6.2-astra 10×`、`6.3-astra 10.00×`（12/15 实测；12/14 为 `5.24×`）、`sol 5.88×`（存在后台与实扣阴阳账单），`gpt-6-luna 404`，老订户 `12/12` 砍额，注册实体空白** |
 | ⚠️ **避坑** | [**Charm Hyper**](./docs/coding-plans.md#31-charm-hyperhypercharmland--1改版同价缩水-7-倍) | **33 / 1.7★** | `Charmbracelet, Inc.`<br/><sub>海外开源厂商</sub> | Shred Diet `$10/周`（Free 已下线） | **10.16 改版缩水约 7 倍**、**Free 档已下线**、**Shred 档非 ZDR 且 `10/14` 起用于训练** |
+| ⚫ **停售** | [**ClinePass**](./docs/coding-plans.md#clinepass-archive) | 原 **72 / 3.6★** | `Cline Bot Inc.` | 原 `$9.99/月` | 已停新购和续费；存量订阅及积分至 `2027-01-15`，届时登录与账户面板也将停用。见[官方时间表](https://docs.cline.bot/joining-replit#timeline) |
 | ⚫ **停售** | [**Chutes.ai**](./docs/coding-plans.md#四海外新兴高性价比-coding--agent-订阅4-家在售--chutes-停售归档) | **— / ⚫ 停售**<br/><sub>(原 75·已停月付订阅)</sub> | `Chutes Global Corp.`<br/><sub>去中心化算力</sub> | ~~Plus `$10` / Pro `$20`~~ → 纯 PAYG | ⚫ **已取消全部月付订阅制**：改为纯按 token 付费（无订阅/无最低消费）+ GPU 按秒计费 |
 
 <details>
@@ -127,7 +128,7 @@ flowchart LR
     Low -->|"20×杠杆 + 矩阵全公开 + 免费试点"| OC["🥇 OpenCode Go · 89/4.5★ ($10)"]
     Low -->|"1214 限时 14× / Eco 22× + 不限人数"| OD["🥈 OpenDesign Go · 82/4.1★ ($10)"]
     Low -->|"日领100 Credits + 免费池 / 15×多模型"| QODER["🥉 Qoder Intl · 79 ($10) · Perch AI · 75 ($10)"]
-    Low -->|"14天留存 / 100+模型 / 1并发开源 / 缓存全计"| SYNAB["🥉 Synthetic(77) · Abacus(76) · NanoGPT(74)<br/>ClinePass(72) · CoralBricks(68) · DeepRelay(68) · UplinkSwitch(66·$10→$20)"]
+    Low -->|"14天留存 / 100+模型 / 1并发开源 / 缓存全计"| SYNAB["🥉 Synthetic(77) · Abacus(76) · NanoGPT(74)<br/>CoralBricks(68) · DeepRelay(68) · UplinkSwitch(66·$10→$20)"]
     Low -->|"0.5×托管 + 无限预测 + API+10%"| ZED["🥉 Zed Pro · 73/3.7★ ($10)"]
 
     Mid -->|"6.7× Claude+Gemini4 旗舰(12/25前锁$30)"| CP["🥈 CodingPass · 80/4.0★ ($30早鸟)"]
