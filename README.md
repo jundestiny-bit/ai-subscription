@@ -14,6 +14,7 @@
 
 > [!IMPORTANT]
 > **2026-12-17 核心速报**（全量排名见下方双轨主榜，明细见 [changelog.md](./changelog.md#2026-12-17-复核)）
+> - **[OpenKodo 购前提醒](./docs/coding-plans.md#34-openkodoopenkododev-避坑观察恢复评分-42--21)**：Amex 付款已暂停。官方预告将暂停接收来自中国的新用户，未公布生效时间，称现有用户不受影响。
 > - **[ClinePass 已停售](./docs/coding-plans.md#clinepass-archive)**：12/16 起不再接受新订阅，也不再自动续费。现有订阅和积分可用至 **2027-01-15**。开源客户端仍可接入其他模型服务。
 > - 🌍 **海外 Top 5（41+3 家）**：`OpenCode Go (89·S)` 领跑（英文表已正式标出 `DS V4.1 Flash 1214 New`）> `OpenDesign (82·A)`（`1214` Go `$140` / Plus `$190`）> `Atlas Cloud (80)` = `CodingPass (80)` = **`CheapestInference (80·每日8h时段无限+满分ZDR)`**；另新增 **`Plugsky (70)`**；**OpenKodo（`42 / 2.1★`）** Go [新规](https://openkodo.ai/docs/billing)月上限 `$120`，5h / 7 天为 `$18 / $36`（接口 `46` 款）。
 > - 🇨🇳 **国内 Top 5（23 家）**：`智谱 GLM (85)` > `阿里云百炼 (84)` = `小米 MiMo (84)` > **`字节·方舟 Agent Plan (82)`** = `华为云码道 (82)`；另新增 **`国家超算互联网 (79)`**、**`优云智算 (74)`**、**`京东云 (68)`**；百度千帆双十二延至 `12/21`。

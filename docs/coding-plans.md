@@ -13,7 +13,7 @@
 > **12/17 订阅速报**（杠杆 35 + 生态含新模型试用 12；完整变更见 [changelog.md](../changelog.md#2026-12-17-复核)）
 > - **[ClinePass 已停售](#clinepass-archive)**：存量订阅和积分可用至 `2027-01-15`。此前使用 Cline 账户的任务，届时需切换模型提供商。
 > - **第一梯队（S/A/B 领跑）**：`OpenCode Go (89·S)` > `OpenDesign (82·A)` > `Atlas Cloud (80)` = `CodingPass (80)` > `Qoder Intl (79)` > `Ollama Cloud (78)` = `Kilo Pass (78)` > `Synthetic (77)` > `Abacus.AI (76)` > `OpenScale (75)` = `Perch AI (75)` > `NanoGPT Pro (74)` > `Zed Pro (73)` > `CommandCode (72)` = `Augment (72)` > `Antigravity (71)` = `NVIDIA NIM (71)`。
-> - **近期避坑与变动**：**OpenKodo（`42 / 2.1★`）** Go 月上限 `$120`，5h / 7 天 `$18 / $36`，Ember 1.1 已移出公开接口；**CommandCode** 的 `$1` Go 不含 Provider API；**FreeMilk（`55·⚠️ 避坑`）** 默认商业授权训练 + 广告追踪；**Charm Hyper** Free 档已下线。
+> - **近期避坑与变动**：**OpenKodo（`42 / 2.1★`）** Go 月上限 `$120`，5h / 7 天 `$18 / $36`，Ember 1.1 仅钱包计费；**CommandCode** 的 `$1` Go 不含 Provider API；**FreeMilk（`55·⚠️ 避坑`）** 默认商业授权训练 + 广告追踪；**Charm Hyper** Free 档已下线。
 
 <details>
 <summary><b>🔎 展开查看：计量口径、OpenKodo 03:05Z 差异与评分说明</b></summary>
@@ -276,6 +276,12 @@
 > - **客观可取处**：`12/13–12/14` 目录维持在 `46` 款、新增 `Lite $4.99` 与 `Ultra $500` 档位；国内轻量开源系（`DS Flash` 周末 `0.49×`/周一 `0.98×`、`hy4-flash` `1.00×`、`glm-5.3-flash` `1.27×`）实测相对稳定，且 `muse-ember-1.1` 当时实测 `0 micros`（`12/16` 已标仅钱包）。
 > - **核心风险扣分（`杠杆 20/35 + 透明 2/18 + 稳定 2/13 + 覆盖 8/12 + 生态 7/12 + 合规 3/10`）**：① **阴阳账单与高倍暗扣**：`12/14 09:32` 实测 `gpt-6.2-astra` 仍扣 **`10.00×`**、`gpt-6.3-astra` **`5.24×`**、`gpt-6.2-sol` **`5.88×`**（后台显示与实扣不符）；② **硬限额与波动**：`allowances_enforced: true` 且 `12/12` 落地老订户续费砍额、`gpt-6-luna` 持续 `404`、官网（38款/GPT Pro起）与接口（46款）打架、CLI 与 API 重置口径当时冲突（现已一致）；③ **合规空白**：至今未公开注册公司实体与 ZDR 契约。仅建议轻量开源按需低门槛试水，重度与旗舰主力切勿依赖。
 
+**12/17 购买与续订提醒**
+
+- **付款**：[官方已暂停 Amex 付款](https://x.com/OpenKodo/status/2133426976715325825)，未公布恢复日期。使用 Amex 自动续费的用户应先核对付款方式，不要把支付限制当成套餐停售。
+- **中国新用户**：[官方预告将暂停接收来自中国的新用户](https://x.com/OpenKodo/status/2133449284045713689)，未公布生效时间。官方称现有用户不受影响，但没说明订阅到期后重新开通是否按新用户处理。
+- **速度与套餐**：[官方回复](https://x.com/OpenKodo/status/2133468198276366437)中的「200+」指生成速度，不是中国用户的首字延迟（TTFT）实测。[关于 Fast 的回复](https://x.com/OpenKodo/status/2133413458351997421)提到 VIP 节点，但未见正式套餐或价格，不能按已上线权益选购。
+
 **12/16 套餐复核** ｜ [12/15 调整公告](https://openkodo.ai/announcements/plan-upgrade-2026-12) · [官方计费](https://openkodo.ai/docs/billing#usage-allowance) · [模型明细](../openkodo-models.md)。下表是新规下单用 Flash `1017` 或 `1214` 的最高等效用量，不是钱包余额。
 
 | 套餐 | 月付 | 年付 | 月度池 | 5h 上限 | 周上限 | Key | 并发 | 模型限制（单用月上限） |
@@ -286,7 +292,8 @@
 
 - **窗口与混用**：新规的 5h / 7 天分别为月池的 `15% / 30%`。Go 旧规为 `$100/月、$25/5h、$50/7天`；`12/16` 早间记录的 `$120 / $20 / $30` 是过渡快照，晚间复核为 **`$120 / $18 / $36`**。各模型按比例共用；例如 M4 用掉 `$20` 即半池，Flash 最多还剩 `$60`。窗口按套餐起点分段重置，不是任意连续 7 天。
 - **存量订户**：Lite / Go / Pro 不操作则当期保留旧规，下次月度重置（含年付）自动切换。主动切换后 Lite / Go 即加 `$20`，收紧的单模上限和 5h / 7 天窗口从确认时在剩余月额度内重新计算。Max / Ultra 停止公开新购，现有有效订户可正常续订，含到期后 7 天宽限。
-- **目录与钱包**：[公开接口](https://api.openkodo.dev/api/public/plans)早间 `46` 款（Ember 1.1 标为 `wallet_only: true`），[晚间快照](../openkodo-models.md)为 `45` 款（18 聊天 + 3 图像 + 24 视频），FlashX 和 Ember 1.1 均已移出该接口。钱包按量、无套餐窗口、并发 60；超额转钱包是可选项。未重测扣费或旧账号权益。
+- **目录不等于套餐权益**：12/16 [套餐接口](https://api.openkodo.dev/api/public/plans)早间 46 款，晚间 45 款，晚间未列 FlashX 和 Ember 1.1。12/17 [模型目录](https://openkodo.ai/models)仍列 Ember 1.1（每百万 Token 输入 `$0.07`、输出 `$0.35`）。[官方公告](https://openkodo.ai/announcements/plan-upgrade-2026-12)写明限免后仅按 1:1 钱包计费，与[仓内 Go 实测](../openkodo-models.md)的 `402 wallet_required` 一致。
+- **钱包与超额转付**：钱包按量、无套餐窗口、并发 60。可选的 Wallet Overflow 是套餐内模型触及上限后转用钱包；关闭它不会让仅钱包模型改扣 Go 额度。
 
 <details>
 <summary><b>🕒 展开查看：12/07–12/15 旧套餐、目录与实测（不适用新上限）</b></summary>
