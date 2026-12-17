@@ -23,7 +23,7 @@
 
 </details>
 
-![海外 40 家在售方案六维评分，ClinePass 仅展示历史分，Chutes.ai 已移出评分](../assets/coding-plan-scores.svg)
+![海外 41 家在售方案六维评分，ClinePass 仅展示历史分，Chutes.ai 已移出评分](../assets/coding-plan-scores.svg)
 
 ---
 
