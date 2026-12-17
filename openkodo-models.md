@@ -23,6 +23,8 @@
 >
 > **老订户**：Lite / Go / Pro 不操作则本期沿用旧规，下一次月度重置（含年付）自动切换。主动切换时新增额度与收紧的窗口一起生效。详见[套餐与窗口](./docs/coding-plans.md#34-openkodoopenkododev-避坑观察恢复评分-42--21中立定性--风险提示)。
 
+> **12/17 10:32 实测补核（Go Key）**：`muse-ember-1.1` 返回 `402 wallet_required`（仅钱包付费，单价待充值实测）；`deepseek-v4.1-flash-1214` `32 入 + 2 出 = 12 μ$`，约 **`1.00×`**（单次小样本，未区分谷峰）；`gpt-6.2-sol` / `gpt-6.3-astra` 返回 `403 model_not_in_plan`；`claude-haiku-5-5` 因本账号控制台关闭返回 `403 model_disabled`，倍率沿用 12/15 及更早实测。接口 `12/16 08:22Z` 仍仅列 Lite/Go/Pro，`plan_promo` 为 `None`。
+
 <details>
 <summary><b>🕒 展开查看：12/10 – 12/15 历史接口与公开目录快照</b></summary>
 
@@ -123,7 +125,7 @@
 | `glm-5.3-flashx` | GLM | `0.3700 / 1.2500` | *（已移出 Go）* | *（Pro 仅 `$25`）* | ❌ **Go 踢出（`402 wallet_required`）**；**Pro 暴砍 `-86%`（`$175 → $25`）** / Max `$125` |
 | `hy4` | Hunyuan | `0.8340 / 2.5010` | *（参考额度约 `1.43×`）* | *（约 `1.19 / 3.58`）* | Go `$70` / Pro `$175` / Max `$875` |
 | `hy4-flash` | Hunyuan | `0.0700 / 0.2810` | **`0.78×`** *(谷时)* | **`$0.05 / $0.22`** *(谷时)* | Go `$70 → $100` / Pro `$175 → $250` / Max `$1,250` |
-| `muse-ember-1.1` | Meta (`Muse`) | `0.0700 / 0.3500` | **`0.00×`** *(12/11 10:08 实测)* | **`$0 / $0`** *(12/11 实测)* | 🆕 `Lite/Go/Pro/Max` 可用（`1M/512K`）；标价 `$0.07/$0.35` 但 `12/09–12/11` 实测均 `0 micros`；[目录](https://openkodo.ai/models)标免费至 `12/16`（未注明时刻、时区）；[官方回复](https://x.com/OpenKodo/status/2132038351289201058)确认当前免费，积分制仍在设计；[12/14 确认单并发](https://x.com/OpenKodo/status/2132175400457617774)，未说明按账户还是 Key |
+| `muse-ember-1.1` | Meta (`Muse`) | `0.0700 / 0.3500` | **`收费`** *(12/17 实测 `402 wallet_required`，仅钱包)* | **`待充值实测`** *(12/11 前曾 `$0 / $0`)* | 🆕 `Lite/Go/Pro/Max` 可用（`1M/512K`）；标价 `$0.07/$0.35` 但 `12/09–12/11` 实测均 `0 micros`；[目录](https://openkodo.ai/models)标免费至 `12/16`（未注明时刻、时区）；[官方回复](https://x.com/OpenKodo/status/2132038351289201058)确认当前免费，积分制仍在设计；[12/14 确认单并发](https://x.com/OpenKodo/status/2132175400457617774)，未说明按账户还是 Key |
 
 > **厂商分布（20 款聊天 · `12/15` 实时）**：Anthropic `4` / GPT **`5`** / DeepSeek **`4`**（新增 `deepseek-v4.1-flash-1214`） / GLM `3` / Hunyuan `2` / Meta `1` / MiniMax `1`。`allowances_enforced: true` 下，各档均按 `model_allowances` 硬封顶，不再按全月池共享任意比例。
 
