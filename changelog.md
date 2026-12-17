@@ -8,6 +8,7 @@
 
 | 平台 / 模块 | 时间戳 / 来源 | 本轮真实变化 | 影响 |
 | :--- | :--- | :--- | :--- |
+| **OpenKodo · 购买限制** | 12/17 北京时间 [13:00 支付](https://x.com/OpenKodo/status/2133426976715325825) · [14:28 新用户](https://x.com/OpenKodo/status/2133449284045713689) | Amex 付款已暂停；中国新用户限制为预告，未公布生效时间 | [购买与续订提醒](./docs/coding-plans.md#34-openkodoopenkododev-避坑观察恢复评分-42--21)区分现有用户与到期重开，补充 Ember 钱包计费与速度说明；不改变评分及额度 |
 | **ClinePass 停售** | 12/17 复核 [Cline 公告](https://cline.bot/) · [官方时间表](https://docs.cline.bot/joining-replit#timeline) | 自 2026-12-16 停止新购、自动续费和积分充值；存量订阅与积分至 2027-01-15，届时登录与账户面板停用 | 移出在售梯队、选型树，原 `$9.99/月` 和 `72 / 3.6★` 仅作[历史记录](./docs/coding-plans.md#clinepass-archive)。开源客户端仍可接入其他提供商 |
 
 ---

@@ -51,6 +51,8 @@
 | **至 12/16 12:00（北京）** | **腾讯云个人 Token Plan** | [活动一](https://cloud.tencent.com/document/product/1823/140042)更正原 `12/15` 截止记录，含通用版托管 `1017` 3 折。以请求发起时间判断；托管 `1214` 见 `12/31`，原厂直供不适用 |
 | **2026-12-16 → 2027-01-15** | **ClinePass · 停售与迁移** | [官方时间表](https://docs.cline.bot/joining-replit#timeline)：停止新购、续费和自动充值；存量订阅和积分到期后，原有任务需改用其他模型提供商。开源客户端不会一并停用 |
 | **至 12/17 16:00（北京）** | **CommandCode · SubQ** | [Savant 1.4 限免](https://commandcode.ai/docs/resources/pricing-limits)：每账户 `1,000 次/日`，北京 `08:00` 重置，启动会话须有 `$1` 余额。支持 `CMD_ZDR=1`，不沿用上期 `2,000 次/日` |
+| **12/17 13:00（北京）** | **OpenKodo · 支付** | [Amex 付款已暂停](https://x.com/OpenKodo/status/2133426976715325825)，未公布恢复时间。使用该卡续费前先核对付款方式 |
+| **12/17 14:28（北京·预告）** | **OpenKodo · 中国新用户** | [将暂停接收来自中国的新用户](https://x.com/OpenKodo/status/2133449284045713689)，生效时间未公布。官方称现有用户不受影响，订阅中断后重开资格未说明 |
 | **12/18 20:00（北京）** | **Kimi Code Plan** | [官方模型公告](https://www.kimi.com/code/docs/kimi-code/models.html)：`k3` / `k3-256k` 下线，可切至 `k3.1-pro` 或其他可用模型；不外推到 Moonshot 公共 API |
 | **至 12/21 23:59:59** | **火山方舟 Agent Plan 个人版** | [MiniMax M4 活动](https://docs.volcengine.com/docs/ark/agent-plan-personal-model-discount?lang=zh)：12/08 起抵扣系数 `2 → 1.6`，不是 Coding Plan 的请求倍率 |
 | **截至 12/22 00:00（北京）** | **OpenCode Go / Plus Step 5** | [官网套餐表](https://opencode.ai/console/go)单模型月等效 `$60/$180`、5h 约 `1,700/5,110` 次，仍扣共享额度；[活动公告](https://x.com/StepFun_ai/status/2129999710362718286)，活动后额度未公布 |
