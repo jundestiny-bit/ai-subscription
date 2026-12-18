@@ -60,6 +60,7 @@
 | **12/25** | **CodingPass** | [新购 Go / Plus 早鸟价截止](https://codingpass.ai/pricing)：`12/26` 起 `$20 / $40`，Pro `$100` 不变，已享早鸟价且持续订阅则锁价 |
 | **12/26** | **CodingPass** | 涨价生效：Go $10→$20、Plus $30→$40（+33.3%）、Studio $249→$299；此前订阅不中断即永久锁定 |
 | **至 12/31 12:00（北京）** | **腾讯云个人通用 Token Plan** | [活动二 / 三](https://cloud.tencent.com/document/product/1823/140042)：`12/14` 起 Kimi K2.8 Preview 8 折，`12/15` 起托管 `deepseek-v4.1-flash-1214` 3 折。不含[原厂直供](https://cloud.tencent.com/document/product/1823/133811) `deepseek/deepseek-flash` |
+| **限时（按量+赠金）** | **FPT Token Factory（日本节点）** | [DS V4.1 Flash 1214 页面](https://factory.fpt.ai/models/deepseek-v4.1-flash-1214)：Starter Plan 绑卡充 `$5` 赠 `$20` Credits；`1214` 限时 5 折（输入 `$0.14/M`·输出 `$0.60/M`·缓存 `$0.0015/M`），非固定月付订阅 |
 | **12/31** | **GitHub Copilot / 腾讯云** | **Copilot Fusion 模型费用 30% off** 结束；**腾讯云 TokenHub 旗舰 Hy4 按量 5 折**（23:59:59 北京）结束 |
 | **至 12/31** | **ChatGPT Business** | [官方额度说明](https://help.openai.com/en/articles/12003714-chatgpt-business-models-and-limits)：支持模型的 Work / Codex Fast 暂按 Standard 速率扣随席额度或工作区点数，适用 Standard / Premium 席位；另有新工作区每周随席额度翻倍，仅限 11/23–12/07 创建的工作区，Standard 的 5h 限制仍在，已有或重新激活工作区续费不触发翻倍 |
 | **至 2027/01/09** | **Google AI Ultra × OpenCode 等 7 个工具** | [Google 试点](https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/)：符合条件的个人 Ultra 付费订阅者通过 OAuth 共用一份独立月额度（未公布数量）；不含 Pro、家庭共享成员、Workspace，不是 OpenCode Go 权益或 API Key 余额。支持 Gemini 4 Neon / Hydrogen / Carbon 和 Gemini 3.5 Flash-Lite；按 Google 免费服务条款处理数据，不代表 ZDR。官方仅公布截止日期 |
