@@ -4,9 +4,16 @@
 
 ---
 
+<a id="2026-12-18-复核"></a>
+
 ## 2026-12-18 复核
 
-本次只核对以下四项，不重排双轨榜单。
+| 平台 / 模块 | 时间戳 / 来源 | 本轮真实变化 | 影响 |
+| :--- | :--- | :--- | :--- |
+| **双轨 6 维评分重审与分值对齐** | `2026-12-18 10:30` Gemini App + `ego-browser` 联合复核 | ① **5 项重审调分**：**`CodingPass`（`80→78`）**因实体空白、`SOC 2: not yet` 及默认开 OAI 像素严扣合规分；**`CommandCode`（`72→71`）**因 `SubQ`（唯一支持 ZDR 限免）已于 `12/17 16:00` 移除；**`Plugsky`（`70→68`）**因官网 `/pricing`（24/48 并发·1,500/5,000 RPM）与 `/flat-rate-ai-api`（10/16 并发·600/1,200 RPM）直接矛盾；**`OpenKodo`（`42→40`）**因 24h 内 5h/7d 窗口三改且 `Ember 1.1` 转仅钱包；**`京东云 Token Plan`（`68→66`）**因各档 Credits 与限流细节仍 `🔍 待核`。② **修复 §4 旧分残留**：`docs/coding-plans.md` §4 `Ollama Cloud (82→78)`、`Kilo Pass (82→78)`、`Synthetic (80→77)` 统一对齐现分 | 同步更新主榜、决策树及双 SVG 图 |
+| **新发现：中国电信 `TeleAI` 限时包 & 排除警示** | `2026-12-18` `ego-browser` 实查 [teleai.com.cn](https://www.teleai.com.cn/) | 新增 **`TeleAI` `Xing4.1-Preview` 限时福利**（`¥9.9/3亿`、`¥19.9/9.9亿 Tokens`，`12/16–12/31`，独立于星辰 TokenHub 月包，归入限时低价速查）；将高客单 **`Standard Thinking`**（`$149/7天`·`$549/30天`）与仿官方套壳 **`DeepSeek V4 Hub (deepseekv4pro.com)`** 列入第 7 节排除/黑箱警示 | 保持常驻月包评分纯净度，同时提示高性价比限时资源包 |
+
+**权益与条款边界核对**（不据此重排双轨榜单）：
 
 | 平台 | 已核实 | 订阅边界 |
 | :--- | :--- | :--- |
@@ -14,6 +21,8 @@
 | **Google Antigravity** | [网页入门](https://antigravity.google/docs/getting-started/)区分两种入口：Remote Agents 在 Google 云端运行，个人账号需 AI Pro 或 Ultra；Remote Control 连接已有本地 App 或 CLI。 | 本地连接与付费云端任务不是同一权益；网页入口不代表额度重置，也不是通用推理 API。 |
 | **OpenCode Go** | [v2.6.3](https://github.com/anomalyco/opencode/releases/tag/v2.6.3)恢复桌面会话首页及实验性 MCP Apps。 | 发布说明没有宣布扩容。[Go 套餐页](https://opencode.ai/console/go)仍列基本档每月 10 美元、模型共享限制。 |
 | **OpenKodo** | [使用条款](https://openkodo.ai/legal/terms)允许独立开发者本人代客户做项目，不允许多人共用个人账号或密钥、分发密钥或经营公开或收费中转。 | 将个人计划的调用上限除以团队人数，不能得到合法的多人席位价格。 |
+
+---
 
 ## 2026-12-17 复核
 

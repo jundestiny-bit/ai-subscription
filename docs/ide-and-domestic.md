@@ -78,8 +78,8 @@
 | **18** | **[联通云·元景 / 星罗](https://www.cucloud.cn/product/tokenplan.html)** | **C+** | **69** | 15 | 15 | 13 | 12 | 8 | 6 | Token Plan 个人版 **`¥15/月 (6M)` / `¥30 (12M)` / `¥45 (18M)`**（折 **`¥2.5/1M` 近似按量 `~1×`**）；**星罗 Coding Plan `¥40/月 (1.8万次)` / `¥200/月 (9万次)`**（`5h/周` 与模型倍率 `🔍 待核`）；缺自研 IDE |
 | **19** | **[科大讯飞·讯飞星辰 Astron](https://www.xfyun.cn/doc/spark/CodingPlan.html)** | **C+** | **69** | 13 | 16 | 14 | 12 | 8 | 6 | **高效版 `¥199/月`**（`5h 6K / 周 45K / 月 90K` 次）· **速通版 `¥999/月`**（首月 `¥699`）；原 `¥19` 无忧版已下线，`MiniMax-M2.5 / Spark-X2-Flash` 公告 `12/16` 下线（`🔍 待核`） |
 | **20** | **[华为云 MaaS 个人版](https://support.huaweicloud.com/price-maas/price-maas-0035.html)** | **C+** | **68** | 13 | 15 | 13 | 12 | 8 | 7 | `Lite ¥59`（50M）/ `Std ¥149`（130M）/ `Pro ¥399`（380M）/ `Max ¥799`（880M Tokens）；仅 **`GLM-5.3` & `DS-V4.1-Flash-1017`**；⚠️ **通用 Token 不区分输入/输出/缓存命中（缓存 `1:1` 全额扣额）**，每日限量限购 |
-| **21** | **[京东云 Token Plan](https://www.jdcloud.com)** | **C+** | **68** | 16 | 15 | 12 | 13 | 8 | 4 | JoyBuilder 4 档个人 Credits 订阅 **`¥69–¥999/月`**，覆盖 DS V4 系列等 8 款并优化长输入与缓存；各档具体 Credits 额度与限流细节 `🔍 待核` |
-| **22** | **[魔搭社区 ModelScope（魔粒）](https://www.modelscope.cn/posts/435591)** | **C+** | **66** | 16 | 15 | 11 | 11 | 7 | 6 | **`¥0` 免费开源 API-Inference 通道**：每日登录赠 `200` 魔粒 + 绑定阿里云账号 `+50/日`；**无高倍付费 Coding Plan**，留存与商用边界 `🔍 待核` |
+| **21** | **[魔搭社区 ModelScope（魔粒）](https://www.modelscope.cn/posts/435591)** | **C+** | **66** | 16 | 15 | 11 | 11 | 7 | 6 | **`¥0` 免费开源 API-Inference 通道**：每日登录赠 `200` 魔粒 + 绑定阿里云账号 `+50/日`；**无高倍付费 Coding Plan**，留存与商用边界 `🔍 待核` |
+| **22** | **[京东云 Token Plan](https://www.jdcloud.com)** | **C+** | **66** | 15 | 15 | 11 | 13 | 8 | 4 | JoyBuilder 4 档个人 Credits 订阅 **`¥69–¥999/月`**，覆盖 DS V4 系列等 8 款并优化长输入与缓存；`12/18` 重审因各档 Credits 与限流细节 `🔍 待核` 下调 2 分 |
 | **23** | **[商汤科技·日日新 SenseNova](https://www.sensenova.cn/token-plan)** | **C** | **62** | 15 | 11 | 11 | 11 | 8 | 6 | **公测 `Free ¥0/月`**（最多 `20` 个 API Keys），Lite/Pro 付费档未公布；**无付费高倍池，且仅限商汤轻量多模态 `6.8 Flash / U1.6 Lite`** |
 
 ---
@@ -139,6 +139,7 @@
 | **NVIDIA NIM / Puter.js** | **NIM `$0`**（`nvapi-` Key，社区实测 ~40 RPM 开源模型）；**Puter.js `$0`**（User-Pays） | NIM 仅限非生产原型；Puter.js 需 JS/Node SDK |
 | **Bolt.new / v0** | **Bolt Free `$0`**（`1M tokens/月`·`300K/日`）；**v0 Free `$0`**（`7 msgs/日`） | 仅限浏览器端全栈生成 |
 | **魔搭 ModelScope / 商汤日日新** | **魔搭 `¥0`**（日登录 `200` 魔粒 + 绑定阿里云 `+50/日`）；**商汤公测 `¥0/月`**（限 `6.8 Flash/U1.6 Lite`） | 魔搭调用留存与商用边界 `🔍 待核` |
+| **[中国电信 TeleAI](https://www.teleai.com.cn/)** *(限时包)* | **`¥9.9 / 3亿 Tokens`** · **`¥19.9 / 9.9亿 Tokens`**（`Xing4.1-Preview`，`12/16–12/31`） | 285B 央企自研模型（独立于星辰 TokenHub 月包）；属一次性限时资源包，有效期与工具兼容细则 `🔍 待核` |
 | **摩尔线程 AI Coding Plan** | **Free Trial `¥0`**（30 天体验、每日限 100 名，当前扩容中） | 仅支持 `GLM-4.7` |
 | **Perch AI Free** | **`$0`（Starter `20,000 PT/月` + 无限 BYOK）** | 免费档限 `Laguna S 2.1` / `DS V4.1 Flash` / `GLM 5.3 Flash`；⚠️ Starter 默认开启模型训练需手动关闭，且无外部 API |
 | **Standard Compute Free Trial** | **`$0`（免绑卡 `$0.25` 真实 API 试用算力）** | 挪威 `Standard Compute AS`（`api.stdcmpt.com/v1`），需控制台申请且一次性不自动续期，支持 Claude/GPT/开源智能路由 |
