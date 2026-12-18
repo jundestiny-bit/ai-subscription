@@ -4,7 +4,7 @@
 
 **双轨独立追踪「海外 Coding Plan（41+3 家）」与「国内 Coding Plan / Token Plan（23 家）」真实定价、6 维客观评分与避坑红黑榜**
 
-[![Last Reviewed](https://img.shields.io/badge/数据复核-2026--12--17-2563eb?style=for-the-badge)](./changelog.md#2026-12-17-复核)
+[![Last Reviewed](https://img.shields.io/badge/数据复核-2026--12--18-2563eb?style=for-the-badge)](./changelog.md#2026-12-18-复核)
 [![Dual Track](https://img.shields.io/badge/双轨独立评分-海外41%2B3%20%7C%20国内23家-10b981?style=for-the-badge)](#-双轨评判体系说明为什么国内外不混评)
 [![Avoid Pitfalls](https://img.shields.io/badge/避坑专栏-缩水与暗倍率预警-dc2626?style=for-the-badge)](./docs/coding-plans.md#三-避坑--缩水--低性价比警示专区)
 
@@ -13,6 +13,8 @@
 </div>
 
 > [!IMPORTANT]
+> **[12/18 权益复核](./changelog.md#2026-12-18-复核)**：Mistral Vibe 付费用户可试用 Mistral 5 Flash 和 Nano；个人 Google AI Pro / Ultra 可在浏览器启动 Antigravity 云端任务。未据此调高套餐评分。
+>
 > **2026-12-17 核心速报**（全量排名见下方双轨主榜，明细见 [changelog.md](./changelog.md#2026-12-17-复核)）
 > - **[OpenKodo 购前提醒](./docs/coding-plans.md#34-openkodoopenkododev-避坑观察恢复评分-42--21)**：Amex 付款已暂停。官方预告将暂停接收来自中国的新用户，未公布生效时间，称现有用户不受影响。
 > - **[ClinePass 已停售](./docs/coding-plans.md#clinepass-archive)**：12/16 起不再接受新订阅，也不再自动续费。现有订阅和积分可用至 **2027-01-15**。开源客户端仍可接入其他模型服务。
@@ -78,7 +80,7 @@
 | 🥉 **B 级** | [**Standard Compute**](./docs/coding-plans.md#七海外-ide--agent--多模型扩展订阅29-家并入轨道一) | **73 / 3.7★** | `Standard Compute AS`<br/><sub>挪威奥斯陆·EU GDPR+ZDR</sub> | Starter **`$19`** / Economy **`$39`** / Standard `$89` / Pro `$249`（`$0.25` 免卡试用） | **0% 附加费 + 无 5h/周窗 + 内存 ZDR + EU/US 区域规则**（Enterprise 平台 `$0`）；⚠️ 本质为 **`1×` 算力预算**，靠智能路由切开源省钱（锁定旗舰无杠杆） |
 | 🥉 **B- 级** | [**CommandCode**](./docs/coding-plans.md#25-commandcodecommandcodeai激进低价--充值结转-3563--32--c-级观察) | **72 / 3.6★** | `Langbase, Inc.`<br/><sub>海外创业公司</sub> | GO `$1` / GOAT `$10` / Pro `$20` / Max `$100–200` | **`5.5×–15×` 高杠杆** + **新模型限免（SubQ / Glyph / Beam）加分**；⚠️ Go 不含 Provider API；**Terms 仅保 `1:1`、赠额可撤、不结转、`/internal/usage` 失真** |
 | 🥉 **B- 级** | [**Augment Code**](./docs/coding-plans.md#七海外-ide--agent--多模型扩展订阅29-家并入轨道一) | **72 / 3.6★** | `Augment, Inc.` *(Harness 旗下)*<br/><sub>美国·SOC 2 + 禁训练</sub> | Standard **`$20/月`** / Biz `$100` | **不按人头收费（最多 50 席共享池！）+ 满分零训练合规**；个人仅 **`1×` 额度**且 LLM 推理**另收 40% 服务费** |
-| 🥉 **B- 级** | [**Google Antigravity**](./docs/coding-plans.md#七海外-ide--agent--多模型扩展订阅29-家并入轨道一) | **71 / 3.6★** | `Google LLC`<br/><sub>美国·官方 IDE+CLI</sub> | Free `$0` / AI Pro **`$19.99/月`**（年 `$199.99`）/ Ultra `$99.99–$199.99` | **Free 档无限 Tab/Command + 周 Agent 额**；Pro/Ultra 享 5h 刷新 + 周上限（Gemini 4 + Claude 5.5）；限官方 IDE/`agy` CLI 内用，无公开 token 杠杆表与通用外部 API |
+| 🥉 **B- 级** | [**Google Antigravity**](./docs/coding-plans.md#七海外-ide--agent--多模型扩展订阅29-家并入轨道一) | **71 / 3.6★** | `Google LLC`<br/><sub>美国·官方 IDE+CLI</sub> | Free `$0` / AI Pro **`$19.99/月`**（年 `$199.99`）/ Ultra `$99.99–$199.99` | **Free 档无限 Tab/Command + 周 Agent 额**；Pro/Ultra 享 5h 刷新 + 周上限（Gemini 4 + Claude 5.5）；提供官方网页、App、IDE 与 `agy` CLI 入口，无公开 token 杠杆表与通用外部 API |
 | 🥉 **B- 级** | [**NVIDIA NIM**](./docs/coding-plans.md#七海外-ide--agent--多模型扩展订阅29-家并入轨道一) | **71 / 3.6★** | `NVIDIA Corp.`<br/><sub>美国芯片原厂</sub> | Developer Program **`$0`** | **零付费 `nvapi-` OpenAI 兼容接口**（社区实测 `~40 RPM`）；仅限非生产原型开发，不含 Claude/GPT |
 | 🥉 **B- 级** | [**DevPass (LLM Gateway)**](./docs/coding-plans.md#七海外-ide--agent--多模型扩展订阅29-家并入轨道一) | **71 / 3.6★** | `Polar Lights LLC`<br/><sub>美国特拉华·默认元数据</sub> | Lite **`$29/月`** / Pro `$79` / Max `$179` | **`2×` 额度 + 最高 50% 结转 + 14 天 `<10%` 自助退款** + EU 端点/`No AI training`；⚠️ **限白名单编码工具**（禁自有应用/非编码）、旗舰周限 `10–15%`（`10/15` 曾从 `3×` 缩至 `2×`） |
 | 🥉 **B- 级** | [**Plugsky**](./docs/coding-plans.md#七海外-ide--agent--多模型扩展订阅29-家并入轨道一) | **70 / 3.5★** | `Plugsky Inc.`<br/><sub>美国特拉华·禁训练承诺</sub> | Starter `$20` / Builder **`$60/月`** / Scale `$120` | **`$60/$120` 无月度 Token 上限 + 10–16 并发/600–1,200 RPM** + 首月 7 折；⚠️ **底层仅 Nemotron 550B / MiniMax 428B / Mistral 1T**（无 DS V4.1/GLM/Claude/GPT） |
@@ -87,7 +89,7 @@
 | 🟡 **C+ 级** | [**CoralBricks**](./docs/coding-plans.md#七海外-ide--agent--多模型扩展订阅29-家并入轨道一) | **68 / 3.4★** | `CoralBricks`<br/><sub>海外推理网关</sub> | **`$9.99/月`**（无限 Token） | **`$9.99` 无限 5 款开源模型** + 默认不训练（控制台可开 ZDR）；⚠️ **严格限制同时仅 `1` 个请求（不可并发）**、`/pricing` 接口 404 |
 | 🟡 **C+ 级** | [**DeepRelay.ai**](./docs/coding-plans.md#七海外-ide--agent--多模型扩展订阅29-家并入轨道一) | **68 / 3.4★** | `Deeprelay, Inc.`<br/><sub>特拉华壳（未披露创始人）</sub> | Base **`$0.99/月`** / Plus **`$4.99/月`** | 标称 `500M+50M` / `2.5B+250M` 限额 + 内存 ZDR；⚠️ **缓存输入全额按倍率扣额度**、`GLM 5.4` `12×`/`Kimi K3.1 Pro` `30×`、Plan 仅 5 款 |
 | 🟡 **C+ 级** | [**Canopy Wave**](./docs/coding-plans.md#七海外-ide--agent--多模型扩展订阅29-家并入轨道一) | **68 / 3.4★** | `Canopy Wave`<br/><sub>SOC 2 II·冰岛/加拿大 ZDR</sub> | Unlimited 50M **`$15.99/月`** / Coding **`$30/月`** | **`$15.99` 含 50M 高速+超额无限低速** + 双 SOC 2+ZDR；⚠️ **包月池仅限旧代 `Kimi K2.6 / MiniMax M3`（Coding 加 `GLM-5.2`）**，不含新旗舰且未列降速并发上限 |
-| 🟡 **C+ 级** | [**Mistral Vibe**](./docs/coding-plans.md#七海外-ide--agent--多模型扩展订阅29-家并入轨道一) | **67 / 3.4★** | `Mistral AI`<br/><sub>法国巴黎·GDPR+DPA</sub> | Free `$0` / Pro **`$14.99/月`** | 欧洲合规强（GDPR+DPA）、Fair Usage 编码 Agent；仅限 Mistral 自研模型、无高倍池 |
+| 🟡 **C+ 级** | [**Mistral Vibe**](./docs/coding-plans.md#七海外-ide--agent--多模型扩展订阅29-家并入轨道一) | **67 / 3.4★** | `Mistral AI`<br/><sub>法国巴黎·GDPR+DPA</sub> | Free `$0` / Pro **`$14.99/月`** | Fair Usage 编码 Agent；付费用户可试用 [Mistral 5 Flash / Nano](https://mistral.ai/news/mistral-5/)，不等于附送 API 余额 |
 | 🟡 **C+ 级** | [**Cindy**](./docs/coding-plans.md#七海外-ide--agent--多模型扩展订阅29-家并入轨道一) | **66 / 3.3★** | `心动公司 (XD Inc.)`<br/><sub>港股 `02400`·Apache-2.0</sub> | Free `$0` / Plus **`$20`**（国区 `¥80`）/ Super `$100` / Ultra `$200` | 开源桌面端 + 微信/飞书/钉钉集成 + `44` 款国产模型；⚠️ **托管为 `1:1` 额度（仅 8 折月付折扣，结转 ≤50%）**、无高倍杠杆且留存 `180` 天元数据 |
 | 🟡 **C+ 级** | [**UplinkSwitch**](./docs/coding-plans.md#七海外-ide--agent--多模型扩展订阅29-家并入轨道一) | **66 / 3.3★** | `UplinkSwitch`<br/><sub>多模型聚合网关</sub> | **Plus `$10→$20`** / Pro `$25→$50` / Max `$100→$200` | **`2×` 月包 + 540 模型/ZDR**（[直达购买](https://uplinkswitch.ai/console/billing?buy=plus)）；⚠️ **中文 `/zh` 隐藏折叠入口且 `/zh/prepaid-llm-api` 矛盾称无订阅**、银行卡默认勾自动充值、月余不结转 |
 | 🟡 **C+ 级** | [**T3 Chat**](./docs/coding-plans.md#七海外-ide--agent--多模型扩展订阅29-家并入轨道一) | **65 / 3.3★** | `Ping Labs`<br/><sub>美国·纯 Web 对话</sub> | Free `$0` / Pro **`$8/月`** | 全网最低门槛之一（每 4h 补额 + 月限），极速多模型问答；无 API/CLI/IDE 接入 |
