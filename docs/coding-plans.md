@@ -2,7 +2,7 @@
 
 # 💎 第三方订阅制 Coding Plan 详表（41 家在售 + 避坑/停售归档）
 
-[![Last Reviewed](https://img.shields.io/badge/数据复核-2026--12--17-2563eb?style=for-the-badge)](../changelog.md#2026-12-17-复核)
+[![Last Reviewed](https://img.shields.io/badge/数据复核-2026--12--18-2563eb?style=for-the-badge)](../changelog.md#2026-12-18-复核)
 [![Scope](https://img.shields.io/badge/分类-高性价比主推%20vs%20避坑警示-ea580c?style=for-the-badge)](#三-避坑--缩水--低性价比警示专区)
 
 [↩ 返回首页](../README.md) · [📊 6 家全量模型对照](./models-matrix.md) · [OpenDesign](#21-opendesignopen-designai设计-agent--编码混合-39) · [OpenCode Go](#22-opencode-console-goopencodeai最透明的额度矩阵-45) · [CodingPass](#24-codingpasscodingpassaiclaude-旗舰中心) · [🆕 海外增补 4 家](#四海外新兴高性价比-coding--agent-订阅4-家在售--chutes-停售归档) · [⚠️ 避坑专区（含 FreeBuff/DeepAI/OpenKodo）](#三-避坑--缩水--低性价比警示专区)
@@ -85,6 +85,9 @@
 ---
 
 ### 2.2 OpenCode Console Go（opencode.ai）—「最透明的额度矩阵」⭐ 4.5★
+
+**客户端不是订阅额度**：[OpenCode v2.6.3](https://github.com/anomalyco/opencode/releases/tag/v2.6.3)恢复桌面端会话首页和实验性 MCP Apps；这次发布没有宣布 Go 扩容或重置。核对预算请用 [Go 套餐表](https://opencode.ai/console/go)：基本档 `### 2.2 OpenCode Console Go（opencode.ai）—「最透明的额度矩阵」⭐ 4.5★
+0/月`（税前），所列模型共享限制。
 
 **官网复核 2026-12-16** ｜ [Go 套餐表](https://opencode.ai/console/go)：同档模型扣同一个共享用量；美元数是仅使用对应模型的等效上限，5h 请求数为估算。[5h 窗口](https://opencode.ai/docs/console/go/#usage-limits)从首次使用额度起算，限月额度 20%；周上限为月额度 50%，每周一 08:00（北京）重置；触限可开启 Extra Usage 从余额继续使用（[Teams 默认开启](https://opencode.ai/console/go)）。付费 Go 客户端支持 OpenCode / Claude Code / Codex / Pi / Hermes。
 
@@ -270,6 +273,8 @@
 <a id="34-openkodoopenkododev-避坑观察恢复评分-42--21中立定性--风险提示"></a>
 
 ### 3.4 OpenKodo（openkodo.dev）—「⚠️ 避坑观察：恢复评分 `42 / 2.1★`（中立定性 + 风险提示）」
+
+**个人订阅使用范围（12/18 核对）**：[条款 §2、§4](https://openkodo.ai/legal/terms)允许个人独立完成客户委托的工作，不允许团队共用账号或密钥、分发密钥或搭建公开或收费中转。团队多人共享与个人为自己的任务调用多个 agent 是不同情形；后者仍受套餐并发和用量限制。
 
 > [!CAUTION]
 > **⚖️ 2026-12-14 中立恢复评分：`42 / 100`（`2.1★` · ⚠️ 避坑红榜，介于 `DeepAI 50` 与 `Charm Hyper 33` 之间）**
@@ -483,12 +488,12 @@
 | **[Qoder Intl](https://docs.qoder.com/account/pricing)** | **79 / 4.0★**<br/>*(B+ 级)* | `Bright Zenith Pte. Ltd.`（新加坡·阿里系；完整 ZDR `🔍 待核`） | Free `$0`（14 天试用 300 Credits+BYOK）；Lite `$10`（首 `$4.9`，1K）/ Pro `$20`（首 `$9.9`，2K）/ Pro+ `$60`（6K）/ Ultra `$200`（20K） | Qwen / DS / GLM / Kimi / MiniMax；IDE/CLI/JetBrains | ✅ 付费档**每日可手领 `100 Credits`** + 新模型免费池加分；❌ `12/13` M4 免费池已结束（期后是否仍 `0.16×` `🔍 待核`） |
 | **[Abacus.AI](https://abacus.ai/pricing)** | **76 / 3.8★**<br/>*(B 级)* | `Abacus.AI`（美国旧金山；个人版严格 ZDR 原文 `🔍 待核`） | Basic `$10/月`（首月 `$7`，20K Credits，限 3 次 Agent）；**Pro `$20/月`**（30K Credits，不限次 Agent & CLI） | 100+ 旗舰（Opus/Sonnet 5.5、GPT-6.3 Astra、Gemini 4）+ 图像视频 + **CodeLLM IDE** | ✅ 全能低价平替；❌ Credits 扣减黑箱、无对外通用 OpenAI API |
 | **[Warp](https://www.warp.dev/pricing)** | **69 / 3.5★**<br/>*(C+ 级)* | `Warp Dev, Inc.`（美国；**全档含 Provider ZDR + SOC 2 Type II**） | **Free `$0`**（2026 个人 **BYOK + 自定义端点**）；Build `$20`（年 `$18`）/ Biz `$50`（含 `$20`/席）/ Max `$200`（年 `$180`） | 官方模型 + 自定义端点直连 OpenRouter/LiteLLM/Z.ai；macOS/Linux 终端 | ✅ Free 档白嫖 AI 终端且全档 ZDR；❌ 按美元 API 费率计量无高倍池、Add-on 规则年内变动两次 |
-| **[Mistral Vibe](https://mistral.ai/pricing/)** | **67 / 3.4★**<br/>*(C+ 级)* | `Mistral AI`（法国巴黎·GDPR + DPA + Trust Center） | Free `$0`；**Pro `$14.99/月`** / **Team `$24.99/人·月`**（均不含税，Fair Usage） | Mistral 全系（Codestral / 推理模型）；Web/桌面 Agent | ✅ 欧洲大厂合规强、低于 `$20`；❌ 仅限 Mistral 模型、无高倍池 |
+| **[Mistral Vibe](https://mistral.ai/pricing/)** | **67 / 3.4★**<br/>*(C+ 级)* | `Mistral AI`（法国巴黎·GDPR + DPA + Trust Center） | Free `$0`；**Pro `$14.99/月`** / **Team `$24.99/人·月`**（均不含税，Fair Usage） | Web/桌面 Agent；[Mistral 5 Flash / Nano 预览](https://mistral.ai/news/mistral-5/)对所有付费 Vibe 用户开放，未公告专属调用额度 | ✅ 欧洲大厂合规强、低于 `$20`；❌ 仅限 Mistral 模型、无高倍池 |
 | **[T3 Chat](https://t3.chat)** | **65 / 3.3★**<br/>*(C+ 级·纯Web)* | `Ping Labs`（美国；官网原表与 ZDR `🔍 待核`） | Free `$0`；**Pro `$8/月`**（每 4h 自动补额 + 月限）；Premier `$50/月`（10× 额度） | 多厂前沿对话模型 + 搜索 + 生图（纯高速 Web 客户端） | ✅ `$8` 全网最低多模型门槛；❌ 无 API / CLI / IDE 接入（生态扣分） |
 | **[Factory Droid](https://factory.com/pricing)** | **62 / 3.1★**<br/>*(C 级)* | `Factory AI, Inc.`（美国；**ZDR/SSO/审计日志仅限 Business+**） | Pro `$20` / Plus `$100`（5×）/ Max `$200`（10×）/ Teams `$60+$40/人` | 多模型自主工程 Agent（CLI / Web / IDE） | ✅ 全链路工程 Agent；❌ 定价页未披露精确 Token 池与杠杆倍数 |
 | **[TRAE Intl](https://www.trae.ai/pricing)** | **58 / 2.9★**<br/>*(⚠️ 避坑)* | `SPRING (SG) PTE. LTD.`（字节新加坡；**`2026-05` 隐私含训练条款，无企业 ZDR**） | Free `$0`（一次性体验+5K 补全）；**Pro `$20/月`**（年付省 17%，含 `$20` 用量）/ Pro+ `$60` / Ultra `$200` | Auto + 全模型列表；TRAE 独立 IDE + 10–20 并发云任务 | ⚠️ **Pro 从 `$10` 涨至 `$20`（沦为 `1×` 额度）**且含训练条款，涉密代码慎用 |
 | **[Flowith](https://flowith.io/pricing/)** | **61 / 3.1★**<br/>*(C 级·警示)* | 运营主体与 ZDR 原文 `🔍 待核` | 入门 `$9` / Pro `$19`（正式 `$25`，20K+5K 编码）/ Ultimate `$44`（正式 `$60`）/ Infinite `$200–$500` | 标称 Claude Code / Codex 折扣 + 多模态视频 | ⚠️ **中英文折扣口径冲突（`-70%` vs `6 折`）且按视频非会员价注水**，切勿盲目年付 |
-| **[Google Antigravity](https://antigravity.google/pricing)** | **71 / 3.6★**<br/>*(B- 级)* | `Google LLC`（美国·官方隐私遵循 Google AI 条款） | **Individual Free `$0`**（无限 Tab+Command，每周 Agent 额）；**AI Pro `$19.99/月`**（年 `$199.99`）/ Ultra 5x `$99.99` / Ultra 20x `$199.99`（5h 刷新+周限） | Gemini 4 Neon/Carbon/Hydrogen + Claude Sonnet/Opus 5.5 | ✅ Free 档无限补全+高配旗舰体验；❌ 限官方 IDE/`agy` CLI 内用，无公开 token 杠杆表与外部通用 API |
+| **[Google Antigravity](https://antigravity.google/pricing)** | **71 / 3.6★**<br/>*(B- 级)* | `Google LLC`（美国·官方隐私遵循 Google AI 条款） | **Individual Free `$0`**（无限 Tab+Command，每周 Agent 额）；**AI Pro `$19.99/月`**（年 `$199.99`）/ Ultra 5x `$99.99` / Ultra 20x `$199.99`（5h 刷新+周限） | Gemini 4 Neon/Carbon/Hydrogen + Claude Sonnet/Opus 5.5 | ✅ Free 档无限补全+高配旗舰体验；❌ [网页云端任务](https://antigravity.google/docs/getting-started/)要求个人 Google AI Pro / Ultra；连接本地 App / CLI 不等同于开通云端任务，无公开 token 杠杆表与外部通用 API |
 | **[Poe Subscription](https://poe.com/api)** | **68 / 3.4★**<br/>*(C+ 级)* | `Quora, Inc.`（美国实体；完整企业 ZDR 细则 `🔍 待核`） | Starter `$49.99/年`（10K pts/日）/ **Premium `$19.99/月`**（660K pts）/ Plus `$49.99` / Pro `$99.99` / Max `$249.99`；加量 `$30/1M`（1年） | OpenAI/Anthropic 兼容 API + Web 共享积分池 | ✅ Web 与外部 CLI（Claude Code/Cline）共享订阅池；❌ 按近似 `1×` 消耗，无高倍编码杠杆 |
 | **[NVIDIA NIM](https://build.nvidia.com)** | **71 / 3.6★**<br/>*(B- 级)* | `NVIDIA Corp.`（美国芯片原厂；开发试用条款限非生产原型） | **Developer Program `$0`**（`nvapi-` Key，社区实测约 `40 RPM`） | DeepSeek / Llama / Qwen / Mistral 等开源旗舰（OpenAI 兼容） | ✅ 零付费直连开源代码/推理接口；❌ 仅限非生产原型开发，不含 Claude/GPT |
 | **[Puter.js](https://developer.puter.com)** | **60 / 3.0★**<br/>*(C 级)* | `Puter Technologies Inc.`（海外开源前端云） | **`$0`（开发者零账单）**（User-Pays 模式由终端用户承担推理） | JS/Node SDK 接入 70+ 厂商 / 400+ 模型 | ✅ 开发者免 API Key 账单；❌ 无独立 CLI API Key，偏 Web 应用集成 |
