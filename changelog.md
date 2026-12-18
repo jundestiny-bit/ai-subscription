@@ -4,6 +4,17 @@
 
 ---
 
+## 2026-12-18 复核
+
+本次只核对以下四项，不重排双轨榜单。
+
+| 平台 | 已核实 | 订阅边界 |
+| :--- | :--- | :--- |
+| **Mistral Vibe** | [12/17 发布说明](https://mistral.ai/news/mistral-5/)：全部付费 Vibe 用户可试用 Mistral 5 Flash 与 Nano。 | 同一公告中的 API 输入／输出价为按量报价，不是月费赠额；未公布两款预览各自的包月用量。 |
+| **Google Antigravity** | [网页入门](https://antigravity.google/docs/getting-started/)区分两种入口：Remote Agents 在 Google 云端运行，个人账号需 AI Pro 或 Ultra；Remote Control 连接已有本地 App 或 CLI。 | 本地连接与付费云端任务不是同一权益；网页入口不代表额度重置，也不是通用推理 API。 |
+| **OpenCode Go** | [v2.6.3](https://github.com/anomalyco/opencode/releases/tag/v2.6.3)恢复桌面会话首页及实验性 MCP Apps。 | 发布说明没有宣布扩容。[Go 套餐页](https://opencode.ai/console/go)仍列基本档每月 10 美元、模型共享限制。 |
+| **OpenKodo** | [使用条款](https://openkodo.ai/legal/terms)允许独立开发者本人代客户做项目，不允许多人共用个人账号或密钥、分发密钥或经营公开或收费中转。 | 将个人计划的调用上限除以团队人数，不能得到合法的多人席位价格。 |
+
 ## 2026-12-17 复核
 
 | 平台 / 模块 | 时间戳 / 来源 | 本轮真实变化 | 影响 |
