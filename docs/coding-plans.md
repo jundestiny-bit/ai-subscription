@@ -12,7 +12,7 @@
 > [!IMPORTANT]
 > **12/18 复核速报**（杠杆 35 + 生态含新模型试用 12；完整变更见 [changelog.md](../changelog.md#2026-12-18-复核)）
 > - **[ClinePass 已停售](#clinepass-archive)**：存量订阅和积分可用至 `2027-01-15`。此前使用 Cline 账户的任务，届时需切换模型提供商。
-> - **第一梯队（S/A/B 领跑）**：`OpenCode Go (89·S)` > `Vercel Token Pass (85·A)` > `OpenDesign (82·A)` > `Atlas Cloud (80)` = `CheapestInference (80)` > `Qoder Intl (79)` > `Ollama Cloud (78)` = `Kilo Pass (78)` = `CodingPass (78)` > `Synthetic (77)` > `Abacus.AI (76)` > `OpenScale (75)` = `Perch AI (75)` > `NanoGPT Pro (74)` > `Zed Pro (73)` = `Standard Compute (73)` > `Augment (72)` > `CommandCode (71)` = `OMP Pass (71)` = `Antigravity (71)` = `NVIDIA NIM (71)` = `DevPass (71)`。
+> - **第一梯队（S/A/B 领跑）**：`OpenCode Go (89·S)` > `Vercel Token Pass (85·A)` > `OpenDesign (82·A)` > `Atlas Cloud (80)` = `CheapestInference (80)` > `Qoder Intl (79)` > `Ollama Cloud (78)` = `Kilo Pass (78)` > `Synthetic (77)` > `Abacus.AI (76)` > `OpenScale (75)` = `Perch AI (75)` > `NanoGPT Pro (74)` > `Zed Pro (73)` = `Standard Compute (73)` > `Augment (72)` = `CodingPass (72)` > `CommandCode (71)` = `OMP Pass (71)` = `Antigravity (71)` = `NVIDIA NIM (71)` = `DevPass (71)`。
 > - **近期避坑与变动**：**OpenKodo（`40 / 2.0★`）** Go 月上限 `$120`，5h / 7 天 `$18 / $36`，Ember 1.1 已转钱包计费并移出公开接口；**CommandCode** 的 `$1` Go 不含 Provider API；**FreeMilk（`55·⚠️ 避坑`）** 默认商业授权训练 + 广告追踪；**Charm Hyper** Free 档已下线。
 
 <details>
@@ -119,7 +119,7 @@
 
 ### 2.4 CodingPass（codingpass.ai）—「Claude 旗舰中心」
 
-**官网复核 2026-12-14** ｜ 计量：所有模型共用一份月度美元额度（按 CodingPass 公布费率计），叠加 5 小时 / 周限额；不结转、无超额扣费（429 + 重置时间）；年付 = 10 倍月价（送 2 个月）。
+**官网复核 2026-12-19（`78 → 72 / 3.6★` · B- 级）** ｜ [12/18 官方日志](https://codingpass.ai/changelog)：① **早鸟价提前一周结束**（原定 `12/25`）——老早鸟订户持续订阅锁价，**新购 `Go` 改为首月 `$10`、次月起 `$20/月`（年付 `$200`，`$60` 池跌至 `3×`、开源 `$40` 组仅 `2×`）**；`Plus` 维持限时 `$30/月`（Regular 原价上调至 **`$50`** / `$500/yr`）、`Pro` 维持限时 `$100/月`（Regular 上调至 **`$130`** / `$1,300/yr`）；② **`deepseek-v4.1-flash` 全档升级至 `1214` checkpoint**（无客户端改动）。严评扣分：`杠杆 29→25`、`透明 13→12`、`稳定 10→9`，总分 **`72 / 3.6★`**。 ｜ 计量：所有模型共用一份月度美元额度，叠加 5 小时 / 周限额；不结转、无超额扣费（429 + 重置时间）；年付 = 10 倍月价（送 2 个月）。
 > **12/09 扩容复核（Go/Plus/Pro 扩至 `15 / 22 / 27` 款）**：[12/08 官方日志](https://codingpass.ai/changelog)新增 **`GLM-5.4` · `MiniMax-M4` · `Qwen4 Max`**；既有 `Qwen3.8 Flash` [改列较低单模型子上限](https://codingpass.ai/zh/usage-limits)。四款按月 / 周 / 5h 分别为 Go **`$24/$24/$4`**、Plus `$75/$75/$12.50`、Pro `$180/$180/$30`；仍扣共享池。`DeepSeek V4.1 Flash 1017` 等七款仍属 Go `$40/月 · $30/周 · $6.66/5h` 组。
 >
 > **12/12 复核（Go / Plus / Pro `15 / 22 / 28` 款）**：[官方日志](https://codingpass.ai/changelog)确认 `gpt-6.3-astra` 开放给 Pro 和团队套餐。个人 Go / Plus 不含；[Pro 月 / 周 / 5h 上限](https://codingpass.ai/usage-limits)为 `$500 / $250 / $83.33`，与其他模型共享，并非额外赠额。

@@ -127,7 +127,7 @@
 
 ## 2. CodingPass（28 款全量）额度与 5h 上限表
 
-> 数据源：[模型目录](https://codingpass.ai/models)及[各档各模型限额表](https://codingpass.ai/usage-limits)（2026-12-12 定向复核）。[早鸟价](https://codingpass.ai/pricing) **12/25 截止**，`12/26` 起新购 Go `$10→$20`、Plus `$30→$40`，Pro `$100` 不变；早鸟连续订阅保价。括号内为官方 5 小时金额上限，不是请求数；还同时受套餐共享的月、周、5 小时上限约束。
+> 数据源：[模型目录](https://codingpass.ai/models)及[各档各模型限额表](https://codingpass.ai/usage-limits)（2026-12-19 复核 [changelog](https://codingpass.ai/changelog)）。**`12/18` 早鸟价已提前结束**：老早鸟持续订阅保价；**新购 Go 首月 `$10`、次月起 `$20/月`（年付 `$200`）**；Plus 限时 `$30`（Regular `$50`）、Pro 限时 `$100`（Regular `$130`）。**`deepseek-v4.1-flash` 已全档升级至 `1214` checkpoint**。括号内为官方 5 小时金额上限，不是请求数；还同时受套餐共享的月、周、5 小时上限约束。
 
 | # | 模型 | 模型 ID | 分组 | Go 月额度（5h） | Plus 月额度（5h） | Pro 月额度（5h） |
 | :---: | :--- | :--- | :---: | :--- | :--- | :--- |
