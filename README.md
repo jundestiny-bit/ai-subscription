@@ -14,12 +14,13 @@
 
 > [!IMPORTANT]
 > **2026-12-19 核心速报**（全量排名见下方双轨主榜，明细见 [changelog.md](./changelog.md#2026-12-19-复核)）
+> - **[Vercel：单买还是节日组合？](./docs/deals-and-risks.md#vercel-token-pass-budget)** 只用 DeepSeek 1214，Hobby 可单买 `$5/月`：完整账期单模型等效 `$50`，每个固定 5 小时窗口最多等效 `$10`。节日组合含 Pro，首月 `$10`，两项都续订则次月起 `$25/月`，不是加赠一份模型额度。
 > - **[12/18 权益复核](./changelog.md#2026-12-18-复核)**：Mistral Vibe 付费用户可试用 Mistral 5 Flash 和 Nano；个人 Google AI Pro / Ultra 可在浏览器启动 Antigravity 云端任务。未据此调高套餐评分。
 > - **[OpenKodo 购前提醒](./docs/coding-plans.md#34-openkodoopenkododev-避坑观察恢复评分-42--21)**：Amex 付款已暂停。官方预告将暂停接收来自中国的新用户，未公布生效时间，称现有用户不受影响。
 > - **[ClinePass 已停售](./docs/coding-plans.md#clinepass-archive)**：12/16 起不再接受新订阅，也不再自动续费。现有订阅和积分可用至 **2027-01-15**。开源客户端仍可接入其他模型服务。
 > - 🌍 **海外 Top 5（43+3 家）**：`OpenCode Go (89·S)` 领跑 > **[`Vercel Token Pass (85·A)`](./docs/coding-plans.md#七海外-ide--agent--多模型扩展订阅30-家并入轨道一)** *(12/19 新空降第 2！`$5/队` `20×` GLM-5.3 / `$20` Plus 无 5h 窗 + 满分默认 ZDR)* > `OpenDesign (82·A)` > `Atlas Cloud (80)` = `CheapestInference (80)`；12/18 另收录 **[OMP Pass (`71·3.6★`)](./docs/coding-plans.md#七海外-ide--agent--多模型扩展订阅30-家并入轨道一)** 并微调 `CodingPass (78)` / `CommandCode (71)` / `Plugsky (68)` / `OpenKodo (40)`。
 > - 🇨🇳 **国内 Top 5（23 家）**：`智谱 GLM (85)` > `阿里云百炼 (84)` = `小米 MiMo (84)` > `字节·方舟 Agent Plan (82)` = `华为云码道 (82)`；**`京东云 (66→68)`**（下午已核实官方 4 档 Credits 与 `60 RPM`，不支持缓存且长输入跳档 `4×`）；**新发现**：[中国电信 TeleAI](https://www.teleai.com.cn/) 推 `Xing4.1-Preview` 限时包（`¥9.9/3亿 · ¥19.9/9.9亿`，`12/16–12/31`）。
-> - 🟢 **近期窗口（北京）**：**今晚 `12/18 20:00` Kimi 旧别名下线** · `12/21` 百度千帆双十二 & 方舟 Agent Plan M4 8 折截止 · `12/22 08:00` CommandCode Crux 限免截止 · `12/24` QClaw 停服 · `12/25` CodingPass 早鸟截止 · `12/31 12:00` 腾讯云托管 `1214` 3 折截止。
+> - 🟢 **近期窗口（北京）**：`12/21` 百度千帆双十二 & 方舟 Agent Plan M4 8 折截止 · `12/22 08:00` CommandCode Crux 限免截止 · `12/24` QClaw 停服 · `12/25` CodingPass 早鸟截止 · `12/31 12:00` 腾讯云托管 `1214` 3 折截止。
 > - 🧬 **DS V4.1 Flash（`1017` vs `1214`）**：OpenCode Go 标准版与 Fast 均指向 `1214`，单用月等效分别为 **`$100` / `$20`**，共用额度。MiniMax 已公告自部署，CommandCode 标准模型卡已列 `1214`，不外推至 Ultrafast。详见 [版本矩阵](./docs/models-matrix.md#-deepseek-v41-flash-版本快照1017-vs-1214与部署精度专项对照2026-12-16)。
 
 ---
@@ -65,7 +66,7 @@
 | 梯队 | 平台 | 6 维评分 | 主体 / 阵营 | 推荐档位 & 价格 | 核心亮点 / 实测扣分项 |
 | :---: | :--- | :---: | :--- | :--- | :--- |
 | 🥇 **S 级** *(领跑)* | [**OpenCode Go**](./docs/coding-plans.md#22-opencode-console-goopencodeai最透明的额度矩阵-45) | **89 / 4.5★** | `Anomaly Innovations, Inc.`<br/><sub>海外开源生态</sub> | Go `$10/月` / Plus `$40/月` / Teams `$20/人·月`（1 席起） | **`20×` 杠杆**（GLM-5.3 `$200` 池）+ 矩阵全公开 + **新模型限免试点加分（另有日限）**；⚠️ `10/17` 泄密史、`01` 月 OAuth 封号、聊天客户端须传会话标识 |
-| 🥈 **A 级** *(空降#2)* | [**Vercel Token Pass**](./docs/coding-plans.md#七海外-ide--agent--多模型扩展订阅30-家并入轨道一) | **85 / 4.3★** | `Vercel Inc.`<br/><sub>美国云大厂·默认 ZDR</sub> | **`$5/队·月`**（Hobby/Pro）/ Plus **`$20/队·月`** | **`$5` 档 `GLM 5.3` `20×`（`$100`）· `DS 1214/1017` `10×`（`$50`）· Plus 无 5h 窗** + **满分默认 ZDR（免 `$0.10/1K` 费）+ 硬封顶 Scoped Key**；⚠️ 仅 `8` 款开源（无闭源旗舰）且单上游 `Wafer` |
+| 🥈 **A 级** *(空降#2)* | [**Vercel Token Pass**](./docs/coding-plans.md#七海外-ide--agent--多模型扩展订阅30-家并入轨道一) | **85 / 4.3★** | `Vercel Inc.`<br/><sub>Token Pass 承接请求默认 ZDR</sub> | **`$5/队·月`**（Hobby/Pro）/ Plus **`$20/队·月`** | **`$5` 档 `GLM 5.3` `20×`（`$100`）· `DS 1214/1017` `10×`（`$50`）· Plus 无 5h 窗** + **满分默认 ZDR（免 `$0.10/1K` 费）+ 硬封顶 Scoped Key**；⚠️ 仅 `8` 款开源（无闭源旗舰）且单上游 `Wafer` |
 | 🥈 **A 级** | [**OpenDesign**](./docs/coding-plans.md#21-opendesignopen-designai设计-agent--编码混合-39) | **82 / 4.1★** | `Powerformer, Inc.`<br/><sub>上海 VC 背书</sub> | Go `$10/月`（年付 `$7/月`） | [月等效](https://open-design.ai/zh/pricing/)：Flash `1214` 限时 `$140`、Eco `$220`；不限人数。⚠️ 谷价活动周 `$71.43` 是共享额度折算，不另赠；帮助页仍列旧倍率 |
 | 🥈 **A- 级** | [**Atlas Cloud**](./docs/coding-plans.md#26-atlas-cloud-coding-planatlascloudai机制最像主打四家的竞品) | **80 / 4.0★** | `Atlas Cloud AI Inc.`<br/><sub>华人出海/纽约实体</sub> | Lite `$20/月` | **全站唯一公开全部 token 倍率表（含 Cache 读写倍率）** + 20+ 客户端 + 纽约实体；BF 加赠已下线、周一 `00:00 UTC` 双帽不结转 |
 | 🥈 **A- 级** | [**CheapestInference**](./docs/coding-plans.md#七海外-ide--agent--多模型扩展订阅29-家并入轨道一) | **80 / 4.0★** | `Cheapestinference Lab, Co.`<br/><sub>美国旧金山·SOC 2+ISO 27001</sub> | Core **`$22–$26/月`** / Frontier `$71–$80` / Flagship `$199–$220` | **按每日固定 8h 时段无限 Token + 锁价只降不涨 + 自有集群内存 ZDR**（OpenAI+Anthropic 双协议）；⚠️ 非 24h 全天覆盖（3 块全买才 24/7）且单 Key 限 `1` 并发 |

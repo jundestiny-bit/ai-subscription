@@ -10,6 +10,8 @@
 
 | 平台 / 模块 | 时间戳 / 来源 | 本轮真实变化 | 影响 |
 | :--- | :--- | :--- | :--- |
+| **Token Pass：基础档与节日组合分开核算** | [额度矩阵](https://vercel.com/docs/ai-gateway/token-pass#plans-and-multipliers)、[节日条款](https://vercel.com/docs/plans/pro-plan/holiday-bundle) | 只用 1214：完整账期基础档 $50，固定 5h 最多等效 $10；Plus $100，无 5h 限额。组合首月 $10，保留 Pro 与基础档则续费 $25。 | [购前对照](./docs/deals-and-risks.md#vercel-token-pass-budget)；不因节日促销改变长期评分。 |
+| **Skydive：限时桌面权益** | [OpenAI Help](https://help.openai.com/en/articles/20001753-skydive-holiday-promo) | 符合条件的 Plus / Business Standard 首次使用后每 7 天最多 60 分钟，至北京时间 2027-01-03 02:00。 | 单独计时，不是 Codex 全局额度重置。 |
 | **新增收录：Vercel Token Pass (`85 / 4.3★`·A 级，空降海外第 2)（`42+3 → 43+3`）** | `2026-12-19 08:00` `ego-browser` 实查 [Token Pass 官网](https://vercel.com/docs/ai-gateway/token-pass) 与 [Models & Routing](https://vercel.com/docs/ai-gateway/token-pass/models-and-routing) | 确认已升级为 **Hobby / Pro 均可用两档**：**Token Pass `$5/队·月`**（`GLM 5.3 $100 (20×)` / `DS 1214·1017 $50 (10×)` / `K3·K3.1·Ergo·GLM 5.3 Flash $25 (5×)`，固定 `5h` 窗 `20%`）与 **Plus `$20/队·月`**（全线翻倍、**无 `5h` 窗**）；默认严格 **ZDR**（豁免 `$0.10/1K req` 费）+ 硬封顶 Scoped Key（`429/403`）。按 6 维严评 **`32+16+10+7+10+10 = 85 / 4.3★`**（扣分点：仅 8 款开源无闭源旗舰、单上游 `Wafer`、缺长期履约样本） | 海外在售扩至 `43+3`（第 7 节 `30+1` 家），同步更新决策树、`ttft-latency.md` 与 `assets/coding-plan-scores.svg`（`45` 行） |
 
 ---

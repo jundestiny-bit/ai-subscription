@@ -2,7 +2,7 @@
 
 # 🛡️ 订阅制活动时间线、选型指南与避坑档案
 
-[![Last Reviewed](https://img.shields.io/badge/数据复核-2026--12--17-2563eb?style=for-the-badge)](../changelog.md#2026-12-17-复核)
+[![Last Reviewed](https://img.shields.io/badge/数据复核-2026--12--19-2563eb?style=for-the-badge)](../changelog.md#2026-12-19-复核)
 [![Focus](https://img.shields.io/badge/专题-活动窗口%20%2F%20话术避坑%20%2F%20历史缩水-dc2626?style=for-the-badge)](#3-易误读话术避坑表)
 
 [↩ 返回首页](../README.md) · [1. 活动时间线](#1-订阅制活动时间线) · [2. 横向选型](#2-按预算--场景横向选型) · [3. 话术避坑](#3-易误读话术避坑表) · [4. 待核清单](#4-订阅制待核清单) · [5. 历史缩水](#5-历史缩水与变更记录年付前必查)
@@ -10,10 +10,10 @@
 </div>
 
 > [!IMPORTANT]
-> **12 月窗口与风控速报（截至 2026-12-18）**
+> **12 月窗口与风控速报（截至 2026-12-19）**
 > - **[ClinePass 已停售](./coding-plans.md#clinepass-archive)**：现有订阅和积分至 `2027-01-15`，请提前切换模型提供商或按需申请退款。
 > - ⚠️ **避坑与计费提示**：`OpenCode Go (89·S)` 领跑、`OpenDesign (82)`、`Atlas (80) = CheapestInference (80)`、`CodingPass (78)`；**CommandCode (`71`)** `SubQ` 限免已结束且 Terms 只保 `1:1`/不结转；**TRAE Intl (`58`) / FreeMilk (`55`) / FreeBuff (`54`) / DeepAI (`50`) / OpenKodo (`40`·24h三改) / Charm Hyper (`33`)** 入避坑；`GPT-6.3 Astra` 在 **Copilot** 按原厂标价计费、在 **Grok Build** 扣 `Other Models` 预付点数池。
-> - 🟢 **近期窗口**：（北京）**`12/18 20:00` Kimi 旧别名下线** · `12/21` 百度千帆双十二 & 方舟 Agent Plan M4 8 折截止 · `12/22 08:00` CommandCode Crux 限免截止 · `12/24` 腾讯 QClaw 停服（可迁移 WorkBuddy 领 `1,000` 积分）· `12/25` CodingPass 早鸟截止（`12/26` 新购 Go/Plus 涨价）· `12/31` 腾讯云托管 `1214` 3 折（12:00）与 TeleAI `¥9.9/¥19.9` 限时包截止。
+> - 🟢 **近期窗口**：（北京）`12/21` 百度千帆双十二 & 方舟 Agent Plan M4 8 折截止 · `12/22 08:00` CommandCode Crux 限免截止 · `12/24` 腾讯 QClaw 停服（可迁移 WorkBuddy 领 `1,000` 积分）· `12/25` CodingPass 早鸟截止（`12/26` 新购 Go/Plus 涨价）· `12/31` 腾讯云托管 `1214` 3 折（12:00）与 TeleAI `¥9.9/¥19.9` 限时包截止。
 
 <details>
 <summary><b>🔎 展开查看：已过期窗口归档与风控核验边界</b></summary>
@@ -29,10 +29,26 @@
 
 ## 1. 订阅制活动时间线
 
+<a id="vercel-token-pass-budget"></a>
+
+### Vercel：只用 DeepSeek 1214，需要为 Pro 多付钱吗？
+
+不需要。Hobby 团队可以单买 Token Pass。下表假定**完整账期、团队只使用 1214**，金额指模型按标价计量的用量，并非充值余额。
+
+| 选择 | 每队月费 | 1214 标价等效上限 | 短时上限 |
+| :--- | :--- | :--- | :--- |
+| Token Pass | $5 | $50 / 账期 | $10 / 固定 5 小时（$50 × 20%；无有效窗口时由首个请求启动） |
+| Token Pass Plus | $20 | $100 / 账期 | 无 5 小时窗口，仍受月池限制 |
+
+- **模型共用一个池**：在基础档，用掉一半额度跑 1214，另一半就只剩最多 $25 的 1214，而非另有一整份 GLM 额度。宣传中的 $100 / $200 是全池单用 GLM 5.3 的等效值。账期中途开通时，首笔费用与当期额度均按剩余天数折算；未用额度不结转。[官方模型表](https://vercel.com/docs/ai-gateway/token-pass#plans-and-multipliers) · [计费规则](https://vercel.com/docs/ai-gateway/token-pass/credits-and-billing)
+- **预算硬上限**：标准密钥耗尽套餐或遇到故障可能回退到按量付费，备用服务商也不保证默认 ZDR。若必须停在套餐内，应使用仅限 Token Pass 的密钥；短窗耗尽返回 `429`，月池耗尽返回 `403`，不自动切换供应商。[路由与密钥说明](https://vercel.com/docs/ai-gateway/token-pass/models-and-routing#token-pass-api-keys)
+- **节日组合是两项订阅**：符合资格的新 Pro + Token Pass 团队首月 $10，保留两项则此后每月 $25（Pro $20 + 基础 Pass $5），另计适用税费、额外席位及超额用量。Pro 的 $20 基础设施额度不能支付 AI Gateway；组合不叠加第二份模型池。已付费 Pro 团队、已有 Pass 的 Hobby 团队不适用；每位用户限一次，截止北京时间 **2027-01-04 15:59**。[活动公告](https://vercel.com/changelog/holiday-bundle-10-for-pro-and-token-pass) · [资格与续费细则](https://vercel.com/docs/plans/pro-plan/holiday-bundle)
+
 ### 🟢 12 月仍有效 / 即将截止窗口
 
 | 日期（2026） | 平台 | 事件与条款 |
 | :--- | :--- | :--- |
+| **至 2027/01/03 02:00（北京）** | **ChatGPT Skydive 节日试用** | 符合资格的 Plus（EEA、英国、瑞士以外）和 Business Standard 席位（Business 支持地区）分批开放；桌面端首次使用后每 7 天最多 60 分钟，限 Default 速度，与 Codex 额度独立。Mac 需 macOS 26+；到期不升级就失去试用，不改变原套餐。[官方说明](https://help.openai.com/en/articles/20001753-skydive-holiday-promo) |
 | **12/11（已生效）** | **Qoder Service Accounts** | [官方退役通知](https://docs.qoder.com/release-notes/model-retirement-notice)仅 Service Accounts 的旧模型及 Performance 模型档退役，客户端相应项目此前已退役；须手动切换，不是订阅档停售 |
 | **首续 ≥ 12/12** | **OpenKodo 老订户** | [官方计费条款](https://openkodo.ai/docs/billing#changes-in-december-2026)：图片改钱包、指定模型下调月上限；视频已于 12/06 对所有账户改为仅钱包 |
 | **12/12（北京，分批推出）** | **ChatGPT Work / Codex** | [GPT-6.3 Astra 发布](https://openai.com/index/introducing-gpt-6-3-astra/)覆盖符合资格的 Plus / Pro / Business / Enterprise / Edu，不等于各账户同时可选；Business 须在同一工作区分别查看 Work 与 Codex 模型选择器，ChatGPT 登录的 Codex CLI 至少 `0.177.1` |
