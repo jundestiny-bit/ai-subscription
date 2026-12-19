@@ -52,7 +52,7 @@
 
 ## 🌍 轨道一：海外 43 家在售 Coding Plan（+ 3 家停售 / 避坑）
 
-![海外 41 家在售方案六维评分，ClinePass 仅展示历史分，Chutes.ai 已移出评分](./assets/coding-plan-scores.svg)
+![海外 43 家在售方案六维评分，ClinePass 仅展示历史分，Chutes.ai 已移出评分](./assets/coding-plan-scores.svg)
 
 <details>
 <summary><b>📐 展开查看：海外 6 维度客观评分体系（满分 100 分，折算 1★–5★）</b></summary>
@@ -166,8 +166,8 @@ flowchart LR
     class Start entry;
     class Q1,Low,Mid gate;
     class Free free;
-    class OC,VTP,OD,CP,AC silver;
-    class QODER,SYNAB,ZED,OLLKILO,AUG bronze;
+    class OC,VTP,OD,AC silver;
+    class CP,QODER,SYNAB,ZED,OLLKILO,AUG bronze;
     class WarnBox warn;
     class IDE ide;
 ```
@@ -236,7 +236,7 @@ flowchart LR
     CN_Cloud -->|"鸿蒙/AgentTeam + 轻享¥39"| CODEARTS["🥈 华为云码道 · 82 (¥0体验/¥39起)"]
     CN_Cloud -->|"WorkBuddy + CodeBuddy 满分协同"| TX["🥉 腾讯云 Token · 79 (¥28起 · 限1 Key)"]
     CN_Cloud -->|"首月 ¥9.9 + 全模态 Agent / TRAE CN"| VOLC["🥉 方舟 Agent(82) · 方舟 Coding(77)"]
-    CN_Cloud -->|"双协议 ¥29–¥30 / ⚠️ 1×近按量慎选"| TELCO["🟡 超算(79·特惠¥30) · 优云(74·日刷) · 天翼(73) · 百度(70) · 联通(69·1×) · 讯飞(69) · 华为MaaS(68) · 京东(66)"]
+    CN_Cloud -->|"双协议 ¥29–¥30 / ⚠️ 1×近按量慎选"| TELCO["🟡 超算(79·特惠¥30) · 优云(74·日刷) · 天翼(73) · 百度(70) · 联通(69·1×) · 讯飞(69) · 华为MaaS(68) · 京东(68)"]
 
     CN_Agent -->|"M4+H3全模态 + DS Flash真倍率 + Scale无5h限"| MM["🥉 MiniMax M Plan · 78 (海外$22起/国内¥49起)"]
     CN_Agent -->|"Credit 月池(1元=1M) + Step 5 / 取消周限"| STEPKIMI["🥉 阶跃 Step(79) · Kimi Code(78·Go不含)"]

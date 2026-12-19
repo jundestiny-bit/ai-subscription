@@ -4,6 +4,16 @@
 
 ---
 
+<a id="2026-12-20-复核"></a>
+
+## 2026-12-20 复核
+
+| 平台 / 模块 | 时间戳 / 来源 | 本轮真实变化 | 影响 |
+| :--- | :--- | :--- | :--- |
+| **百度千帆接入 `1214` & 全仓一致性修复** | `2026-12-20 01:20` Gemini App + `ego-browser` 实查 [百度官文 `14063979`](https://cloud.baidu.com/article/14063979) · [CodingPass 中文定价](https://codingpass.ai/zh/pricing) | ① **百度千帆 Token Plan** 确认正式接入 `deepseek-v4.1-flash-1214`（双协议·限时闲时 5 折），解除待核；② **修复 `docs/coding-plans.md:89`** `OpenCode Go` 语法损坏（`$10/月`）；③ **对齐分值与配色**：`OpenKodo` 标题/合规表 `42→40`、`README.md` 国内决策树 `京东(66→68)`、海外决策树 `CP` 样式 `silver→bronze`；④ **清理旧文案**：`CodingPass` 警示框同步 `12/18` 早鸟结束、`models-matrix.md` 更新 `1214`、全仓与 `domestic-coding-plan-scores.svg` 旧数量 `41/41+3` 统一为 `43/43+3` | 全仓文字、价格、分值、决策树与双 SVG 完全对齐 |
+
+---
+
 <a id="2026-12-19-复核"></a>
 
 ## 2026-12-19 复核

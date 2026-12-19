@@ -1,6 +1,6 @@
 <div align="center">
 
-# 💎 第三方订阅制 Coding Plan 详表（41 家在售 + 避坑/停售归档）
+# 💎 第三方订阅制 Coding Plan 详表（43 家在售 + 避坑/停售归档）
 
 [![Last Reviewed](https://img.shields.io/badge/数据复核-2026--12--18-2563eb?style=for-the-badge)](../changelog.md#2026-12-18-复核)
 [![Scope](https://img.shields.io/badge/分类-高性价比主推%20vs%20避坑警示-ea580c?style=for-the-badge)](#三-避坑--缩水--低性价比警示专区)
@@ -18,13 +18,13 @@
 <details>
 <summary><b>🔎 展开查看：计量口径、OpenKodo 03:05Z 差异与评分说明</b></summary>
 
-- 本页「订阅制」指按月/年付费换取固定额度池（美元 / credits / 小时），区别于按 token 后付费。外部星级（\*）来自 [AIPlanHub](https://github.com/HsMirage/AIPlanHub)，综合得分按本库 [6 维度评分体系](../README.md#-轨道一海外-41-家在售-coding-plan-3-家停售--避坑) 独立评定。
+- 本页「订阅制」指按月/年付费换取固定额度池（美元 / credits / 小时），区别于按 token 后付费。外部星级（\*）来自 [AIPlanHub](https://github.com/HsMirage/AIPlanHub)，综合得分按本库 [6 维度评分体系](../README.md#-轨道一海外-43-家在售-coding-plan-3-家停售--避坑) 独立评定。
 - **OpenKodo 03:05Z 口径差异**：`ai_event` 于 `12/03 02:44Z/03:05Z` 读取接口为 `32` 款（14 chat + 18 video），官网 `/models` 为 `36` 行（官网多出 `glm-5.2` 与 3 款 `MiniMax`），仅记录差异不推断下线；`Max $99` 仅官网列出。
 - **OpenDesign Go 窗口**：站内与 API 共用额度，受 `5h` 与 `7d` 双窗口限制。`1214` 的[限时倍率与帮助页旧口径](#21-opendesignopen-designai设计-agent--编码混合-39)分开看。
 
 </details>
 
-![海外 41 家在售方案六维评分，ClinePass 仅展示历史分，Chutes.ai 已移出评分](../assets/coding-plan-scores.svg)
+![海外 43 家在售方案六维评分，ClinePass 仅展示历史分，Chutes.ai 已移出评分](../assets/coding-plan-scores.svg)
 
 ---
 
@@ -86,8 +86,7 @@
 
 ### 2.2 OpenCode Console Go（opencode.ai）—「最透明的额度矩阵」⭐ 4.5★
 
-**客户端不是订阅额度**：[OpenCode v2.6.3](https://github.com/anomalyco/opencode/releases/tag/v2.6.3)恢复桌面端会话首页和实验性 MCP Apps；这次发布没有宣布 Go 扩容或重置。核对预算请用 [Go 套餐表](https://opencode.ai/console/go)：基本档 `### 2.2 OpenCode Console Go（opencode.ai）—「最透明的额度矩阵」⭐ 4.5★
-0/月`（税前），所列模型共享限制。
+**客户端不是订阅额度**：[OpenCode v2.6.3](https://github.com/anomalyco/opencode/releases/tag/v2.6.3)恢复桌面端会话首页和实验性 MCP Apps；这次发布没有宣布 Go 扩容或重置。核对预算请用 [Go 套餐表](https://opencode.ai/console/go)：基本档 `$10/月`（税前），所列模型共享限制。
 
 **官网复核 2026-12-16** ｜ [Go 套餐表](https://opencode.ai/console/go)：同档模型扣同一个共享用量；美元数是仅使用对应模型的等效上限，5h 请求数为估算。[5h 窗口](https://opencode.ai/docs/console/go/#usage-limits)从首次使用额度起算，限月额度 20%；周上限为月额度 50%，每周一 08:00（北京）重置；触限可开启 Extra Usage 从余额继续使用（[Teams 默认开启](https://opencode.ai/console/go)）。付费 Go 客户端支持 OpenCode / Claude Code / Codex / Pi / Hermes。
 
@@ -144,7 +143,7 @@
 可与 Go/Plus/Pro 互转；另设 Enterprise（Custom/Invoiced，未标价）。
 
 > [!WARNING]
-> **早鸟价 2026-12-25 截止**，12.26 起 Go → $20、Plus → $40（+33.3%）、Studio → $299；早鸟订阅不中断即永久锁定。**个人订阅暂不支持 PAYG 超额充值**（5h 上限仅占月额 `16.6%`，触顶即硬 `429` 阻断）。
+> **`12/18` 早鸟价已提前结束**（原定 `12/25` 截止）：老早鸟订户不中断仍锁价；新购 **Go 首月 `$10`、次月起 `$20/月`（年付 `$200`）**；Plus 维持限时 **`$30`**（Regular **`$50`**）、Pro 维持限时 **`$100`**（Regular **`$130`**）。**个人订阅暂不支持 PAYG 超额充值**（5h 上限仅占月额 `16.6%`，触顶即硬 `429` 阻断）。
 >
 > **[全额退款](https://codingpass.ai/refund-policy)**：每笔付款后 `14 天内` 用账户邮箱申请，且后台用量不超过该笔款覆盖的**首个月共享额度的 `5%`**。年付也只按一个月算；[Go / Plus / Pro](https://codingpass.ai/pricing) 对应 `$3 / $10 / $25` 用量，不是退款金额。续费、促销和试用付款同样适用；重置卡、团队额外用量除外，错扣另处理。仅取消不退款；退款后订阅及剩余赠期终止，已退优惠不能重领或保留锁价。
 
@@ -272,7 +271,7 @@
 <a id="34-openkodoopenkododev-避坑观察恢复评分-42--21"></a>
 <a id="34-openkodoopenkododev-避坑观察恢复评分-42--21中立定性--风险提示"></a>
 
-### 3.4 OpenKodo（openkodo.dev）—「⚠️ 避坑观察：恢复评分 `42 / 2.1★`（中立定性 + 风险提示）」
+### 3.4 OpenKodo（openkodo.dev）—「⚠️ 避坑观察：评分 `40 / 2.0★`（中立定性 + 风险提示）」
 
 **个人订阅使用范围（12/18 核对）**：[条款 §2、§4](https://openkodo.ai/legal/terms)允许个人独立完成客户委托的工作，不允许团队共用账号或密钥、分发密钥或搭建公开或收费中转。团队多人共享与个人为自己的任务调用多个 agent 是不同情形；后者仍受套餐并发和用量限制。
 
@@ -439,7 +438,7 @@
 | **FreeBuff** *(⚠️ 避坑)* | 海外创业公司（YC 孵化） | **`Freebuff, Inc.`**（美国，Codebuff 团队） | 广告补贴 + 推理网关 | ⚠️ **无 ZDR / 极高隐私风险**：Prompt+击键用于广告、`GitHub` 含人工审查、VPN 切训练且数据可授权/出售、人脸核验 |
 | **DeepAI** *(⚠️ 避坑)* | 海外老牌商业实体 | **`Deep AI, Inc.`**（美国，2016 年创立） | 自研 + 第三方旗舰 API | ⚠️ **条款风险**：可授权第三方训练 AI 与定向广告/出售、`Code` 不含 API、超额另计费且不退款 |
 | **Charm Hyper** | 海外知名开源厂商 | **`Charmbracelet, Inc.`**（美国） | 自研路由 Prism + 开源推理 | 实体正规，但 10.16 缩水 7 倍且 Shred 存续性待核 |
-| **OpenKodo** *(⚠️ 42/2.1★)* | 疑似华人团队（`@yunna11` 认领，未披露实体） | **未公开注册实体**（V2EX `@yunna11` 认领开发；`legal/terms` 未列公司主体） | 火山引擎 / 腾讯云 / AWS | ⚖️ **42 / 2.1★ 避坑观察**：新增 Lite/Ultra 且开源 Flash 系趋稳，但 **`astra` 5.24×–10×/`sol` 5.88× 阴阳账单**、`gpt-6-luna 404`、老订户 `12/12` 砍额与实体空白风险仍在 |
+| **OpenKodo** *(⚠️ 40/2.0★)* | 疑似华人团队（`@yunna11` 认领，未披露实体） | **未公开注册实体**（V2EX `@yunna11` 认领开发；`legal/terms` 未列公司主体） | 火山引擎 / 腾讯云 / AWS | ⚖️ **40 / 2.0★ 避坑观察**：24h 内 5h/7d 窗口三改、`Ember 1.1` 转钱包、**`astra` 5.24×–10×/`sol` 5.88× 阴阳账单**、老订户砍额与实体空白风险仍在 |
 
 ---
 
