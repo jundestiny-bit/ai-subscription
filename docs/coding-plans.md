@@ -12,7 +12,7 @@
 > [!IMPORTANT]
 > **12/18 复核速报**（杠杆 35 + 生态含新模型试用 12；完整变更见 [changelog.md](../changelog.md#2026-12-18-复核)）
 > - **[ClinePass 已停售](#clinepass-archive)**：存量订阅和积分可用至 `2027-01-15`。此前使用 Cline 账户的任务，届时需切换模型提供商。
-> - **第一梯队（S/A/B 领跑）**：`OpenCode Go (89·S)` > `OpenDesign (82·A)` > `Atlas Cloud (80)` = `CheapestInference (80)` > `Qoder Intl (79)` > `Ollama Cloud (78)` = `Kilo Pass (78)` = `CodingPass (78)` > `Synthetic (77)` > `Abacus.AI (76)` > `OpenScale (75)` = `Perch AI (75)` > `NanoGPT Pro (74)` > `Zed Pro (73)` = `Standard Compute (73)` > `Augment (72)` > `CommandCode (71)` = `OMP Pass (71)` = `Antigravity (71)` = `NVIDIA NIM (71)` = `DevPass (71)`。
+> - **第一梯队（S/A/B 领跑）**：`OpenCode Go (89·S)` > `Vercel Token Pass (85·A)` > `OpenDesign (82·A)` > `Atlas Cloud (80)` = `CheapestInference (80)` > `Qoder Intl (79)` > `Ollama Cloud (78)` = `Kilo Pass (78)` = `CodingPass (78)` > `Synthetic (77)` > `Abacus.AI (76)` > `OpenScale (75)` = `Perch AI (75)` > `NanoGPT Pro (74)` > `Zed Pro (73)` = `Standard Compute (73)` > `Augment (72)` > `CommandCode (71)` = `OMP Pass (71)` = `Antigravity (71)` = `NVIDIA NIM (71)` = `DevPass (71)`。
 > - **近期避坑与变动**：**OpenKodo（`40 / 2.0★`）** Go 月上限 `$120`，5h / 7 天 `$18 / $36`，Ember 1.1 已转钱包计费并移出公开接口；**CommandCode** 的 `$1` Go 不含 Provider API；**FreeMilk（`55·⚠️ 避坑`）** 默认商业授权训练 + 广告追踪；**Charm Hyper** Free 档已下线。
 
 <details>
@@ -470,6 +470,7 @@
 
 ---
 
+<a id="七海外-ide--agent--多模型扩展订阅30-家并入轨道一"></a>
 <a id="七海外-ide--agent--多模型扩展订阅29-家并入轨道一"></a>
 <a id="七海外-ide--agent--多模型扩展订阅27-家并入轨道一"></a>
 <a id="七海外-ide--agent--多模型扩展订阅26-家并入轨道一"></a>
@@ -477,7 +478,7 @@
 <a id="七海外-ide--agent--多模型扩展订阅16-家并入轨道一"></a>
 <a id="七海外-ide--agent--多模型扩展订阅10-家并入轨道一--2026-12-13"></a>
 
-## 七、海外 IDE / Agent / 多模型扩展订阅（29 家在售 + 1 家停售归档）
+## 七、海外 IDE / Agent / 多模型扩展订阅（30 家在售 + 1 家停售归档）
 
 > 按海外 6 维体系评判（未核实字段均标注「待核」）。已排除：**GitHub Models**（2026-07-30 退役并入 Copilot/Foundry）、**Roo Code Ext**（2026-05-15 退役，Roomote `$49+`）、**Supermaven**（2025-11 退役）、**OpenHands Cloud / Cerebras Code / SiliconCloud / Traycer AI**（纯 PAYG 为主）、**Perplexity Pro/Max**（API 独立按量）、**Requesty / Portkey / Helicone / Glama**（网关附加费 + PAYG）、**Featherless**（`$25` Chat 严禁编码 Agent，Developer `$50+` 为纯按量）、**Awan LLM**（仅 Llama 3/3.1 8B–70B）、**Helmcode**（`€399/月` 起高客单企业向）、**Standard Thinking**（`standardthinking.ai` `$149/7天`·`$549/30天` 高客单团队向）、**Giotto.ai**（`49.90 CHF/月` 仅自研单 GPU 模型 `Giotto 1`）、**Vora Compute**（`voracompute.com` 检索有 `€9.90/月` Launch Offer + 内存 ZDR，但官网实测多次连接超时 `🔍 待核`）、**Yolo-Auto**（`yolo-auto.com/pricing` `$19–$99/月` 仅 `Qwen3.8-27B`，官网实查全档 `Purchases paused` 暂停新购）、**DeepSeek V4 Hub (`deepseekv4pro.com`)**（仿官方域名第三方套壳，主体/ZDR/倍率全空白警示）、**Lovable**（非开发者编程杠杆低）、**Blackbox AI**（额度口径不透明）、**Replit / Devin**（高客单云环境/ACU）。
 
@@ -512,6 +513,7 @@
 | **[CheapestInference](https://cheapestinference.com/pools)** | **80 / 4.0★**<br/>*(A- 级·时段无限+ZDR)* | `Cheapestinference Lab, Co.`（美国旧金山；自有开源 GPU 集群，**内存 ZDR 不落盘、不训练**，**SOC 2 Type II + ISO 27001 + GDPR**） | **按每日固定 8h 时段包月无限 Token**（年付 85 折，**锁价只降不涨**）：Core **`$22–$26/月`**（年 `$18.70` 起）/ Frontier `$71–$80` / Flagship `$199–$220` | Core：`DS V4.1 Flash + MiMo V2.6 Flash`；Frontier：`GLM 5.3 + MiniMax M3`；Flagship：`Kimi K3.1 Pro + Qwen3.8 Max`（OpenAI + Anthropic 双协议） | ✅ 锁价不涨+官网降价自动跟降+满分自建 ZDR；❌ **仅限所选 8h 时段**（3 块全买才 24/7）且单 Key 限 `1` 并发 |
 | **[Plugsky](https://plugsky.com/flat-rate-ai-api)** | **68 / 3.4★**<br/>*(C+ 级·高并发无计费)* | `Plugsky Inc.`（美国特拉华；[隐私页](https://plugsky.com/legal/privacy)：GDPR+禁训练，不卖数据；Free 故障切换路由除外） | Hobby `$8/月` / Starter `$20` / **Builder `$60/月`** / **Scale `$120/月`**（首月 7 折/年付 8 折）；⚠️ **`/pricing`（24/48 并发·1,500/5,000 RPM）与 `/flat-rate-ai-api`（10/16 并发·600/1,200 RPM）矛盾** | **实际引擎仅 `Nemotron Ultra 550B / Lightning 30B / MiniMax 428B / Mistral Large 1T`**（OpenAI 兼容，别名含 Legacy alias） | ✅ Builder/Scale 无月度 Token 上限+7 天退款；❌ **官网并发数据自相矛盾**（`12/18` 扣透明分），且无 DS V4.1/GLM/Claude/GPT |
 | **[OMP Pass](https://pass.omp.sh/)** | **71 / 3.6★**<br/>*(B- 级·`6×–10×`多旗舰)* | `Stencil Labs, Inc.`（美国特拉华；Stripe 收款；DeepSeek 宣称自建 ZDR，但[隐私 §3](https://stencil.so/legal/privacy)/[条款 §3.5](https://stencil.so/legal/terms) **默认允许用代码/输入训练模型，需手动 Opt-out**；含强制仲裁） | 3 个月付折 Core **`$9.89/月`**（`$29.67/3月`，含 `$60`）/ Pro **`$49.89/月`**（`$149.67/3月`，含 `$350`）/ Max **`$98.99/月`**（`$296.97/3月`，含 `$1,000` + `/fast` `/ultrafast`）；单月原价页内未明示 | **`Gemini 4 Neon` + `DeepSeek V4.1 Flash`（自建 `400+ tok/s`）+ `Opus 5.5` + `Astra 6.3`** + `Spotlight`（省 41% 工具 token）+ `Jev` + `Web Search`；**仅限 `omp` CLI（无外部 API）** | ✅ `6×–10.1×` 杠杆+四大旗舰全覆盖+Spotlight 减耗；❌ **无通用外部 API**（锁死 `omp` CLI）、**默认开启训练**、未列 5h/周具体限流窗 |
+| **[Vercel Token Pass](https://vercel.com/docs/ai-gateway/token-pass)** | **85 / 4.3★**<br/>*(A 级·`$5` `20×`+ZDR)* | `Vercel Inc.`（美国云大厂；**默认严格 ZDR 不训练**，豁免团队 ZDR `$0.10/1K req` 附加费；标准 Key fallback 需开 team-wide ZDR） | **Hobby/Pro 团队均可用**（按队共享）：**Token Pass `$5/队·月`**（`GLM 5.3 $100` / `DS 1214·1017 $50` / `K3·K3.1·Ergo·GLM 5.3 Flash $25`，固定 `5h` 窗 `20%`）；**Plus `$20/队·月`**（全线翻倍 `$200/$100/$50`，**无 5h 窗**）；月末清零 | `8` 款开源 ID（`zai/glm-5.3`、`glm-5.3-flash`、`deepseek-v4.1-flash` `1214/1017`、`kimi-k3/k3.1-pro`、`amazon/ergo-1.0`）；Vercel AI Gateway 全协议 + OIDC + Scoped Key 硬封顶（`429/403`） | ✅ `$5` 超低门槛+`20×` 杠杆+满分默认 ZDR+团队共享+Scoped Key 防反撸；❌ **仅 `8` 款开源模型（无闭源旗舰/GLM-5.4/M4）**且当前**单上游 `Wafer`** |
 
 <a id="clinepass-archive"></a>
 

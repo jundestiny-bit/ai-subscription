@@ -3,9 +3,9 @@
 # ⚡ 全量订阅 TTFT（首字延迟）与速度反馈速览
 
 [![Last Reviewed](https://img.shields.io/badge/复核时间-2026--12--18%2018%3A45-2563eb?style=for-the-badge)](../changelog.md#2026-12-18-复核)
-[![Scope](https://img.shields.io/badge/覆盖范围-全量%2045%20海外%20%2B%2023%20国内（含避坑%2F停售）-059669?style=for-the-badge)](#一海外双轨收录全量45-家)
+[![Scope](https://img.shields.io/badge/覆盖范围-全量%2046%20海外%20%2B%2023%20国内（含避坑%2F停售）-059669?style=for-the-badge)](#一海外双轨收录全量46-家)
 
-[↩ 返回首页](../README.md) · [🌍 海外 45 家](#一海外双轨收录全量45-家) · [🇨🇳 国内 23+1 家](#二国内双轨收录全量231-家) · [📏 按量对照](#三按量-api-对照基准禁止直接套用订阅池)
+[↩ 返回首页](../README.md) · [🌍 海外 46 家](#一海外双轨收录全量46-家) · [🇨🇳 国内 23+1 家](#二国内双轨收录全量231-家) · [📏 按量对照](#三按量-api-对照基准禁止直接套用订阅池)
 
 </div>
 
@@ -17,7 +17,7 @@
 
 ---
 
-## 一、海外双轨收录全量（45 家 = 42 在售 + 3 停售/归档）
+## 一、海外双轨收录全量（46 家 = 43 在售 + 3 停售/归档）
 
 ### 1.1 有公开 TTFT / TPS / 排队定量或定性反馈（14 家）
 
@@ -38,14 +38,14 @@
 | **[NVIDIA NIM](./coding-plans.md#七海外-ide--agent--多模型扩展订阅29-家并入轨道一)** | 官方调优约束目标 | **`🔍 无公开实测 TTFT`**（调优约束目标 `mean TTFT ≤ 10s`） | [NVIDIA 开发者博客](https://developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models/)（2026-12-04） | 未披露免费 `~40 RPM` 实测 TPS | 仅限非生产原型 |
 | **[Qoder Intl](./coding-plans.md)** | 订阅通道 | **`🔍 无公开 TTFT`** | — | 未见公开实测 | 官方论坛见个别账号（2026-11-19）全模型长期卡队列（疑似风控） |
 
-### 1.2 暂无公开 TTFT 实测的海外平台（31 家）
+### 1.2 暂无公开 TTFT 实测的海外平台（32 家）
 
 | 状态 | 平台列表 | 核查说明 |
 | :--- | :--- | :--- |
 | **方法学限制（非流式）** | **Mistral Vibe** | AIMultiple 横评（2026-12-11）指出其 CLI 一次性输出整段回复，无流式首字 TTFT 可测 |
 | **声明记录日志但未公开** | **CodingPass** | 官网 `about` 页注明记录 `latency` 日志，但未对外公开聚合延迟页 |
 | **纯路由（取决于上游）** | **TokenRouter.io** | 仅 BYOK 零加价路由网关，不含模型推理，延迟完全取决于所接上游 |
-| **在售无公开 TTFT（23 家）** | **Atlas Cloud** · **Kilo Pass** · **Abacus.AI** · **Perch AI** · **NanoGPT Pro** · **Zed Pro** · **Standard Compute** · **Augment Code** · **OMP Pass** *(官网宣称自建 DS `400+ tok/s`，无独立 TTFT)* · **DevPass (LLM Gateway)** · **Warp** · **Poe Subscription** · **DeepRelay.ai** · **Plugsky** · **Cindy** · **UplinkSwitch** · **T3 Chat** · **Factory Droid** · **Flowith** · **Puter.js** · **Bolt.new** · **v0 by Vercel** · **TRAE International** | 全网公开检索均未见针对上述订阅池的可验证定量 TTFT / TPS 实测，统一标 **`🔍 无公开 TTFT`** |
+| **在售无公开 TTFT（24 家）** | **Vercel Token Pass** · **Atlas Cloud** · **Kilo Pass** · **Abacus.AI** · **Perch AI** · **NanoGPT Pro** · **Zed Pro** · **Standard Compute** · **Augment Code** · **OMP Pass** *(官网宣称自建 DS `400+ tok/s`，无独立 TTFT)* · **DevPass (LLM Gateway)** · **Warp** · **Poe Subscription** · **DeepRelay.ai** · **Plugsky** · **Cindy** · **UplinkSwitch** · **T3 Chat** · **Factory Droid** · **Flowith** · **Puter.js** · **Bolt.new** · **v0 by Vercel** · **TRAE International** | 全网公开检索均未见针对上述订阅池的可验证定量 TTFT / TPS 实测，统一标 **`🔍 无公开 TTFT`** |
 | **⚠️ 避坑 / ⚫ 停售（5 家）** | **FreeMilk** *(⚠️)* · **FreeBuff** *(⚠️)* · **DeepAI** *(⚠️)* · **Charm Hyper** *(⚠️)* · **ClinePass** *(⚫ 停售)* | 公开检索无可靠量化 TTFT 数据（`ClinePass` 已于 `12/16` 停售新购） |
 
 ---

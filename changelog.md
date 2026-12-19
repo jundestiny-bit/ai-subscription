@@ -4,6 +4,16 @@
 
 ---
 
+<a id="2026-12-19-复核"></a>
+
+## 2026-12-19 复核
+
+| 平台 / 模块 | 时间戳 / 来源 | 本轮真实变化 | 影响 |
+| :--- | :--- | :--- | :--- |
+| **新增收录：Vercel Token Pass (`85 / 4.3★`·A 级，空降海外第 2)（`42+3 → 43+3`）** | `2026-12-19 08:00` `ego-browser` 实查 [Token Pass 官网](https://vercel.com/docs/ai-gateway/token-pass) 与 [Models & Routing](https://vercel.com/docs/ai-gateway/token-pass/models-and-routing) | 确认已升级为 **Hobby / Pro 均可用两档**：**Token Pass `$5/队·月`**（`GLM 5.3 $100 (20×)` / `DS 1214·1017 $50 (10×)` / `K3·K3.1·Ergo·GLM 5.3 Flash $25 (5×)`，固定 `5h` 窗 `20%`）与 **Plus `$20/队·月`**（全线翻倍、**无 `5h` 窗**）；默认严格 **ZDR**（豁免 `$0.10/1K req` 费）+ 硬封顶 Scoped Key（`429/403`）。按 6 维严评 **`32+16+10+7+10+10 = 85 / 4.3★`**（扣分点：仅 8 款开源无闭源旗舰、单上游 `Wafer`、缺长期履约样本） | 海外在售扩至 `43+3`（第 7 节 `30+1` 家），同步更新决策树、`ttft-latency.md` 与 `assets/coding-plan-scores.svg`（`45` 行） |
+
+---
+
 <a id="2026-12-18-复核"></a>
 
 ## 2026-12-18 复核
