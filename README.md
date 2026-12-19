@@ -13,15 +13,21 @@
 </div>
 
 > [!IMPORTANT]
-> **2026-12-19 核心速报**（全量排名见下方双轨主榜，明细见 [changelog.md](./changelog.md#2026-12-19-复核)）
-> - **[Vercel：单买还是节日组合？](./docs/deals-and-risks.md#vercel-token-pass-budget)** 只用 DeepSeek 1214，Hobby 可单买 `$5/月`：完整账期单模型等效 `$50`，每个固定 5 小时窗口最多等效 `$10`。节日组合含 Pro，首月 `$10`，两项都续订则次月起 `$25/月`，不是加赠一份模型额度。
-> - **[12/18 权益复核](./changelog.md#2026-12-18-复核)**：Mistral Vibe 付费用户可试用 Mistral 5 Flash 和 Nano；个人 Google AI Pro / Ultra 可在浏览器启动 Antigravity 云端任务。未据此调高套餐评分。
-> - **[OpenKodo 购前提醒](./docs/coding-plans.md#34-openkodoopenkododev-避坑观察恢复评分-42--21)**：Amex 付款已暂停。官方预告将暂停接收来自中国的新用户，未公布生效时间，称现有用户不受影响。
-> - **[ClinePass 已停售](./docs/coding-plans.md#clinepass-archive)**：12/16 起不再接受新订阅，也不再自动续费。现有订阅和积分可用至 **2027-01-15**。开源客户端仍可接入其他模型服务。
-> - 🌍 **海外 Top 5（43+3 家）**：`OpenCode Go (89·S)` 领跑 > **[`Vercel Token Pass (85·A)`](./docs/coding-plans.md#七海外-ide--agent--多模型扩展订阅30-家并入轨道一)** *(12/19 新空降第 2！`$5/队` `20×` GLM-5.3 / `$20` Plus 无 5h 窗 + 满分默认 ZDR)* > `OpenDesign (82·A)` > `Atlas Cloud (80)` = `CheapestInference (80)`；`CodingPass` **12/19 重评 `78→72`**（`12/18` 早鸟提前结束，Go 新购次月 `$20` 仅 `3×`）；12/18 另收录 **[OMP Pass (`71·3.6★`)](./docs/coding-plans.md#七海外-ide--agent--多模型扩展订阅30-家并入轨道一)** 并微调 `CommandCode (71)` / `Plugsky (68)` / `OpenKodo (40)`。
-> - 🇨🇳 **国内 Top 5（23 家）**：`智谱 GLM (85)` > `阿里云百炼 (84)` = `小米 MiMo (84)` > `字节·方舟 Agent Plan (82)` = `华为云码道 (82)`；**`京东云 (66→68)`**（下午已核实官方 4 档 Credits 与 `60 RPM`，不支持缓存且长输入跳档 `4×`）；**新发现**：[中国电信 TeleAI](https://www.teleai.com.cn/) 推 `Xing4.1-Preview` 限时包（`¥9.9/3亿 · ¥19.9/9.9亿`，`12/16–12/31`）。
-> - 🟢 **近期窗口（北京）**：**`12/18` CodingPass 早鸟已提前结束**（Go 新购次月 `$20`）· `12/21` 百度千帆双十二 & 方舟 Agent Plan M4 8 折截止 · `12/22 08:00` CommandCode Crux 限免截止 · `12/24` QClaw 停服 · `12/31 12:00` 腾讯云托管 `1214` 3 折截止。
-> - 🧬 **DS V4.1 Flash（`1017` vs `1214`）**：OpenCode Go 标准版与 Fast 均指向 `1214`，单用月等效分别为 **`$100` / `$20`**，共用额度。MiniMax 已公告自部署，CommandCode 标准模型卡已列 `1214`，不外推至 Ultrafast。详见 [版本矩阵](./docs/models-matrix.md#-deepseek-v41-flash-版本快照1017-vs-1214与部署精度专项对照2026-12-16)。
+> **2026-12-19 速报**（明细见 [changelog.md](./changelog.md#2026-12-19-复核)）
+> - 🌍 **海外 Top 5（43+3 家）**：`OpenCode Go (89·S)` > `Vercel Token Pass (85·A)` *(新)* > `OpenDesign (82·A)` > `Atlas (80)` = `CheapestInference (80)`；`CodingPass` 重评 **`78→72`**（早鸟已结束）。
+> - 🇨🇳 **国内 Top 5（23 家）**：`智谱 GLM (85)` > `阿里云百炼 (84)` = `小米 MiMo (84)` > `方舟 Agent Plan (82)` = `华为云码道 (82)`；**`京东云 (68)`** 已核细则。
+> - ⚠️ **重点预警**：**[ClinePass 已停售](./docs/coding-plans.md#clinepass-archive)**（存量至 `2027-01-15`）· **[OpenKodo (40)](./docs/coding-plans.md#34-openkodoopenkododev-避坑观察恢复评分-42--21)** 停 Amex 且预告停中国新户。
+> - 🟢 **近期窗口（北京）**：`12/21` 千帆双十二 / 方舟 M4 8 折 · `12/22 08:00` Crux 限免 · `12/24` QClaw 停服 · `12/31 12:00` 腾讯云 `1214` 3 折 & TeleAI `¥9.9/¥19.9`。
+
+<details>
+<summary><b>🔎 展开查看：Vercel 组合、12/18 权益复核与 DS V4.1 Flash 版本速览</b></summary>
+
+- **[Vercel：单买还是节日组合？](./docs/deals-and-risks.md#vercel-token-pass-budget)** 只用 DeepSeek 1214，Hobby 可单买 `$5/月`：完整账期单模型等效 `$50`，每个固定 5 小时窗口最多等效 `$10`。节日组合含 Pro，首月 `$10`，两项都续订则次月起 `$25/月`，不是加赠一份模型额度。
+- **[12/18 权益复核](./changelog.md#2026-12-18-复核)**：Mistral Vibe 付费用户可试用 Mistral 5 Flash 和 Nano；个人 Google AI Pro / Ultra 可在浏览器启动 Antigravity 云端任务。未据此调高套餐评分。
+- **近期调分与新发现**：新收录 [OMP Pass (`71·3.6★`)](./docs/coding-plans.md#七海外-ide--agent--多模型扩展订阅30-家并入轨道一)；微调 `CommandCode (71)` / `Plugsky (68)` / `OpenKodo (40)`；[中国电信 TeleAI](https://www.teleai.com.cn/) 推 `Xing4.1-Preview` 限时包（`¥9.9/3亿 · ¥19.9/9.9亿`，`12/16–12/31`）；`CodingPass` `12/18` 早鸟提前结束（Go 新购次月 `$20`）。
+- **🧬 DS V4.1 Flash（`1017` vs `1214`）**：OpenCode Go 标准版与 Fast 均指向 `1214`，单用月等效分别为 **`$100` / `$20`**，共用额度。MiniMax 已公告自部署，CommandCode 标准模型卡已列 `1214`，不外推至 Ultrafast。详见 [版本矩阵](./docs/models-matrix.md#-deepseek-v41-flash-版本快照1017-vs-1214与部署精度专项对照2026-12-16)。
+
+</details>
 
 ---
 
