@@ -13,7 +13,7 @@
 > **12 月窗口与风控速报（截至 2026-12-19）**
 > - **[ClinePass 已停售](./coding-plans.md#clinepass-archive)**：现有订阅和积分至 `2027-01-15`，请提前切换模型提供商或按需申请退款。
 > - ⚠️ **避坑与计费提示**：`OpenCode Go (89·S)` 领跑、`Vercel Token Pass (85·A)`、`OpenDesign (82)`、`Atlas (80) = CheapestInference (80)`、`CodingPass (72·早鸟提前结束)`；**CommandCode (`71`)** `SubQ` 限免已结束且 Terms 只保 `1:1`/不结转；**TRAE Intl (`58`) / FreeMilk (`55`) / FreeBuff (`54`) / DeepAI (`50`) / OpenKodo (`40`·24h三改) / Charm Hyper (`33`)** 入避坑；`GPT-6.3 Astra` 在 **Copilot** 按原厂标价计费、在 **Grok Build** 扣 `Other Models` 预付点数池。
-> - 🟢 **近期窗口**：（北京）**`12/18` CodingPass 早鸟已提前结束**（Go 新购次月 `$20`）· `12/21` 百度千帆双十二 & 方舟 Agent Plan M4 8 折截止 · `12/22 08:00` CommandCode Crux 限免截止 · `12/24` 腾讯 QClaw 停服（可迁移 WorkBuddy 领 `1,000` 积分）· `12/31` 腾讯云托管 `1214` 3 折（12:00）与 TeleAI `¥9.9/¥19.9` 限时包截止。
+> - 🟢 **近期窗口**：（北京）**`12/18` CodingPass 早鸟已提前结束**（Go 新购次月 `$20`）· `12/21` 百度千帆双十二 & 方舟 Agent Plan M4 8 折截止 · `12/22 08:00` CommandCode Crux 限免截止 · **`12/22 12:59` Perch AI 全档免费无限 `1214` 截止** · `12/24` 腾讯 QClaw 停服（可迁移 WorkBuddy 领 `1,000` 积分）· `12/31` 腾讯云托管 `1214` 3 折（12:00）、Perch AI `2×` 与 TeleAI `¥9.9/¥19.9` 截止。
 
 <details>
 <summary><b>🔎 展开查看：已过期窗口归档与风控核验边界</b></summary>
@@ -73,6 +73,7 @@
 | **至 12/21 23:59:59** | **火山方舟 Agent Plan 个人版** | [MiniMax M4 活动](https://docs.volcengine.com/docs/ark/agent-plan-personal-model-discount?lang=zh)：12/08 起抵扣系数 `2 → 1.6`，不是 Coding Plan 的请求倍率 |
 | **截至 12/22 00:00（北京）** | **OpenCode Go / Plus Step 5** | [官网套餐表](https://opencode.ai/console/go)单模型月等效 `$60/$180`、5h 约 `1,700/5,110` 次，仍扣共享额度；[活动公告](https://x.com/StepFun_ai/status/2129999710362718286)，活动后额度未公布 |
 | **至 12/22 08:00（北京）** | **CommandCode · Crux Alpha** | [每账户 `500 次/日`](https://commandcode.ai/docs/resources/pricing-limits)，北京 `08:00` 重置；会话须有 `$1` 余额。上游可能留存并训练，不支持 `CMD_ZDR=1` |
+| **至 12/22 12:59（北京）** | **Perch AI · 全档免费无限 `1214`** | [12/19 官方公告](https://www.perchai.app/announcements)：含 **Starter 免费档**全档不限量不扣额（至美东 `12/21 23:59 ET`，CLI `/model promo-model`）；另有 **Pro/Ultra `2×` 限额**（`+$75/$225`）持续至 **`12/31`** |
 | **12/18（已提前结束）** | **CodingPass 早鸟价** | [官方 changelog](https://codingpass.ai/changelog)：早鸟提前一周终止（老订户仍锁价）；新购 Go 首月 `$10`、次月起 `$20`（年 `$200`）；Plus 限时 `$30`（Regular 牌价 `$50`）、Pro 限时 `$100`（Regular `$130`）；同日 `DS V4.1 Flash` 全档升级 `1214` |
 | **至 12/31 12:00（北京）** | **腾讯云个人通用 Token Plan** | [活动二 / 三](https://cloud.tencent.com/document/product/1823/140042)：`12/14` 起 Kimi K2.8 Preview 8 折，`12/15` 起托管 `deepseek-v4.1-flash-1214` 3 折。不含[原厂直供](https://cloud.tencent.com/document/product/1823/133811) `deepseek/deepseek-flash` |
 | **限时（按量+赠金）** | **FPT Token Factory（日本节点）** | [DS V4.1 Flash 1214 页面](https://factory.fpt.ai/models/deepseek-v4.1-flash-1214)：Starter Plan 绑卡充 `$5` 赠 `$20` Credits；`1214` 限时 5 折（输入 `$0.14/M`·输出 `$0.60/M`·缓存 `$0.0015/M`），非固定月付订阅 |
