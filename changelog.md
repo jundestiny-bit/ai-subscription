@@ -11,6 +11,7 @@
 | 平台 / 模块 | 时间戳 / 来源 | 本轮真实变化 | 影响 |
 | :--- | :--- | :--- | :--- |
 | **百度千帆接入 `1214` & 全仓一致性修复** | `2026-12-20 01:20` Gemini App + `ego-browser` 实查 [百度官文 `14063979`](https://cloud.baidu.com/article/14063979) · [CodingPass 中文定价](https://codingpass.ai/zh/pricing) | ① **百度千帆 Token Plan** 确认正式接入 `deepseek-v4.1-flash-1214`（双协议·限时闲时 5 折），解除待核；② **修复 `docs/coding-plans.md:89`** `OpenCode Go` 语法损坏（`$10/月`）；③ **对齐分值与配色**：`OpenKodo` 标题/合规表 `42→40`、`README.md` 国内决策树 `京东(66→68)`、海外决策树 `CP` 样式 `silver→bronze`；④ **清理旧文案**：`CodingPass` 警示框同步 `12/18` 早鸟结束、`models-matrix.md` 更新 `1214`、全仓与 `domestic-coding-plan-scores.svg` 旧数量 `41/41+3` 统一为 `43/43+3` | 全仓文字、价格、分值、决策树与双 SVG 完全对齐 |
+| **后续公开状态补核：OpenDesign Eco / OpenKodo / Codex** | `2026-12-20` 官方公开页与官方社媒： [OpenDesign Eco](https://x.com/OpenDesignHQ/status/2134253683483578372) · [OpenDesign FAQ](https://open-design.ai/help/faq/) · [OpenKodo 恢复公告](https://x.com/OpenKodo/status/2134276856732143948) · [Codex reset tracker](https://nextreset.org/) | ① **DeepSeek V4.1 Flash Eco 1214** 确认为完整权重、未量化，Go 最高等效 **$220/月**；较低扣减倍率对应较低队列优先级，适合批处理，不作交互式故障兜底；② OpenKodo 曾公告 DDoS 后恢复，未证明所有模型线路均恢复；③ Codex 公开重置已被追踪器确认，但不代表具体账号或套餐额度到账。 | 不调整套餐评分、不推断 ZDR 或个人权益；后续仍需账户级/实时路由核验。 |
 
 ---
 
