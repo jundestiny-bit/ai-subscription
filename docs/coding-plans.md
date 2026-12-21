@@ -171,7 +171,7 @@
 | **MOAT** | $10/月 或 $60/年 | PAYG 折扣会员 | — | `GLM-5.3 Flash` 70% off、`GLM-5.3` 65% off、`DS V4.1 Flash` 60% off（`12/11` 核实，原 `Provider API $15` 已下线） |
 | **Team Pro** | $40 | $40 | ≈35K/月 | 团队协作 + API；5h / 周窗 `$12 / $24` |
 
-- **额度口径**：GO / GOAT / Pro 的 5h 滚动上限依次为 `$3 / $20 / $22`，滚动周上限 `$6 / $50 / $55`。请求数是混合用量估算，Max 高级上限不加标准额度。GOAT、Pro、Max、Team 的 [Provider API](https://commandcode.ai/docs/provider) 按本档 Credits 和模型权限计量；无订阅可另走按量。
+- **额度口径**：GO / GOAT / Pro 的 5h 滚动上限依次为 `$3 / $20 / $22`，滚动周上限 `$6 / $50 / $55`。请求数是混合用量估算，Max 高级上限不加标准额度。GOAT、Pro、Max、Team 的 [Provider API](https://commandcode.ai/docs/provider) 按本档 Credits 和模型权限计量；无订阅可另走按量。**`12/23 08:00`（北京 / `00:00 UTC`）起强制 Session ID**：`GOAT / Pro / Max` 调用 `/v1/chat/completions`、`/v1/responses`、`/v1/messages` 须带 `CommandCode-Session-Id`（或回退头 `X-Claude-Code-Session-Id`、`session-id`、`x-session-id` 等），缺失返 **`HTTP 400 session_id_required`**（不扣费；Decision/图像豁免）。
 - **[限免与日限](https://commandcode.ai/docs/resources/pricing-limits)**（北京）：SubQ Savant 1.4（`1,000 次/日`，曾支持 `CMD_ZDR=1`）**已于 `12/17 16:00` 到期移除**；当前仅余 Crux Alpha **`500 次/日` 至 `12/22 08:00`**，以及 Glyph Cluster、Flint 1.1、Beam 1.0 Contributor 各 `1,000 次/日`（上述 4 款均可能留存并用于训练，不支持 ZDR）。每日 `08:00` 重置，启动会话须有 `$1` 余额，不是每次扣 `$1`。
 - **模型版本与历史活动**：[标准 Flash 1214](https://commandcode.ai/models/deepseek-v4-1-flash-1214) 沿用 `deepseek/deepseek-v4.1-flash`；[Ultrafast](https://commandcode.ai/models/deepseek-v4-1-flash-ultrafast) 未确认升级。Muse Ember 1.1 的上期限免标至 `12/15`（时区未注明），不再按免费预算。
 - ⚠️ **实测提醒与 `12/08` Terms 法律条款核实（`72 → 63 / C 级`）**：
