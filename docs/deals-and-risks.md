@@ -2,7 +2,7 @@
 
 # 🛡️ 订阅制活动时间线、选型指南与避坑档案
 
-[![Last Reviewed](https://img.shields.io/badge/数据复核-2026--12--19-2563eb?style=for-the-badge)](../changelog.md#2026-12-19-复核)
+[![Last Reviewed](https://img.shields.io/badge/数据复核-2026--12--21-2563eb?style=for-the-badge)](../changelog.md#2026-12-21-复核)
 [![Focus](https://img.shields.io/badge/专题-活动窗口%20%2F%20话术避坑%20%2F%20历史缩水-dc2626?style=for-the-badge)](#3-易误读话术避坑表)
 
 [↩ 返回首页](../README.md) · [1. 活动时间线](#1-订阅制活动时间线) · [2. 横向选型](#2-按预算--场景横向选型) · [3. 话术避坑](#3-易误读话术避坑表) · [4. 待核清单](#4-订阅制待核清单) · [5. 历史缩水](#5-历史缩水与变更记录年付前必查)
@@ -10,9 +10,10 @@
 </div>
 
 > [!IMPORTANT]
-> **12 月窗口与风控速报（截至 2026-12-19）**
+> **12 月窗口与风控速报（截至 2026-12-21）**
 > - **[ClinePass 已停售](./coding-plans.md#clinepass-archive)**：现有订阅和积分至 `2027-01-15`，请提前切换模型提供商或按需申请退款。
 > - ⚠️ **避坑与计费提示**：`OpenCode Go (89·S)` 领跑、`Vercel Token Pass (85·A)`、`OpenDesign (82)`、`Atlas (80) = CheapestInference (80)`、`CodingPass (72·早鸟提前结束)`；**CommandCode (`71`)** `SubQ` 限免已结束且 Terms 只保 `1:1`/不结转；**TRAE Intl (`58`) / FreeMilk (`55`) / FreeBuff (`54`) / DeepAI (`50`) / OpenKodo (`40`·24h三改) / Charm Hyper (`33`)** 入避坑；`GPT-6.3 Astra` 在 **Copilot** 按原厂标价计费、在 **Grok Build** 扣 `Other Models` 预付点数池。
+> - 🧰 **客户端更新**：**OpenCode v2.6.6（12/20）** 更新桌面会话侧栏、模型目录与终端/SDK；官方未宣布 Go 价格、额度或重置变化，不把客户端发布当作订阅扩容证据。
 > - 🟢 **近期窗口**：（北京）**`12/18` CodingPass 早鸟已提前结束**（Go 新购次月 `$20`）· `12/21` 百度千帆双十二 & 方舟 Agent Plan M4 8 折截止 · `12/22 08:00` CommandCode Crux 限免截止 · **`12/22 12:59` Perch AI 全档免费无限 `1214` 截止** · `12/24` 腾讯 QClaw 停服（可迁移 WorkBuddy 领 `1,000` 积分）· `12/31` 腾讯云托管 `1214` 3 折（12:00）、Perch AI `2×` 与 TeleAI `¥9.9/¥19.9` 截止。
 
 <details>
