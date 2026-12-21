@@ -4,6 +4,16 @@
 
 ---
 
+<a id="2026-12-21-复核"></a>
+
+## 2026-12-21 复核
+
+| 平台 / 模块 | 时间戳 / 来源 | 本轮真实变化 | 影响 |
+| :--- | :--- | :--- | :--- |
+| **早间复核：Perch AI 常规价修正 & `12/21` 截止核实** | `2026-12-21 09:40` Gemini App + `ego-browser` 实查 [Perch AI Pass 文档](https://www.perchai.app/docs/plans/unlimited-deepseek) · [Vercel 节日组合](https://vercel.com/docs/plans/pro-plan/holiday-bundle) | ① **`Perch AI`**：更正 **`Unlimited DeepSeek Pass`** 现行常规价为 **`$14.99/3天 · $29.99/7天 · $99.99/30天`**（原 `$69.99` 首发价已于 `11/30` 结束）；补注 `10M tok/min` + `60 RPM` 软限速（超额降优先级不阻断）及卡/支付宝/微信/稳定币支付；② 确认今日 **`12/21 23:59`** 百度千帆双十二与字节方舟 M4 8 折、明日 **`12/22 08:00`** Crux 限免与 **`12:59`** Perch AI 全档无限 `1214` 均未见临时延期；③ 未发现 `12/19–12/21` 全新未收录纯包月订阅 | 同步修正 `README.md` 与 `docs/coding-plans.md` |
+
+---
+
 <a id="2026-12-20-复核"></a>
 
 ## 2026-12-20 复核
