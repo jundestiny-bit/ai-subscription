@@ -4,7 +4,7 @@
 
 **双轨独立追踪「海外 Coding Plan（43+3 家）」与「国内 Coding Plan / Token Plan（23 家）」真实定价、6 维客观评分与避坑红黑榜**
 
-[![Last Reviewed](https://img.shields.io/badge/数据复核-2026--12--19-2563eb?style=for-the-badge)](./changelog.md#2026-12-19-复核)
+[![Last Reviewed](https://img.shields.io/badge/数据复核-2026--12--21-2563eb?style=for-the-badge)](./changelog.md#2026-12-21-复核)
 [![Dual Track](https://img.shields.io/badge/双轨独立评分-海外43%2B3%20%7C%20国内23家-10b981?style=for-the-badge)](#-双轨评判体系说明为什么国内外不混评)
 [![Avoid Pitfalls](https://img.shields.io/badge/避坑专栏-缩水与暗倍率预警-dc2626?style=for-the-badge)](./docs/coding-plans.md#三-避坑--缩水--低性价比警示专区)
 
@@ -13,7 +13,7 @@
 </div>
 
 > [!IMPORTANT]
-> **2026-12-19 速报**（明细见 [changelog.md](./changelog.md#2026-12-19-复核)）
+> **2026-12-21 速报**（明细见 [changelog.md](./changelog.md#2026-12-21-复核)）
 > - 🌍 **海外 Top 5（43+3 家）**：`OpenCode Go (89·S)` > `Vercel Token Pass (85·A)` *(新)* > `OpenDesign (82·A)` > `Atlas (80)` = `CheapestInference (80)`；`CodingPass` 重评 **`78→72`**（早鸟已结束）。
 > - 🇨🇳 **国内 Top 5（23 家）**：`智谱 GLM (85)` > `阿里云百炼 (84)` = `小米 MiMo (84)` > `方舟 Agent Plan (82)` = `华为云码道 (82)`；**`京东云 (68)`** 已核细则。
 > - ⚠️ **重点预警**：**[ClinePass 已停售](./docs/coding-plans.md#clinepass-archive)**（存量至 `2027-01-15`）· **[OpenKodo (40)](./docs/coding-plans.md#34-openkodoopenkododev-避坑观察恢复评分-42--21)** 停 Amex 且预告停中国新户。
@@ -25,6 +25,7 @@
 - **[Vercel：单买还是节日组合？](./docs/deals-and-risks.md#vercel-token-pass-budget)** 只用 DeepSeek 1214，Hobby 可单买 `$5/月`：完整账期单模型等效 `$50`，每个固定 5 小时窗口最多等效 `$10`。节日组合含 Pro，首月 `$10`，两项都续订则次月起 `$25/月`，不是加赠一份模型额度。
 - **[12/18 权益复核](./changelog.md#2026-12-18-复核)**：Mistral Vibe 付费用户可试用 Mistral 5 Flash 和 Nano；个人 Google AI Pro / Ultra 可在浏览器启动 Antigravity 云端任务。未据此调高套餐评分。
 - **近期调分与新发现**：新收录 [OMP Pass (`71·3.6★`)](./docs/coding-plans.md#七海外-ide--agent--多模型扩展订阅30-家并入轨道一)；微调 `CommandCode (71)` / `Plugsky (68)` / `OpenKodo (40)`；[中国电信 TeleAI](https://www.teleai.com.cn/) 推 `Xing4.1-Preview` 限时包（`¥9.9/3亿 · ¥19.9/9.9亿`，`12/16–12/31`）；`CodingPass` `12/18` 早鸟提前结束（Go 新购次月 `$20`）。
+- **🧰 OpenCode v2.6.6（12/20）**：官方更新桌面会话侧栏、模型目录与终端/SDK；发布说明未宣布 Go 套餐扩容或重置变化，客户端版本与订阅权益分开核对。
 - **🧬 DS V4.1 Flash（`1017` vs `1214`）**：OpenCode Go 标准版与 Fast 均指向 `1214`，单用月等效分别为 **`$100` / `$20`**，共用额度。MiniMax 已公告自部署，CommandCode 标准模型卡已列 `1214`，不外推至 Ultrafast。详见 [版本矩阵](./docs/models-matrix.md#-deepseek-v41-flash-版本快照1017-vs-1214与部署精度专项对照2026-12-16)。
 
 </details>
