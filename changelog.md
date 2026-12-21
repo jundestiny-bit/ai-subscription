@@ -11,6 +11,7 @@
 | 平台 / 模块 | 时间戳 / 来源 | 本轮真实变化 | 影响 |
 | :--- | :--- | :--- | :--- |
 | **早间复核：Perch AI 常规价修正 & `12/21` 截止核实** | `2026-12-21 09:40` Gemini App + `ego-browser` 实查 [Perch AI Pass 文档](https://www.perchai.app/docs/plans/unlimited-deepseek) · [Vercel 节日组合](https://vercel.com/docs/plans/pro-plan/holiday-bundle) | ① **`Perch AI`**：更正 **`Unlimited DeepSeek Pass`** 现行常规价为 **`$14.99/3天 · $29.99/7天 · $99.99/30天`**（原 `$69.99` 首发价已于 `11/30` 结束）；补注 `10M tok/min` + `60 RPM` 软限速（超额降优先级不阻断）及卡/支付宝/微信/稳定币支付；② 确认今日 **`12/21 23:59`** 百度千帆双十二与字节方舟 M4 8 折、明日 **`12/22 08:00`** Crux 限免与 **`12:59`** Perch AI 全档无限 `1214` 均未见临时延期；③ 未发现 `12/19–12/21` 全新未收录纯包月订阅 | 同步修正 `README.md` 与 `docs/coding-plans.md` |
+| **OpenCode v2.6.6 客户端更新（订阅额度未变）** | `2026-12-21` 官方 [Changelog](https://opencode.ai/changelog?area=core%2Cdesktop%2Csdk%2Cterminal) 与 [v2.6.6 Release](https://github.com/anomalyco/opencode/releases/tag/v2.6.6) | ① `v2.6.6` 更新桌面会话侧栏、模型目录刷新、OpenCode Web/插件与终端/SDK；② 发布说明未宣布 Go 价格、模型共享额度或重置窗口变化；③ Google AI plan/native TUI 的默认模型行为变化仅适用于对应入口，不能外推到 Go 订阅。 | 同步更新 OpenCode 客户端版本说明；套餐价格、额度与账户可用性仍以套餐页/账户为准，未做账户级推断 |
 
 ---
 
