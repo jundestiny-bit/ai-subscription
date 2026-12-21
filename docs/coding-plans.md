@@ -2,7 +2,7 @@
 
 # 💎 第三方订阅制 Coding Plan 详表（43 家在售 + 避坑/停售归档）
 
-[![Last Reviewed](https://img.shields.io/badge/数据复核-2026--12--18-2563eb?style=for-the-badge)](../changelog.md#2026-12-18-复核)
+[![Last Reviewed](https://img.shields.io/badge/数据复核-2026--12--21-2563eb?style=for-the-badge)](../changelog.md#2026-12-21-复核)
 [![Scope](https://img.shields.io/badge/分类-高性价比主推%20vs%20避坑警示-ea580c?style=for-the-badge)](#三-避坑--缩水--低性价比警示专区)
 
 [↩ 返回首页](../README.md) · [📊 6 家全量模型对照](./models-matrix.md) · [OpenDesign](#21-opendesignopen-designai设计-agent--编码混合-39) · [OpenCode Go](#22-opencode-console-goopencodeai最透明的额度矩阵-45) · [CodingPass](#24-codingpasscodingpassaiclaude-旗舰中心) · [🆕 海外增补 4 家](#四海外新兴高性价比-coding--agent-订阅4-家在售--chutes-停售归档) · [⚠️ 避坑专区（含 FreeBuff/DeepAI/OpenKodo）](#三-避坑--缩水--低性价比警示专区)
@@ -10,7 +10,7 @@
 </div>
 
 > [!IMPORTANT]
-> **12/18 复核速报**（杠杆 35 + 生态含新模型试用 12；完整变更见 [changelog.md](../changelog.md#2026-12-18-复核)）
+> **12/21 复核速报**（杠杆 35 + 生态含新模型试用 12；完整变更见 [changelog.md](../changelog.md#2026-12-21-复核)）
 > - **[ClinePass 已停售](#clinepass-archive)**：存量订阅和积分可用至 `2027-01-15`。此前使用 Cline 账户的任务，届时需切换模型提供商。
 > - **第一梯队（S/A/B 领跑）**：`OpenCode Go (89·S)` > `Vercel Token Pass (85·A)` > `OpenDesign (82·A)` > `Atlas Cloud (80)` = `CheapestInference (80)` > `Qoder Intl (79)` > `Ollama Cloud (78)` = `Kilo Pass (78)` > `Synthetic (77)` > `Abacus.AI (76)` > `OpenScale (75)` = `Perch AI (75)` > `NanoGPT Pro (74)` > `Zed Pro (73)` = `Standard Compute (73)` > `Augment (72)` = `CodingPass (72)` > `CommandCode (71)` = `OMP Pass (71)` = `Antigravity (71)` = `NVIDIA NIM (71)` = `DevPass (71)`。
 > - **近期避坑与变动**：**OpenKodo（`40 / 2.0★`）** Go 月上限 `$120`，5h / 7 天 `$18 / $36`，Ember 1.1 已转钱包计费并移出公开接口；**CommandCode** 的 `$1` Go 不含 Provider API；**FreeMilk（`55·⚠️ 避坑`）** 默认商业授权训练 + 广告追踪；**Charm Hyper** Free 档已下线。
@@ -86,7 +86,7 @@
 
 ### 2.2 OpenCode Console Go（opencode.ai）—「最透明的额度矩阵」⭐ 4.5★
 
-**客户端不是订阅额度**：[OpenCode v2.6.3](https://github.com/anomalyco/opencode/releases/tag/v2.6.3)恢复桌面端会话首页和实验性 MCP Apps；这次发布没有宣布 Go 扩容或重置。核对预算请用 [Go 套餐表](https://opencode.ai/console/go)：基本档 `$10/月`（税前），所列模型共享限制。
+**客户端不是订阅额度**：[OpenCode v2.6.6](https://github.com/anomalyco/opencode/releases/tag/v2.6.6)（12/20）更新桌面会话侧栏、模型目录与终端/SDK；发布说明没有宣布 Go 扩容或重置。核对预算请用 [Go 套餐表](https://opencode.ai/console/go)：基本档 `$10/月`（税前），所列模型共享限制。
 
 **官网复核 2026-12-16** ｜ [Go 套餐表](https://opencode.ai/console/go)：同档模型扣同一个共享用量；美元数是仅使用对应模型的等效上限，5h 请求数为估算。[5h 窗口](https://opencode.ai/docs/console/go/#usage-limits)从首次使用额度起算，限月额度 20%；周上限为月额度 50%，每周一 08:00（北京）重置；触限可开启 Extra Usage 从余额继续使用（[Teams 默认开启](https://opencode.ai/console/go)）。付费 Go 客户端支持 OpenCode / Claude Code / Codex / Pi / Hermes。
 
