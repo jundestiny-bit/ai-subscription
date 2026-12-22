@@ -1,11 +1,13 @@
 # 📊 主流 Coding Plan 全量模型价目与额度对照表
 
-![Snapshot](https://img.shields.io/badge/数据复核-2026--12--16-blue?style=flat-square)
+![Snapshot](https://img.shields.io/badge/数据复核-2026--12--22-blue?style=flat-square)
 ![Coverage](https://img.shields.io/badge/对照平台-6%20大主流-10b981?style=flat-square)
 
-> **快速跳转**：[↩ 返回首页](../README.md) · [💎 套餐详表](./coding-plans.md) · [🔥 热门模型横向对照](#-热门模型跨-6-家平台横向对照表) · [🔍 DS 4.1 Flash 版本矩阵](#-deepseek-v41-flash-版本快照1017-vs-1214与部署精度专项对照2026-12-16) · [1. OpenCode Go (31款)](#1-opencode-go31-款实采目录全量额度矩阵) · [2. CodingPass (28款)](#2-codingpass28-款全量额度与-5h-上限表) · [3. Atlas Cloud (17款)](#3-atlas-cloud17-款纯开源全量-token-倍率表) · [4. OpenDesign (15款 + 旗舰快照)](#4-opendesign15-款-coding--旗舰快照分档额度表) · [5. OpenKodo (46款 · ⚠️ 42)](../openkodo-models.md) · [6. Ollama Cloud (26款)](#6-ollama-cloud26-款云端模型全量单价表含-off-peak-半价)
+> **快速跳转**：[↩ 返回首页](../README.md) · [💎 套餐详表](./coding-plans.md) · [🔥 热门模型横向对照](#-热门模型跨-6-家平台横向对照表) · [🔍 DS 4.1 Flash 版本矩阵](#-deepseek-v41-flash-版本快照1017-vs-1214与部署精度专项对照2026-12-16) · [1. OpenCode Go (31款)](#1-opencode-go31-款实采目录全量额度矩阵) · [2. CodingPass (33款)](#2-codingpass33-款全量额度与-5h-上限表) · [3. Atlas Cloud (17款)](#3-atlas-cloud17-款纯开源全量-token-倍率表) · [4. OpenDesign (15款 + 旗舰快照)](#4-opendesign15-款-coding--旗舰快照分档额度表) · [5. OpenKodo (46款 · ⚠️ 42)](../openkodo-models.md) · [6. Ollama Cloud (26款)](#6-ollama-cloud26-款云端模型全量单价表含-off-peak-半价)
 
 > [!NOTE]
+> **12/22 定向复核**：CodingPass 矩阵按现行目录与额度表更新；其余平台保留各段采集日期。
+>
 > 本页于 **2026-12-16** 定向复核 `1214` 版本与订阅权益，其余表格保留采集日期。OpenKodo [公开接口](../openkodo-models.md)从 `12/15` 的 `47` 款经 `46` 款实时降至 **`45` 款**（移除 `FlashX` 与 `Muse Ember 1.1`），不与前一日[公开目录](https://openkodo.ai/models)的 `39` 款混算。
 >
 > **OpenKodo Ultra**：[官网](https://openkodo.ai/pricing)曾列 `$500/月` 档，与 Max [停止公开新购](https://openkodo.ai/announcements/plan-upgrade-2026-12)，有效订户可续订，含到期后 7 天宽限。按 `12/14` 快照，仅用一种模型时，Flash 1017 / Hunyuan 4 Flash、Flash Eco、GLM-5.3 的月上限分别为 Max 的 `5× / 2× / 3.5×`；[共用套餐额度](../openkodo-models.md)，并非所有模型均为 `5×`。
@@ -16,7 +18,7 @@
 
 > 以各平台 **$10–$30 入门/主力档** 为基准，对比同一模型在不同订阅中的真实可用额度或计费倍率：
 
-| 热门模型 | OpenDesign<br/>(Go `$10` / Plus `$20`) | OpenCode Go<br/>(Go `$10` / Plus `$40`) | Ollama Cloud<br/>(Pro `$20`含`$60`池 · `3.3` 折) | OpenKodo（🚫 **不推荐购买**）<br/>(Go `$9.9` / Pro `$19.9` · 硬限额) | CodingPass<br/>(Go `$10` / Plus `$30`早鸟) | Atlas Cloud<br/>(倍率 In/Out) | 横向结论 |
+| 热门模型 | OpenDesign<br/>(Go `$10` / Plus `$20`) | OpenCode Go<br/>(Go `$10` / Plus `$40`) | Ollama Cloud<br/>(Pro `$20`含`$60`池 · `3.3` 折) | OpenKodo（🚫 **不推荐购买**）<br/>(Go `$9.9` / Pro `$19.9` · 硬限额) | CodingPass<br/>(Go 首月 `$10` / Plus 限时 `$30`) | Atlas Cloud<br/>(倍率 In/Out) | 横向结论 |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | **DeepSeek V4.1 Flash** | **`1214`·标准直连**<br/>[限时月等效 **`$140 / $190`**](https://open-design.ai/zh/pricing/)；Eco `$220 / $290`（版本待核） | **`1214`·精度待核**<br/>标准 `$100 / $200`；Fast `$20 / $80`（`/console/go` 已正式展示为 **`1214 New`**，接口 `38` ID） | **`1017`+`1214`·云端部署精度待核**<br/>`$0.30/$1.20`（`Off-Peak` `$0.15/$0.60`） | **`1017` + `1214`·精度待核**<br/>Go / Pro `$120 / $250`（Go 5h / 7 天 `$18 / $36`）；Eco `$20 / $40` | **`1017`** *(静态页)* / `后端待测`<br/>`$40` / `$125`（5h: `2,260`/`17,700`） | **`1017`** *(Provider)* / `未标(ID)`<br/>`0.500 / 1.980` | **OpenCode Go / OpenDesign / Ollama / OpenKodo 已上线 `1214`**；CodingPass / Atlas 静态页仍标 `1017`（后端待实测） |
 | **DeepSeek V4 Pro** | 次档 `$60` / `$80` | `$15` / `$60`（5h: `1,040` / `4,180`） | `$1.32/$3.96`（`Off-Peak` 半价 `$0.66/$1.98`，计入 `$60` 池） | 单用月上限：Go `$15` / Pro `$30` | ❌ 未收录 | `2.180 / 6.530`（省 50%） | **OpenDesign / OpenCode Go / Ollama Cloud** |
@@ -125,9 +127,11 @@
 > [Console 免费目录](https://opencode.ai/docs/console/models/#free-models)另列 `hy4-flash-free` 与 [Flash 1214 Free](https://raw.githubusercontent.com/anomalyco/models.dev/dev/providers/opencode/models/deepseek-v4.1-flash-free.toml)（200K 上下文 / 32K 输出）；两者均标供应商零留存、不训练，与第 27、23 行付费版不同。[免费聊天只支持 OpenCode](https://opencode.ai/docs/console/api/inference/#authentication)，不另计入上表。
 ---
 
-## 2. CodingPass（28 款全量）额度与 5h 上限表
+<a id="2-codingpass28-款全量额度与-5h-上限表"></a>
 
-> 数据源：[模型目录](https://codingpass.ai/models)及[各档各模型限额表](https://codingpass.ai/usage-limits)（2026-12-19 复核 [changelog](https://codingpass.ai/changelog)）。**`12/18` 早鸟价已提前结束**：老早鸟持续订阅保价；**新购 Go 首月 `$10`、次月起 `$20/月`（年付 `$200`）**；Plus 限时 `$30`（Regular `$50`）、Pro 限时 `$100`（Regular `$130`）。**`deepseek-v4.1-flash` 已全档升级至 `1214` checkpoint**。括号内为官方 5 小时金额上限，不是请求数；还同时受套餐共享的月、周、5 小时上限约束。
+## 2. CodingPass（33 款全量）额度与 5h 上限表
+
+> [模型目录](https://codingpass.ai/models) · [额度表](https://codingpass.ai/usage-limits)（2026-12-22）。Go 首月 `$10`、次月 `$15`（年 `$150`）；Plus `$30`、Pro `$100`，常规价分别为 `$40/$110`（年 `$400/$1,100`）。[定价页](https://codingpass.ai/pricing) FAQ 称限时价在同档连续订阅时锁定，价卡却写之后按常规价；实际续费以结账确认和已有合同为准。 括号为共享 5 小时限额，不是请求数。
 
 | # | 模型 | 模型 ID | 分组 | Go 月额度（5h） | Plus 月额度（5h） | Pro 月额度（5h） |
 | :---: | :--- | :--- | :---: | :--- | :--- | :--- |
@@ -147,7 +151,7 @@
 | 14 | `Gemini 4 Hydrogen` | `gemini-4-hydrogen` | 前沿 | — | `$200`（`$33.33`） | `$500`（`$83.33`） |
 | 15 | `Gemini 4 Neon` | `gemini-4-neon` | 前沿 | — | — | `$500`（`$83.33`） |
 | 16 | `Hy4` | `hy4` | 开源 | `$40`（`$6.66`） | `$125`（`$20.83`） | `$300`（`$50`） |
-| 17 | `DeepSeek V4.1 Flash 1017` | `deepseek-v4.1-flash` | 开源 | `$40`（`$6.66`） | `$125`（`$20.83`） | `$300`（`$50`） |
+| 17 | `DeepSeek V4.1 Flash 1214` | `deepseek-v4.1-flash` | 开源 | `$40`（`$6.66`） | `$125`（`$20.83`） | `$300`（`$50`） |
 | 18 | `Kimi K2.7 Code` | `kimi-k2.7-code` | 开源 | `$40`（`$6.66`） | `$125`（`$20.83`） | `$300`（`$50`） |
 | 19 | `Kimi K3.1 Pro` | `kimi-k3.1-pro` | 开源 | — | `$125`（`$20.83`） | `$300`（`$50`） |
 | 20 | `Kimi K3` | `kimi-k3` | 开源 | — | `$75`（`$12.50`） | `$180`（`$30`） |
@@ -159,6 +163,11 @@
 | 26 | `GLM-5.4` | `glm-5.4` | 开源 | `$24`（`$4`） | `$75`（`$12.50`） | `$180`（`$30`） |
 | 27 | `MiniMax-M4` | `minimax-m4` | 开源 | `$24`（`$4`） | `$75`（`$12.50`） | `$180`（`$30`） |
 | 28 | `Qwen4 Max` | `qwen4-max` | 开源 | `$24`（`$4`） | `$75`（`$12.50`） | `$180`（`$30`） |
+| 29 | `Claude Sonnet 5.6` | `claude-sonnet-5-6` | 旗舰 | `$60`（`$10`） | `$200`（`$33.33`） | `$500`（`$83.33`） |
+| 30 | `Claude Opus 5.6` | `claude-opus-5-6` | 旗舰 | — | `$200`（`$33.33`） | `$500`（`$83.33`） |
+| 31 | `Gemini Helium` | `gemini-helium` | 前沿 | — | `$200`（`$33.33`） | `$500`（`$83.33`） |
+| 32 | `Hy4 flash` | `hy4-flash` | 开源 | `$40`（`$6.66`） | `$125`（`$20.83`） | `$300`（`$50`） |
+| 33 | `Muse Ember 1.1` | `muse-ember-1.1` | 目录列 Open-weight | `$60`（`$10`） | `$200`（`$33.33`） | `$500`（`$83.33`） |
 
 > **历史与变更**：[官方 12/03 日志](https://codingpass.ai/changelog)明确 Gemini 3.8 Flash / Gemini 4 Argon / Gemini 4 Carbon 下线，Hydrogen 改为 Plus 起、Neon 仅 Pro。12/08 公告新增 GLM-5.4 / MiniMax-M4 / Qwen4 Max；既有 Qwen3.8 Flash 改列较低子上限。四款按月 / 周 / 5h 分别为 Go `$24/$24/$4`、Plus `$75/$75/$12.50`、Pro `$180/$180/$30`，并非新增赠额。 [12/12 公告](https://codingpass.ai/changelog)新增 GPT-6.3 Astra，个人仅 Pro 可用（月 / 周 / 5h 共享上限 `$500 / $250 / $83.33`）；团队套餐另计。
 
