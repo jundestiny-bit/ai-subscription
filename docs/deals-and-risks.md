@@ -2,7 +2,7 @@
 
 # 🛡️ 订阅制活动时间线、选型指南与避坑档案
 
-[![Last Reviewed](https://img.shields.io/badge/数据复核-2026--12--21-2563eb?style=for-the-badge)](../changelog.md#2026-12-21-复核)
+[![Last Reviewed](https://img.shields.io/badge/数据复核-2026--12--22-2563eb?style=for-the-badge)](../changelog.md#2026-12-22-复核)
 [![Focus](https://img.shields.io/badge/专题-活动窗口%20%2F%20话术避坑%20%2F%20历史缩水-dc2626?style=for-the-badge)](#3-易误读话术避坑表)
 
 [↩ 返回首页](../README.md) · [1. 活动时间线](#1-订阅制活动时间线) · [2. 横向选型](#2-按预算--场景横向选型) · [3. 话术避坑](#3-易误读话术避坑表) · [4. 待核清单](#4-订阅制待核清单) · [5. 历史缩水](#5-历史缩水与变更记录年付前必查)
@@ -10,11 +10,11 @@
 </div>
 
 > [!IMPORTANT]
-> **12 月窗口与风控速报（截至 2026-12-21）**
+> **12 月窗口与风控速报（截至 2026-12-22）**
 > - **[ClinePass 已停售](./coding-plans.md#clinepass-archive)**：现有订阅和积分至 `2027-01-15`，请提前切换模型提供商或按需申请退款。
 > - ⚠️ **避坑与计费提示**：`OpenCode Go (89·S)` 领跑、`Vercel Token Pass (85·A)`、`OpenDesign (82)`、`Atlas (80) = CheapestInference (80)`、`CodingPass (72·早鸟提前结束)`；**CommandCode (`71`)** `SubQ` 限免已结束且 Terms 只保 `1:1`/不结转；**TRAE Intl (`58`) / FreeMilk (`55`) / FreeBuff (`54`) / DeepAI (`50`) / OpenKodo (`40`·24h三改) / Charm Hyper (`33`)** 入避坑；`GPT-6.3 Astra` 在 **Copilot** 按原厂标价计费、在 **Grok Build** 扣 `Other Models` 预付点数池。
 > - 🧰 **客户端更新**：**OpenCode v2.6.6（12/20）** 更新桌面会话侧栏、模型目录与终端/SDK；官方未宣布 Go 价格、额度或重置变化，不把客户端发布当作订阅扩容证据。
-> - 🟢 **近期窗口**：（北京）**`12/18` CodingPass 早鸟已提前结束**（Go 新购次月 `$20`）· `12/21` 百度千帆双十二 & 方舟 Agent Plan M4 8 折截止 · `12/22 08:00` CommandCode Crux 限免截止 · `12/22 12:59` Perch AI 无限 `1214` 截止 · **`12/23 08:00` CommandCode Provider API 强制 Session ID（缺头 `400`）** · `12/24` 腾讯 QClaw 停服 · `12/31` 腾讯云托管 `1214` 3 折（12:00）、Perch AI `2×` 与 TeleAI `¥9.9/¥19.9` 截止。
+> - 🟢 **近期窗口**：（北京）**`12/18` CodingPass 早鸟已提前结束**（现 Go 首月 `$10`、次月 `$15`）· `12/21` 百度千帆双十二 & 方舟 Agent Plan M4 8 折截止 · `12/22 08:00` CommandCode Crux 限免截止 · `12/22 12:59` Perch AI 无限 `1214` 截止 · **`12/23 08:00` CommandCode Provider API 强制 Session ID（缺头 `400`）** · `12/24` 腾讯 QClaw 停服 · `12/31` 腾讯云托管 `1214` 3 折（12:00）、Perch AI `2×` 与 TeleAI `¥9.9/¥19.9` 截止。
 
 <details>
 <summary><b>🔎 展开查看：已过期窗口归档与风控核验边界</b></summary>
@@ -76,7 +76,7 @@
 | **至 12/22 08:00（北京）** | **CommandCode · Crux Alpha** | [每账户 `500 次/日`](https://commandcode.ai/docs/resources/pricing-limits)，北京 `08:00` 重置；会话须有 `$1` 余额。上游可能留存并训练，不支持 `CMD_ZDR=1` |
 | **至 12/22 12:59（北京）** | **Perch AI · 全档免费无限 `1214`** | [12/19 官方公告](https://www.perchai.app/announcements)：含 **Starter 免费档**全档不限量不扣额（至美东 `12/21 23:59 ET`，CLI `/model promo-model`）；另有 **Pro/Ultra `2×` 限额**（`+$75/$225`）持续至 **`12/31`** |
 | **12/23 08:00 起（北京）** | **CommandCode · Provider API 强制 Session ID** | [官方 Provider 文档](https://commandcode.ai/docs/provider)：`GOAT / Pro / Max` 调用聊天接口须传 `CommandCode-Session-Id`（或兼容回退头如 `X-Claude-Code-Session-Id`/`session-id`/`x-session-id`），缺失直接返回 **`HTTP 400 session_id_required`**（不扣费；Decision/图像豁免） |
-| **12/18（已提前结束）** | **CodingPass 早鸟价** | [官方 changelog](https://codingpass.ai/changelog)：早鸟提前一周终止（老订户仍锁价）；新购 Go 首月 `$10`、次月起 `$20`（年 `$200`）；Plus 限时 `$30`（Regular 牌价 `$50`）、Pro 限时 `$100`（Regular `$130`）；同日 `DS V4.1 Flash` 全档升级 `1214` |
+| **12/18（已提前结束）** | **CodingPass 早鸟价** | [官方 changelog](https://codingpass.ai/changelog)：早鸟提前一周终止（老订户仍锁价）；当日快照（非现价）：新购 Go 首月 `$10`、次月起 `$20`（年 `$200`）；Plus 限时 `$30`（Regular 牌价 `$50`）、Pro 限时 `$100`（Regular `$130`）；同日 `DS V4.1 Flash` 全档升级 `1214` |
 | **至 12/31 12:00（北京）** | **腾讯云个人通用 Token Plan** | [活动二 / 三](https://cloud.tencent.com/document/product/1823/140042)：`12/14` 起 Kimi K2.8 Preview 8 折，`12/15` 起托管 `deepseek-v4.1-flash-1214` 3 折。不含[原厂直供](https://cloud.tencent.com/document/product/1823/133811) `deepseek/deepseek-flash` |
 | **限时（按量+赠金）** | **FPT Token Factory（日本节点）** | [DS V4.1 Flash 1214 页面](https://factory.fpt.ai/models/deepseek-v4.1-flash-1214)：Starter Plan 绑卡充 `$5` 赠 `$20` Credits；`1214` 限时 5 折（输入 `$0.14/M`·输出 `$0.60/M`·缓存 `$0.0015/M`），非固定月付订阅 |
 | **12/31** | **GitHub Copilot / 腾讯云** | **Copilot Fusion 模型费用 30% off** 结束；**腾讯云 TokenHub 旗舰 Hy4 按量 5 折**（23:59:59 北京）结束 |
@@ -115,7 +115,7 @@
 | :--- | :--- | :--- |
 | **日常编码、开源模型为主、追求高杠杆** | **OpenCode Go**（$10/月，[套餐表 31 款](./models-matrix.md#1-opencode-go31-款实采目录全量额度矩阵)；**89/4.5★**）或 **OpenDesign Go**（$10→1214 限时月等效 $140，**82/4.1★**） | OpenCode 矩阵全公开，需留意 Console 历史泄密（纯 CLI 建议本地存 key）及会话标识兼容性；OpenDesign 的谷价周等效不能与月额叠加 |
 | **🚫 OpenKodo（不推荐购买）** | **OpenKodo Lite / Go / Pro**（Max / Ultra 仅存量） | Go 新规月额 `$120`，5h / 7 天 `$18 / $36`，GPT 旗舰从 Pro 起；[历史 `402`、倍率实测与当前接口](../openkodo-models.md)分开看。替代可比较 **OpenCode Go / OpenDesign / CodingPass** |
-| **重度依赖 Claude 旗舰** | **CodingPass Plus**（限时 $30，Opus 5.5 $200/月，**72/3.6★**） | 只要 Claude 可看纯 Claude plans（$25 起）；`12/18` 早鸟提前结束（Go 新购次月 `$20`），注意隐实体/SOC 2 空白/OAI 像素/[付款后 14 天内且首月共享额度用量 ≤5% 才可申请常规全退](https://codingpass.ai/refund-policy)与无个人 PAYG 充值 |
+| **重度依赖 Claude 旗舰** | **CodingPass Plus**（限时 $30，Opus 5.6 $200/月，**72/3.6★**） | 只要 Claude 可看纯 Claude plans（$25 起）；运营主体为 NewRate LLC；注意无公开 SOC 2 报告/OAI 像素/[付款后 14 天内且首月共享额度用量 ≤5% 才可申请常规全退](https://codingpass.ai/refund-policy)与无个人 PAYG 充值 |
 | **需要旗舰 + 兼容 API 端点** | **OpenDesign Pro/Max** 或 **CommandCode**（按模型选档） | [CommandCode GPT-6.3 Astra](https://commandcode.ai/models/gpt-6-3-astra) 从 Max `$100` 起，不含在 Pro `$20`；Terms 只保 `1:1`、赠额可撤且未用不结转 |
 | **多人团队共享** | **OpenDesign**（工作空间不限人数）· **OpenCode Go Teams**（$20/人·月，1 席起，额度独立）· **CommandCode Teams**（$40）· **CodingPass Team**（$200/5 席） | OpenDesign 按工作空间不收席位费 |
 | **想精确核算每 token 成本** | **Atlas Cloud**（Lite $20，倍率表全公开） | 支持 20+ 编程客户端，仅含 17 款开源模型（周一 `00:00 UTC` 重置，算式未单列 cache 价） |
