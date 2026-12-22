@@ -18,7 +18,8 @@
 > - **12/22 CodingPass**：Go 续费 `$15/月`，可用 Sonnet 5.6；Opus 5.6 从 Plus 起。两款均扣共享池。
 > - 🇨🇳 **国内 Top 5（23 家）**：`智谱 GLM (85)` > `阿里云百炼 (84)` = `小米 MiMo (84)` > `方舟 Agent Plan (82)` = `华为云码道 (82)`；**`京东云 (68)`** 已核细则。
 > - ⚠️ **重点预警**：**[ClinePass 已停售](./docs/coding-plans.md#clinepass-archive)**（存量至 `2027-01-15`）· **[OpenKodo (40)](./docs/coding-plans.md#34-openkodoopenkododev-避坑观察恢复评分-42--21)** 停 Amex 且预告停中国新户。
-> - 🟢 **近期窗口（北京）**：`12/21` 千帆双十二 / 方舟 M4 8 折 · `12/22 08:00` Crux 限免 · `12/22 12:59` Perch AI 无限 `1214` · **`12/23 08:00` CommandCode Provider API（GOAT/Pro/Max 文本）须带 Session ID** · `12/24` QClaw 停服 · `12/31` 腾讯云 `1214` 3 折 & TeleAI `¥9.9/¥19.9`。
+> - 🟢 **即将到期或生效（北京）**：**`12/23 08:00` CommandCode Provider API（GOAT / Pro / Max 文本）须带 Session ID** · `12/24` QClaw 停服 · `12/31` 腾讯云 `1214` 3 折与 TeleAI `¥9.9/¥19.9` 截止。
+> - **已结束（北京）**：`12/21` 千帆双十二与方舟 M4 8 折 · `12/22 08:00` Crux 限免 · `12/22 12:59` Perch AI 无限 `1214`。
 
 <details>
 <summary><b>🔎 展开查看：Vercel 组合、12/18 权益复核与 DS V4.1 Flash 版本速览</b></summary>
