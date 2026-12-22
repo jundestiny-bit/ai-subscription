@@ -14,7 +14,8 @@
 > - **[ClinePass 已停售](./coding-plans.md#clinepass-archive)**：现有订阅和积分至 `2027-01-15`，请提前切换模型提供商或按需申请退款。
 > - ⚠️ **避坑与计费提示**：`OpenCode Go (89·S)` 领跑、`Vercel Token Pass (85·A)`、`OpenDesign (82)`、`Atlas (80) = CheapestInference (80)`、`CodingPass (72·早鸟提前结束)`；**CommandCode (`71`)** `SubQ` 限免已结束且 Terms 只保 `1:1`/不结转；**TRAE Intl (`58`) / FreeMilk (`55`) / FreeBuff (`54`) / DeepAI (`50`) / OpenKodo (`40`·24h三改) / Charm Hyper (`33`)** 入避坑；`GPT-6.3 Astra` 在 **Copilot** 按原厂标价计费、在 **Grok Build** 扣 `Other Models` 预付点数池。
 > - 🧰 **客户端更新**：**OpenCode v2.6.6（12/20）** 更新桌面会话侧栏、模型目录与终端/SDK；官方未宣布 Go 价格、额度或重置变化，不把客户端发布当作订阅扩容证据。
-> - 🟢 **近期窗口**：（北京）**`12/18` CodingPass 早鸟已提前结束**（现 Go 首月 `$10`、次月 `$15`）· `12/21` 百度千帆双十二 & 方舟 Agent Plan M4 8 折截止 · `12/22 08:00` CommandCode Crux 限免截止 · `12/22 12:59` Perch AI 无限 `1214` 截止 · **`12/23 08:00` CommandCode Provider API 强制 Session ID（缺头 `400`）** · `12/24` 腾讯 QClaw 停服 · `12/31` 腾讯云托管 `1214` 3 折（12:00）、Perch AI `2×` 与 TeleAI `¥9.9/¥19.9` 截止。
+> - 🟢 **即将到期或生效（北京）**：**`12/23 08:00` CommandCode Provider API 的 GOAT / Pro / Max 文本调用须带 Session ID**（缺头返 `400`，不扣费；MOAT 仅建议）· `12/24` 腾讯 QClaw 停服 · `12/31` 腾讯云托管 `1214` 3 折（12:00）、Perch AI `2×` 与 TeleAI `¥9.9/¥19.9` 截止。
+> - **已结束（北京）**：`12/18` CodingPass 早鸟提前结束（现 Go 首月 `$10`、次月 `$15`）· `12/21` 百度千帆双十二与方舟 Agent Plan M4 8 折 · `12/22 08:00` CommandCode Crux 限免 · `12/22 12:59` Perch AI 无限 `1214`。
 
 <details>
 <summary><b>🔎 展开查看：已过期窗口归档与风控核验边界</b></summary>
