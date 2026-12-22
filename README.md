@@ -18,7 +18,7 @@
 > - **12/22 CodingPass**：Go 续费 `$15/月`，可用 Sonnet 5.6；Opus 5.6 从 Plus 起。两款均扣共享池。
 > - 🇨🇳 **国内 Top 5（23 家）**：`智谱 GLM (85)` > `阿里云百炼 (84)` = `小米 MiMo (84)` > `方舟 Agent Plan (82)` = `华为云码道 (82)`；**`京东云 (68)`** 已核细则。
 > - ⚠️ **重点预警**：**[ClinePass 已停售](./docs/coding-plans.md#clinepass-archive)**（存量至 `2027-01-15`）· **[OpenKodo (40)](./docs/coding-plans.md#34-openkodoopenkododev-避坑观察恢复评分-42--21)** 停 Amex 且预告停中国新户。
-> - 🟢 **即将到期或生效（北京）**：**`12/23 08:00` CommandCode Provider API（GOAT / Pro / Max 文本）须带 Session ID** · `12/24` QClaw 停服 · `12/31` 腾讯云 `1214` 3 折与 TeleAI `¥9.9/¥19.9` 截止。
+> - 🟢 **即将到期或生效（北京）**：**`12/23 08:00` CommandCode Provider API（GOAT / Pro / Max 文本）须带 Session ID** · `12/24` 智谱 5.3-Flash 5 折 & QClaw 停服 · `12/31` 千帆 `Mini ¥4.9` / 腾讯云 `1214` 3 折 / TeleAI `¥9.9/¥19.9` · `01/03` Vercel `$10` 组合。
 > - **已结束（北京）**：`12/21` 千帆双十二与方舟 M4 8 折 · `12/22 08:00` Crux 限免 · `12/22 12:59` Perch AI 无限 `1214`。
 
 <details>
@@ -85,7 +85,7 @@
 | 🥉 **B 级** | [**Synthetic**](./docs/coding-plans.md#四海外新兴高性价比-coding--agent-订阅4-家在售--chutes-停售归档) | **77 / 3.9★** | 实体未披露（Terms JS）<br/><sub>海外独立团队</sub> | Go `$9/月` / Standard `$30/月` | 周再生 + `5×` 并发 + Web 搜索；⚠️ 实查最长 `14 天` 日志留存（非 0 秒 ZDR）、`~3.4h +2%` 慢速再生 |
 | 🥉 **B 级** | [**Abacus.AI**](./docs/coding-plans.md#七海外-ide--agent--多模型扩展订阅29-家并入轨道一) | **76 / 3.8★** | `Abacus.AI`<br/><sub>美国旧金山</sub> | Basic `$10`（首 `$7`）/ Pro `$20` | **100+ 旗舰+图像视频+CodeLLM IDE/CLI**；Credits 扣减黑箱且无对外通用 API |
 | 🥉 **B 级** | [**OpenScale Unlimited**](./docs/coding-plans.md#七海外-ide--agent--多模型扩展订阅29-家并入轨道一) | **75 / 3.8★** | `OpenScale`<br/><sub>YC S22·印尼/海外</sub> | **Lite `$29/月`**（首周 `$6`）/ Plus `$59` / Pro `$119` | **实查官网 Lite 为 `$29`（非 `$39`）**：无限 `DS V4.1 Flash`（无 5h/周帽）+ **Private+ZDR 零存储**；仅单模型且 Lite 限 `2` 并发 Agent |
-| 🥉 **B 级** | [**Perch AI**](./docs/coding-plans.md#七海外-ide--agent--多模型扩展订阅29-家并入轨道一) | **75 / 3.8★** | 运营主体未披露<br/><sub>Web / Desktop / CLI</sub> | Free `$0` / **Pro `$10/月`**（原 `$20`）/ Ultra `$30/月` | **Pro 最高 `$150/月`（`15×`·手动 `$75`）+ 全旗舰 + `DS 4.1 Flash 1214`**（另售 `$14.99/3d · $29.99/7d · $99.99/30d` Unlimited DS Pass）；⚠️ 无外部 API、Starter 默认开启训练、**Ultra `Fable 5.2` 保留 30 天+人工审查** |
+| 🥉 **B 级** | [**Perch AI**](./docs/coding-plans.md#七海外-ide--agent--多模型扩展订阅29-家并入轨道一) | **75 / 3.8★** | 运营主体未披露<br/><sub>Web / Desktop / CLI</sub> | Free `$0` / **Pro `$10/月`**（原 `$20`）/ Ultra `$30/月` | **Pro 最高 `$150/月`（`15×`）+ `12/21` 首日上 `Claude Opus/Sonnet 5.6` + `DS 4.1 Flash 1214`**（另售 `$14.99/3d · $29.99/7d · $99.99/30d` Unlimited Pass）；⚠️ 无外部 API、**`Opus 5.6` / `Fable 5.2` 留 30 天+人工审查** |
 | 🥉 **B 级** | [**NanoGPT Pro**](./docs/coding-plans.md#四海外新兴高性价比-coding--agent-订阅4-家在售--chutes-停售归档) | **74 / 3.7★** | `NanoGPT LLC`<br/><sub>海外商业实体</sub> | Pro `$12/月` | **60M/周**开源池 + 100 图/天；⚠️ 缓存输入全额计入额度、**`18` 款模型按 `2×` 计费** |
 | 🥉 **B 级** | [**Zed Pro**](./docs/coding-plans.md#七海外-ide--agent--多模型扩展订阅29-家并入轨道一) | **73 / 3.7★** | `Zed Industries, Inc.`<br/><sub>美国·开源编辑器</sub> | Personal `$0` / Pro **`$10/月`** | 试用限 GPT-6 Luna，14 天或 `$5` 先到为止 + 无限编辑预测 + 托管按 **API 原价 `+10%`** 计费 + Personal 无限 BYOK；⚠️ **仅含 `$5`（`0.5×`）托管额**（[托管 ZDR 有安全例外](https://zed.dev/docs/ai/privacy-and-security)） |
 | 🥉 **B 级** | [**Standard Compute**](./docs/coding-plans.md#七海外-ide--agent--多模型扩展订阅29-家并入轨道一) | **73 / 3.7★** | `Standard Compute AS`<br/><sub>挪威奥斯陆·EU GDPR+ZDR</sub> | Starter **`$19`** / Economy **`$39`** / Standard `$89` / Pro `$249`（`$0.25` 免卡试用） | **0% 附加费 + 无 5h/周窗 + 内存 ZDR + EU/US 区域规则**（Enterprise 平台 `$0`）；⚠️ 本质为 **`1×` 算力预算**，靠智能路由切开源省钱（锁定旗舰无杠杆） |
