@@ -2,7 +2,7 @@
 
 # 💎 第三方订阅制 Coding Plan 详表（43 家在售 + 避坑/停售归档）
 
-[![Last Reviewed](https://img.shields.io/badge/数据复核-2026--12--21-2563eb?style=for-the-badge)](../changelog.md#2026-12-21-复核)
+[![Last Reviewed](https://img.shields.io/badge/数据复核-2026--12--22-2563eb?style=for-the-badge)](../changelog.md#2026-12-22-复核)
 [![Scope](https://img.shields.io/badge/分类-高性价比主推%20vs%20避坑警示-ea580c?style=for-the-badge)](#三-避坑--缩水--低性价比警示专区)
 
 [↩ 返回首页](../README.md) · [📊 6 家全量模型对照](./models-matrix.md) · [OpenDesign](#21-opendesignopen-designai设计-agent--编码混合-39) · [OpenCode Go](#22-opencode-console-goopencodeai最透明的额度矩阵-45) · [CodingPass](#24-codingpasscodingpassaiclaude-旗舰中心) · [🆕 海外增补 4 家](#四海外新兴高性价比-coding--agent-订阅4-家在售--chutes-停售归档) · [⚠️ 避坑专区（含 FreeBuff/DeepAI/OpenKodo）](#三-避坑--缩水--低性价比警示专区)
@@ -10,7 +10,7 @@
 </div>
 
 > [!IMPORTANT]
-> **12/21 复核速报**（杠杆 35 + 生态含新模型试用 12；完整变更见 [changelog.md](../changelog.md#2026-12-21-复核)）
+> **12/22 复核速报**（杠杆 35 + 生态含新模型试用 12；完整变更见 [changelog.md](../changelog.md#2026-12-22-复核)）
 > - **[ClinePass 已停售](#clinepass-archive)**：存量订阅和积分可用至 `2027-01-15`。此前使用 Cline 账户的任务，届时需切换模型提供商。
 > - **第一梯队（S/A/B 领跑）**：`OpenCode Go (89·S)` > `Vercel Token Pass (85·A)` > `OpenDesign (82·A)` > `Atlas Cloud (80)` = `CheapestInference (80)` > `Qoder Intl (79)` > `Ollama Cloud (78)` = `Kilo Pass (78)` > `Synthetic (77)` > `Abacus.AI (76)` > `OpenScale (75)` = `Perch AI (75)` > `NanoGPT Pro (74)` > `Zed Pro (73)` = `Standard Compute (73)` > `Augment (72)` = `CodingPass (72)` > `CommandCode (71)` = `OMP Pass (71)` = `Antigravity (71)` = `NVIDIA NIM (71)` = `DevPass (71)`。
 > - **近期避坑与变动**：**OpenKodo（`40 / 2.0★`）** Go 月上限 `$120`，5h / 7 天 `$18 / $36`，Ember 1.1 已转钱包计费并移出公开接口；**CommandCode** 的 `$1` Go 不含 Provider API；**FreeMilk（`55·⚠️ 避坑`）** 默认商业授权训练 + 广告追踪；**Charm Hyper** Free 档已下线。
@@ -86,6 +86,7 @@
 
 ### 2.2 OpenCode Console Go（opencode.ai）—「最透明的额度矩阵」⭐ 4.5★
 
+> **OpenCode Go Fast**：[Go 模型目录](https://opencode.ai/inference/go/v1/models)中 `Kimi K3.1 Pro Fast` 和 `GLM-5.3 Fast` 单用月等效上限均为 Go `$20`、Go Plus `$80`、Go Teams `$25/人`。各路共用套餐额度，不叠加；可能回退普通路线，不能保证固定速度。
 **客户端不是订阅额度**：[OpenCode v2.6.6](https://github.com/anomalyco/opencode/releases/tag/v2.6.6)（12/20）更新桌面会话侧栏、模型目录与终端/SDK；发布说明没有宣布 Go 扩容或重置。核对预算请用 [Go 套餐表](https://opencode.ai/console/go)：基本档 `$10/月`（税前），所列模型共享限制。
 
 **官网复核 2026-12-16** ｜ [Go 套餐表](https://opencode.ai/console/go)：同档模型扣同一个共享用量；美元数是仅使用对应模型的等效上限，5h 请求数为估算。[5h 窗口](https://opencode.ai/docs/console/go/#usage-limits)从首次使用额度起算，限月额度 20%；周上限为月额度 50%，每周一 08:00（北京）重置；触限可开启 Extra Usage 从余额继续使用（[Teams 默认开启](https://opencode.ai/console/go)）。付费 Go 客户端支持 OpenCode / Claude Code / Codex / Pi / Hermes。
@@ -118,16 +119,16 @@
 
 ### 2.4 CodingPass（codingpass.ai）—「Claude 旗舰中心」
 
-**官网复核 2026-12-19（`78 → 72 / 3.6★` · B- 级）** ｜ [12/18 官方日志](https://codingpass.ai/changelog)：① **早鸟价提前一周结束**（原定 `12/25`）——老早鸟订户持续订阅锁价，**新购 `Go` 改为首月 `$10`、次月起 `$20/月`（年付 `$200`，`$60` 池跌至 `3×`、开源 `$40` 组仅 `2×`）**；`Plus` 维持限时 `$30/月`（Regular 原价上调至 **`$50`** / `$500/yr`）、`Pro` 维持限时 `$100/月`（Regular 上调至 **`$130`** / `$1,300/yr`）；② **`deepseek-v4.1-flash` 全档升级至 `1214` checkpoint**（无客户端改动）。严评扣分：`杠杆 29→25`、`透明 13→12`、`稳定 10→9`，总分 **`72 / 3.6★`**。 ｜ 计量：所有模型共用一份月度美元额度，叠加 5 小时 / 周限额；不结转、无超额扣费（429 + 重置时间）；年付 = 10 倍月价（送 2 个月）。
+**官网复核 2026-12-22（维持 `72 / 3.6★` · B- 级）** ｜ Go 首月 `$10`、次月 `$15`（年 `$150`）；Plus `$30`、Pro `$100`，常规价分别为 `$40/$110`（年 `$400/$1,100`）。[定价页](https://codingpass.ai/pricing) FAQ 称限时价在同档连续订阅时锁定，价卡却写之后按常规价；实际续费以结账确认和已有合同为准。 [官方日志](https://codingpass.ai/changelog)已公告支持支付宝；付款方式不改变额度或开票主体。
 > **12/09 扩容复核（Go/Plus/Pro 扩至 `15 / 22 / 27` 款）**：[12/08 官方日志](https://codingpass.ai/changelog)新增 **`GLM-5.4` · `MiniMax-M4` · `Qwen4 Max`**；既有 `Qwen3.8 Flash` [改列较低单模型子上限](https://codingpass.ai/zh/usage-limits)。四款按月 / 周 / 5h 分别为 Go **`$24/$24/$4`**、Plus `$75/$75/$12.50`、Pro `$180/$180/$30`；仍扣共享池。`DeepSeek V4.1 Flash 1017` 等七款仍属 Go `$40/月 · $30/周 · $6.66/5h` 组。
 >
 > **12/12 复核（Go / Plus / Pro `15 / 22 / 28` 款）**：[官方日志](https://codingpass.ai/changelog)确认 `gpt-6.3-astra` 开放给 Pro 和团队套餐。个人 Go / Plus 不含；[Pro 月 / 周 / 5h 上限](https://codingpass.ai/usage-limits)为 `$500 / $250 / $83.33`，与其他模型共享，并非额外赠额。
 
-| 档位 | 早鸟月付 | 12.26 后 | 旗舰主打 | 旗舰月额度 | 模型数 | 并发 |
+| 档位 | 活动月付 | 常规月付 | 旗舰主打 | 月 / 周 / 5h 共享额度 | 范围 | 并发 |
 | :--- | ---: | ---: | :--- | ---: | ---: | ---: |
-| **Go** | $10 | **$20** | Claude Sonnet 5.5 | $60（≈2,050 次） | 15 | 2 |
-| **Plus（推荐）** | $30 | **$40** | Claude Opus 5.5 | $200（≈3,420 次） | 22 | 4 |
-| **Pro** | $100 | $100 | Claude Fable 5.2 | $500（≈5,090 次） | 28 | 10 |
+| **Go** | $10 首月 | $15 | Claude Sonnet 5.6 | $60 / $30 / $10 | 个人 | 2 |
+| **Plus（推荐）** | $30 | $40 | Claude Opus 5.6 | $200 / $100 / $33.33 | 个人 | 4 |
+| **Pro** | $100 | $110 | Claude Fable 5.2、Opus 5.6 | $500 / $250 / $83.33 | 个人 | 10 |
 | **Team** | $200 | — | 5 席共享 $800，**无 5 小时上限** | — | — | — |
 | **Business** | $500 | — | 10 席共享 $2,000 | — | — | — |
 
@@ -143,13 +144,13 @@
 可与 Go/Plus/Pro 互转；另设 Enterprise（Custom/Invoiced，未标价）。
 
 > [!WARNING]
-> **`12/18` 早鸟价已提前结束**（原定 `12/25` 截止）：老早鸟订户不中断仍锁价；新购 **Go 首月 `$10`、次月起 `$20/月`（年付 `$200`）**；Plus 维持限时 **`$30`**（Regular **`$50`**）、Pro 维持限时 **`$100`**（Regular **`$130`**）。**个人订阅暂不支持 PAYG 超额充值**（5h 上限仅占月额 `16.6%`，触顶即硬 `429` 阻断）。
+> [模型目录](https://codingpass.ai/models) · [额度表](https://codingpass.ai/usage-limits)：当前目录共 `33` 款，不代表 Go 全收录；`deepseek-v4.1-flash` 的目录与限额表均已标 `1214`。5.6 公告包含团队档，但不套用个人窗口。个人超限返回 `429`，不自动转 PAYG。
 >
 > **[全额退款](https://codingpass.ai/refund-policy)**：每笔付款后 `14 天内` 用账户邮箱申请，且后台用量不超过该笔款覆盖的**首个月共享额度的 `5%`**。年付也只按一个月算；[Go / Plus / Pro](https://codingpass.ai/pricing) 对应 `$3 / $10 / $25` 用量，不是退款金额。续费、促销和试用付款同样适用；重置卡、团队额外用量除外，错扣另处理。仅取消不退款；退款后订阅及剩余赠期终止，已退优惠不能重领或保留锁价。
 
 > [!CAUTION]
 > **隐私/实体/额度隐藏规则（`12/08` 官方条款实查，历史 `75 → 73` · `12/18` 重审 `80 → 78 / 3.9★`）**：
-> - **注册主体与审计空白**：通篇 `about` / `terms` / `privacy` / `security` 均**未写注册公司法定名称**（`Company` 栏空白），**未获 SOC 2 审计（`SOC 2: not yet`）**、托管商隐藏在 DPA 中、**不提供中国大陆增值税发票（`fapiao`）**。
+> - **主体与审计**：[主体](https://codingpass.ai/about)为美国怀俄明州 `NewRate LLC`；[安全页](https://codingpass.ai/security)未提供 SOC 2 报告。提供美元账单，不等于中国大陆增值税发票。
 > - **默认开启 OpenAI 广告像素回传购买行为**：源码实测嵌入 **`bzrcdn.openai.com/sdk/oaiq.min.js`**，在 EU/EEA/UK/瑞士以外地区**默认开启**；用户购买订阅或充值时，服务端主动向 OpenAI 发送 **套餐类型、消费金额以及邮箱/账户 ID 的 SHA-256 哈希**。
 > - **Go 子上限与并发算 Subagent**：名义 `$60/月` 共享池之内仍受上述单模型上限约束；`2/4/10` 并发配额 **把 Claude Code subagent 与后台调用全部算在内**，撞线直接 `429`。
 
@@ -273,6 +274,7 @@
 
 ### 3.4 OpenKodo（openkodo.dev）—「⚠️ 避坑观察：评分 `40 / 2.0★`（中立定性 + 风险提示）」
 
+> **OpenKodo Claude 5.6**：[Sonnet 公告](https://x.com/OpenKodo/status/2135290998188372368)仅确认全档可访问，未公布各档内含额度或实际扣费。[Opus 公告](https://x.com/OpenKodo/status/2135232989382803815)单列 8 折至 `12/25`（未给具体时刻），输入/输出 `$3.20/$16` 每百万 token；Pro / Max / Ultra 的 Opus 额度沿用 5.5，不外推到 Sonnet。
 **个人订阅使用范围（12/18 核对）**：[条款 §2、§4](https://openkodo.ai/legal/terms)允许个人独立完成客户委托的工作，不允许团队共用账号或密钥、分发密钥或搭建公开或收费中转。团队多人共享与个人为自己的任务调用多个 agent 是不同情形；后者仍受套餐并发和用量限制。
 
 > [!CAUTION]
@@ -432,7 +434,7 @@
 | **Kilo Pass** | 海外商业实体 | **`Kilo Code Inc.`**（美国） | 60+ 官方与推理提供商（500+ 模型） | Stripe 合规收款；按刊例价 1:1 扣费（充值收 5% 手续费） |
 | **Ollama Cloud** | 海外知名开源实体 | **`Ollama Inc.`**（美国） | 美欧 NVIDIA Cloud Providers (NCPs) 原生权重托管（26 款） | **严格 ZDR（不记录不训练）**，支持本地免费无限 + 云端平滑切换 |
 | **NanoGPT Pro** | 海外商业实体 | **`NanoGPT LLC`** | 直连各大官方 + 开源推理节点 | 支持法币与加密支付；注意缓存全额计数、`17` 款模型双倍扣量、指定节点走 PAYG |
-| **CodingPass** | 海外 / 独立第三方 | **未公开注册公司实体**（About/Terms `Company` 栏空白，`SOC 2: not yet`） | 官方 API / 第三方转售通道 | ⚠️ [隐私条款](https://codingpass.ai/privacy)：日常不存请求正文，安全、滥用或账单争议调查可暂存相关请求，调查结束删除，未公布固定最长时限；用量元数据 `13` 个月，上游另按各供应商条款。另据条款，**非欧盟区默认开 OpenAI 广告像素传邮箱哈希/订单**；[付款后 14 天内且首月用量 ≤5% 可申请退款](https://codingpass.ai/refund-policy)，无个人 PAYG 充值 |
+| **CodingPass** | 海外 / 独立第三方 | [NewRate LLC](https://codingpass.ai/terms)（美国怀俄明州；无公开 SOC 2 报告） | 官方 API / 第三方转售通道 | ⚠️ [隐私条款](https://codingpass.ai/privacy)：日常不存请求正文，安全、滥用或账单争议调查可暂存相关请求，调查结束删除，未公布固定最长时限；用量元数据 `13` 个月，上游另按各供应商条款。另据条款，**非欧盟区默认开 OpenAI 广告像素传邮箱哈希/订单**；[付款后 14 天内且首月用量 ≤5% 可申请退款](https://codingpass.ai/refund-policy)，无个人 PAYG 充值 |
 | **Chutes.ai** *(⚫ 已停订阅)* | 海外商业实体 | **`Chutes Global Corp.`** | 去中心化算力网络（Bittensor 生态） | 硬件级 TEE 隐私推理；**已取消全部月付订阅，仅存按量与 GPU 按秒** |
 | **CommandCode** | 海外创业公司（VC 支持） | **`Langbase, Inc.`**（美国旧金山/特拉华） | 多模型聚合路由 | Stripe 合规收款；⚠️ **Terms 只保 `1:1` 含“赠额随时可撤/不结转/不退款/JAMS仲裁”**，加收 `+ processing fee`、`/internal/usage` 失真、缓存失效暴扣、下午延迟 |
 | **FreeBuff** *(⚠️ 避坑)* | 海外创业公司（YC 孵化） | **`Freebuff, Inc.`**（美国，Codebuff 团队） | 广告补贴 + 推理网关 | ⚠️ **无 ZDR / 极高隐私风险**：Prompt+击键用于广告、`GitHub` 含人工审查、VPN 切训练且数据可授权/出售、人脸核验 |
@@ -461,7 +463,7 @@
 > [!TIP]
 > **风控 3 条直接启示**：
 > 1. **有实体背书的国内大厂/VC 团队**（如 `OpenDesign / Powerformer`、`Cindy / 心动网络`）跑路风险极低；
-> 2. **未披露实体的个人/小团队中转站**（如 `OpenKodo`、`CodingPass`）绝不适合大额预充钱包，也严禁传 `.env` 密钥或核心涉密代码；
+> 2. **未披露实体的个人/小团队中转站**（如 `OpenKodo`）绝不适合大额预充钱包，也严禁传 `.env` 密钥或核心涉密代码；
 > 3. **需要海外合规主体 + 严格 ZDR 时**，优先选择 `OpenGateway`（韩国 Sionic AI）、`OpenScale`（YC 背景）或 `Infron AI`（美国实体）。
 
 <a id="62-补充api-网关与专精推理包月方案从-chainllm-迁入"></a>

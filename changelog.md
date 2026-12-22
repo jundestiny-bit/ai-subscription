@@ -4,6 +4,17 @@
 
 ---
 
+<a id="2026-12-22-复核"></a>
+
+## 2026-12-22 复核
+
+| 平台 / 模块 | 时间戳 / 来源 | 本轮真实变化 | 影响 |
+| :--- | :--- | :--- | :--- |
+| **CodingPass** | `2026-12-22` [定价](https://codingpass.ai/pricing) · [模型目录](https://codingpass.ai/models) · [额度表](https://codingpass.ai/usage-limits) · [官方日志](https://codingpass.ai/changelog) | Go 首月 $10、续 $15；Plus/Pro 限时 $30/$100、常规 $40/$110；目录 33 款，Sonnet 5.6 从 Go 起、Opus 5.6 从 Plus 起；支持支付宝。 | 订阅与共享限额分列，FAQ/价卡的锁价差异保留；更新主体，不改评分。 |
+| **OpenCode Go / OpenKodo** | `2026-12-22` [Go 目录](https://opencode.ai/inference/go/v1/models) · [Sonnet](https://x.com/OpenKodo/status/2135290998188372368) · [Opus](https://x.com/OpenKodo/status/2135232989382803815) | 补 Kimi/GLM Fast 共享限额和回退规则；区分 OpenKodo Sonnet 全档可访问与 Opus 限时八折。 | 不将访问权等同于订阅内含或免费。 |
+
+---
+
 <a id="2026-12-21-复核"></a>
 
 ## 2026-12-21 复核
