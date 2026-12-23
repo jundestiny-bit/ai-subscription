@@ -4,6 +4,16 @@
 
 ---
 
+<a id="2026-12-23-复核"></a>
+
+## 2026-12-23 复核
+
+| 平台 / 模块 | 时间戳 / 来源 | 本轮真实变化 | 影响 |
+| :--- | :--- | :--- | :--- |
+| **早间实查：OpenCode 上新 `Kimi K3.2 Flash` / CodingPass 重评 `72→75` / CommandCode `Crux` 复活翻倍** | `2026-12-23 10:24` `ego-browser` 实查 [OpenCode Go](https://opencode.ai/console/go) · [CodingPass 定价](https://codingpass.ai/pricing) · [CommandCode Provider](https://commandcode.ai/docs/provider) | ① **`OpenCode Go`**：横幅官宣新增 **`Kimi K3.2 Flash` (`New`)**（Go `2,650 次/5h · $15/月` / Plus `10,600 · $60/月`），目录增至 **`33 models`**；② **`CodingPass`（`72→75 / 3.8★`·B 级）**：统一为首月优惠→次月常规价（Go `$10/$15` 年 `$150` `4×`、Plus `$30/$40` 年 `$400` `5×`、Pro `$100/$110` 年 `$1,100` `4.55×`），较 `12/18` 的 `$20/$50/$130` 明显回落，按 6 维上调 `杠杆 25→27`、`透明 12→13`（总分 `75`）；③ **`CommandCode`**：`crux-alpha:free` 复活并翻倍至 **`1,000 次/日`**，延期至 **`2027-01-05 08:00`**；`CommandCode-Session-Id` 强制要求已于今早 `08:00` 生效 | 同步更新 `README.md`、决策树、`coding-plans.md`、`deals-and-risks.md` 与 `assets/coding-plan-scores.svg`（`CodingPass` 上移至 `13.`） |
+
+---
+
 <a id="2026-12-22-复核"></a>
 
 ## 2026-12-22 复核

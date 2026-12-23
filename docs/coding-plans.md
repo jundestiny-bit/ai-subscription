@@ -12,7 +12,7 @@
 > [!IMPORTANT]
 > **12/22 复核速报**（杠杆 35 + 生态含新模型试用 12；完整变更见 [changelog.md](../changelog.md#2026-12-22-复核)）
 > - **[ClinePass 已停售](#clinepass-archive)**：存量订阅和积分可用至 `2027-01-15`。此前使用 Cline 账户的任务，届时需切换模型提供商。
-> - **第一梯队（S/A/B 领跑）**：`OpenCode Go (89·S)` > `Vercel Token Pass (85·A)` > `OpenDesign (82·A)` > `Atlas Cloud (80)` = `CheapestInference (80)` > `Qoder Intl (79)` > `Ollama Cloud (78)` = `Kilo Pass (78)` > `Synthetic (77)` > `Abacus.AI (76)` > `OpenScale (75)` = `Perch AI (75)` > `NanoGPT Pro (74)` > `Zed Pro (73)` = `Standard Compute (73)` > `Augment (72)` = `CodingPass (72)` > `CommandCode (71)` = `OMP Pass (71)` = `Antigravity (71)` = `NVIDIA NIM (71)` = `DevPass (71)`。
+> - **第一梯队（S/A/B 领跑）**：`OpenCode Go (89·S)` > `Vercel Token Pass (85·A)` > `OpenDesign (82·A)` > `Atlas Cloud (80)` = `CheapestInference (80)` > `Qoder Intl (79)` > `Ollama Cloud (78)` = `Kilo Pass (78)` > `Synthetic (77)` > `Abacus.AI (76)` > `OpenScale (75)` = `Perch AI (75)` = `CodingPass (75)` > `NanoGPT Pro (74)` > `Zed Pro (73)` = `Standard Compute (73)` > `Augment (72)` > `CommandCode (71)` = `OMP Pass (71)` = `Antigravity (71)` = `NVIDIA NIM (71)` = `DevPass (71)`。
 > - **近期避坑与变动**：**OpenKodo（`40 / 2.0★`）** Go 月上限 `$120`，5h / 7 天 `$18 / $36`，Ember 1.1 已转钱包计费并移出公开接口；**CommandCode** 的 `$1` Go 不含 Provider API；**FreeMilk（`55·⚠️ 避坑`）** 默认商业授权训练 + 广告追踪；**Charm Hyper** Free 档已下线。
 
 <details>
@@ -89,7 +89,7 @@
 > **OpenCode Go Fast**：[Go 模型目录](https://opencode.ai/inference/go/v1/models)中 `Kimi K3.1 Pro Fast` 和 `GLM-5.3 Fast` 单用月等效上限均为 Go `$20`、Go Plus `$80`、Go Teams `$25/人`。各路共用套餐额度，不叠加；可能回退普通路线，不能保证固定速度。
 **客户端不是订阅额度**：[OpenCode v2.6.6](https://github.com/anomalyco/opencode/releases/tag/v2.6.6)（12/20）更新桌面会话侧栏、模型目录与终端/SDK；发布说明没有宣布 Go 扩容或重置。核对预算请用 [Go 套餐表](https://opencode.ai/console/go)：基本档 `$10/月`（税前），所列模型共享限制。
 
-**官网复核 2026-12-22** ｜ [Go 套餐表](https://opencode.ai/console/go)（现列 **`32 models`**）：**`Step 5` 限时提额已回调**——`Go` 由 `$60 → $15/月`（`1,700 → 426 次/5h`）、`Go Plus` 由 `$180 → $60/月`（`5,110 → 1,700 次/5h`）；`Kimi K3.1 Pro`（`$60/$120`）与 `GLM-5.3`（`$200/$400`）维持不变。同档模型扣同一个共享用量；美元数是仅使用对应模型的等效上限，5h 请求数为估算。[5h 窗口](https://opencode.ai/docs/console/go/#usage-limits)从首次使用额度起算，限月额度 20%；周上限为月额度 50%，每周一 08:00（北京）重置；触限可开启 Extra Usage 从余额继续使用（[Teams 默认开启](https://opencode.ai/console/go)）。付费 Go 客户端支持 OpenCode / Claude Code / Codex / Pi / Hermes。
+**官网复核 2026-12-23** ｜ [Go 套餐表](https://opencode.ai/console/go)（现列 **`33 models`**）：**新增 `Kimi K3.2 Flash` (`New`)**——`Go` **`2,650 次/5h · $15/月`** / `Go Plus` **`10,600 次/5h · $60/月`**（`SubQ Savant 1.4 Free` 亦限区限时回归）；**`Step 5` 限时提额已回调**——`Go` 由 `$60 → $15/月`（`1,700 → 426 次/5h`）、`Go Plus` 由 `$180 → $60/月`（`5,110 → 1,700 次/5h`）；`Kimi K3.1 Pro`（`$60/$120`）与 `GLM-5.3`（`$200/$400`）维持不变。同档模型扣同一个共享用量；美元数是仅使用对应模型的等效上限，5h 请求数为估算。[5h 窗口](https://opencode.ai/docs/console/go/#usage-limits)从首次使用额度起算，限月额度 20%；周上限为月额度 50%，每周一 08:00（北京）重置；触限可开启 Extra Usage 从余额继续使用（[Teams 默认开启](https://opencode.ai/console/go)）。付费 Go 客户端支持 OpenCode / Claude Code / Codex / Pi / Hermes。
 
 | 档位 | 月价 | 说明 |
 | :--- | ---: | :--- |
@@ -119,7 +119,7 @@
 
 ### 2.4 CodingPass（codingpass.ai）—「Claude 旗舰中心」
 
-**官网复核 2026-12-22（维持 `72 / 3.6★` · B- 级）** ｜ Go 首月 `$10`、次月 `$15`（年 `$150`）；Plus `$30`、Pro `$100`，常规价分别为 `$40/$110`（年 `$400/$1,100`）。[定价页](https://codingpass.ai/pricing) FAQ 称限时价在同档连续订阅时锁定，价卡却写之后按常规价；实际续费以结账确认和已有合同为准。 [官方日志](https://codingpass.ai/changelog)已公告支持支付宝；付款方式不改变额度或开票主体。
+**官网复核 2026-12-23（`72 → 75 / 3.8★` · B 级）** ｜ [定价页](https://codingpass.ai/pricing)统一为**「首月优惠 → 次月续费价（无永久锁价）」**：Go 首月 `$10`、次月 **`$15`**（年 `$150`，`4×`）；Plus 首月 `$30`、次月 **`$40`**（年 `$400`，`5×`）；Pro 首月 `$100`、次月 **`$110`**（年 `$1,100`，`4.55×`），较 `12/18` 一度挂出的 `$20/$50/$130` 明显回落。严评回调：**`杠杆 25→27`、`透明 12→13`**（`稳定 9 / 覆盖 12 / 生态 11 / 合规 3` 不变），总分 **`75 / 3.8★`**。 [官方日志](https://codingpass.ai/changelog)已公告支持支付宝；付款方式不改变额度或开票主体。
 > **12/09 扩容复核（Go/Plus/Pro 扩至 `15 / 22 / 27` 款）**：[12/08 官方日志](https://codingpass.ai/changelog)新增 **`GLM-5.4` · `MiniMax-M4` · `Qwen4 Max`**；既有 `Qwen3.8 Flash` [改列较低单模型子上限](https://codingpass.ai/zh/usage-limits)。四款按月 / 周 / 5h 分别为 Go **`$24/$24/$4`**、Plus `$75/$75/$12.50`、Pro `$180/$180/$30`；仍扣共享池。`DeepSeek V4.1 Flash 1017` 等七款仍属 Go `$40/月 · $30/周 · $6.66/5h` 组。
 >
 > **12/12 复核（Go / Plus / Pro `15 / 22 / 28` 款）**：[官方日志](https://codingpass.ai/changelog)确认 `gpt-6.3-astra` 开放给 Pro 和团队套餐。个人 Go / Plus 不含；[Pro 月 / 周 / 5h 上限](https://codingpass.ai/usage-limits)为 `$500 / $250 / $83.33`，与其他模型共享，并非额外赠额。
@@ -173,7 +173,7 @@
 | **Team Pro** | $40 | $40 | ≈35K/月 | 团队协作 + API；5h / 周窗 `$12 / $24` |
 
 - **额度口径**：GO / GOAT / Pro 的 5h 滚动上限依次为 `$3 / $20 / $22`，滚动周上限 `$6 / $50 / $55`。请求数是混合用量估算，Max 高级上限不加标准额度。GOAT、Pro、Max、Team 的 [Provider API](https://commandcode.ai/docs/provider) 按本档 Credits 和模型权限计量；无订阅可另走按量。**`12/23 08:00`（北京 / `00:00 UTC`）起强制 Session ID**：`GOAT / Pro / Max` 调用 `/v1/chat/completions`、`/v1/responses`、`/v1/messages` 须带 `CommandCode-Session-Id`（或回退头 `X-Claude-Code-Session-Id`、`session-id`、`x-session-id` 等），缺失返 **`HTTP 400 session_id_required`**（不扣费；Decision/图像豁免）。
-- **[限免与日限](https://commandcode.ai/docs/resources/pricing-limits)**（北京）：SubQ Savant 1.4（`1,000 次/日`）已于 `12/17 16:00` 移除；**`Crux Alpha`（`500 次/日`）已于 `12/22 08:00` 到期并从 [Provider DEAL](https://commandcode.ai/docs/provider) 列表移除**；当前余 Glyph Cluster、Flint 1.1、Beam 1.0 Contributor 各 `1,000 次/日`（均可能留存并用于训练，不支持 ZDR）及 `MiniMax-M3 2×`。每日 `08:00` 重置，启动会话须有 `$1` 余额，不是每次扣 `$1`。
+- **[限免与日限](https://commandcode.ai/docs/resources/pricing-limits)**（北京）：SubQ Savant 1.4（`1,000 次/日`）已于 `12/17 16:00` 移除；**`Crux Alpha`（`crux-alpha:free`）`12/23` 复活并翻倍至 `1,000 次/日`，延期至 `2027-01-05 08:00`（北京 / `00:00 UTC`）**；另余 Glyph Cluster、Flint 1.1、Beam 1.0 Contributor 各 `1,000 次/日`（均可能留存并用于训练，不支持 ZDR）及 `MiniMax-M3 2×`。`CommandCode-Session-Id` 强制要求已于 `12/23 08:00` 生效。
 - **模型版本与历史活动**：[标准 Flash 1214](https://commandcode.ai/models/deepseek-v4-1-flash-1214) 沿用 `deepseek/deepseek-v4.1-flash`；[Ultrafast](https://commandcode.ai/models/deepseek-v4-1-flash-ultrafast) 未确认升级。Muse Ember 1.1 的上期限免标至 `12/15`（时区未注明），不再按免费预算。
 - ⚠️ **实测提醒与 `12/08` Terms 法律条款核实（`72 → 63 / C 级`）**：
   1. **Terms 推翻高倍杠杆宣传**：`commandcode.ai/terms` 明文写明 **订阅最多只保证 `1:1` API 额度**（*"do not guarantee any ratio greater than 1:1"*），所有额外/促销/赠额（Additional Credits）**按“售完即止”提供，公司可随时不经通知削减、撤销或使其过期**。

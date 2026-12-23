@@ -12,9 +12,9 @@
 > [!IMPORTANT]
 > **12 月窗口与风控速报（截至 2026-12-22）**
 > - **[ClinePass 已停售](./coding-plans.md#clinepass-archive)**：现有订阅和积分至 `2027-01-15`，请提前切换模型提供商或按需申请退款。
-> - ⚠️ **避坑与计费提示**：`OpenCode Go (89·S)` 领跑、`Vercel Token Pass (85·A)`、`OpenDesign (82)`、`Atlas (80) = CheapestInference (80)`、`CodingPass (72·早鸟提前结束)`；**CommandCode (`71`)** `SubQ` 限免已结束且 Terms 只保 `1:1`/不结转；**TRAE Intl (`58`) / FreeMilk (`55`) / FreeBuff (`54`) / DeepAI (`50`) / OpenKodo (`40`·24h三改) / Charm Hyper (`33`)** 入避坑；`GPT-6.3 Astra` 在 **Copilot** 按原厂标价计费、在 **Grok Build** 扣 `Other Models` 预付点数池。
+> - ⚠️ **避坑与计费提示**：`OpenCode Go (89·S)` 领跑、`Vercel Token Pass (85·A)`、`OpenDesign (82)`、`Atlas (80) = CheapestInference (80)`、`CodingPass (75·B 级，12/23 统一首月/续费价)`；**CommandCode (`71`)** `Crux Alpha` 复活翻倍 `1,000/d` 至 `01/05` 且 Terms 只保 `1:1`/不结转；**TRAE Intl (`58`) / FreeMilk (`55`) / FreeBuff (`54`) / DeepAI (`50`) / OpenKodo (`40`·24h三改) / Charm Hyper (`33`)** 入避坑；`GPT-6.3 Astra` 在 **Copilot** 按原厂标价计费、在 **Grok Build** 扣 `Other Models` 预付点数池。
 > - 🧰 **客户端更新**：**OpenCode v2.6.6（12/20）** 更新桌面会话侧栏、模型目录与终端/SDK；官方未宣布 Go 价格、额度或重置变化，不把客户端发布当作订阅扩容证据。
-> - 🟢 **即将到期或生效（北京）**：**`12/23 08:00` CommandCode Provider API 的 GOAT / Pro / Max 文本调用须带 Session ID**（缺头返 `400`，不扣费；MOAT 仅建议）· `12/24` 智谱 `5.3-Flash` 5 折到期 & 腾讯 QClaw 停服 · `12/31` 千帆 `Mini ¥4.9`、腾讯云托管 `1214` 3 折（12:00）、Perch AI `2×` 与 TeleAI `¥9.9/¥19.9` 截止 · `2027-01-03` Vercel `$10` 节日组合截止。
+> - 🟢 **即将到期或生效（北京）**：**`12/23 08:00` CommandCode API 已强制 Session ID**（`crux-alpha:free` 复活 `1,000/d` 至 **`2027-01-05 08:00`**）· `12/24` 智谱 `5.3-Flash` 5 折到期 & 腾讯 QClaw 停服 · `12/31` 千帆 `Mini ¥4.9`、腾讯云托管 `1214` 3 折（12:00）、Perch AI `2×` 与 TeleAI `¥9.9/¥19.9` 截止 · `2027-01-03` Vercel `$10` 节日组合截止。
 > - **已结束（北京）**：`12/18` CodingPass 早鸟提前结束（现 Go 首月 `$10`、次月 `$15`）· `12/21` 百度千帆双十二与方舟 Agent Plan M4 8 折 · `12/22 08:00` CommandCode Crux 限免 · `12/22 12:59` Perch AI 无限 `1214`。
 
 <details>
@@ -74,7 +74,7 @@
 | **12/18 20:00（北京）** | **Kimi Code Plan** | [官方模型公告](https://www.kimi.com/code/docs/kimi-code/models.html)：`k3` / `k3-256k` 下线，可切至 `k3.1-pro` 或其他可用模型；不外推到 Moonshot 公共 API |
 | **至 12/21 23:59:59（已到期）** | **火山方舟 Agent Plan 个人版** | [MiniMax M4 活动](https://docs.volcengine.com/docs/ark/agent-plan-personal-model-discount?lang=zh)：12/08–12/21 抵扣系数 `2 → 1.6`，**未延期已恢复 `2.0`**；`GLM-5.4` 8 折已延期至 `2027-01-31` |
 | **12/22 回调复核** | **OpenCode Go / Plus · Step 5** | [官网套餐表](https://opencode.ai/console/go) **`Step 5` 提额已回调**：Go `$60→$15/月`（`1,700→426 次/5h`）、Plus `$180→$60/月`（`5,110→1,700 次/5h`），目录显示 `32 models` |
-| **至 12/22 08:00（已下架）** | **CommandCode · Crux Alpha** | [Provider DEAL](https://commandcode.ai/docs/provider) 已移除 `crux-alpha:free`；现余 `glyph-cluster / flint-v1.1 / beam-contributor` 各 `1,000 次/日`（均不支持 ZDR） |
+| **至 2027-01-05 08:00（复活翻倍）** | **CommandCode · Crux Alpha** | [Provider DEAL](https://commandcode.ai/docs/provider)：`12/23` 重新上线并由 `500` 翻倍至 **`1,000 次/日`**（至 `00:00 UTC Jan 5`）；余 `glyph-cluster / flint-v1.1 / beam-contributor` 各 `1,000 次/日` |
 | **至 12/22 12:59（已到期）** | **Perch AI · `1214` 限免 / `5.6` 上线** | [官方公告](https://www.perchai.app/announcements)：全档无限免费 `1214` 已过 `12/22 12:59`，**Pro/Ultra `2×` 限额至 `12/31`**；`12/21` 首日上线 **`Claude Opus 5.6 / Sonnet 5.6`**（`Opus 5.6` 留 30 天+人工审查） |
 | **12/23 08:00 起（北京）** | **CommandCode · Provider API 强制 Session ID** | [官方 Provider 文档](https://commandcode.ai/docs/provider)：`GOAT / Pro / Max` 调用聊天接口须传 `CommandCode-Session-Id`（或兼容回退头如 `X-Claude-Code-Session-Id`/`session-id`/`x-session-id`），缺失直接返回 **`HTTP 400 session_id_required`**（不扣费；Decision/图像豁免） |
 | **12/18（已提前结束）** | **CodingPass 早鸟价** | [官方 changelog](https://codingpass.ai/changelog)：早鸟提前一周终止（老订户仍锁价）；当日快照（非现价）：新购 Go 首月 `$10`、次月起 `$20`（年 `$200`）；Plus 限时 `$30`（Regular 牌价 `$50`）、Pro 限时 `$100`（Regular `$130`）；同日 `DS V4.1 Flash` 全档升级 `1214` |
