@@ -1,12 +1,12 @@
 # 📊 主流 Coding Plan 全量模型价目与额度对照表
 
-![Snapshot](https://img.shields.io/badge/数据复核-2026--12--22-blue?style=flat-square)
+![Snapshot](https://img.shields.io/badge/数据复核-2026--12--23-blue?style=flat-square)
 ![Coverage](https://img.shields.io/badge/对照平台-6%20大主流-10b981?style=flat-square)
 
 > **快速跳转**：[↩ 返回首页](../README.md) · [💎 套餐详表](./coding-plans.md) · [🔥 热门模型横向对照](#-热门模型跨-6-家平台横向对照表) · [🔍 DS 4.1 Flash 版本矩阵](#-deepseek-v41-flash-版本快照1017-vs-1214与部署精度专项对照2026-12-16) · [1. OpenCode Go (31款)](#1-opencode-go31-款实采目录全量额度矩阵) · [2. CodingPass (33款)](#2-codingpass33-款全量额度与-5h-上限表) · [3. Atlas Cloud (17款)](#3-atlas-cloud17-款纯开源全量-token-倍率表) · [4. OpenDesign (15款 + 旗舰快照)](#4-opendesign15-款-coding--旗舰快照分档额度表) · [5. OpenKodo (46款 · ⚠️ 42)](../openkodo-models.md) · [6. Ollama Cloud (26款)](#6-ollama-cloud26-款云端模型全量单价表含-off-peak-半价)
 
 > [!NOTE]
-> **12/22 定向复核**：CodingPass 矩阵按现行目录与额度表更新；其余平台保留各段采集日期。
+> **12/23 定向复核**：补 OpenDesign Router Eco 1214 独立 API 模型卡，订阅额度和其他平台表格保留各段采集日期；12/22 CodingPass 矩阵按当时目录与额度表更新。
 >
 > 本页于 **2026-12-16** 定向复核 `1214` 版本与订阅权益，其余表格保留采集日期。OpenKodo [公开接口](../openkodo-models.md)从 `12/15` 的 `47` 款经 `46` 款实时降至 **`45` 款**（移除 `FlashX` 与 `Muse Ember 1.1`），不与前一日[公开目录](https://openkodo.ai/models)的 `39` 款混算。
 >
@@ -45,7 +45,8 @@
 | 平台 | 版本快照 | 部署与精度属性 | 实证依据与关键说明 |
 | :--- | :---: | :---: | :--- |
 | **OpenDesign（主力 `V4.1 Flash`）** | **`1214`** *(12/15 实采)* | **官方原厂直连**（无量化） | [模型页](https://go.open-design.ai/models/deepseek-v4-1-flash/) `12/15` 实采已含 `1214`（无 `1017`）；[FAQ](https://open-design.ai/help/faq/) 声明 `Routes directly to the official API` 无量化；[12/16 标准 `1214` 限时 `0.42×`](https://open-design.ai/model-credits/) |
-| **OpenDesign（`Eco` 档）** | `版本未标(待核)` | **低优先级，具体上游待核** | [FAQ](https://open-design.ai/help/faq/)称不量化；[模型页](https://go.open-design.ai/models/deepseek-v4-1-flash-eco/)列多路由与故障切换。[官方称 Eco 是下一步](https://x.com/OpenDesignHQ/status/2132536131841671541)，不能从标准版推断 Eco 已升 `1214` |
+| **OpenDesign（订阅 `Eco` 档）** | `版本待核` | **低优先级，具体上游待核** | [FAQ](https://open-design.ai/help/faq/)称不量化；[模型页](https://go.open-design.ai/models/deepseek-v4-1-flash-eco/)列多路由与故障切换。[官方称 Eco 是下一步](https://x.com/OpenDesignHQ/status/2132536131841671541)，不能从标准版推断 Eco 已升 `1214` |
+| **OpenDesign Router（独立 API `Eco 1214`）** | **`deepseek-v4.1-flash-eco-1214`**（12/23 模型卡） | 上游与实扣待测 | [独立模型卡](https://router.open-design.ai/models/deepseek-v4-1-flash-eco-1214/) 每百万未缓存输入 / 缓存读取 / 输出 `$0.30 / $0.006 / $1.20`；[标准 1214](https://router.open-design.ai/models/deepseek-v4-1-flash-1214/) `$0.06 / $0.0012 / $0.24`；[未标版本 Eco](https://router.open-design.ai/models/deepseek-v4-1-flash-eco/) `$0.105 / $0.0021 / $0.42`。不证明套餐 Eco 迁移或倍率改变 |
 | **OpenCode Go** | **`1214`**（标准 / Fast） | **精度待核** | [标准](https://raw.githubusercontent.com/anomalyco/models.dev/dev/providers/opencode-go/models/deepseek-v4.1-flash.toml)与 [Fast](https://raw.githubusercontent.com/anomalyco/models.dev/dev/providers/opencode-go/models/deepseek-v4.1-flash-fast.toml) 均标 `1214`；[接口](https://opencode.ai/inference/go/v1/models)显示两条路由的 Go 单用月等效为 `$100 / $20`。Console、Ultra Fast 和免费路由分开核对 |
 | **CodingPass** | **`1214`** *(12/18 公告)* | **未知(待核)** | [12/18 changelog](https://codingpass.ai/changelog) 确认 Go/Plus/Pro/Team 全档 `deepseek-v4.1-flash` 已升至 **`1214` checkpoint**，无需改客户端 ID |
 | **Atlas Cloud** | **`1017`** *(Provider)* / `未标(Coding)` | **未知(待核)** | [zh/providers/deepseek-ai](https://www.atlascloud.ai/zh/providers/deepseek-ai) `12/16` 浏览器实测仍列 `1017` 与无日期 `DeepSeek V4.1 Flash`（未见 `1214`）；`/zh/coding-plan` 为 `deepseek-ai/deepseek-v4.1-flash` |
