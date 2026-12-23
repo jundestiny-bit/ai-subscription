@@ -2,7 +2,7 @@
 
 # 💎 第三方订阅制 Coding Plan 详表（43 家在售 + 避坑/停售归档）
 
-[![Last Reviewed](https://img.shields.io/badge/数据复核-2026--12--22-2563eb?style=for-the-badge)](../changelog.md#2026-12-22-复核)
+[![Last Reviewed](https://img.shields.io/badge/数据复核-2026--12--23-2563eb?style=for-the-badge)](../changelog.md#2026-12-23-复核)
 [![Scope](https://img.shields.io/badge/分类-高性价比主推%20vs%20避坑警示-ea580c?style=for-the-badge)](#三-避坑--缩水--低性价比警示专区)
 
 [↩ 返回首页](../README.md) · [📊 6 家全量模型对照](./models-matrix.md) · [OpenDesign](#21-opendesignopen-designai设计-agent--编码混合-39) · [OpenCode Go](#22-opencode-console-goopencodeai最透明的额度矩阵-45) · [CodingPass](#24-codingpasscodingpassaiclaude-旗舰中心) · [🆕 海外增补 4 家](#四海外新兴高性价比-coding--agent-订阅4-家在售--chutes-停售归档) · [⚠️ 避坑专区（含 FreeBuff/DeepAI/OpenKodo）](#三-避坑--缩水--低性价比警示专区)
@@ -39,9 +39,10 @@
 - **Flash 1214 月等效**：[中文定价表](https://open-design.ai/zh/pricing/)列 Go / Plus / Pro / Max **`$140 / $190 / $425 / $710`**，按单用该模型计算。Go 首月 `$8`、原月付 `$10`；`$220` 对应 Eco，不能与标准版相加。
 - **限时谷价**：同一张表另列活动周单用上限 **`$71.43 / $95.24 / $214.29 / $357.14`**。只是同一份额度能用得更多，不加赠、不改变重置时间，也不能用周额乘四估算月额。[倍率表](https://open-design.ai/model-credits/)谷价行列 `0.21×`，但提示仍写 10 月旧活动，不能据此确定本轮起止时间。
 - **文档差异**：[帮助页](https://open-design.ai/help/billing/#when-do-credit-limits-reset)未标 `1214`，仍按标准 `0.5×` 列 Go `$10/5h`、`$30/7d`，Plus `$40/7d`；Eco 分别为 Go `$18/5h`、`$55/7d`，Plus `$74/7d`。Plus 无 5h 窗。新版 `1214` 的 5h 等效与具体账户实扣未核实。
-- **重置与超额**：7 天从订阅激活时起算，站内与 API 共用。Go 触限须等重置；Plus / Pro / Max 先用 Coding 池，耗尽后自动转用剩余旗舰额度（无 5h / 7 天窗口），两池用完即停。转用已含额度不会扣银行卡，付费自动充值须另行授权。
+- **重置与超额（12/23 复核）**：7 天从订阅激活时起算，站内与 API 共用。[官方计费规则](https://open-design.ai/help/billing/#when-do-credit-limits-reset)：适用的 Coding Plan 额度（含 5h / 7d 窗口）→剩余会员赠金 / 旗舰额度→已有 API Wallet 余额依次扣减。Plus / Pro / Max 的 Coding 模型可自动转用剩余会员额度（无 5h / 7d 窗口）；对当前档位与调用入口允许的模型，适用额度耗尽后即使关闭 Auto top-up 也会自动扣已有 API Wallet。自动充值仅负责补充钱包，关闭不等于禁止消费余额；钱包也耗尽或模型不适用时才暂停。实际账户扣费未测。
 
 - **12/16 版本核对**：[标准版 `1214`](https://x.com/OpenDesignHQ/status/2132536131841671541) 直连原厂、未量化，按 [Coding Plan 规则](https://open-design.ai/model-credits/)所列限时倍率 `0.42×` 扣除；[Eco](https://go.open-design.ai/models/deepseek-v4-1-flash-eco/) 按 `0.27×`，模型页列多路由故障切换，不能据此确认固定直连或已升 `1214`。[API 模型页](https://go.open-design.ai/models/deepseek-v4-1-flash-1214/)展示的折扣单价不是套餐倍率，生效时间与实扣未核实。
+- **12/23 Router 独立 API 版本核对**：新公开 ID [`deepseek-v4.1-flash-eco-1214`](https://router.open-design.ai/models/deepseek-v4-1-flash-eco-1214/) 报每百万未缓存输入 / 缓存读取 / 输出 `$0.30 / $0.006 / $1.20`，与[标准 `1214`](https://router.open-design.ai/models/deepseek-v4-1-flash-1214/) 当前 `$0.06 / $0.0012 / $0.24` 相比为 `5×`；[未标版本 Eco](https://router.open-design.ai/models/deepseek-v4-1-flash-eco/) 另报 `$0.105 / $0.0021 / $0.42`。三张公开 API 模型卡不可混用，不能推断订阅 Eco 已迁移、额度倍率改变或实际扣费。
 
 | 档位 | 原月付 | 年终首月 | 首年预付（折合/月） | 月额度上限 | 构成 | 并发 |
 | :--- | ---: | ---: | ---: | ---: | :--- | ---: |
