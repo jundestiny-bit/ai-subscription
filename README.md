@@ -18,7 +18,7 @@
 > - **12/22 CodingPass**：Go 续费 `$15/月`，可用 Sonnet 5.6；Opus 5.6 从 Plus 起。两款均扣共享池。
 > - 🇨🇳 **国内 Top 5（23 家）**：`智谱 GLM (85)` > `阿里云百炼 (84)` = `小米 MiMo (84)` > `方舟 Agent Plan (82)` = `华为云码道 (82)`；**`京东云 (68)`** 已核细则。
 > - ⚠️ **重点预警**：**[ClinePass 已停售](./docs/coding-plans.md#clinepass-archive)**（存量至 `2027-01-15`）· **[OpenKodo (40)](./docs/coding-plans.md#34-openkodoopenkododev-避坑观察恢复评分-42--21)** 停 Amex 且预告停中国新户。
-> - 🟢 **即将到期或生效（北京）**：**`12/23 08:00` CommandCode API 已强制 Session ID**（`crux-alpha:free` 复活翻倍 `1,000/d` 至 **`2027-01-05 08:00`**）· `12/24` 智谱 5.3-Flash 5 折 & QClaw 停服 · `12/31` 千帆 `Mini ¥4.9` / 腾讯云 `1214` 3 折 / TeleAI `¥9.9/¥19.9` · `01/03` Vercel `$10` 组合。
+> - 🟢 **即将到期或生效（北京）**：**`12/23` CommandCode API 强制 Session ID**（`crux-alpha:free` `1,000/d` 至 `01/05`）· **`12/24 00:00` QClaw 停服** & 智谱 5.3-Flash 5 折 · **`12/30` 腾讯云 `hy3` 下线切 `hy4-flash`** · `12/31` 千帆 `Mini ¥4.9` / 腾讯云 `1214` 3 折 / TeleAI `¥9.9/¥19.9` · `01/03` Vercel `$10` 组合。
 > - **已结束（北京）**：`12/21` 千帆双十二与方舟 M4 8 折 · `12/22 12:59` Perch AI 无限 `1214`。
 
 <details>

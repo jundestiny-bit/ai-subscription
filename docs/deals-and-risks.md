@@ -14,7 +14,7 @@
 > - **[ClinePass 已停售](./coding-plans.md#clinepass-archive)**：现有订阅和积分至 `2027-01-15`，请提前切换模型提供商或按需申请退款。
 > - ⚠️ **避坑与计费提示**：`OpenCode Go (89·S)` 领跑、`Vercel Token Pass (85·A)`、`OpenDesign (82)`、`Atlas (80) = CheapestInference (80)`、`CodingPass (75·B 级，12/23 统一首月/续费价)`；**CommandCode (`71`)** `Crux Alpha` 复活翻倍 `1,000/d` 至 `01/05` 且 Terms 只保 `1:1`/不结转；**TRAE Intl (`58`) / FreeMilk (`55`) / FreeBuff (`54`) / DeepAI (`50`) / OpenKodo (`40`·24h三改) / Charm Hyper (`33`)** 入避坑；`GPT-6.3 Astra` 在 **Copilot** 按原厂标价计费、在 **Grok Build** 扣 `Other Models` 预付点数池。
 > - 🧰 **客户端更新**：**OpenCode v2.6.6（12/20）** 更新桌面会话侧栏、模型目录与终端/SDK；官方未宣布 Go 价格、额度或重置变化，不把客户端发布当作订阅扩容证据。
-> - 🟢 **即将到期或生效（北京）**：**`12/23 08:00` CommandCode API 已强制 Session ID**（`crux-alpha:free` 复活 `1,000/d` 至 **`2027-01-05 08:00`**）· `12/24` 智谱 `5.3-Flash` 5 折到期 & 腾讯 QClaw 停服 · `12/31` 千帆 `Mini ¥4.9`、腾讯云托管 `1214` 3 折（12:00）、Perch AI `2×` 与 TeleAI `¥9.9/¥19.9` 截止 · `2027-01-03` Vercel `$10` 节日组合截止。
+> - 🟢 **即将到期或生效（北京）**：**`12/23` CommandCode API 已强制 Session ID**（`crux-alpha:free` 复活 `1,000/d` 至 **`2027-01-05 08:00`**）· **`12/24 00:00` 腾讯 QClaw 正式停服**（迁移/备份至 `2027-03-24`）& 智谱 `5.3-Flash` 5 折到期 · **`12/30 00:00` 腾讯云 `hy3` 下线（个人自动切 `hy4-flash`）** · `12/31` 千帆 `Mini ¥4.9`、腾讯云托管 `1214` 3 折（12:00）、Perch AI `2×` 与 TeleAI `¥9.9/¥19.9` 截止 · `2027-01-03` Vercel `$10` 节日组合截止。
 > - **已结束（北京）**：`12/18` CodingPass 早鸟提前结束（现 Go 首月 `$10`、次月 `$15`）· `12/21` 百度千帆双十二与方舟 Agent Plan M4 8 折 · `12/22 08:00` CommandCode Crux 限免 · `12/22 12:59` Perch AI 无限 `1214`。
 
 <details>
@@ -76,7 +76,9 @@
 | **12/22 回调复核** | **OpenCode Go / Plus · Step 5** | [官网套餐表](https://opencode.ai/console/go) **`Step 5` 提额已回调**：Go `$60→$15/月`（`1,700→426 次/5h`）、Plus `$180→$60/月`（`5,110→1,700 次/5h`），目录显示 `32 models` |
 | **至 2027-01-05 08:00（复活翻倍）** | **CommandCode · Crux Alpha** | [Provider DEAL](https://commandcode.ai/docs/provider)：`12/23` 重新上线并由 `500` 翻倍至 **`1,000 次/日`**（至 `00:00 UTC Jan 5`）；余 `glyph-cluster / flint-v1.1 / beam-contributor` 各 `1,000 次/日` |
 | **至 12/22 12:59（已到期）** | **Perch AI · `1214` 限免 / `5.6` 上线** | [官方公告](https://www.perchai.app/announcements)：全档无限免费 `1214` 已过 `12/22 12:59`，**Pro/Ultra `2×` 限额至 `12/31`**；`12/21` 首日上线 **`Claude Opus 5.6 / Sonnet 5.6`**（`Opus 5.6` 留 30 天+人工审查） |
-| **12/23 08:00 起（北京）** | **CommandCode · Provider API 强制 Session ID** | [官方 Provider 文档](https://commandcode.ai/docs/provider)：`GOAT / Pro / Max` 调用聊天接口须传 `CommandCode-Session-Id`（或兼容回退头如 `X-Claude-Code-Session-Id`/`session-id`/`x-session-id`），缺失直接返回 **`HTTP 400 session_id_required`**（不扣费；Decision/图像豁免） |
+| **12/23 08:00 起（北京）** | **CommandCode · Provider API 强制 Session ID** | [官方 Provider 文档](https://commandcode.ai/docs/provider)：`GOAT / Pro / Max` 调用聊天接口须传 `CommandCode-Session-Id`（或兼容回退头），缺失返 **`HTTP 400 session_id_required`**（不扣费）；注：排障页标 `00:00 UTC`、主文档标 `23:59 UTC`，建议一律带头；同日实查上线 `Claude Opus/Sonnet 5.6`（`Opus 5.6` 限 `Max` 起） |
+| **12/24 00:00（北京）** | **腾讯 QClaw 正式停服** | 按期停服，本地备份与一键迁移 `WorkBuddy`（领 `1,000` 积分）开放至 **`2027-03-24 00:00`** |
+| **12/30 00:00（北京）** | **腾讯云 TokenHub / Token Plan · `hy3` 下线** | [公告 `2602`](https://cloud.tencent.com/announce/detail/2602)：下线 5 款旧混元模型，其中 **`hy3` 对 Token Plan 个人版自动切至 `hy4-flash`**（按新模型计费），其余 4 款不自动切换 |
 | **12/18（已提前结束）** | **CodingPass 早鸟价** | [官方 changelog](https://codingpass.ai/changelog)：早鸟提前一周终止（老订户仍锁价）；当日快照（非现价）：新购 Go 首月 `$10`、次月起 `$20`（年 `$200`）；Plus 限时 `$30`（Regular 牌价 `$50`）、Pro 限时 `$100`（Regular `$130`）；同日 `DS V4.1 Flash` 全档升级 `1214` |
 | **至 12/31 12:00（北京）** | **腾讯云个人通用 Token Plan** | [活动二 / 三](https://cloud.tencent.com/document/product/1823/140042)：`12/14` 起 Kimi K2.8 Preview 8 折，`12/15` 起托管 `deepseek-v4.1-flash-1214` 3 折。不含[原厂直供](https://cloud.tencent.com/document/product/1823/133811) `deepseek/deepseek-flash` |
 | **限时（按量+赠金）** | **FPT Token Factory（日本节点）** | [DS V4.1 Flash 1214 页面](https://factory.fpt.ai/models/deepseek-v4.1-flash-1214)：Starter Plan 绑卡充 `$5` 赠 `$20` Credits；`1214` 限时 5 折（输入 `$0.14/M`·输出 `$0.60/M`·缓存 `$0.0015/M`），非固定月付订阅 |
