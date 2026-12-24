@@ -13,7 +13,7 @@
 > **12/22 复核速报**（杠杆 35 + 生态含新模型试用 12；完整变更见 [changelog.md](../changelog.md#2026-12-22-复核)）
 > - **[ClinePass 已停售](#clinepass-archive)**：存量订阅和积分可用至 `2027-01-15`。此前使用 Cline 账户的任务，届时需切换模型提供商。
 > - **第一梯队（S/A/B 领跑）**：`OpenCode Go (89·S)` > `Vercel Token Pass (85·A)` > `OpenDesign (82·A)` > `Atlas Cloud (80)` = `CheapestInference (80)` > `Qoder Intl (79)` > `Ollama Cloud (78)` = `Kilo Pass (78)` > `Synthetic (77)` > `Abacus.AI (76)` > `OpenScale (75)` = `Perch AI (75)` = `CodingPass (75)` > `Standard Compute (73)` > `CommandCode (71)` = `OMP Pass (71)` = `Antigravity (71)` = `NVIDIA NIM (71)` = `DevPass (71)`。
-> - **近期避坑与变动**：**OpenKodo（`40 / 2.0★`）** Go 月上限 `$120`，5h / 7 天 `$18 / $36`，Ember 1.1 已转钱包计费并移出公开接口；**CommandCode** 的 `$1` Go 不含 Provider API；**FreeMilk（`55·⚠️ 避坑`）** 默认商业授权训练 + 广告追踪；**Charm Hyper** Free 档已下线。
+> - **近期避坑与变动**：**OpenKodo（`48 / 2.4★`）** `12/24` 复评（透明改善 `2→8`），但过去 48h 累计 `11h07m` `503` 故障、实时 TTFT `9.7s` 且仍无实体；**CommandCode** 的 `$1` Go 不含 Provider API；**FreeMilk（`55·⚠️ 避坑`）** 默认商业授权训练 + 广告追踪；**Charm Hyper** Free 档已下线。
 
 <details>
 <summary><b>🔎 展开查看：计量口径、OpenKodo 03:05Z 差异与评分说明</b></summary>
@@ -280,7 +280,7 @@
 <a id="34-openkodoopenkododev-避坑观察恢复评分-42--21"></a>
 <a id="34-openkodoopenkododev-避坑观察恢复评分-42--21中立定性--风险提示"></a>
 
-### 3.4 OpenKodo（openkodo.dev）—「⚠️ 避坑观察：评分 `40 / 2.0★`（中立定性 + 风险提示）」
+### 3.4 OpenKodo（openkodo.dev）—「⚠️ 避坑观察：评分 `48 / 2.4★`（`12/24` 透明改善但 `48h` 故障 `11h+`）」
 
 > **OpenKodo Claude 5.6**：[Sonnet 公告](https://x.com/OpenKodo/status/2135290998188372368)仅确认全档可访问，未公布各档内含额度或实际扣费。[Opus 公告](https://x.com/OpenKodo/status/2135232989382803815)单列 8 折至 `12/25`（未给具体时刻），输入/输出 `$3.20/$16` 每百万 token；Pro / Max / Ultra 的 Opus 额度沿用 5.5，不外推到 Sonnet。
 **个人订阅使用范围（12/18 核对）**：[条款 §2、§4](https://openkodo.ai/legal/terms)允许个人独立完成客户委托的工作，不允许团队共用账号或密钥、分发密钥或搭建公开或收费中转。团队多人共享与个人为自己的任务调用多个 agent 是不同情形；后者仍受套餐并发和用量限制。
@@ -452,7 +452,7 @@
 | **FreeBuff** *(⚠️ 避坑)* | 海外创业公司（YC 孵化） | **`Freebuff, Inc.`**（美国，Codebuff 团队） | 广告补贴 + 推理网关 | ⚠️ **无 ZDR / 极高隐私风险**：Prompt+击键用于广告、`GitHub` 含人工审查、VPN 切训练且数据可授权/出售、人脸核验 |
 | **DeepAI** *(⚠️ 避坑)* | 海外老牌商业实体 | **`Deep AI, Inc.`**（美国，2016 年创立） | 自研 + 第三方旗舰 API | ⚠️ **条款风险**：可授权第三方训练 AI 与定向广告/出售、`Code` 不含 API、超额另计费且不退款 |
 | **Charm Hyper** | 海外知名开源厂商 | **`Charmbracelet, Inc.`**（美国） | 自研路由 Prism + 开源推理 | 实体正规，但 10.16 缩水 7 倍且 Shred 存续性待核 |
-| **OpenKodo** *(⚠️ 40/2.0★)* | 疑似华人团队（`@yunna11` 认领，未披露实体） | **未公开注册实体**（V2EX `@yunna11` 认领开发；`legal/terms` 未列公司主体） | 火山引擎 / 腾讯云 / AWS | ⚖️ **40 / 2.0★ 避坑观察**：24h 内 5h/7d 窗口三改、`Ember 1.1` 转钱包、**`astra` 5.24×–10×/`sol` 5.88× 阴阳账单**、老订户砍额与实体空白风险仍在 |
+| **OpenKodo** *(⚠️ 48/2.4★)* | 疑似华人团队（`@yunna11` 认领，未披露实体） | **未公开注册实体**（V2EX `@yunna11` 认领开发；`legal/terms` 未列公司主体） | 火山引擎 / 腾讯云 / AWS | ⚖️ **48 / 2.4★ 避坑观察（`12/24` 重评）**：定价滑块与 `15%/30%` 窗透明改善（`透明 2→8`），但 **`12/22–23` 48h 累计 `11h07m` `503` 故障、TTFT 飙至 `9.7s`** 且仍无公开法人实体 |
 
 ---
 

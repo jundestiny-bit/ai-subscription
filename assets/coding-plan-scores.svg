@@ -433,14 +433,14 @@
   <text x="550" y="1312" fill="#ef4444" font-size="13" font-weight="700">50</text>
   <text x="580" y="1312" fill="#94a3b8" font-size="11.5">$9.99 · 售卖数据</text>
   <text x="28" y="1339" fill="#e2e8f0" font-size="12.5" font-weight="600">46. OpenKodo</text>
-  <rect x="240" y="1327" width="120" height="15" fill="#3b82f6" rx="2"/>
-  <rect x="360" y="1327" width="12" height="15" fill="#10b981" rx="2"/>
-  <rect x="372" y="1327" width="12" height="15" fill="#8b5cf6" rx="2"/>
-  <rect x="384" y="1327" width="48" height="15" fill="#f59e0b" rx="2"/>
-  <rect x="432" y="1327" width="30" height="15" fill="#ec4899" rx="2"/>
-  <rect x="462" y="1327" width="18" height="15" fill="#06b6d4" rx="2"/>
-  <text x="490" y="1339" fill="#ef4444" font-size="13" font-weight="700">40</text>
-  <text x="520" y="1339" fill="#94a3b8" font-size="11.5">$4.99-$19.9 · 24h窗口三改/避坑</text>
+  <rect x="240" y="1327" width="126" height="15" fill="#3b82f6" rx="2"/>
+  <rect x="366" y="1327" width="48" height="15" fill="#10b981" rx="2"/>
+  <rect x="414" y="1327" width="12" height="15" fill="#8b5cf6" rx="2"/>
+  <rect x="426" y="1327" width="48" height="15" fill="#f59e0b" rx="2"/>
+  <rect x="474" y="1327" width="36" height="15" fill="#ec4899" rx="2"/>
+  <rect x="510" y="1327" width="18" height="15" fill="#06b6d4" rx="2"/>
+  <text x="538" y="1339" fill="#ef4444" font-size="13" font-weight="700">48</text>
+  <text x="568" y="1339" fill="#94a3b8" font-size="11.5">$4.99-$19.9 · 滑块透明但48h崩11h/避坑</text>
   <text x="28" y="1366" fill="#e2e8f0" font-size="12.5" font-weight="600">47. Charm Hyper</text>
   <rect x="240" y="1354" width="42" height="15" fill="#3b82f6" rx="2"/>
   <rect x="282" y="1354" width="42" height="15" fill="#10b981" rx="2"/>
@@ -450,5 +450,5 @@
   <rect x="420" y="1354" width="18" height="15" fill="#06b6d4" rx="2"/>
   <text x="448" y="1366" fill="#ef4444" font-size="13" font-weight="700">33</text>
   <text x="478" y="1366" fill="#94a3b8" font-size="11.5">$10/周 · 缩水7×</text>
-  <text x="28" y="1429" fill="#64748b" font-size="11">注：ClinePass（已停售）仅留历史分；Chutes.ai 移出计分条；OpenKodo 40；2026-12-24 按 v1.1 细则复评 7 家（维持 OpenCode Go 89·S 级）。</text>
+  <text x="28" y="1429" fill="#64748b" font-size="11">注：ClinePass（已停售）仅留历史分；Chutes.ai 移出计分条；OpenKodo 48（12/24重评）；2026-12-24 按 v1.1 细则复评 7 家（维持 OpenCode Go 89·S 级）。</text>
 </svg>

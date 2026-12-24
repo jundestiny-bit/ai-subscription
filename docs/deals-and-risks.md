@@ -12,7 +12,7 @@
 > [!IMPORTANT]
 > **12 月窗口与风控速报（截至 2026-12-22）**
 > - **[ClinePass 已停售](./coding-plans.md#clinepass-archive)**：现有订阅和积分至 `2027-01-15`，请提前切换模型提供商或按需申请退款。
-> - ⚠️ **避坑与计费提示**：`OpenCode Go (89·S)` 领跑、`Vercel Token Pass (85·A)`、`OpenDesign (82)`、`Atlas (80) = CheapestInference (80)`、`CodingPass (75·B 级，12/23 统一首月/续费价)`；**CommandCode (`71`)** `Crux Alpha` 复活翻倍 `1,000/d` 至 `01/05` 且 Terms 只保 `1:1`/不结转；**TRAE Intl (`58`) / FreeMilk (`55`) / FreeBuff (`54`) / DeepAI (`50`) / OpenKodo (`40`·24h三改) / Charm Hyper (`33`)** 入避坑；`GPT-6.3 Astra` 在 **Copilot** 按原厂标价计费、在 **Grok Build** 扣 `Other Models` 预付点数池。
+> - ⚠️ **避坑与计费提示**：`OpenCode Go (89·S)` 领跑、`Vercel Token Pass (85·A)`、`OpenDesign (82)`、`Atlas (80) = CheapestInference (80)`、`CodingPass (75·B 级，12/23 统一首月/续费价)`；**CommandCode (`71`)** `Crux Alpha` 复活翻倍 `1,000/d` 至 `01/05` 且 Terms 只保 `1:1`/不结转；**TRAE Intl (`58`) / FreeMilk (`55`) / FreeBuff (`54`) / DeepAI (`50`) / OpenKodo (`48`·48h崩11h/TTFT 9.7s) / Charm Hyper (`33`)** 入避坑；`GPT-6.3 Astra` 在 **Copilot** 按原厂标价计费、在 **Grok Build** 扣 `Other Models` 预付点数池。
 > - 🧰 **客户端更新**：**OpenCode v2.6.6（12/20）** 更新桌面会话侧栏、模型目录与终端/SDK；官方未宣布 Go 价格、额度或重置变化，不把客户端发布当作订阅扩容证据。
 > - 🟢 **即将到期或生效（北京）**：**`12/30 00:00` 腾讯云 `hy3` 下线（个人自动切 `hy4-flash`）** · `12/31` 千帆 `Mini ¥4.9`、腾讯云托管 `1214` 3 折（12:00）、Perch AI `2×` 与 TeleAI `¥9.9/¥19.9` 截止 · **`2027-01-01 00:00` 百炼国际版新客 `$3/$5`** · `2027-01-03` Vercel `$10` 节日组合截止 · `2027-01-05 08:00` CommandCode `crux` 限免 · **`2027-01-14` 千帆新客 5 折** · **`2027-01-31` 智谱 `5.3-Flash` 5 折**。
 > - **已结束（北京）**：`12/18` CodingPass 早鸟结束 · `12/21` 千帆双十二与方舟 M4 8 折 · `12/22 12:59` Perch AI 无限 `1214` · **`12/24 00:00` 腾讯 QClaw 停服**（迁移 `WorkBuddy` 至 `2027-03-24`）。
