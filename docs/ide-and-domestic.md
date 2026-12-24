@@ -45,7 +45,7 @@
 
 > [!NOTE]
 > **为什么国内与海外拆分为双轨独立评判体系？**
-> 海外 `45+3` 家涵盖 `$8–$30/月` 有效美元杠杆、ZDR 隐私、缓存计费与团队席位；国内大厂、运营商云与独立模型厂已全面转向 **Token Plan（积分 / Credits / Credit 月池）+ 多模型聚合路由 + 峰谷时段倍率 + 缓存折扣差异 + 自研 IDE 生态协同（WorkBuddy / CodeBuddy / Qoder / CodeArts / Trae / Comate）**，直接塞入海外榜单会失真。
+> 海外 `46+3` 家涵盖 `$8–$30/月` 有效美元杠杆、ZDR 隐私、缓存计费与团队席位；国内大厂、运营商云与独立模型厂已全面转向 **Token Plan（积分 / Credits / Credit 月池）+ 多模型聚合路由 + 峰谷时段倍率 + 缓存折扣差异 + 自研 IDE 生态协同（WorkBuddy / CodeBuddy / Qoder / CodeArts / Trae / Comate）**，直接塞入海外榜单会失真。
 
 ![国内 23 家 Coding Plan 独立 6 维评分对比](../assets/domestic-coding-plan-scores.svg)
 
@@ -64,7 +64,7 @@
 | **4** | **字节·方舟 Agent Plan** | **A** | **82** | 20 | 18 | 16 | 13 | 8 | 7 | 独立于方舟 Coding Plan：4 档 AFP 订阅 **`¥40–¥1,000/月`**（首月 `Small ¥9.9 / Medium ¥49.9`），覆盖 `DS V4.1 Flash 1214 / MiniMax M4 / GLM-5.4 / Kimi K3.1 Pro` 等 15 款；**`12/23–01/05` 新增 `kimi-k3.2-flash` 系数 `0.75`**、`glm-5.4` 8 折延至 `2027-01-31`（`M4` 8 折已于 `12/21` 结束） |
 | **5** | **[华为云码道 CodeArts](https://codearts.huaweicloud.com/pricing.html)** | **A** | **82** | 20 | 17 | 15 | 12 | 9 | 9 | **体验版 `¥0/月`**（日赠 `50` 积分 = `1,500/月`）· 轻享 `¥39`（800+日50）· 畅享 `¥98`（2K+日100）· **优享 `¥198`**（4K+日100，**旗舰不限次+25 并发**）· 尊享 `¥898`；日赠积分当日有效不结转；配 **CodeArts 代码智能体（鸿蒙/AgentTeam）** |
 | **6** | **腾讯云 Token Plan** | **B+** | **79** | 19 | 17 | 15 | 10 | 8 | 10 | [个人版套餐](https://cloud.tencent.com/document/product/1823/130060/)：通用版 `¥39/99/299/599`（`780/1,980/5,980/11,980` 积分/订阅月），Hy 版 `¥28/78/238/468`（`560/1,560/4,760/9,360` 积分/订阅月）；**限 1 个套餐 Key**；Buddy IDE / 工作台配套加分不等于与 TokenHub 积分互通 |
-| **7** | **阶跃星辰 Step Plan** | **B+** | **79** | 21 | 17 | 16 | 12 | 7 | 6 | `1元 = 1M Credit` 月池：`Plus ¥99 (1,600M)` · **`Pro ¥199`（当前售罄）** · `Max ¥399 (20,000M)`；三档新增 **`DeepSeek V4.1 Flash`**（版本未注）；原 `Mini` 与 `¥699` 停新购；`step-5-preview`/`Router V1` 已下线 |
+| **7** | **阶跃星辰 Step Plan** | **B+** | **79** | 21 | 17 | 16 | 12 | 7 | 6 | `1元 = 1M Credit` 月池：`Plus ¥99 (1,600M)` · **`Pro ¥199`（公开页可点订阅/结算库存待核）** · `Max ¥399 (20,000M)`；三档新增 **`DeepSeek V4.1 Flash`**（**`10%` 月额度上限**，高峰 `2×`）；原 `Mini` 与 `¥699` 停新购 |
 | **8** | **[国家超算互联网 Token Plan](https://www.scnet.cn)** | **B+** | **79** | 19 | 17 | 15 | 14 | 9 | 5 | 4 档月池（原价 `¥50 / ¥185 / ¥440 / ¥1,274`，活动特惠 **`¥30 / ¥110 / ¥265 / ¥764/月`**，`60K–1,800K Credits`）；覆盖 GLM / MiniMax / DS / Kimi 等 19 款国产模型，**OpenAI+Anthropic 双协议**，旗舰送 OpenClaw 云端实例 |
 | **9** | **Kimi Code（Coding Plan）** | **B+** | **78** | 18 | 17 | 17 | 12 | 7 | 7 | `Go ¥49`（**不含 Kimi Code**）· **`Plus ¥99`**（年 `¥948`，国际 `~$19`）· `Pro ¥199` · `Max ¥699` · `Ultra ¥1,399`（`28×` Agent、4 并发）；取消周限改 `5h + 共享月池`；配原生 Kimi Code 工具 |
 | **10** | **MiniMax M Plan** | **B+** | **78** | 19 | 18 | 15 | 12 | 7 | 7 | [海外四档 M Plan](https://platform.minimax.io/docs/m-plan/intro) `Go $22`–`Scale $200`：M4 / DeepSeek V4.1 Flash 仅计周额度；Scale 全模型无 `5h` 限；国内 `Go ¥49 / Explore ¥119`（`Build / Scale` 人民币 `🔍 待核`）；配 `MiniMax Code` 多端 |
