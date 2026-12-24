@@ -1,11 +1,13 @@
 # 📊 主流 Coding Plan 全量模型价目与额度对照表
 
-![Snapshot](https://img.shields.io/badge/数据复核-2026--12--23-blue?style=flat-square)
+![Snapshot](https://img.shields.io/badge/数据复核-2026--12--24-blue?style=flat-square)
 ![Coverage](https://img.shields.io/badge/对照平台-6%20大主流-10b981?style=flat-square)
 
-> **快速跳转**：[↩ 返回首页](../README.md) · [💎 套餐详表](./coding-plans.md) · [🔥 热门模型横向对照](#-热门模型跨-6-家平台横向对照表) · [🔍 DS 4.1 Flash 版本矩阵](#-deepseek-v41-flash-版本快照1017-vs-1214与部署精度专项对照2026-12-16) · [1. OpenCode Go (31款)](#1-opencode-go31-款实采目录全量额度矩阵) · [2. CodingPass (33款)](#2-codingpass33-款全量额度与-5h-上限表) · [3. Atlas Cloud (17款)](#3-atlas-cloud17-款纯开源全量-token-倍率表) · [4. OpenDesign (15款 + 旗舰快照)](#4-opendesign15-款-coding--旗舰快照分档额度表) · [5. OpenKodo (46款 · ⚠️ 42)](../openkodo-models.md) · [6. Ollama Cloud (26款)](#6-ollama-cloud26-款云端模型全量单价表含-off-peak-半价)
+> **快速跳转**：[↩ 返回首页](../README.md) · [💎 套餐详表](./coding-plans.md) · [🔥 热门模型横向对照](#-热门模型跨-6-家平台横向对照表) · [🔍 DS 4.1 Flash 版本矩阵](#-deepseek-v41-flash-版本快照1017-vs-1214与部署精度专项对照2026-12-16) · [1. OpenCode Go (34款)](#opencode-go-current) · [2. CodingPass (33款)](#2-codingpass33-款全量额度与-5h-上限表) · [3. Atlas Cloud (17款)](#3-atlas-cloud17-款纯开源全量-token-倍率表) · [4. OpenDesign (15款 + 旗舰快照)](#4-opendesign15-款-coding--旗舰快照分档额度表) · [5. OpenKodo (46款 · ⚠️ 42)](../openkodo-models.md) · [6. Ollama Cloud (26款)](#6-ollama-cloud26-款云端模型全量单价表含-off-peak-半价)
 
 > [!NOTE]
+> **12/24 定向复核**：下方 OpenCode Go 表以当天的 34 款现行套餐模型为准；CodingPass 的 Sonnet 5.6 对照价卡与日志，未验证账号授权。
+>
 > **12/23 定向复核**：补 OpenDesign Router Eco 1214 独立 API 模型卡，订阅额度和其他平台表格保留各段采集日期；12/22 CodingPass 矩阵按当时目录与额度表更新。
 >
 > 本页于 **2026-12-16** 定向复核 `1214` 版本与订阅权益，其余表格保留采集日期。OpenKodo [公开接口](../openkodo-models.md)从 `12/15` 的 `47` 款经 `46` 款实时降至 **`45` 款**（移除 `FlashX` 与 `Muse Ember 1.1`），不与前一日[公开目录](https://openkodo.ai/models)的 `39` 款混算。
@@ -85,49 +87,55 @@
 
 <a id="1-opencode-go30-款实采目录全量额度矩阵"></a>
 
-## 1. OpenCode Go（31 款实采目录）全量额度矩阵
+<a id="1-opencode-go31-款实采目录全量额度矩阵"></a>
+<a id="opencode-go-current"></a>
 
-> 数据源：[OpenCode Go 官网套餐表](https://opencode.ai/console/go)（2026-12-16 英文页复核，以套餐表而非 `/models` 端点返回条目为准）。Go `$10/月`、Go Plus `$40/月`；同档模型扣共享用量，表中美元数是仅用该模型时的等效上限，不是每款独立余额或统一 `$60` 月池。**5h = 月 20%，周 = 月 50%**；5h 请求数为估算；免费模型的 `∞` 不代表不限速，另有每日请求、客户端及模型限制。
+## 1. OpenCode Go（34 款实采目录）全量额度矩阵
+
+> 数据源：[OpenCode Go 官网套餐表](https://opencode.ai/console/go)（2026-12-24 英文页复核，以套餐表而非 `/models` 端点返回条目为准）。Go `$10/月`、Go Plus `$40/月`；同档模型扣共享用量，表中美元数是仅用该模型时的等效上限，不是每款独立余额或统一 `$60` 月池。**5h = 月 20%，周 = 月 50%**；5h 请求数为估算；免费模型的 `∞` 不代表不限速，另有每日请求、客户端及模型限制。
 
 | # | 模型 | Go 5h 估算请求 | Go Plus 5h 估算请求 | Go 月上限 | Go Plus 月上限 | 备注 |
 | :---: | :--- | ---: | ---: | ---: | ---: | :--- |
 | 1 | `Kimi K3` | 98 | 392 | $15 | $60 | — |
-| 2 | `Kimi K3.1 Pro` | 588 | 1,180 | $60 | $120 | 12/05 月额度由 $15/$60 上调 |
-| 3 | `GLM-5.4` | 198 | 792 | $15 | $60 | 🆕 New |
-| 4 | `Qwen3.8 Max` | 162 | 647 | $15 | $60 | — |
-| 5 | `Grok 4.7` | 169 | 676 | $15 | $60 | — |
-| 6 | `Step 5` | 1,700 | 5,110 | $60 | $180 | 限时，至 `12/22 00:00`（北京）；活动后未公布 |
-| 7 | `Qwen4 Max` | 463 | 1,850 | $15 | $60 | — |
-| 8 | `Gemini 4 Argon` | 142 | 566 | $15 | $60 | 12/03 上限由 $30/$120 下调 |
-| 9 | `DeepSeek V4 Pro` | 1,040 | 4,180 | $15 | $60 | — |
-| 10 | `GPT-5.6 Luna` | 2,050 | 8,200 | $15 | $60 | — |
-| 11 | `GLM-5.3` | 2,640 | 5,280 | **$200** | **$400** | 高额度主力 |
-| 12 | `Hy4` | 2,710 | 10,800 | $60 | $240 | — |
-| 13 | `MiniMax-M3` | 3,210 | 9,620 | $60 | $180 | — |
-| 14 | `MiMo-V2.6-Pro` | 3,260 | 13,000 | $15 | $60 | — |
-| 15 | `Claude Haiku 5.5` | 3,850 | 15,400 | $15 | $60 | — |
-| 16 | `MiniMax M3.1 Flash` | 3,880 | 15,500 | $20 | $80 | — |
-| 17 | `GPT-6 Luna` | 4,230 | 16,900 | $15 | $60 | — |
-| 18 | `Qwen3.7 Plus` | 4,310 | 12,900 | $60 | $180 | — |
-| 19 | `Qwen3.8 Flash` | 5,400 | 16,200 | $30 | $90 | — |
-| 20 | `GLM-5.3-Flash` | 6,320 | 18,900 | $60 | $180 | — |
-| 21 | `LongCat-2.5` | 11,400 | 45,700 | $60 | $240 | — |
-| 22 | `MiMo-V2.6-Flash` | 30,100 | 60,200 | $60 | $120 | — |
-| 23 | `DeepSeek V4.1 Flash 1214` | 43,300 | 86,700 | $100 | $200 | 🆕 已切 `1214`（12/15 中文页实证） |
-| 24 | `MiniMax M4` | 790 | 3,160 | $15 | $60 | 🆕 New |
-| 25 | `Muse Spark 1.2` | 45,300 | 90,600 | $60 | $120 | Contributor · 限区 |
-| 26 | `Muse Spark 1.3` | 45,300 | 90,600 | $60 | $120 | Contributor · 限区 |
-| 27 | `Hy4 flash` | 60,700 | 121,000 | $100 | $200 | New（当前表内已转付费） |
-| 28 | `Beam` | ∞ | ∞ | ∞ | ∞ | Contributor New · 限区 · 限时 |
-| 29 | `Iceman` | ∞ | ∞ | ∞ | ∞ | **Free** · Contributor · 限时 |
-| 30 | `SubQ Savant 1.4 Free` | ∞ | ∞ | ∞ | ∞ | 限区、限时；独立日上限；不训练但上游可为滥用审查留存，非 ZDR |
-| 31 | `Muse Ember 1.1 Free` | ∞ | ∞ | ∞ | ∞ | 限区、限时；独立日上限；不训练，留存 30 天 |
+| 2 | `GLM-5.3 Fast` | 105 | 418 | $20 | $80 | — |
+| 3 | `Kimi K3.1 Pro Fast` | 117 | 468 | $20 | $80 | — |
+| 4 | `Gemini 4 Argon` | 142 | 566 | $15 | $60 | — |
+| 5 | `Qwen3.8 Max` | 162 | 647 | $15 | $60 | — |
+| 6 | `Grok 4.7` | 169 | 676 | $15 | $60 | 限区 |
+| 7 | `GLM-5.4` | 198 | 792 | $15 | $60 | — |
+| 8 | `Step 5` | 426 | 1,700 | $15 | $60 | — |
+| 9 | `Qwen4 Max` | 463 | 1,850 | $15 | $60 | — |
+| 10 | `Kimi K3.1 Pro` | 588 | 1,180 | $60 | $120 | — |
+| 11 | `MiniMax M4` | 790 | 3,160 | $15 | $60 | — |
+| 12 | `DeepSeek V4 Pro` | 1,040 | 4,180 | $15 | $60 | — |
+| 13 | `GPT-5.6 Luna` | 2,050 | 8,200 | $15 | $60 | — |
+| 14 | `GLM-5.3` | 2,640 | 5,280 | $200 | $400 | — |
+| 15 | `Kimi K3.2 Flash` | 2,650 | 10,600 | $15 | $60 | — |
+| 16 | `Hy4` | 2,710 | 10,800 | $60 | $240 | — |
+| 17 | `MiniMax-M3` | 3,210 | 9,620 | $60 | $180 | — |
+| 18 | `MiMo-V2.6-Pro` | 3,260 | 13,000 | $15 | $60 | — |
+| 19 | `Claude Haiku 5.5` | 3,850 | 15,400 | $15 | $60 | — |
+| 20 | `MiniMax M3.1 Flash` | 3,880 | 15,500 | $20 | $80 | — |
+| 21 | `GPT-6 Luna` | 4,230 | 16,900 | $15 | $60 | — |
+| 22 | `DeepSeek V4.1 Flash 1214 Fast` | 4,300 | 17,200 | $20 | $80 | — |
+| 23 | `Qwen3.7 Plus` | 4,310 | 12,900 | $60 | $180 | — |
+| 24 | `Qwen3.8 Flash` | 5,400 | 16,200 | $30 | $90 | — |
+| 25 | `GLM-5.3-Flash` | 6,320 | 18,900 | $60 | $180 | — |
+| 26 | `SubQ Savant 1.4` | 7,020 | 28,100 | $30 | $120 | 限区；[不训练，留存 30 天；安全审查可更久](https://opencode.ai/docs/console/go/#privacy) |
+| 27 | `SubQ Savant 1.5` | 7,020 | 28,100 | $30 | $120 | 限区；[不训练，留存 30 天；安全审查可更久](https://opencode.ai/docs/console/go/#privacy) |
+| 28 | `LongCat-2.5` | 11,400 | 45,700 | $60 | $240 | — |
+| 29 | `MiMo-V2.6-Flash` | 30,100 | 60,200 | $60 | $120 | — |
+| 30 | `Muse Ember 1.1` | 41,200 | 165,000 | $60 | $240 | 限区 |
+| 31 | `DeepSeek V4.1 Flash 1214` | 43,300 | 86,700 | $100 | $200 | — |
+| 32 | `Hy4 flash` | 60,700 | 121,000 | $100 | $200 | — |
+| 33 | `Beam Contributor` | ∞ | ∞ | ∞ | ∞ | 限区；限时 |
+| 34 | `Iceman Contributor Free` | ∞ | ∞ | ∞ | ∞ | 限时 |
 
-> **12/24 实时 API 差异**：[Go 接口](https://opencode.ai/inference/go/v1/models)现共 **`42` 条**。相对上表（`12/16` 静态快照）的主要变化：① **`step-5`**（`featured: true`、`zdr: true`）确认为 **`Go $15 / Plus $60 / Teams $20`**（部分中文页/旧缓存截图仍显 `$60`）；② 新增 **`kimi-k3.2-flash`**（`featured: true`、`zdr: true`）`Go $15 / Plus $60 / Teams $20`；③ 新增 **`subq-savant-1.5`**（`featured: true`）与降为 `featured: false` 的 **`subq-savant-1.4`**，接口均标 `Go $30 / Plus $120 / Teams $35`（`limited_regions: true`、`training: false`、`zdr: false`）；④ 新增 `featured: false` 的 **`glm-5.3-fast`** 与 **`kimi-k3.1-pro-fast`**，均为 `Go $20 / Plus $80 / Teams $25`（`zdr: true`）。
+> **12/24 实时 API 差异**：[Go 接口](https://opencode.ai/inference/go/v1/models)现共 **`42` 条**。接口还含非聊天等条目，不能把 42 当作套餐表的模型数。相对 `12/16` 历史快照的主要变化：① **`step-5`**（`featured: true`、`zdr: true`）确认为 **`Go $15 / Plus $60 / Teams $20`**（部分中文页/旧缓存截图仍显 `$60`）；② 新增 **`kimi-k3.2-flash`**（`featured: true`、`zdr: true`）`Go $15 / Plus $60 / Teams $20`；③ 新增 **`subq-savant-1.5`**（`featured: true`）与降为 `featured: false` 的 **`subq-savant-1.4`**，接口均标 `Go $30 / Plus $120 / Teams $35`（`limited_regions: true`、`training: false`、`zdr: false`）；④ 新增 `featured: false` 的 **`glm-5.3-fast`** 与 **`kimi-k3.1-pro-fast`**，均为 `Go $20 / Plus $80 / Teams $25`（`zdr: true`）。
 >
 > **12/16 目录差异**：[Go 接口](https://opencode.ai/inference/go/v1/models)共 `38` 条，其中 `32` 条为聊天模型。与套餐表相比，额外的 `deepseek-v4.1-flash-fast` 标 `featured: false`。标准 / Fast 同为 `1214`，单用月等效（Go / Plus / Teams 每人）分别为 `$100 / $200 / $105` 和 `$20 / $80 / $25`。[共享比例与窗口](./coding-plans.md#22-opencode-console-goopencodeai最透明的额度矩阵-45)不能相加，未验证账号实扣。
 >
-> [Console 免费目录](https://opencode.ai/docs/console/models/#free-models)另列 `hy4-flash-free` 与 [Flash 1214 Free](https://raw.githubusercontent.com/anomalyco/models.dev/dev/providers/opencode/models/deepseek-v4.1-flash-free.toml)（200K 上下文 / 32K 输出）；两者均标供应商零留存、不训练，与第 27、23 行付费版不同。[免费聊天只支持 OpenCode](https://opencode.ai/docs/console/api/inference/#authentication)，不另计入上表。
+> [Console 免费目录](https://opencode.ai/docs/console/models/#free-models)另列 `hy4-flash-free` 与 [Flash 1214 Free](https://raw.githubusercontent.com/anomalyco/models.dev/dev/providers/opencode/models/deepseek-v4.1-flash-free.toml)（200K 上下文 / 32K 输出）；两者均标供应商零留存、不训练，与表内同名付费 Go 路由不同。[免费聊天只支持 OpenCode](https://opencode.ai/docs/console/api/inference/#authentication)，不另计入上表。
 ---
 
 <a id="2-codingpass28-款全量额度与-5h-上限表"></a>
@@ -166,7 +174,7 @@
 | 26 | `GLM-5.4` | `glm-5.4` | 开源 | `$24`（`$4`） | `$75`（`$12.50`） | `$180`（`$30`） |
 | 27 | `MiniMax-M4` | `minimax-m4` | 开源 | `$24`（`$4`） | `$75`（`$12.50`） | `$180`（`$30`） |
 | 28 | `Qwen4 Max` | `qwen4-max` | 开源 | `$24`（`$4`） | `$75`（`$12.50`） | `$180`（`$30`） |
-| 29 | `Claude Sonnet 5.6` | `claude-sonnet-5-6` | 旗舰 | `$60`（`$10`） | `$200`（`$33.33`） | `$500`（`$83.33`） |
+| 29 | `Claude Sonnet 5.6` | `claude-sonnet-5-6` | 旗舰 | `$60`（`$10`；价卡列 Go，[日志](https://codingpass.ai/changelog)仅列 Plus 起） | `$200`（`$33.33`） | `$500`（`$83.33`） |
 | 30 | `Claude Opus 5.6` | `claude-opus-5-6` | 旗舰 | — | `$200`（`$33.33`） | `$500`（`$83.33`） |
 | 31 | `Gemini Helium` | `gemini-helium` | 前沿 | — | `$200`（`$33.33`） | `$500`（`$83.33`） |
 | 32 | `Hy4 flash` | `hy4-flash` | 开源 | `$40`（`$6.66`） | `$125`（`$20.83`） | `$300`（`$50`） |
