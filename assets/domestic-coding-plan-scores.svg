@@ -3,11 +3,11 @@
   <rect width="1280" height="815" rx="14" fill="url(#bgGrad)"/>
   <rect x="1" y="1" width="1278" height="813" rx="13" fill="none" stroke="#334155" stroke-width="1.5"/>
   <text x="28" y="36" fill="#f8fafc" font-size="19" font-weight="700">国内 23 家 Coding Plan / Token Plan 独立六维评分看板（2026-12-24 · v1.1校准）</text>
-  <text x="28" y="57" fill="#94a3b8" font-size="12">总分 100 = 续费杠杆(25) + 模型代际(20) + 限流透明(20) + 工具兼容(15) + 条款合规(10) + 生态/IDE配套(10) · 12/24 v1.1 重评：联通63 / 华为MaaS 61 / 京东云55</text>
+  <text x="28" y="57" fill="#94a3b8" font-size="12">总分 100 = 续费杠杆(25) + 模型代际(20) + 限流/缓存透明(20) + 工具兼容(15) + 条款合规(10) + 生态/IDE配套(10) · 12/24 v1.1 复评6家（天翼70/摩尔67/讯飞67/联通63/华为MaaS 61/京东55）</text>
   <g transform="translate(28, 72)" font-size="11.5" fill="#cbd5e1">
     <rect x="0" y="0" width="11" height="11" rx="2" fill="#3b82f6"/><text x="16" y="10">续费杠杆 (25)</text>
     <rect x="115" y="0" width="11" height="11" rx="2" fill="#10b981"/><text x="131" y="10">模型代际 (20)</text>
-    <rect x="230" y="0" width="11" height="11" rx="2" fill="#f59e0b"/><text x="246" y="10">限流透明 (20)</text>
+    <rect x="230" y="0" width="11" height="11" rx="2" fill="#f59e0b"/><text x="246" y="10">限流/缓存 (20)</text>
     <rect x="345" y="0" width="11" height="11" rx="2" fill="#8b5cf6"/><text x="361" y="10">工具兼容 (15)</text>
     <rect x="460" y="0" width="11" height="11" rx="2" fill="#06b6d4"/><text x="476" y="10">条款合规 (10)</text>
     <rect x="575" y="0" width="11" height="11" rx="2" fill="#ec4899"/><text x="591" y="10">生态/IDE配套 (10)</text>

@@ -26,7 +26,7 @@
 
 - **[Vercel：单买还是节日组合？](./docs/deals-and-risks.md#vercel-token-pass-budget)** 只用 DeepSeek 1214，Hobby 可单买 `$5/月`：完整账期单模型等效 `$50`，每个固定 5 小时窗口最多等效 `$10`。节日组合含 Pro，首月 `$10`，两项都续订则次月起 `$25/月`，不是加赠一份模型额度。
 - **[12/18 权益复核](./changelog.md#2026-12-18-复核)**：Mistral Vibe 付费用户可试用 Mistral 5 Flash 和 Nano；个人 Google AI Pro / Ultra 可在浏览器启动 Antigravity 云端任务。未据此调高套餐评分。
-- **近期调分与新发现**：新收录 [OMP Pass (`71·3.6★`)](./docs/coding-plans.md#七海外-ide--agent--多模型扩展订阅30-家并入轨道一)；微调 `CommandCode (71)` / `Plugsky (68)` / `OpenKodo (40)`；[中国电信 TeleAI](https://www.teleai.com.cn/) 推 `Xing4.1-Preview` 限时包（`¥9.9/3亿 · ¥19.9/9.9亿`，`12/16–12/31`）；`CodingPass` `12/18` 早鸟提前结束（当时 Go 续费为 `$20`；现为 `$15`）。
+- **近期调分与新发现**：新收录 [OMP Pass (`71·3.6★`)](./docs/coding-plans.md#七海外-ide--agent--多模型扩展订阅30-家并入轨道一)；微调 `CommandCode (71)` / `Plugsky (68→65)` / `OpenKodo (40)`；[中国电信 TeleAI](https://www.teleai.com.cn/) 推 `Xing4.1-Preview` 限时包（`¥9.9/3亿 · ¥19.9/9.9亿`，`12/16–12/31`）；`CodingPass` `12/18` 早鸟提前结束（当时 Go 续费为 `$20`；现为 `$15`）。
 - **🧰 OpenCode v2.6.6（12/20）**：官方更新桌面会话侧栏、模型目录与终端/SDK；发布说明未宣布 Go 套餐扩容或重置变化，客户端版本与订阅权益分开核对。
 - **🧬 DS V4.1 Flash（`1017` vs `1214`）**：OpenCode Go 标准版与 Fast 均指向 `1214`，单用月等效分别为 **`$100` / `$20`**，共用额度。MiniMax 已公告自部署，CommandCode 标准模型卡已列 `1214`，不外推至 Ultrafast。详见 [版本矩阵](./docs/models-matrix.md#-deepseek-v41-flash-版本快照1017-vs-1214与部署精度专项对照2026-12-16)。
 
@@ -246,7 +246,7 @@ flowchart LR
 
     CN_Agent -->|"M4+H3全模态 + DS Flash真倍率 + Scale无5h限"| MM["🥉 MiniMax M Plan · 78 (海外$22起/国内¥49起)"]
     CN_Agent -->|"Credit 月池(1元=1M) + Step 5 / 取消周限"| STEPKIMI["🥉 阶跃 Step(79) · Kimi Code(78·Go不含)"]
-    CN_Agent -->|"200席位缓存区分 / 周刷新 / 国产GPU 3×"| ENT["🥉 PPIO(76) · 七牛(74) · 摩尔线程(70·¥120/季)"]
+    CN_Agent -->|"200席位缓存区分 / 周刷新 / 国产GPU 3×"| ENT["🥉 PPIO(76) · 七牛(74) · 摩尔线程(67·¥120/季)"]
 
     classDef entry fill:#10b981,stroke:#059669,color:#ffffff,stroke-width:2px,rx:12,ry:12;
     classDef gate fill:#f8fafc,stroke:#64748b,color:#0f172a,stroke-width:1.5px;
