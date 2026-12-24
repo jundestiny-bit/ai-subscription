@@ -123,6 +123,8 @@
 | 30 | `SubQ Savant 1.4 Free` | ∞ | ∞ | ∞ | ∞ | 限区、限时；独立日上限；不训练但上游可为滥用审查留存，非 ZDR |
 | 31 | `Muse Ember 1.1 Free` | ∞ | ∞ | ∞ | ∞ | 限区、限时；独立日上限；不训练，留存 30 天 |
 
+> **12/24 实时 API 差异**：[Go 接口](https://opencode.ai/inference/go/v1/models)现共 **`42` 条**。相对上表（`12/16` 静态快照）的主要变化：① **`step-5`**（`featured: true`、`zdr: true`）确认为 **`Go $15 / Plus $60 / Teams $20`**（部分中文页/旧缓存截图仍显 `$60`）；② 新增 **`kimi-k3.2-flash`**（`featured: true`、`zdr: true`）`Go $15 / Plus $60 / Teams $20`；③ 新增 **`subq-savant-1.5`**（`featured: true`）与降为 `featured: false` 的 **`subq-savant-1.4`**，接口均标 `Go $30 / Plus $120 / Teams $35`（`limited_regions: true`、`training: false`、`zdr: false`）；④ 新增 `featured: false` 的 **`glm-5.3-fast`** 与 **`kimi-k3.1-pro-fast`**，均为 `Go $20 / Plus $80 / Teams $25`（`zdr: true`）。
+>
 > **12/16 目录差异**：[Go 接口](https://opencode.ai/inference/go/v1/models)共 `38` 条，其中 `32` 条为聊天模型。与套餐表相比，额外的 `deepseek-v4.1-flash-fast` 标 `featured: false`。标准 / Fast 同为 `1214`，单用月等效（Go / Plus / Teams 每人）分别为 `$100 / $200 / $105` 和 `$20 / $80 / $25`。[共享比例与窗口](./coding-plans.md#22-opencode-console-goopencodeai最透明的额度矩阵-45)不能相加，未验证账号实扣。
 >
 > [Console 免费目录](https://opencode.ai/docs/console/models/#free-models)另列 `hy4-flash-free` 与 [Flash 1214 Free](https://raw.githubusercontent.com/anomalyco/models.dev/dev/providers/opencode/models/deepseek-v4.1-flash-free.toml)（200K 上下文 / 32K 输出）；两者均标供应商零留存、不训练，与第 27、23 行付费版不同。[免费聊天只支持 OpenCode](https://opencode.ai/docs/console/api/inference/#authentication)，不另计入上表。

@@ -92,6 +92,12 @@
 
 **官网复核 2026-12-23** ｜ [Go 套餐表](https://opencode.ai/console/go)（现列 **`33 models`**）：**新增 `Kimi K3.2 Flash` (`New`)**——`Go` **`2,650 次/5h · $15/月`** / `Go Plus` **`10,600 次/5h · $60/月`**（`SubQ Savant 1.4 Free` 亦限区限时回归）；**`Step 5` 限时提额已回调**——`Go` 由 `$60 → $15/月`（`1,700 → 426 次/5h`）、`Go Plus` 由 `$180 → $60/月`（`5,110 → 1,700 次/5h`）；`Kimi K3.1 Pro`（`$60/$120`）与 `GLM-5.3`（`$200/$400`）维持不变。同档模型扣同一个共享用量；美元数是仅使用对应模型的等效上限，5h 请求数为估算。[5h 窗口](https://opencode.ai/docs/console/go/#usage-limits)从首次使用额度起算，限月额度 20%；周上限为月额度 50%，每周一 08:00（北京）重置；触限可开启 Extra Usage 从余额继续使用（[Teams 默认开启](https://opencode.ai/console/go)）。付费 Go 客户端支持 OpenCode / Claude Code / Codex / Pi / Hermes。
 
+**API 复核 2026-12-24** ｜ [Go 模型接口](https://opencode.ai/inference/go/v1/models)共返回 **`42` 条**：
+- **`step-5`**（`featured: true`、`zdr: true`、`training: false`）：确认为 **`Go $15 / Go Plus $60 / Go Teams $20`**（若部分中文页/缓存截图仍显示 `$60 / 1,700 次`，以实时 API 与现行套餐为准）。
+- **`kimi-k3.2-flash`**（`featured: true`、`zdr: true`、`training: false`）：`Go $15 / Go Plus $60 / Go Teams $20`。
+- **`subq-savant-1.5`（新 `featured: true`）** 与 **`subq-savant-1.4`（降为 `featured: false`）**：两者在接口均标 **`Go $30 / Go Plus $120 / Go Teams $35`**（`limited_regions: true`、`training: false`、`zdr: false`）。
+- **Fast 扩展（`featured: false`）**：`glm-5.3-fast` 与 `kimi-k3.1-pro-fast` 均为 **`Go $20 / Go Plus $80 / Go Teams $25`**（`zdr: true`、`training: false`）。
+
 | 档位 | 月价 | 说明 |
 | :--- | ---: | :--- |
 | **Go** | $10 | 不设适用于所有模型的统一美元月上限；某模型若为 `$60/月` 等效，则为 `$12/5h`、`$30/周` |

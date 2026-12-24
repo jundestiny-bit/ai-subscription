@@ -11,6 +11,7 @@
 | 平台 / 模块 | 时间戳 / 来源 | 本轮真实变化 | 影响 |
 | :--- | :--- | :--- | :--- |
 | **新增收录 `Fireworks Nexus (66 / 3.3★)` + 智谱 `5.3-Flash` 5 折延期至 `2027-01-31` + QClaw 停服** | `2026-12-24 09:42` Gemini App + `ego-browser` 实查 [智谱概览](https://docs.bigmodel.cn/cn/coding-plan/overview) · [Fireworks Nexus](https://docs.fireworks.ai/nexus/plans) | ① **`Fireworks Nexus`（`66 / 3.3★`·C+ 级）**：美国大厂 `Fireworks AI` 独立编程路由订阅，`Pro $8/月` · `Team $10/席·月`（≤200 席），**全档 ZDR**，但 **`Pro/Team` 仅 `Nexus Auto` 路由（不可直选开源模型、旗舰需自备）且未披露美元原表**；按 6 维严评 **`20+11+10+6+9+10 = 66`**；② **`智谱 GLM`**：`GLM-5.3-Flash` 5 折正式由 `12/24` **延期至 `2027-01-31`**（系数 `1.15/0.28/4`，非高峰叠乘 `0.5×`）；③ **`腾讯 QClaw`**：今晨 `00:00` 按期停服（迁移/备份至 `2027-03-24`） | 海外在售扩至 **`44+3` 家**（§7 `31+1` 家），同步重绘 `assets/coding-plan-scores.svg`（`46` 行）及全仓文档 |
+| **OpenCode Go 实时 API 补核** | `2026-12-24` [Go 模型接口](https://opencode.ai/inference/go/v1/models)（`42` 条） | ① **`step-5`**（`featured: true`、`zdr: true`）确认为 `Go $15 / Plus $60 / Teams $20`（对比用户旧缓存截图仍显 `$60 / 1,700 次`）；② 新增 **`subq-savant-1.5`**（`featured: true`），与降为 `featured: false` 的 **`subq-savant-1.4`** 同为 `Go $30 / Plus $120 / Teams $35`（`limited_regions: true`、`zdr: false`、`training: false`）；③ 补录 **`glm-5.3-fast`** 与 **`kimi-k3.1-pro-fast`**（`featured: false`、`zdr: true`）`Go $20 / Plus $80 / Teams $25` | 同步更新 `docs/coding-plans.md` 与 `docs/models-matrix.md`（不改总分 `89`） |
 
 ---
 
