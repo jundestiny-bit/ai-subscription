@@ -1,6 +1,6 @@
 <div align="center">
 
-# 💎 第三方订阅制 Coding Plan 详表（43 家在售 + 避坑/停售归档）
+# 💎 第三方订阅制 Coding Plan 详表（44 家在售 + 避坑/停售归档）
 
 [![Last Reviewed](https://img.shields.io/badge/数据复核-2026--12--23-2563eb?style=for-the-badge)](../changelog.md#2026-12-23-复核)
 [![Scope](https://img.shields.io/badge/分类-高性价比主推%20vs%20避坑警示-ea580c?style=for-the-badge)](#三-避坑--缩水--低性价比警示专区)
@@ -18,13 +18,13 @@
 <details>
 <summary><b>🔎 展开查看：计量口径、OpenKodo 03:05Z 差异与评分说明</b></summary>
 
-- 本页「订阅制」指按月/年付费换取固定额度池（美元 / credits / 小时），区别于按 token 后付费。外部星级（\*）来自 [AIPlanHub](https://github.com/HsMirage/AIPlanHub)，综合得分按本库 [6 维度评分体系](../README.md#-轨道一海外-43-家在售-coding-plan-3-家停售--避坑) 独立评定。
+- 本页「订阅制」指按月/年付费换取固定额度池（美元 / credits / 小时），区别于按 token 后付费。外部星级（\*）来自 [AIPlanHub](https://github.com/HsMirage/AIPlanHub)，综合得分按本库 [6 维度评分体系](../README.md#-轨道一海外-44-家在售-coding-plan-3-家停售--避坑) 独立评定。
 - **OpenKodo 03:05Z 口径差异**：`ai_event` 于 `12/03 02:44Z/03:05Z` 读取接口为 `32` 款（14 chat + 18 video），官网 `/models` 为 `36` 行（官网多出 `glm-5.2` 与 3 款 `MiniMax`），仅记录差异不推断下线；`Max $99` 仅官网列出。
 - **OpenDesign Go 窗口**：站内与 API 共用额度，受 `5h` 与 `7d` 双窗口限制。`1214` 的[限时倍率与帮助页旧口径](#21-opendesignopen-designai设计-agent--编码混合-39)分开看。
 
 </details>
 
-![海外 43 家在售方案六维评分，ClinePass 仅展示历史分，Chutes.ai 已移出评分](../assets/coding-plan-scores.svg)
+![海外 44 家在售方案六维评分，ClinePass 仅展示历史分，Chutes.ai 已移出评分](../assets/coding-plan-scores.svg)
 
 ---
 
@@ -476,6 +476,7 @@
 
 ---
 
+<a id="七海外-ide--agent--多模型扩展订阅31-家并入轨道一"></a>
 <a id="七海外-ide--agent--多模型扩展订阅30-家并入轨道一"></a>
 <a id="七海外-ide--agent--多模型扩展订阅29-家并入轨道一"></a>
 <a id="七海外-ide--agent--多模型扩展订阅27-家并入轨道一"></a>
@@ -484,7 +485,7 @@
 <a id="七海外-ide--agent--多模型扩展订阅16-家并入轨道一"></a>
 <a id="七海外-ide--agent--多模型扩展订阅10-家并入轨道一--2026-12-13"></a>
 
-## 七、海外 IDE / Agent / 多模型扩展订阅（30 家在售 + 1 家停售归档）
+## 七、海外 IDE / Agent / 多模型扩展订阅（31 家在售 + 1 家停售归档）
 
 > 按海外 6 维体系评判（未核实字段均标注「待核」）。已排除：**GitHub Models**（2026-07-30 退役并入 Copilot/Foundry）、**Roo Code Ext**（2026-05-15 退役，Roomote `$49+`）、**Supermaven**（2025-11 退役）、**OpenHands Cloud / Cerebras Code / SiliconCloud / Traycer AI**（纯 PAYG 为主）、**Perplexity Pro/Max**（API 独立按量）、**Requesty / Portkey / Helicone / Glama**（网关附加费 + PAYG）、**Featherless**（`$25` Chat 严禁编码 Agent，Developer `$50+` 为纯按量）、**Awan LLM**（仅 Llama 3/3.1 8B–70B）、**Helmcode**（`€399/月` 起高客单企业向）、**Standard Thinking**（`standardthinking.ai` `$149/7天`·`$549/30天` 高客单团队向）、**Giotto.ai**（`49.90 CHF/月` 仅自研单 GPU 模型 `Giotto 1`）、**Vora Compute**（`voracompute.com` 检索有 `€9.90/月` Launch Offer + 内存 ZDR，但官网实测多次连接超时 `🔍 待核`）、**Yolo-Auto**（`yolo-auto.com/pricing` `$19–$99/月` 仅 `Qwen3.8-27B`，官网实查全档 `Purchases paused` 暂停新购）、**DeepSeek V4 Hub (`deepseekv4pro.com`)**（仿官方域名第三方套壳，主体/ZDR/倍率全空白警示）、**Lovable**（非开发者编程杠杆低）、**Blackbox AI**（额度口径不透明）、**Replit / Devin**（高客单云环境/ACU）。
 
@@ -520,6 +521,7 @@
 | **[Plugsky](https://plugsky.com/flat-rate-ai-api)** | **68 / 3.4★**<br/>*(C+ 级·高并发无计费)* | `Plugsky Inc.`（美国特拉华；[隐私页](https://plugsky.com/legal/privacy)：GDPR+禁训练，不卖数据；Free 故障切换路由除外） | Hobby `$8/月` / Starter `$20` / **Builder `$60/月`** / **Scale `$120/月`**（首月 7 折/年付 8 折）；⚠️ **`/pricing`（24/48 并发·1,500/5,000 RPM）与 `/flat-rate-ai-api`（10/16 并发·600/1,200 RPM）矛盾** | **实际引擎仅 `Nemotron Ultra 550B / Lightning 30B / MiniMax 428B / Mistral Large 1T`**（OpenAI 兼容，别名含 Legacy alias） | ✅ Builder/Scale 无月度 Token 上限+7 天退款；❌ **官网并发数据自相矛盾**（`12/18` 扣透明分），且无 DS V4.1/GLM/Claude/GPT |
 | **[OMP Pass](https://pass.omp.sh/)** | **71 / 3.6★**<br/>*(B- 级·`6×–10×`多旗舰)* | `Stencil Labs, Inc.`（美国特拉华，**[12/17 已被 `fal` 收购](https://dealroom.co/news/183124-fal-buys-stencil-labs-to-put-coding-agents-under-its-ai-video-tools/)，`omp` CLI 保持独立**；Stripe 收款；DeepSeek 自建宣称 ZDR，但[隐私 §3](https://stencil.so/legal/privacy)/[条款 §3.5](https://stencil.so/legal/terms) **默认允许用代码/输入训练模型，需手动 Opt-out**；含强制仲裁） | 3 个月付折 Core **`$9.89/月`**（`$29.67/3月`，含 `$60`）/ Pro **`$49.89/月`**（`$149.67/3月`，含 `$350`）/ Max **`$98.99/月`**（`$296.97/3月`，含 `$1,000` + `/fast` `/ultrafast`）；单月原价页内未明示 | **`Gemini 4 Neon` + `DeepSeek V4.1 Flash`（自建 `400+ tok/s`）+ `Opus 5.5` + `Astra 6.3`** + `Spotlight`（省 41% 工具 token）+ `Jev` + `Web Search`；**仅限 `omp` CLI（无外部 API）** | ✅ `6×–10.1×` 杠杆+四大旗舰全覆盖+Spotlight 减耗；❌ **无通用外部 API**（锁死 `omp` CLI）、**默认开启训练**、未列 5h/周具体限流窗 |
 | **[Vercel Token Pass](https://vercel.com/docs/ai-gateway/token-pass)** | **85 / 4.3★**<br/>*(A 级·`$5` `20×`+ZDR)* | `Vercel Inc.`（美国云大厂；**由 Token Pass 实际承接的请求默认 ZDR、不训练**，不等同 [Audited ZDR Strict](https://vercel.com/docs/ai-gateway/security-and-compliance/audited-zdr)；订阅有效且有余额时，覆盖模型免团队 ZDR 附加费；标准 Key 回退需另开团队 ZDR 才强制 ZDR） | **Hobby/Pro 团队均可用**（按队共享）：**Token Pass `$5/队·月`**（`GLM 5.3 $100` / `DS 1214·1017 $50` / `K3·K3.1·Ergo·GLM 5.3 Flash $25`，固定 `5h` 窗 `20%`）；**Plus `$20/队·月`**（全线翻倍 `$200/$100/$50`，**无 5h 窗**）；按账期清零。以上为单模型独用完整共享池的标价等效；[首期折算、1214 单窗与节日续费](./deals-and-risks.md#vercel-token-pass-budget) | `8` 个开放权重模型 ID（含默认别名）（`zai/glm-5.3`、`glm-5.3-flash`、`deepseek-v4.1-flash` `1214/1017`、`kimi-k3/k3.1-pro`、`amazon/ergo-1.0`）；Vercel AI Gateway 全协议 + OIDC + Scoped Key 硬封顶（`429/403`） | ✅ `$5` 超低门槛+`20×` 杠杆+Pass 实际承接时默认 ZDR+团队共享+Scoped Key 防反撸；❌ **仅覆盖 `8` 个模型 ID（无闭源旗舰/GLM-5.4/M4）**且当前**单上游 `Wafer`** |
+| **[Fireworks Nexus](https://docs.fireworks.ai/nexus/plans)** | **66 / 3.3★**<br/>*(C+ 级·ZDR 智能路由)* | `Fireworks AI`（美国推理大厂；**全档 `Zero Data Retention` (ZDR)**；账号与 `app.fireworks.ai` 独立） | **Pro `$8/月`**（1 席，滚动窗+月池，无公开美元原表）/ **Team `$10/席·月`**（≤200 席，单席更高）/ Enterprise（按量+SSO/SCIM） | 仅 **`Nexus Auto`** 智能路由（简单轮次走 Fireworks 开源，复杂轮次透传用户自带 Claude/ChatGPT）；直选开源模型限 Enterprise；兼容 Claude Code / Codex / OpenCode / Cursor / VS Code / Copilot / Pi | ✅ `$8` 大厂背书+全档 ZDR+多工具兼容；❌ **`Pro/Team` 不可直选开源模型**、无公开精确月度美元池、旗舰须用户自备 |
 
 <a id="clinepass-archive"></a>
 

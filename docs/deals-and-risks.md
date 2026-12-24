@@ -14,8 +14,8 @@
 > - **[ClinePass 已停售](./coding-plans.md#clinepass-archive)**：现有订阅和积分至 `2027-01-15`，请提前切换模型提供商或按需申请退款。
 > - ⚠️ **避坑与计费提示**：`OpenCode Go (89·S)` 领跑、`Vercel Token Pass (85·A)`、`OpenDesign (82)`、`Atlas (80) = CheapestInference (80)`、`CodingPass (75·B 级，12/23 统一首月/续费价)`；**CommandCode (`71`)** `Crux Alpha` 复活翻倍 `1,000/d` 至 `01/05` 且 Terms 只保 `1:1`/不结转；**TRAE Intl (`58`) / FreeMilk (`55`) / FreeBuff (`54`) / DeepAI (`50`) / OpenKodo (`40`·24h三改) / Charm Hyper (`33`)** 入避坑；`GPT-6.3 Astra` 在 **Copilot** 按原厂标价计费、在 **Grok Build** 扣 `Other Models` 预付点数池。
 > - 🧰 **客户端更新**：**OpenCode v2.6.6（12/20）** 更新桌面会话侧栏、模型目录与终端/SDK；官方未宣布 Go 价格、额度或重置变化，不把客户端发布当作订阅扩容证据。
-> - 🟢 **即将到期或生效（北京）**：**`12/23` CommandCode API 已强制 Session ID**（`crux-alpha:free` 复活 `1,000/d` 至 **`2027-01-05 08:00`**）· **`12/24 00:00` 腾讯 QClaw 正式停服**（迁移/备份至 `2027-03-24`）& 智谱 `5.3-Flash` 5 折到期 · **`12/30 00:00` 腾讯云 `hy3` 下线（个人自动切 `hy4-flash`）** · `12/31` 千帆 `Mini ¥4.9`、腾讯云托管 `1214` 3 折（12:00）、Perch AI `2×` 与 TeleAI `¥9.9/¥19.9` 截止 · `2027-01-03` Vercel `$10` 节日组合截止。
-> - **已结束（北京）**：`12/18` CodingPass 早鸟提前结束（现 Go 首月 `$10`、次月 `$15`）· `12/21` 百度千帆双十二与方舟 Agent Plan M4 8 折 · `12/22 08:00` CommandCode Crux 限免 · `12/22 12:59` Perch AI 无限 `1214`。
+> - 🟢 **即将到期或生效（北京）**：**`12/30 00:00` 腾讯云 `hy3` 下线（个人自动切 `hy4-flash`）** · `12/31` 千帆 `Mini ¥4.9`、腾讯云托管 `1214` 3 折（12:00）、Perch AI `2×` 与 TeleAI `¥9.9/¥19.9` 截止 · `2027-01-03` Vercel `$10` 节日组合截止 · `2027-01-05 08:00` CommandCode `crux` 限免 · **`2027-01-31` 智谱 `5.3-Flash` 5 折**。
+> - **已结束（北京）**：`12/18` CodingPass 早鸟结束 · `12/21` 千帆双十二与方舟 M4 8 折 · `12/22 12:59` Perch AI 无限 `1214` · **`12/24 00:00` 腾讯 QClaw 停服**（迁移 `WorkBuddy` 至 `2027-03-24`）。
 
 <details>
 <summary><b>🔎 展开查看：已过期窗口归档与风控核验边界</b></summary>
@@ -86,6 +86,7 @@
 | **至 12/31** | **ChatGPT Business** | [官方额度说明](https://help.openai.com/en/articles/12003714-chatgpt-business-models-and-limits)：支持模型的 Work / Codex Fast 暂按 Standard 速率扣随席额度或工作区点数，适用 Standard / Premium 席位；另有新工作区每周随席额度翻倍，仅限 11/23–12/07 创建的工作区，Standard 的 5h 限制仍在，已有或重新激活工作区续费不触发翻倍 |
 | **至 2027/01/09** | **Google AI Ultra × OpenCode 等 7 个工具** | [Google 试点](https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/)：符合条件的个人 Ultra 付费订阅者通过 OAuth 共用一份独立月额度（未公布数量）；不含 Pro、家庭共享成员、Workspace，不是 OpenCode Go 权益或 API Key 余额。支持 Gemini 4 Neon / Hydrogen / Carbon 和 Gemini 3.5 Flash-Lite；按 Google 免费服务条款处理数据，不代表 ZDR。官方仅公布截止日期 |
 | **至 2027/01/31 23:59:59** | **火山方舟 Coding Plan 个人版** | [GLM-5.4 活动延期](https://docs.volcengine.com/docs/ark/coding-plan-personal-model-discount?lang=zh)；GLM-5.4 / DeepSeek V4.1 Flash / Kimi K3.1 Pro 可用量分别相当于 Agent Plan `8 / 3 / 5` 折活动 |
+| **至 2027/01/31** | **智谱 GLM Coding Plan** | [官方套餐概览](https://docs.bigmodel.cn/cn/coding-plan/overview) **`GLM-5.3-Flash` 5 折由 `12/24` 延期至 `2027-01-31`**（系数 `1.15 / 0.28 / 4`，非高峰叠乘 `0.5×`） |
 | **常年 / 待核** | **Z.ai GLM Coding Plan** | 季付 8 折 / 年付 7 折（11/30 官方确认）；GLM-5.4 已全量开放（1.5× GLM-5.3 额度） |
 | **常年** | **OpenKodo** | 年付「付 10 得 12」省 16.7%（Go $99 / Pro $199）；Pro 池 11/28 起已升至 $250 |
 | **已下线（12/07 确认）** | **Atlas Cloud** | 原「Get up to 20% extra credits when you top up」充值加赠文案已于 `12/07 21:15` 从官网撤下 |

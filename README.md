@@ -2,23 +2,23 @@
 
 # ⚡ ai-subscription — 高性价比 AI 订阅制精选榜
 
-**双轨独立追踪「海外 Coding Plan（43+3 家）」与「国内 Coding Plan / Token Plan（23 家）」真实定价、6 维客观评分与避坑红黑榜**
+**双轨独立追踪「海外 Coding Plan（44+3 家）」与「国内 Coding Plan / Token Plan（23 家）」真实定价、6 维客观评分与避坑红黑榜**
 
-[![Last Reviewed](https://img.shields.io/badge/数据复核-2026--12--23-2563eb?style=for-the-badge)](./changelog.md#2026-12-23-复核)
-[![Dual Track](https://img.shields.io/badge/双轨独立评分-海外43%2B3%20%7C%20国内23家-10b981?style=for-the-badge)](#-双轨评判体系说明为什么国内外不混评)
+[![Last Reviewed](https://img.shields.io/badge/数据复核-2026--12--24-2563eb?style=for-the-badge)](./changelog.md#2026-12-24-复核)
+[![Dual Track](https://img.shields.io/badge/双轨独立评分-海外44%2B3%20%7C%20国内23家-10b981?style=for-the-badge)](#-双轨评判体系说明为什么国内外不混评)
 [![Avoid Pitfalls](https://img.shields.io/badge/避坑专栏-缩水与暗倍率预警-dc2626?style=for-the-badge)](./docs/coding-plans.md#三-避坑--缩水--低性价比警示专区)
 
-[🌍 海外 43+3 家榜](#-轨道一海外-43-家在售-coding-plan-3-家停售--避坑) · [🇨🇳 国内 23 家榜](#-轨道二国内-23-家-coding-plan--token-plan含-ide-配套加分) · [⚖️ 双轨标准](#-双轨评判体系说明为什么国内外不混评) · [📊 6 家模型矩阵](./docs/models-matrix.md) · [⚡ TTFT 延迟预览](./docs/ttft-latency.md) · [🛡️ 活动与避坑](./docs/deals-and-risks.md) · [📝 变更记录](./changelog.md)
+[🌍 海外 44+3 家榜](#-轨道一海外-44-家在售-coding-plan-3-家停售--避坑) · [🇨🇳 国内 23 家榜](#-轨道二国内-23-家-coding-plan--token-plan含-ide-配套加分) · [⚖️ 双轨标准](#-双轨评判体系说明为什么国内外不混评) · [📊 6 家模型矩阵](./docs/models-matrix.md) · [⚡ TTFT 延迟预览](./docs/ttft-latency.md) · [🛡️ 活动与避坑](./docs/deals-and-risks.md) · [📝 变更记录](./changelog.md)
 
 </div>
 
 > [!IMPORTANT]
-> **2026-12-23 速报**（明细见 [changelog.md](./changelog.md#2026-12-23-复核)）
-> - 🌍 **海外 Top 5（43+3 家）**：`OpenCode Go (89·S)` *(`12/23` 上新 `Kimi K3.2 Flash`·`33` 款)* > `Vercel Token Pass (85·A)` > `OpenDesign (82·A)` > `Atlas (80)` = `CheapestInference (80)`；`CodingPass` 重评 **`72→75`**（Go 续 `$15`/Plus 续 `$40` + `5.6`）。
+> **2026-12-24 速报**（明细见 [changelog.md](./changelog.md#2026-12-24-复核)）
+> - 🌍 **海外 Top 5（44+3 家）**：`OpenCode Go (89·S)` *(`12/23` 上新 `Kimi K3.2 Flash`·`33` 款)* > `Vercel Token Pass (85·A)` > `OpenDesign (82·A)` > `Atlas (80)` = `CheapestInference (80)`；`12/24` 新收录 **[Fireworks Nexus (`66·3.3★`)](./docs/coding-plans.md#七海外-ide--agent--多模型扩展订阅31-家并入轨道一)**（`$8/月` 全档 ZDR）。
 > - **12/22 CodingPass**：Go 续费 `$15/月`，可用 Sonnet 5.6；Opus 5.6 从 Plus 起。两款均扣共享池。
-> - 🇨🇳 **国内 Top 5（23 家）**：`智谱 GLM (85)` > `阿里云百炼 (84)` = `小米 MiMo (84)` > `方舟 Agent Plan (82)` = `华为云码道 (82)`；**`京东云 (68)`** 已核细则。
-> - ⚠️ **重点预警**：**[ClinePass 已停售](./docs/coding-plans.md#clinepass-archive)**（存量至 `2027-01-15`）· **[OpenKodo (40)](./docs/coding-plans.md#34-openkodoopenkododev-避坑观察恢复评分-42--21)** 停 Amex 且预告停中国新户。
-> - 🟢 **即将到期或生效（北京）**：**`12/23` CommandCode API 强制 Session ID**（`crux-alpha:free` `1,000/d` 至 `01/05`）· **`12/24 00:00` QClaw 停服** & 智谱 5.3-Flash 5 折 · **`12/30` 腾讯云 `hy3` 下线切 `hy4-flash`** · `12/31` 千帆 `Mini ¥4.9` / 腾讯云 `1214` 3 折 / TeleAI `¥9.9/¥19.9` · `01/03` Vercel `$10` 组合。
+> - 🇨🇳 **国内 Top 5（23 家）**：`智谱 GLM (85)` *(`5.3-Flash` 5 折**延至 `2027-01-31`**)* > `阿里云百炼 (84)` = `小米 MiMo (84)` > `方舟 Agent Plan (82)` = `华为云码道 (82)`；**`京东云 (68)`** 已核细则。
+> - ⚠️ **重点预警**：**[ClinePass 已停售](./docs/coding-plans.md#clinepass-archive)**（存量至 `2027-01-15`）· **`QClaw` 已于 `12/24 00:00` 停服**（迁移 `WorkBuddy` 至 `2027-03-24`）· **[OpenKodo (40)](./docs/coding-plans.md#34-openkodoopenkododev-避坑观察恢复评分-42--21)** 停 Amex 且预告停中国新户。
+> - 🟢 **即将到期或生效（北京）**：**`12/30` 腾讯云 `hy3` 下线切 `hy4-flash`** · `12/31` 千帆 `Mini ¥4.9` / 腾讯云 `1214` 3 折 / TeleAI `¥9.9/¥19.9` · `01/03` Vercel `$10` 组合 · `01/05` CommandCode `crux` 限免 · **`01/31` 智谱 `5.3-Flash` 5 折**。
 > - **已结束（北京）**：`12/21` 千帆双十二与方舟 M4 8 折 · `12/22 12:59` Perch AI 无限 `1214`。
 
 <details>
@@ -40,7 +40,7 @@
 
 > **重要声明：海外榜与国内榜采用两套不同的 6 维评分标尺（满分均为 100 分），分值仅代表各自赛道内的相对排序，不可跨榜直接等价对比。**
 
-| 对比维度 | 🌍 海外 43+3 家评判标准 | 🇨🇳 国内 23 家独立评判标准 |
+| 对比维度 | 🌍 海外 44+3 家评判标准 | 🇨🇳 国内 23 家独立评判标准 |
 | :--- | :--- | :--- |
 | **定价货币与主流形态** | 美元固定月费（`$9–$30/月`），比拼等效 API 美元杠杆 | 人民币阶梯月包（`¥39–¥1,399`），普遍转向 **Token Plan（积分 / Credits / 月池）** |
 | **6 维权重分配** | **杠杆(35)** + 透明(18) + 稳定(13) + 覆盖(12) + **生态与新模型试用(12)** + 主体合规(10) | **续费杠杆(25)** + 模型代际(20) + **限流与峰谷透明(20)** + 工具兼容(15) + 条款合规(10) + **生态/IDE 配套(10)** |
@@ -49,13 +49,14 @@
 
 ---
 
+<a id="-轨道一海外-44-家在售-coding-plan-3-家停售--避坑"></a>
 <a id="-轨道一海外-43-家在售-coding-plan-3-家停售--避坑"></a>
 <a id="-轨道一海外-42-家在售-coding-plan-3-家停售--避坑"></a>
 <a id="-轨道一海外-41-家在售-coding-plan-3-家停售--避坑"></a>
 
-## 🌍 轨道一：海外 43 家在售 Coding Plan（+ 3 家停售 / 避坑）
+## 🌍 轨道一：海外 44 家在售 Coding Plan（+ 3 家停售 / 避坑）
 
-![海外 43 家在售方案六维评分，ClinePass 仅展示历史分，Chutes.ai 已移出评分](./assets/coding-plan-scores.svg)
+![海外 44 家在售方案六维评分，ClinePass 仅展示历史分，Chutes.ai 已移出评分](./assets/coding-plan-scores.svg)
 
 <details>
 <summary><b>📐 展开查看：海外 6 维度客观评分体系（满分 100 分，折算 1★–5★）</b></summary>
@@ -105,6 +106,7 @@
 | 🟡 **C+ 级** | [**Mistral Vibe**](./docs/coding-plans.md#七海外-ide--agent--多模型扩展订阅29-家并入轨道一) | **67 / 3.4★** | `Mistral AI`<br/><sub>法国巴黎·GDPR+DPA</sub> | Free `$0` / Pro **`$14.99/月`** | Fair Usage 编码 Agent；付费用户可试用 [Mistral 5 Flash / Nano](https://mistral.ai/news/mistral-5/)，不等于附送 API 余额 |
 | 🟡 **C+ 级** | [**Cindy**](./docs/coding-plans.md#七海外-ide--agent--多模型扩展订阅29-家并入轨道一) | **66 / 3.3★** | `心动公司 (XD Inc.)`<br/><sub>港股 `02400`·Apache-2.0</sub> | Free `$0` / Plus **`$20`**（国区 `¥80`）/ Super `$100` / Ultra `$200` | 开源桌面端 + 微信/飞书/钉钉集成 + `44` 款国产模型；⚠️ **托管为 `1:1` 额度（仅 8 折月付折扣，结转 ≤50%）**、无高倍杠杆且留存 `180` 天元数据 |
 | 🟡 **C+ 级** | [**UplinkSwitch**](./docs/coding-plans.md#七海外-ide--agent--多模型扩展订阅29-家并入轨道一) | **66 / 3.3★** | `UplinkSwitch`<br/><sub>多模型聚合网关</sub> | **Plus `$10→$20`** / Pro `$25→$50` / Max `$100→$200` | **`2×` 月包 + 540 模型/ZDR**（[直达购买](https://uplinkswitch.ai/console/billing?buy=plus)）；⚠️ **中文 `/zh` 隐藏折叠入口且 `/zh/prepaid-llm-api` 矛盾称无订阅**、银行卡默认勾自动充值、月余不结转 |
+| 🟡 **C+ 级** | [**Fireworks Nexus**](./docs/coding-plans.md#七海外-ide--agent--多模型扩展订阅31-家并入轨道一) | **66 / 3.3★** | `Fireworks AI`<br/><sub>美国·全档 ZDR</sub> | Pro **`$8/月`** / Team **`$10/席·月`**（≤200 席） | **美国大厂背书 + 全档 ZDR + 兼容主流 IDE/CLI**；⚠️ **`Pro/Team` 不可直选开源模型（仅 `Nexus Auto` 路由，复杂轮次需自备 Claude/ChatGPT）**，且未披露精确美元额度表 |
 | 🟡 **C+ 级** | [**T3 Chat**](./docs/coding-plans.md#七海外-ide--agent--多模型扩展订阅29-家并入轨道一) | **65 / 3.3★** | `Ping Labs`<br/><sub>美国·纯 Web 对话</sub> | Free `$0` / Pro **`$8/月`** | 全网最低门槛之一（每 4h 补额 + 月限），极速多模型问答；无 API/CLI/IDE 接入 |
 | 🟡 **C 级** | [**Factory Droid**](./docs/coding-plans.md#七海外-ide--agent--多模型扩展订阅29-家并入轨道一) | **62 / 3.1★** | `Factory AI, Inc.`<br/><sub>美国·自主工程 Agent</sub> | Pro `$20` / Plus `$100` / Max `$200` | 全链路工程 Agent；公开定价页未写明精确 Token 池与杠杆倍数 |
 | 🟡 **C 级** | [**Flowith**](./docs/coding-plans.md#七海外-ide--agent--多模型扩展订阅29-家并入轨道一) | **61 / 3.1★** | 主体与 ZDR 待核<br/><sub>多模态+编码折扣</sub> | 入门 `$9` / Pro `$19`（正式 `$25`） | ⚠️ **中英文折扣口径冲突（`-70%` vs `6 折`）且按视频非会员价注水**，切勿盲目年付 |
@@ -266,7 +268,7 @@ flowchart LR
 
 | 文档 | 内容说明 | 适合场景 |
 | :--- | :--- | :--- |
-| **[docs/coding-plans.md](./docs/coding-plans.md)** | **海外 43 家在售 Coding Plan + 避坑/停售全量详表** | 查海外具体档位价格、5h/周/月上限、暗倍率预警、隐私条款陷阱与黑箱避坑 |
+| **[docs/coding-plans.md](./docs/coding-plans.md)** | **海外 44 家在售 Coding Plan + 避坑/停售全量详表** | 查海外具体档位价格、5h/周/月上限、暗倍率预警、隐私条款陷阱与黑箱避坑 |
 | **[docs/ide-and-domestic.md](./docs/ide-and-domestic.md)** | **🇨🇳 国内 23 家独立 6 维体系 + 三层模型限制 + 国际 IDE 工具** | 查智谱 / 百炼 / 小米 MiMo / 方舟 Agent / 华为云码道 / 超算互联网 / 腾讯云 / 阶跃 / Kimi / MiniMax / 火山 / PPIO / 七牛 / 优云智算 / 天翼云 / 百度 / 摩尔线程 / 联通 / 讯飞 / 华为 MaaS / 京东云 / 魔搭 / 商汤 |
 | **[docs/models-matrix.md](./docs/models-matrix.md)** | **海外主流 6 家全量模型价目与热门模型横向对照** | 一页对比 OpenDesign / OpenCode Go / CodingPass / Atlas Cloud / OpenKodo / Ollama Cloud 模型额度与倍率 |
 | **[docs/deals-and-risks.md](./docs/deals-and-risks.md)** | **活动时间线 · 选型矩阵 · 话术避坑 · 待核清单 · 历史缩水记录** | 盯紧截止日期、年付前查平台缩水黑历史、识别虚假黑五话术 |
