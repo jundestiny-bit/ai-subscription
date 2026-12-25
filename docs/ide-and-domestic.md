@@ -45,7 +45,7 @@
 
 > [!NOTE]
 > **为什么国内与海外拆分为双轨独立评判体系？**
-> 海外 `46+3` 家涵盖 `$8–$30/月` 有效美元杠杆、ZDR 隐私、缓存计费与团队席位；国内大厂、运营商云与独立模型厂已全面转向 **Token Plan（积分 / Credits / Credit 月池）+ 多模型聚合路由 + 峰谷时段倍率 + 缓存折扣差异 + 自研 IDE 生态协同（WorkBuddy / CodeBuddy / Qoder / CodeArts / Trae / Comate）**，直接塞入海外榜单会失真。
+> 海外 `47+3` 家涵盖 `$8–$30/月` 有效美元杠杆、ZDR 隐私、缓存计费与团队席位；国内大厂、运营商云与独立模型厂已全面转向 **Token Plan（积分 / Credits / Credit 月池）+ 多模型聚合路由 + 峰谷时段倍率 + 缓存折扣差异 + 自研 IDE 生态协同（WorkBuddy / CodeBuddy / Qoder / CodeArts / Trae / Comate）**，直接塞入海外榜单会失真。
 
 ![国内 23 家 Coding Plan 独立 6 维评分对比](../assets/domestic-coding-plan-scores.svg)
 

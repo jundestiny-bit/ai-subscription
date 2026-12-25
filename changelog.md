@@ -4,6 +4,16 @@
 
 ---
 
+<a id="2026-12-26-复核"></a>
+
+## 2026-12-26 复核
+
+| 平台 / 模块 | 时间戳 / 来源 | 本轮真实变化 | 影响 |
+| :--- | :--- | :--- | :--- |
+| **凌晨全网巡检 + 新增 `Oathbreaker AI (62 / 3.1★)` + `OpenKodo` 延迟回落** | `2026-12-26 01:10` Gemini App + `ego-browser`/API 实查 [Oathbreaker](https://oathbreaker.ai/pricing) · [OpenKodo JSON](https://openkodo.ai/api/public/status) · [CodingPass](https://codingpass.ai/pricing) | ① **新增收录 `Oathbreaker AI`（`17+15+9+7+9+5 = 62`·C 级）**：`Builder $20` / `Operator $100` / `Architect $200`（全模型会员 `7.5 折`、`1.33×–1.47×` 额度 + **永久每日约 `$1` 免费去审查 `DS V4.1 Flash 1214`**，充值永不过期）；② **`OpenKodo` 延迟明显回落**：钱包 `17.3→1.9s`、Free `8.6→2.6s`、标准 `9.5→5.8s`、总网关 `6.1s`、Max `11.1s`（新增 `12/25 20:09–20:15 CST` 局部降级 `6m`；维持 `48 / 2.4★`）；③ **`智谱 ZCode` 圣诞礼包**：`GLM-5.4` **`1 亿 Token`** 限时弹窗领取（二轮 `12/27 00:00`，用至 `12/28 09:00`）；④ **`CodingPass` 双页实查**：跨入 `12/26` EN/ZH 仍为 `Go $10/$15`、`Plus $30/$40`、`Pro $100/$110` | 按 SSOT 流程改 `data/scores.json` 并运行 `python3 scripts/sync_scores.py` 自动重绘两张 SVG 与 3 张主表（海外 **`47+3` 家**） |
+
+---
+
 <a id="2026-12-25-复核"></a>
 
 ## 2026-12-25 复核

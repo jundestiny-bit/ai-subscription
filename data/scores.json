@@ -1,14 +1,14 @@
 {
   "meta": {
     "version": "v1.1",
-    "last_reviewed": "2026-12-25",
-    "overseas_active": 46,
+    "last_reviewed": "2026-12-26",
+    "overseas_active": 47,
     "overseas_archived": 3,
     "domestic_active": 23
   },
   "overseas": {
-    "title": "海外 46+3 家 Coding Plan / IDE 订阅六维校准看板（2026-12-24 · v1.1校准）",
-    "subtitle": "总分 100 = 杠杆(35)+透明(18)+稳定(13)+覆盖(12)+生态(10)/限免(≤2)+合规(10) · 12/24 v1.1 复评：NanoGPT 68 / Zed 67 / Augment 66 / Plugsky 65 / UplinkSwitch 64 / DeepRelay 62 / TokenRouter 58 · 新增百炼国际 78 · GreenPT 68",
+    "title": "海外 47+3 家 Coding Plan / IDE 订阅六维校准看板（2026-12-26 · v1.1校准）",
+    "subtitle": "总分 100 = 杠杆(35)+透明(18)+稳定(13)+覆盖(12)+生态(10)/限免(≤2)+合规(10) · 12/24 v1.1 复评：NanoGPT 68 / Zed 67 / Augment 66 / Plugsky 65 / UplinkSwitch 64 / DeepRelay 62 / TokenRouter 58 · 新增百炼国际 78 · GreenPT 68 · Oathbreaker 62",
     "footer": "注：ClinePass（已停售）仅留历史分；Chutes.ai 移出计分条；OpenKodo 48（12/24重评）；2026-12-24 按 v1.1 细则复评 7 家（维持 OpenCode Go 89·S 级）。",
     "bar_x": 240,
     "row_step": 27,
@@ -1040,14 +1040,14 @@
           3
         ],
         "score_color": "#ef4444",
-        "note": "$4.99-$19.9 · 滑块透明但48h崩11h/避坑",
+        "note": "$4.99-$19.9 · 滑块透明/12-26回落5.8s/无实体",
         "readme": {
           "tier": "⚠️ **避坑**",
           "platform": "[**OpenKodo**](./docs/coding-plans.md#34-openkodoopenkododev-避坑观察恢复评分-42--21)",
           "score_cell": "**48 / 2.4★**<br/><sub>(12/24 如实重评)</sub>",
           "entity": "未公开注册实体<br/><sub>疑似华人团队（`@yunna11` 认领）</sub>",
           "price": "Lite `$4.99` / Go `$9.9` / Pro `$19.9` （`Team $29.9/席`）",
-          "summary": "滑块/单模上限/`15%/30%` 窗透明度改善（`透明 2→8`），但 **`12/22–23` 48h 累计 `11h07m` `503` 故障、晚间实时 TTFT 恶化至 `10.2s`（Max `14.1s`）**、仍无公开法人实体且缺 Amex"
+          "summary": "滑块/单模上限/`15%/30%` 窗透明度改善（`透明 2→8`），`12/26 01:09` 延迟回落至钱包 **`1.9s`** / Free `2.6s` / 标准 `5.8s`（Max `11.1s`）；但历史 **`12/22–23` 48h 故障 `11h+`**、`12/25` 仍局部降级 `6m`、无公开法人实体且缺 Amex"
         }
       },
       {
@@ -1070,6 +1070,28 @@
           "price": "Shred Diet `$10/周`（Free 已下线）",
           "summary": "**10.16 改版缩水约 7 倍**、**Free 档已下线**、**Shred 档非 ZDR 且 `10/14` 起用于训练**"
         }
+      },
+      {
+        "name": "Oathbreaker AI",
+        "dims": [
+          17,
+          15,
+          9,
+          7,
+          9,
+          5
+        ],
+        "score_color": "#f59e0b",
+        "note": "$20/$100/$200 · 去审查7.5折/日送$1 DS1214",
+        "readme_key": "Oathbreaker AI",
+        "readme": {
+          "tier": "🟡 **C 级**",
+          "platform": "[**Oathbreaker AI**](./docs/coding-plans.md#overseas-extended)",
+          "score_cell": "**62 / 3.1★**",
+          "entity": "独立去审查模型方<br/><sub>OpenAI 兼容 API</sub>",
+          "price": "Builder **`$20/月`** / Operator `$100` / Architect `$200`",
+          "summary": "**全模型会员 7.5 折（`1.33×–1.47×`）+ 永久每日约 `$1` 免费去审查 `DS V4.1 Flash 1214`**（充值永不过期）；仅 `7` 款开源去审查模型且无 SOC 2 / 有共享日上限兜底"
+        }
       }
     ],
     "extra_archived_rows": [
@@ -1086,7 +1108,7 @@
   "domestic": {
     "title": "国内 23 家 Coding Plan / Token Plan 独立六维评分看板（2026-12-24 · v1.1校准）",
     "subtitle": "总分 100 = 续费杠杆(25) + 模型代际(20) + 限流/缓存透明(20) + 工具兼容(15) + 条款合规(10) + 生态/IDE配套(10) · 12/24 v1.1 复评6家（天翼70/摩尔67/讯飞67/联通63/华为MaaS 61/京东55）",
-    "footer": "注：本图与海外 46+3 榜独立评分，不可跨榜直接对比分值；2026-12-24 按 v1.1 细则复评天翼(70)/摩尔(67)/讯飞(67)/联通(63)/华为MaaS(61)/京东(55)。",
+    "footer": "注：本图与海外 47+3 榜独立评分，不可跨榜直接对比分值；2026-12-24 按 v1.1 细则复评天翼(70)/摩尔(67)/讯飞(67)/联通(63)/华为MaaS(61)/京东(55)。",
     "bar_x": 250,
     "row_step": 28,
     "note_dx": 38,
