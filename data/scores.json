@@ -184,7 +184,8 @@
           "entity": "`Bright Zenith Pte. Ltd.`<br/><sub>新加坡（阿里系）</sub>",
           "price": "Lite `$10`（首月 `$4.9`）/ Pro `$20`",
           "summary": "付费档**每日可手领 `100 Credits`**（月增 `3,000`）+ **新模型免费池福利加分**；`12/13` M4 免费池已结束、1 Credit≠1 次"
-        }
+        },
+        "readme_key": "Qoder International"
       },
       {
         "name": "Ollama Cloud",
@@ -962,7 +963,8 @@
           "entity": "`SPRING (SG) PTE. LTD.`<br/><sub>字节新加坡</sub>",
           "price": "Free `$0` / Pro **`$20/月`**",
           "summary": "⚠️ **Pro 从 `$10` 涨至 `$20`（仅 `1:1` 用量）**；`2026-05` 隐私政策含 `train and improve`，无企业 ZDR"
-        }
+        },
+        "readme_key": "TRAE International"
       },
       {
         "name": "FreeMilk",
