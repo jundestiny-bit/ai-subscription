@@ -100,6 +100,7 @@
 - **`kimi-k3.2-flash`**（`featured: true`、`zdr: true`、`training: false`）：`Go $15 / Go Plus $60 / Go Teams $20`。
 - **`subq-savant-1.5`（新 `featured: true`）** 与 **`subq-savant-1.4`（降为 `featured: false`）**：两者在接口均标 **`Go $30 / Go Plus $120 / Go Teams $35`**（`limited_regions: true`、`training: false`、`zdr: false`）。
 - **Fast 扩展（`featured: false`）**：`glm-5.3-fast` 与 `kimi-k3.1-pro-fast` 均为 **`Go $20 / Go Plus $80 / Go Teams $25`**（`zdr: true`、`training: false`）。
+- **决策模型（`12/25` API 核实，`featured: false`）**：**`jev-1.14`** 与 **`jev-1.16`** 同为 **`Go $10 / Go Plus $40 / Go Teams $15`**（`zdr: true`、`training: false`、`limited_regions: true`）。
 
 | 档位 | 月价 | 说明 |
 | :--- | ---: | :--- |
@@ -182,7 +183,7 @@
 | **MOAT** | $10/月 或 $60/年 | PAYG 折扣会员 | — | `GLM-5.3 Flash` 70% off、`GLM-5.3` 65% off、`DS V4.1 Flash` 60% off（`12/11` 核实，原 `Provider API $15` 已下线） |
 | **Team Pro** | $40 | $40 | ≈35K/月 | 团队协作 + API；5h / 周窗 `$12 / $24` |
 
-- **额度口径**：GO / GOAT / Pro 的 5h 滚动上限依次为 `$3 / $20 / $22`，滚动周上限 `$6 / $50 / $55`。请求数是混合用量估算，Max 高级上限不加标准额度。GOAT、Pro、Max、Team 的 [Provider API](https://commandcode.ai/docs/provider) 按本档 Credits 和模型权限计量；无订阅可另走按量。**`12/23 08:00`（北京 / `00:00 UTC`）起强制 Session ID**：`GOAT / Pro / Max` 调用 `/v1/chat/completions`、`/v1/responses`、`/v1/messages` 须带 `CommandCode-Session-Id`（或回退头 `X-Claude-Code-Session-Id`、`session-id`、`x-session-id` 等），缺失返 **`HTTP 400 session_id_required`**（不扣费；Decision/图像豁免）。
+- **额度口径**：GO / GOAT / Pro 的 5h 滚动上限依次为 `$3 / $20 / $22`，滚动周上限 `$6 / $50 / $55`。请求数是混合用量估算，Max 高级上限不加标准额度。GOAT、Pro、Max、Team 的 [Provider API](https://commandcode.ai/docs/provider) 按本档 Credits 和模型权限计量；无订阅可另走按量。**`12/23 08:00`（北京 / `00:00 UTC`）起强制 Session ID**：`GOAT / Pro / Max` 调用 `/v1/chat/completions`、`/v1/responses`、`/v1/messages` 须带 `CommandCode-Session-Id`（或回退头 `X-Claude-Code-Session-Id`、`session-id`、`x-session-id` 等），缺失返 **`HTTP 400 session_id_required`**（不扣费；Decision/图像豁免）。**`12/24` 上新**：[**`Tencent Hy4.1 Flash`**](https://commandcode.ai/models/hy4-1-flash)（`tencent/hy4.1-flash`，`$0.07` 入 / **`$0.003` 缓存读** / `$0.28` 出，`1.02M` ctx）。
 - **[限免与日限](https://commandcode.ai/docs/resources/pricing-limits)**（北京）：SubQ Savant 1.4（`1,000 次/日`）已于 `12/17 16:00` 移除；**`Crux Alpha`（`crux-alpha:free`）`12/23` 复活并翻倍至 `1,000 次/日`，延期至 `2027-01-05 08:00`（北京 / `00:00 UTC`）**；另余 Glyph Cluster、Flint 1.1、Beam 1.0 Contributor 各 `1,000 次/日`（均可能留存并用于训练，不支持 ZDR）及 `MiniMax-M3 2×`。`CommandCode-Session-Id` 强制要求已于 `12/23 08:00` 生效。
 - **模型版本与历史活动**：[标准 Flash 1214](https://commandcode.ai/models/deepseek-v4-1-flash-1214) 沿用 `deepseek/deepseek-v4.1-flash`；[Ultrafast](https://commandcode.ai/models/deepseek-v4-1-flash-ultrafast) 未确认升级。**`12/23` 实查上线 [`Claude Opus 5.6`](https://commandcode.ai/models/claude-opus-5-6)（`$4/$0.20/$20`，限 `Max $100/月` 起）与 `Claude Sonnet 5.6`（`$2/$10`）**，目录扩至 `122 models`。Muse Ember 1.1 的上期限免标至 `12/15`（时区未注明），不再按免费预算。
 - ⚠️ **实测提醒与 `12/08` Terms 法律条款核实（`72 → 63 / C 级`）**：

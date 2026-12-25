@@ -4,6 +4,16 @@
 
 ---
 
+<a id="2026-12-25-复核"></a>
+
+## 2026-12-25 复核
+
+| 平台 / 模块 | 时间戳 / 来源 | 本轮真实变化 | 影响 |
+| :--- | :--- | :--- | :--- |
+| **早间全网巡检 + `ego-browser`/API 实时核验** | `2026-12-25 10:04` Gemini App + [CommandCode Hy4.1](https://commandcode.ai/models/hy4-1-flash) · [OpenCode API](https://opencode.ai/inference/go/v1/models) · [OpenKodo JSON](https://openkodo.ai/api/public/status) · [CodingPass](https://codingpass.ai/pricing) | ① **无新未收录包月套餐或圣诞专属新折扣**；② **`CommandCode`**：`12/24` 上新 **`Tencent Hy4.1 Flash`**（`$0.07` 入 / `$0.003` 缓存读 / `$0.28` 出，`1.02M` ctx）；③ **`OpenCode Go`**：确认 `jev-1.14` 与 `jev-1.16` 同为 `Go $10 / Plus $40 / Teams $15`（`zdr: true`、`limited_regions: true`、`featured: false`）；④ **`OpenKodo` 仍未恢复**：标准 `9.5s / 234 tok/s`、Max&Ultra `13.3s / 216`、**钱包飙至 `17.3s / 112 tok/s`**、Free `8.6s / 246`，新增 `12/24 21:35–21:38 CST` `Muse Ember 1.1` 短时报错（维持 `48 / 2.4★`）；⑤ **`CodingPass` 双页实查**：EN/ZH 均维持 `Go $10/$15`、`Plus $30/$40`、`Pro $100/$110`（页顶标语与价卡仍冲突） | 同步更新 `README.md`、`docs/coding-plans.md`、`docs/ttft-latency.md` |
+
+---
+
 <a id="2026-12-24-复核"></a>
 
 ## 2026-12-24 复核

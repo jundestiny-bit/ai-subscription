@@ -4,7 +4,7 @@
 
 **双轨独立追踪「海外 Coding Plan（46+3 家）」与「国内 Coding Plan / Token Plan（23 家）」真实定价、6 维客观评分与避坑红黑榜**
 
-[![Last Reviewed](https://img.shields.io/badge/数据复核-2026--12--24-2563eb?style=for-the-badge)](./changelog.md#2026-12-24-复核)
+[![Last Reviewed](https://img.shields.io/badge/数据复核-2026--12--25-2563eb?style=for-the-badge)](./changelog.md#2026-12-25-复核)
 [![Dual Track](https://img.shields.io/badge/双轨独立评分-海外46%2B3%20%7C%20国内23家-10b981?style=for-the-badge)](#-双轨评判体系说明为什么国内外不混评)
 [![Avoid Pitfalls](https://img.shields.io/badge/避坑专栏-缩水与暗倍率预警-dc2626?style=for-the-badge)](./docs/coding-plans.md#三-避坑--缩水--低性价比警示专区)
 
