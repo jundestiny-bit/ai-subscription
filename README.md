@@ -130,20 +130,20 @@ flowchart LR
     Q1 -->|"$5–$15 入门高杠杆"| Low{"⚙️ 核心偏好"}
     Q1 -->|"$19–$30 旗舰 / 团队"| Mid{"🚀 主要需求"}
     Q1 -->|"IDE 原生 / 浏览器全栈"| IDE["💻 Antigravity Pro ($19.99) · Bolt Pro ($25) · v0 Plus ($30)<br/>Puter.js (User-Pays) · Copilot · AWS Kiro · Grok Build · Factory ($20)"]
-    Q1 -.->|"⚠️ 避坑 / 慎入"| WarnBox["⚠️ OpenKodo (故障/无实体) · Charm (缩水7×) · DeepAI (售卖数据)<br/>FreeBuff / FreeMilk (商业授权训练) · TRAE Intl ($20+训练) · TokenRouter (0 Token)"]
+    Q1 -.->|"⚠️ 避坑 / 慎入"| WarnBox["⚠️ OpenKodo (故障/无实体) · Charm (缩水7×) · DeepAI (售卖数据)<br/>FreeBuff / FreeMilk (商业授权训练) · TRAE Intl ($20+训练) · Flowith ($9/$19·慎入) · TokenRouter (0 Token)"]
 
     Low -->|"20×杠杆 + 矩阵全公开 + 免费试点"| OC["🥇 OpenCode Go ($10)"]
     Low -->|"$5起20×开源 + 默认ZDR + 团队共享"| VTP["🥈 Vercel Token Pass ($5/$20)"]
     Low -->|"新加坡区多模态Credits / 新客$3/$5"| ALIINTL["🥉 Alibaba Cloud Intl ($6–$43)"]
     Low -->|"1214 限时 14× / Eco 22× + 不限人数"| OD["🥈 OpenDesign Go ($10)"]
     Low -->|"日领100 Credits / 15×多模型"| QODER["🥉 Qoder Intl ($10) · Perch AI ($10)"]
-    Low -->|"多模型 / 1并发开源 / 缓存全计"| SYNAB["🥉 Synthetic ($9/$30) · Abacus ($10) · NanoGPT ($12)<br/>CoralBricks ($9.99) · DeepRelay ($0.99/$4.99) · UplinkSwitch ($10→$20)"]
+    Low -->|"多模型 / 1并发开源 / ZDR路由 / 纯Web"| SYNAB["🥉 Synthetic ($9/$30) · Abacus ($10) · NanoGPT ($12) · T3 Chat ($8·Web)<br/>CoralBricks ($9.99) · DeepRelay ($0.99/$4.99) · UplinkSwitch ($10→$20) · Fireworks Nexus ($8·ZDR)"]
     Low -->|"0.5×托管 + 无限预测 + API+10%"| ZED["🟡 Zed Pro ($10)"]
 
     Mid -->|"Go$15续/Plus$30首$40续 · Claude 5.6"| CP["🥉 CodingPass (Go$15续·Plus$30)"]
     Mid -->|"精算倍率 + 纽约实体 / 每日8h无限+SOC2 ZDR"| AC["🥈 Atlas Cloud ($20) · CheapestInference ($22·8h)"]
     Mid -->|"严格ZDR + 3×池 / 无限DS / 无速限500+模型"| OLLKILO["🥉 Ollama Cloud ($20) · Kilo Pass ($19) · OpenScale ($29)"]
-    Mid -->|"EU合规ZDR / 绿电 / 无限低速 / 无月限"| SCCW["🥉 Standard Compute ($19起) · GreenPT (€60) · Canopy Wave ($15.99) · Plugsky ($60)"]
+    Mid -->|"EU合规ZDR / 绿电 / GDPR / 无限低速 / 无月限"| SCCW["🥉 Standard Compute ($19起) · GreenPT (€60) · Mistral Vibe ($14.99)<br/>Canopy Wave ($15.99) · Plugsky ($60) · Oathbreaker AI ($20·去审查)"]
     Mid -->|"2×结转+白名单CLI / 50人免席位 / 1×共享"| AUG["🥉 DevPass ($29) · Augment (50席) · Poe ($19.99) · Cindy ($20/¥80)"]
 
     classDef entry fill:#2563eb,stroke:#1d4ed8,color:#ffffff,stroke-width:2px,rx:12,ry:12;
