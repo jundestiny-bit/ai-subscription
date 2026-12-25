@@ -128,14 +128,15 @@ def render_svg(track_cfg: dict, output_path: Path) -> int:
     return n
 
 
-def sync_readme_tables(scores_data: dict, readme_path: Path) -> tuple:
-    """根据唯一评分源 data/scores.json 自动生成并替换 README.md 双轨主榜表格。
+def sync_readme_tables(scores_data: dict, readme_path: Path, domestic_doc_path: Path = None) -> tuple:
+    """根据唯一评分源 data/scores.json 自动生成并替换 README.md 双轨主榜与国内 6 维详表。
 
     入参:
         scores_data (dict): 由 load_scores 加载的完整评分字典。
         readme_path (Path): README.md 文件路径。
+        domestic_doc_path (Path | None): 可选，docs/ide-and-domestic.md 路径；传入时同步生成国内 6 维详表。
     返回值:
-        tuple: (海外写入行数, 国内写入行数)。
+        tuple: (海外 README 行数, 国内 README 行数, 国内详表行数)。
     """
     text = readme_path.read_text(encoding="utf-8")
 
@@ -203,7 +204,35 @@ def sync_readme_tables(scores_data: dict, readme_path: Path) -> tuple:
         raise RuntimeError(f"README.md 表格标记缺失或重复 (overseas={n1}, domestic={n2})")
 
     readme_path.write_text(new_text, encoding="utf-8")
-    return len(ov_lines) - 2, len(dm_lines) - 2
+
+    dm_detail_count = 0
+    if domestic_doc_path is not None and domestic_doc_path.exists():
+        dd_lines = [
+            "| 排名 | 平台 | 等级 | 总分 | 续费杠杆 `/25` | 模型代际 `/20` | 限流/缓存透明 `/20` | 工具兼容 `/15` | 条款合规 `/10` | 生态/IDE `/10` | 套餐价格与核心规则摘要 |",
+            "| :---: | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :--- |",
+        ]
+        for rank, (_, it) in enumerate(dm_sorted, 1):
+            rm = it["readme"]
+            dd = it["domestic_detail"]
+            d1, d2, d3, d4, d5, d6 = it["dims"]
+            total = sum(it["dims"])
+            dd_lines.append(
+                f"| **{rank}** | {dd['platform']} | **{rm['grade']}** | **{total}** | {d1} | {d2} | {d3} | {d4} | {d5} | {d6} | {dd['summary']} |"
+            )
+        dd_block = "<!-- BEGIN:DOMESTIC_DETAIL_TABLE -->\n" + "\n".join(dd_lines) + "\n<!-- END:DOMESTIC_DETAIL_TABLE -->"
+        d_text = domestic_doc_path.read_text(encoding="utf-8")
+        new_dtext, n3 = re.subn(
+            r"<!-- BEGIN:DOMESTIC_DETAIL_TABLE -->.*?<!-- END:DOMESTIC_DETAIL_TABLE -->",
+            lambda _: dd_block,
+            d_text,
+            flags=re.S,
+        )
+        if n3 != 1:
+            raise RuntimeError(f"docs/ide-and-domestic.md 详表标记缺失或重复 (matches={n3})")
+        domestic_doc_path.write_text(new_dtext, encoding="utf-8")
+        dm_detail_count = len(dd_lines) - 2
+
+    return len(ov_lines) - 2, len(dm_lines) - 2, dm_detail_count
 
 
 def audit_docs(scores_data: dict, repo_root: Path) -> list:
@@ -272,8 +301,12 @@ def main() -> int:
         print(f"[OK] Rendered SVGs: overseas={n_ov} rows, domestic={n_dm} rows (XML validated)")
 
     if run_readme:
-        r_ov, r_dm = sync_readme_tables(scores_data, repo_root / "README.md")
-        print(f"[OK] Synced README tables: overseas={r_ov} rows, domestic={r_dm} rows")
+        r_ov, r_dm, r_dd = sync_readme_tables(
+            scores_data,
+            repo_root / "README.md",
+            repo_root / "docs" / "ide-and-domestic.md",
+        )
+        print(f"[OK] Synced tables: README overseas={r_ov}, README domestic={r_dm}, domestic detail={r_dd}")
 
     if run_audit:
         issues = audit_docs(scores_data, repo_root)

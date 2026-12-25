@@ -1153,6 +1153,10 @@
           "price": "`Lite ¥118 / Pro ¥538 / Max ¥1,078`（季8年7折）",
           "summary": "**`GLM-5.4`** 系数 `4.6/1.1/16`（等效 `1.5× GLM-5.3`）；`5.3-Flash` 5 折；非工作日 `14–18点` 半价积分",
           "ide": "`ZCode` / `AutoClaw`"
+        },
+        "domestic_detail": {
+          "platform": "**智谱 GLM Coding Plan**",
+          "summary": "国内 `Lite ¥118`（5h `2K`/周 `10K` 积分）· `Pro ¥538`（`12K/60K`）· `Max ¥1,078`（`28K/140K`），季 8 / 年 7 折；海外 V3 `Lite $18 / Pro $80 / Max $168`；公式公开，**非高峰时段半价**（高峰：工作日 `14–18 点`）；配 `ZCode` / `AutoClaw`"
         }
       },
       {
@@ -1173,6 +1177,10 @@
           "price": "`Lite ¥39 / Essential ¥79 / Standard ¥139 / Pro ¥312`",
           "summary": "首发 **`Qwen4-Max`**（系数最高），Pro `6–8` 并发、月 `200,000 Credits`；[可另购用量包](https://help.aliyun.com/zh/model-studio/token-plan-personal-overview) `¥100 / 20,000 Credits`；**须配 `sk-sp-` 专属 Key**",
           "ide": "**通义灵码 + Qoder (`Quest`)**"
+        },
+        "domestic_detail": {
+          "platform": "**阿里云百炼 Token Plan**",
+          "summary": "[个人版现行价](https://help.aliyun.com/zh/model-studio/token-plan-personal-overview)：`Lite ¥39（20K）` · `Essential ¥79（45K）` · `Standard ¥139（80K）` · `Pro ¥312（200K）` Credits/月，并发依次 `1–2/2–3/3–4/6–8`；符合条件新客 Lite `¥19.5`、Essential `¥39.5`，至 `2027-01-01 00:00（北京）`；配 **通义灵码 + Qoder (`Quest` 70+并发)** 加分"
         }
       },
       {
@@ -1193,6 +1201,10 @@
           "price": "`Lite ¥39 (41亿) – Max ¥659 (820亿)`（首购/年 88 折）",
           "summary": "**无 5h 限流**；`ultraspeed`（10× Pro）**限时开放给 Pro/Max**；`0–8点` `0.8×`；**耗尽即停不扣余额**",
           "ide": "兼容 Claude Code / OpenCode"
+        },
+        "domestic_detail": {
+          "platform": "**小米 MiMo Token Plan**",
+          "summary": "**不设 5h 强制限流**：`Lite ¥39 (41亿)` · `Standard ¥99 (110亿)` · `Pro ¥329 (380亿)` · `Max ¥659 (820亿)` Credits/订阅月（自购买日按 UTC 计一个自然月，不是每月 1 日重置）；首购/包年 **88 折**、0–8 点 `0.8×`、**耗尽暂停不扣费**；暂无独立 IDE"
         }
       },
       {
@@ -1213,6 +1225,10 @@
           "price": "`体验 ¥0 / 轻享 ¥39 / 畅享 ¥98 / 优享 ¥198 / 尊享 ¥898`",
           "summary": "**体验版每日赠 `50` 积分（1,500/月）**；优享版旗舰不限次 + 25 云端并发；日赠积分当日有效不结转",
           "ide": "**CodeArts 代码智能体**（鸿蒙/AgentTeam）"
+        },
+        "domestic_detail": {
+          "platform": "**[华为云码道 CodeArts](https://codearts.huaweicloud.com/pricing.html)**",
+          "summary": "**体验版 `¥0/月`**（日赠 `50` 积分 = `1,500/月`）· 轻享 `¥39`（800+日50）· 畅享 `¥98`（2K+日100）· **优享 `¥198`**（4K+日100，**旗舰不限次+25 并发**）· 尊享 `¥898`；日赠积分当日有效不结转；配 **CodeArts 代码智能体（鸿蒙/AgentTeam）**"
         }
       },
       {
@@ -1233,6 +1249,10 @@
           "price": "`Small/Medium/Large/Max ¥40–¥1,000`（首月 `¥9.9/49.9`）",
           "summary": "4 档 AFP 全模态订阅（含 `DS V4.1 Flash 1214 / M4 / GLM-5.4 / Kimi K3.1 Pro` 15 款）；**M4 至 `12/21` 享 8 折 `1.6 AFP/万Token`**（Small 不含 Kimi K3）",
           "ide": "**火山方舟 + TRAE CN**"
+        },
+        "domestic_detail": {
+          "platform": "**字节·方舟 Agent Plan**",
+          "summary": "独立于方舟 Coding Plan：4 档 AFP 订阅 **`¥40–¥1,000/月`**（首月 `Small ¥9.9 / Medium ¥49.9`），覆盖 `DS V4.1 Flash 1214 / MiniMax M4 / GLM-5.4 / Kimi K3.1 Pro` 等 15 款；**`12/23–01/05` 新增 `kimi-k3.2-flash` 系数 `0.75`**、`glm-5.4` 8 折延至 `2027-01-31`（`M4` 8 折已于 `12/21` 结束）"
         }
       },
       {
@@ -1253,6 +1273,10 @@
           "price": "通用 `¥39–¥599` / Hy `¥28–¥468`",
           "summary": "[个人通用版](https://cloud.tencent.com/document/product/1823/140042)托管 `1214` 3 折、Kimi K2.8 Preview 8 折至 `12/31 12:00`（北京），原厂直供另计；⚠️ **个人版仅限 1 个 API Key**",
           "ide": "**CodeBuddy + WorkBuddy** 生态协同 (`10/10`)，不等于与 TokenHub 积分互通"
+        },
+        "domestic_detail": {
+          "platform": "**腾讯云 Token Plan**",
+          "summary": "[个人版套餐](https://cloud.tencent.com/document/product/1823/130060/)：通用版 `¥39/99/299/599`（`780/1,980/5,980/11,980` 积分/订阅月），Hy 版 `¥28/78/238/468`（`560/1,560/4,760/9,360` 积分/订阅月）；**限 1 个套餐 Key**；Buddy IDE / 工作台配套加分不等于与 TokenHub 积分互通"
         }
       },
       {
@@ -1273,6 +1297,10 @@
           "price": "`Plus ¥99 (1,600M) / Pro ¥199 / Max ¥399` Credit",
           "summary": "`1元=1M` 月池；**`Step 5` 工作日高峰 `2×`**；原 `Mini` 与 `¥699` 停新购；加油包 `¥49/¥99`",
           "ide": "StepFun Studio / API"
+        },
+        "domestic_detail": {
+          "platform": "**阶跃星辰 Step Plan**",
+          "summary": "`1元 = 1M Credit` 月池：`Plus ¥99 (1,600M)` · **`Pro ¥199`（公开页可点订阅/结算库存待核）** · `Max ¥399 (20,000M)`；三档新增 **`DeepSeek V4.1 Flash`**（**`10%` 月额度上限**，高峰 `2×`）；原 `Mini` 与 `¥699` 停新购"
         }
       },
       {
@@ -1293,6 +1321,10 @@
           "price": "特惠 **`¥30 / ¥110 / ¥265 / ¥764`**（原价 `¥50–¥1,274`）",
           "summary": "`60K–1,800K Credits/月`（覆盖 GLM / MiniMax / DS / Kimi 等 19 款）；**OpenAI+Anthropic 双协议**，旗舰送 OpenClaw 云端实例",
           "ide": "SCNet 平台（缺自研 IDE）"
+        },
+        "domestic_detail": {
+          "platform": "**[国家超算互联网 Token Plan](https://www.scnet.cn)**",
+          "summary": "4 档月池（原价 `¥50 / ¥185 / ¥440 / ¥1,274`，活动特惠 **`¥30 / ¥110 / ¥265 / ¥764/月`**，`60K–1,800K Credits`）；覆盖 GLM / MiniMax / DS / Kimi 等 19 款国产模型，**OpenAI+Anthropic 双协议**，旗舰送 OpenClaw 云端实例"
         }
       },
       {
@@ -1313,6 +1345,10 @@
           "price": "`Plus ¥99 / Pro ¥199 / Max ¥699 / Ultra ¥1,399`",
           "summary": "**`Go ¥49` 不含 Kimi Code**；`k3.2-flash` 旧 Andante / 新 Plus 起；新旧档均为 **`5h + 共享月池`**；Ultra `28×` Agent 额度与 4 并发",
           "ide": "原生 **Kimi Code** 工具链"
+        },
+        "domestic_detail": {
+          "platform": "**Kimi Code（Coding Plan）**",
+          "summary": "`Go ¥49`（**不含 Kimi Code**）· **`Plus ¥99`**（年 `¥948`，国际 `~$19`）· `Pro ¥199` · `Max ¥699` · `Ultra ¥1,399`（`28×` Agent、4 并发）；取消周限改 `5h + 共享月池`；配原生 Kimi Code 工具"
         }
       },
       {
@@ -1333,6 +1369,10 @@
           "price": "海外 `$22 / $55 / $132 / $200`（国内 `Go ¥49 / Explore ¥119` · 高档 `🔍 待核`）",
           "summary": "[海外四档 M4 与 DeepSeek V4.1 Flash 只计周额度](https://platform.minimax.io/docs/m-plan/intro)；[自部署 `1214`](https://x.com/MiniMax_AI/status/2132779897022206190)；Go 不含 H3 视频，Scale 全模型无 `5h` 限",
           "ide": "**MiniMax Code** 多端"
+        },
+        "domestic_detail": {
+          "platform": "**MiniMax M Plan**",
+          "summary": "[海外四档 M Plan](https://platform.minimax.io/docs/m-plan/intro) `Go $22`–`Scale $200`：M4 / DeepSeek V4.1 Flash 仅计周额度；Scale 全模型无 `5h` 限；国内 `Go ¥49 / Explore ¥119`（`Build / Scale` 人民币 `🔍 待核`）；配 `MiniMax Code` 多端"
         }
       },
       {
@@ -1353,6 +1393,10 @@
           "price": "`Lite ¥49（首月 ¥9.9）/ Pro ¥200（首月 ¥49.9）`",
           "summary": "含 Auto 调度；**社区历史实测（非当前保证）：Doubao `1×` · DeepSeek `2×` · GLM/Kimi 旗舰 `5×`**",
           "ide": "**字节 TRAE CN 有免费档**"
+        },
+        "domestic_detail": {
+          "platform": "**火山引擎方舟 Coding Plan**",
+          "summary": "`Lite ¥49`（首月 `¥9.9`，`5h 1,200 / 月 18K` 次）· `Pro ¥200`（首月 `¥49.9`，`5h 6K / 周 45K / 月 90K` 次）；**第三方倍率为历史实测，现行活动见下表**；配 **字节 TRAE CN（有免费档，另有付费档）** 强生态加分"
         }
       },
       {
@@ -1373,6 +1417,10 @@
           "price": "`Basic ¥1,598 / Pro ¥4,798 / Max ¥13,998/月`",
           "summary": "**明确区分缓存命中/未命中输入/输出**；16 亿–140 亿 Token、200 席位、3 个月加量包 `¥999–¥15,999`",
           "ide": "OpenAI 兼容 API（Claude Code/Cline）"
+        },
+        "domestic_detail": {
+          "platform": "**[PPIO 派欧云企业版](https://ppio.com/token-plan)**",
+          "summary": "**Enterprise Basic `¥1,598/月`**（16 亿 Token/50 RPM/200 席位）· **Pro `¥4,798/月`**（48 亿）· **Max `¥13,998/月`**（140 亿）；3 个月加量包 `¥999 / ¥4,999 / ¥15,999`；**明确区分缓存命中、未命中输入与输出**"
         }
       },
       {
@@ -1393,6 +1441,10 @@
           "price": "企业 `S ¥2,999(认证¥1,999) / M ¥4,999 / B ¥9,999/月` · 个人 `¥79/¥99起`",
           "summary": "单 Key 覆盖 16 款国产模型；**自然周刷新 + 超额自动停服封顶**（留存策略 `🔍 待核`）",
           "ide": "OpenAI 兼容 API（国内直连）"
+        },
+        "domestic_detail": {
+          "platform": "**[七牛云 Token Plan](https://www.qiniu.com/ai/tokenplan)**",
+          "summary": "**Enterprise S 原价 `¥2,999/月`（企业认证 `¥1,999/月`·10.7 亿积分）** · **M `¥4,999/月`** · **B `¥9,999/月`**；个人低价档 **`79 元 Coding Plan` / `OPC 菁英 99 元起`**；自然周刷新+超额停服封顶（留存策略 `🔍 待核`）"
         }
       },
       {
@@ -1413,6 +1465,10 @@
           "price": "畅享包 **`¥49.9 / ¥199 / ¥499`**（按量包 `¥6.9–¥199`）",
           "summary": "优刻得旗下；**每日 0 点刷新 `700万–7,000万` 积分** + 永久有效按量包；覆盖 9 款（DS 仍为 `1017`、无 M4/GLM-5.4）",
           "ide": "OpenAI 兼容 + OpenClaw"
+        },
+        "domestic_detail": {
+          "platform": "**[优云智算 Coding Plan](https://www.compshare.cn)**",
+          "summary": "优刻得旗下：畅享包 **`Lite ¥49.9/月`**（日 700 万积分）/ `Plus ¥199` / `Pro ¥499`（**每日 0 点刷新**）；另有永久有效按量包 `¥6.9 / ¥19.9 / ¥199`；覆盖 9 款（DS 仍为 `1017`、无 M4/GLM-5.4）"
         }
       },
       {
@@ -1433,6 +1489,10 @@
           "price": "`¥29 (3K) / ¥89 (10K) / ¥199 (25K) / ¥399 (50K) / ¥699 (100K)`",
           "summary": "**央企云 `¥29/月` 低门槛**（DS-V4/GLM-5.2/K2.6/M3）；**每百万 Token 积分消耗倍率 `🔍 待核`**，且禁非交互脚本（`12/24` v1.1 复评 `73→70`）",
           "ide": "**OpenAI + Anthropic 双协议直连**（缺自研 IDE）"
+        },
+        "domestic_detail": {
+          "platform": "**[天翼云·星辰 TokenHub](https://www.ctyun.cn/document/11061839/11095143)**",
+          "summary": "**编程 Token Plan `¥29 (3,000 积分)` / `¥89 (10K)` / `¥199 (25K)` / `¥399 (50K)` / `¥699 (100K)`**；覆盖 DS-V4-Pro/Flash、GLM-5.2/5.1、Kimi-K2.6、MiniMax-M3；**每百万 Token 积分折算倍率 `🔍 待核`**，禁非交互脚本，缺自研 IDE（`12/24` v1.1 复评 `73→70`）"
         }
       },
       {
@@ -1453,6 +1513,10 @@
           "price": "原价 `Mini ¥9.9 / Lite ¥40 / Pro ¥200 / Max ¥600`（双十二首购 `¥19.9–¥299.9` 延至 `12/21`）",
           "summary": "Token + 积分双轨、无周硬帽；首月大促与常驻原价落差极大",
           "ide": "**文心快码 Comate（标准免费）**"
+        },
+        "domestic_detail": {
+          "platform": "**百度千帆 Token Plan**",
+          "summary": "旧 Coding Plan 停新购；新版原价 **Mini `¥9.9` / Lite `¥39` / 新增 Standard `¥100` / Pro `¥200` / Max `¥600`**（**新客 5 折延至 `2027-01-14`**，首购 `¥4.9–¥299.9`；积分模式临时解除 `5h/7d` 上限）；配 **文心快码 Comate（标准永久免费）**"
         }
       },
       {
@@ -1474,6 +1538,10 @@
           "price": "Free `¥0`（日限 100 名·扩容中）/ Lite **`¥120/季`**（折 `¥40/月`）/ Pro `¥600/季` / Max `¥1,200/季`",
           "summary": "**国产 GPU 算力 + Lite 标称约 `3×` Claude Pro 用量**（Pro 为 `5×` Lite）；仅 **`GLM-4.7`** 单一旧代际模型且季付锁资金（`12/24` v1.1 复评 `70→67`）",
           "ide": "Claude Code / Cursor / OpenCode 兼容"
+        },
+        "domestic_detail": {
+          "platform": "**[摩尔线程 AI Coding Plan](https://code.mthreads.com)**",
+          "summary": "**Free Trial `¥0`**（30 天每日限 100 名·扩容中）· **Lite `¥120/季`**（折 `¥40/月`，标称约 **`3×` Claude Pro**）· **Pro `¥600/季`**（`5×` Lite）· **Max `¥1,200/季`**；仅 **`GLM-4.7`** 单一旧代际模型且季付锁资金（`12/24` v1.1 复评 `70→67`）"
         }
       },
       {
@@ -1494,6 +1562,10 @@
           "price": "高效版 **`¥199/月`** / 速通版 `¥999/月`（首月 `¥699`）",
           "summary": "`5h 6K / 周 45K / 月 90K` 次；原 `¥19` 无忧版已下线，`M2.5 / Spark-X2-Flash` 公告 `12/16` 下线（`🔍 待核`；`12/24` v1.1 复评 `69→67`）",
           "ide": "OpenAI/Anthropic 兼容"
+        },
+        "domestic_detail": {
+          "platform": "**[科大讯飞·讯飞星辰 Astron](https://www.xfyun.cn/doc/spark/CodingPlan.html)**",
+          "summary": "**高效版 `¥199/月`**（`5h 6K / 周 45K / 月 90K` 次）· **速通版 `¥999/月`**（首月 `¥699`）；原 `¥19` 无忧版已下线，`MiniMax-M2.5 / Spark-X2-Flash` 公告 `12/16` 下线（`🔍 待核`；`12/24` v1.1 复评 `69→67`）"
         }
       },
       {
@@ -1514,6 +1586,10 @@
           "price": "**`¥0`**（每日登录 `200` 魔粒 + 绑定阿里云 `+50/日`）",
           "summary": "纯免费开源模型 API-Inference 通道，**无高倍付费 Coding Plan**；调用留存与商用边界 `🔍 待核`",
           "ide": "OpenAI 兼容 API（轻量编码/脚本）"
+        },
+        "domestic_detail": {
+          "platform": "**[魔搭社区 ModelScope（魔粒）](https://www.modelscope.cn/posts/435591)**",
+          "summary": "**`¥0` 免费开源 API-Inference 通道**：每日登录赠 `200` 魔粒 + 绑定阿里云账号 `+50/日`；**无高倍付费 Coding Plan**，留存与商用边界 `🔍 待核`"
         }
       },
       {
@@ -1534,6 +1610,10 @@
           "price": "Token `¥15/30/45`（6M–18M）；Coding `¥40 (1.8万次) / ¥200 (9万次)`",
           "summary": "**`¥15/6M` 折合 `¥2.5/1M` 实为近似按量 `~1×`**（非高倍池）；星罗 Coding 倍率与 5h 帽 `🔍 待核`（`12/24` v1.1 复评 `69→63`）",
           "ide": "OpenAI 兼容 + 星罗 Coding Plan"
+        },
+        "domestic_detail": {
+          "platform": "**[联通云·元景 / 星罗](https://www.cucloud.cn/product/tokenplan.html)**",
+          "summary": "Token Plan 个人版 **`¥15/月 (6M)` / `¥30 (12M)` / `¥45 (18M)`**（折 **`¥2.5/1M` 近似按量 `~1×`**）；**星罗 Coding Plan `¥40/月 (1.8万次)` / `¥200/月 (9万次)`**（`5h/周` 与模型倍率 `🔍 待核`）；缺自研 IDE（`12/24` v1.1 复评 `69→63`）"
         }
       },
       {
@@ -1555,6 +1635,10 @@
           "price": "公测 **`Free ¥0/月`**（Lite/Pro 付费档未公布）",
           "summary": "公测 `¥0` 门槛、最多 `20` API Keys；**无付费高倍池，且当前仅限轻量多模态 `6.8 Flash / U1.6 Lite`**",
           "ide": "OpenAI 兼容（多模态/轻量编码）"
+        },
+        "domestic_detail": {
+          "platform": "**[商汤科技·日日新 SenseNova](https://www.sensenova.cn/token-plan)**",
+          "summary": "**公测 `Free ¥0/月`**（最多 `20` 个 API Keys），Lite/Pro 付费档未公布；**无付费高倍池，且仅限商汤轻量多模态 `6.8 Flash / U1.6 Lite`**"
         }
       },
       {
@@ -1575,6 +1659,10 @@
           "price": "`Lite ¥59 (50M) / Std ¥149 (130M) / Pro ¥399 / Max ¥799`",
           "summary": "仅 `GLM-5.3` & `DS-V4.1-Flash-1017`；⚠️ **避坑：通用 Token 不区分输入/输出/缓存命中（缓存 `1:1` 全额扣额）**，每日限量限购（`12/24` v1.1 复评 `68→61`）",
           "ide": "Claude Code / CodeArts / OpenClaw"
+        },
+        "domestic_detail": {
+          "platform": "**[华为云 MaaS 个人版](https://support.huaweicloud.com/price-maas/price-maas-0035.html)**",
+          "summary": "`Lite ¥59`（50M）/ `Std ¥149`（130M）/ `Pro ¥399`（380M）/ `Max ¥799`（880M Tokens）；仅 **`GLM-5.3` & `DS-V4.1-Flash-1017`**；⚠️ **通用 Token 不区分输入/输出/缓存命中（缓存 `1:1` 全额扣额）**，每日限量限购（`12/24` v1.1 复评 `68→61`）"
         }
       },
       {
@@ -1595,6 +1683,10 @@
           "price": "个人 Credits **`¥69–¥999/月`**（`17,250–249,750`）",
           "summary": "已核实官方 4 档额度（周 `30%` / 5h `10%` · `60 RPM` · 1 个 Key）；⚠️ **不支持缓存命中，且单次输入 `>64K` 全量按 `4×` 系数跳档**（`12/24` v1.1 复评 `68→55`）",
           "ide": "OpenAI 兼容 API"
+        },
+        "domestic_detail": {
+          "platform": "**[京东云 Token Plan](https://docs.jdcloud.com/cn/jdaip/pricing)**",
+          "summary": "个人 4 档 **`¥69 (17,250) / ¥199 (49,750) / ¥599 (149,750) / ¥999 (249,750)`** Credits/月（周 `30%`·5h `10%`·`60 RPM`·1 个 Key）；⚠️ **不支持缓存命中，且输入分 `0–32K / 32–64K / 64K+` 全量 `4×` 跳档**（无 `1214`/`GLM-5.4`；`12/24` v1.1 复评 `68→55`）"
         }
       }
     ]
