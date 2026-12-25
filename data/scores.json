@@ -71,7 +71,15 @@
           7
         ],
         "score_color": "#10b981",
-        "note": "$10/月 · 20×杠杆"
+        "note": "$10/月 · 20×杠杆",
+        "readme": {
+          "tier": "🥇 **S 级** *(领跑)*",
+          "platform": "[**OpenCode Go**](./docs/coding-plans.md#22-opencode-console-goopencodeai最透明的额度矩阵-45)",
+          "score_cell": "**89 / 4.5★**",
+          "entity": "`Anomaly Innovations, Inc.`<br/><sub>海外开源生态</sub>",
+          "price": "Go `$10/月` / Plus `$40/月` / Teams `$20/人·月`（1 席起）",
+          "summary": "**`20×` 杠杆**（GLM-5.3 `$200` 池）+ 矩阵全公开 + **新模型限免试点加分（另有日限）**；⚠️ `10/17` 泄密史、`01` 月 OAuth 封号、聊天客户端须传会话标识"
+        }
       },
       {
         "name": "Vercel Token Pass",
@@ -84,7 +92,15 @@
           10
         ],
         "score_color": "#38bdf8",
-        "note": "$5/$20·队 · 20×开源/默认ZDR"
+        "note": "$5/$20·队 · 20×开源/默认ZDR",
+        "readme": {
+          "tier": "🥈 **A 级** *(空降#2)*",
+          "platform": "[**Vercel Token Pass**](./docs/coding-plans.md#七海外-ide--agent--多模型扩展订阅30-家并入轨道一)",
+          "score_cell": "**85 / 4.3★**",
+          "entity": "`Vercel Inc.`<br/><sub>Token Pass 承接请求默认 ZDR</sub>",
+          "price": "**`$5/队·月`**（Hobby/Pro）/ Plus **`$20/队·月`**",
+          "summary": "**`$5` 档 `GLM 5.3` `20×`（`$100`）· `DS 1214/1017` `10×`（`$50`）· Plus 无 5h 窗** + **满分默认 ZDR（免 `$0.10/1K` 费）+ 硬封顶 Scoped Key**；⚠️ 仅 `8` 款开源（无闭源旗舰）且单上游 `Wafer`"
+        }
       },
       {
         "name": "OpenDesign",
@@ -97,7 +113,15 @@
           8
         ],
         "score_color": "#38bdf8",
-        "note": "$10/月 · 限时14× / Eco 22×"
+        "note": "$10/月 · 限时14× / Eco 22×",
+        "readme": {
+          "tier": "🥈 **A 级**",
+          "platform": "[**OpenDesign**](./docs/coding-plans.md#21-opendesignopen-designai设计-agent--编码混合-39)",
+          "score_cell": "**82 / 4.1★**",
+          "entity": "`Powerformer, Inc.`<br/><sub>上海 VC 背书</sub>",
+          "price": "Go `$10/月`（年付 `$7/月`）",
+          "summary": "[月等效](https://open-design.ai/zh/pricing/)：Flash `1214` 限时 `$140`、Eco `$220`；不限人数。⚠️ 谷价活动周 `$71.43` 是共享额度折算，不另赠；帮助页仍列旧倍率；[额度耗尽后可能扣已有 Wallet](https://open-design.ai/help/billing/#when-do-credit-limits-reset)"
+        }
       },
       {
         "name": "Atlas Cloud",
@@ -110,7 +134,15 @@
           7
         ],
         "score_color": "#38bdf8",
-        "note": "$20/月 · 透明倍率"
+        "note": "$20/月 · 透明倍率",
+        "readme": {
+          "tier": "🥈 **A- 级**",
+          "platform": "[**Atlas Cloud**](./docs/coding-plans.md#26-atlas-cloud-coding-planatlascloudai机制最像主打四家的竞品)",
+          "score_cell": "**80 / 4.0★**",
+          "entity": "`Atlas Cloud AI Inc.`<br/><sub>华人出海/纽约实体</sub>",
+          "price": "Lite `$20/月`",
+          "summary": "**全站唯一公开全部 token 倍率表（含 Cache 读写倍率）** + 20+ 客户端 + 纽约实体；BF 加赠已下线、周一 `00:00 UTC` 双帽不结转"
+        }
       },
       {
         "name": "CheapestInference",
@@ -123,7 +155,15 @@
           10
         ],
         "score_color": "#38bdf8",
-        "note": "$22/月 · 8h时段无限+SOC2 ZDR"
+        "note": "$22/月 · 8h时段无限+SOC2 ZDR",
+        "readme": {
+          "tier": "🥈 **A- 级**",
+          "platform": "[**CheapestInference**](./docs/coding-plans.md#七海外-ide--agent--多模型扩展订阅29-家并入轨道一)",
+          "score_cell": "**80 / 4.0★**",
+          "entity": "`Cheapestinference Lab, Co.`<br/><sub>美国旧金山·SOC 2+ISO 27001</sub>",
+          "price": "Core **`$22–$26/月`** / Frontier `$71–$80` / Flagship `$199–$220`",
+          "summary": "**按每日固定 8h 时段无限 Token + 锁价只降不涨 + 自有集群内存 ZDR**（OpenAI+Anthropic 双协议）；⚠️ 非 24h 全天覆盖（3 块全买才 24/7）且单 Key 限 `1` 并发"
+        }
       },
       {
         "name": "Qoder Intl",
@@ -136,7 +176,15 @@
           7
         ],
         "score_color": "#94a3b8",
-        "note": "$10/月 · 日领100Cr"
+        "note": "$10/月 · 日领100Cr",
+        "readme": {
+          "tier": "🥉 **B+ 级**",
+          "platform": "[**Qoder International**](./docs/coding-plans.md#七海外-ide--agent--多模型扩展订阅29-家并入轨道一)",
+          "score_cell": "**79 / 4.0★**",
+          "entity": "`Bright Zenith Pte. Ltd.`<br/><sub>新加坡（阿里系）</sub>",
+          "price": "Lite `$10`（首月 `$4.9`）/ Pro `$20`",
+          "summary": "付费档**每日可手领 `100 Credits`**（月增 `3,000`）+ **新模型免费池福利加分**；`12/13` M4 免费池已结束、1 Credit≠1 次"
+        }
       },
       {
         "name": "Ollama Cloud",
@@ -149,7 +197,15 @@
           10
         ],
         "score_color": "#94a3b8",
-        "note": "$20/月 · 严格ZDR"
+        "note": "$20/月 · 严格ZDR",
+        "readme": {
+          "tier": "🥉 **B+ 级**",
+          "platform": "[**Ollama Cloud**](./docs/coding-plans.md#四海外新兴高性价比-coding--agent-订阅4-家在售--chutes-停售归档)",
+          "score_cell": "**78 / 3.9★**",
+          "entity": "`Ollama Inc.`<br/><sub>美国实体（NCP 托管）</sub>",
+          "price": "Pro `$20/月`（年付 `$16.67`）",
+          "summary": "**`3×` 额度（`$20→$60`）+ 严格 ZDR + 本地免费无限** + 谷时半价；仅 `26` 款开源、Pro `3` 并发"
+        }
       },
       {
         "name": "Kilo Pass",
@@ -162,7 +218,15 @@
           8
         ],
         "score_color": "#94a3b8",
-        "note": "$19/月 · 无速限"
+        "note": "$19/月 · 无速限",
+        "readme": {
+          "tier": "🥉 **B+ 级**",
+          "platform": "[**Kilo Pass**](./docs/coding-plans.md#四海外新兴高性价比-coding--agent-订阅4-家在售--chutes-停售归档)",
+          "score_cell": "**78 / 3.9★**",
+          "entity": "`Kilo Code Inc.`<br/><sub>海外商业实体</sub>",
+          "price": "Starter `$19/月`",
+          "summary": "**无速率限制** + 最高 40–50% 续订加赠 + 500+ 模型；收 `5%` 手续费、赠额当月过期"
+        }
       },
       {
         "name": "Alibaba Cloud Intl",
@@ -175,7 +239,15 @@
           8
         ],
         "score_color": "#94a3b8",
-        "note": "$6–$43/月 · SG区20-200K Cr"
+        "note": "$6–$43/月 · SG区20-200K Cr",
+        "readme": {
+          "tier": "🥉 **B+ 级**",
+          "platform": "[**Alibaba Cloud Intl**](./docs/coding-plans.md#七海外-ide--agent--多模型扩展订阅32-家并入轨道一)",
+          "score_cell": "**78 / 3.9★**",
+          "entity": "`Alibaba Cloud`<br/><sub>新加坡区·企业云</sub>",
+          "price": "Lite **`$6`**（新客 `$3`）/ Essential `$10`（`$5`）/ Pro `$43`",
+          "summary": "**`20K–200K Credits` 全模态统一计费 + 兼容 Claude Code / Qoder / OpenClaw**（新客价至 `2027-01-01`）；仅新加坡区，不含 Claude/GPT 闭源旗舰"
+        }
       },
       {
         "name": "Synthetic",
@@ -188,7 +260,15 @@
           8
         ],
         "score_color": "#94a3b8",
-        "note": "$9/$30 · 5×并发"
+        "note": "$9/$30 · 5×并发",
+        "readme": {
+          "tier": "🥉 **B 级**",
+          "platform": "[**Synthetic**](./docs/coding-plans.md#四海外新兴高性价比-coding--agent-订阅4-家在售--chutes-停售归档)",
+          "score_cell": "**77 / 3.9★**",
+          "entity": "实体未披露（Terms JS）<br/><sub>海外独立团队</sub>",
+          "price": "Go `$9/月` / Standard `$30/月`",
+          "summary": "周再生 + `5×` 并发 + Web 搜索；⚠️ 实查最长 `14 天` 日志留存（非 0 秒 ZDR）、`~3.4h +2%` 慢速再生"
+        }
       },
       {
         "name": "Abacus.AI",
@@ -201,7 +281,15 @@
           7
         ],
         "score_color": "#94a3b8",
-        "note": "$10/$20 · 100+模型"
+        "note": "$10/$20 · 100+模型",
+        "readme": {
+          "tier": "🥉 **B 级**",
+          "platform": "[**Abacus.AI**](./docs/coding-plans.md#七海外-ide--agent--多模型扩展订阅29-家并入轨道一)",
+          "score_cell": "**76 / 3.8★**",
+          "entity": "`Abacus.AI`<br/><sub>美国旧金山</sub>",
+          "price": "Basic `$10`（首 `$7`）/ Pro `$20`",
+          "summary": "**100+ 旗舰+图像视频+CodeLLM IDE/CLI**；Credits 扣减黑箱且无对外通用 API"
+        }
       },
       {
         "name": "OpenScale Unlimited",
@@ -214,7 +302,15 @@
           9
         ],
         "score_color": "#60a5fa",
-        "note": "$29/月(非$39) · 无限DS+可选ZDR"
+        "note": "$29/月(非$39) · 无限DS+可选ZDR",
+        "readme": {
+          "tier": "🥉 **B 级**",
+          "platform": "[**OpenScale Unlimited**](./docs/coding-plans.md#七海外-ide--agent--多模型扩展订阅29-家并入轨道一)",
+          "score_cell": "**75 / 3.8★**",
+          "entity": "`OpenScale`<br/><sub>YC S22·印尼/海外</sub>",
+          "price": "**Lite `$29/月`**（首周 `$6`）/ Plus `$59` / Pro `$119`",
+          "summary": "**实查官网 Lite 为 `$29`（非 `$39`）**：无限 `DS V4.1 Flash`（无 5h/周帽）+ **Private+ZDR 零存储**；仅单模型且 Lite 限 `2` 并发 Agent"
+        }
       },
       {
         "name": "Perch AI",
@@ -227,7 +323,15 @@
           5
         ],
         "score_color": "#60a5fa",
-        "note": "$10/月 · 最高15×·无外部API"
+        "note": "$10/月 · 最高15×·无外部API",
+        "readme": {
+          "tier": "🥉 **B 级**",
+          "platform": "[**Perch AI**](./docs/coding-plans.md#七海外-ide--agent--多模型扩展订阅29-家并入轨道一)",
+          "score_cell": "**75 / 3.8★**",
+          "entity": "运营主体未披露<br/><sub>Web / Desktop / CLI</sub>",
+          "price": "Free `$0` / **Pro `$10/月`**（原 `$20`）/ Ultra `$30/月`",
+          "summary": "**Pro 最高 `$150/月`（`15×`）+ `12/21` 首日上 `Claude Opus/Sonnet 5.6` + `DS 4.1 Flash 1214`**（另售 `$14.99/3d · $29.99/7d · $99.99/30d` Unlimited Pass）；⚠️ 无外部 API、**`Opus 5.6` / `Fable 5.2` 留 30 天+人工审查**"
+        }
       },
       {
         "name": "CodingPass",
@@ -240,7 +344,15 @@
           3
         ],
         "score_color": "#60a5fa",
-        "note": "Go$10/$15续·Plus$30/$40·5.6"
+        "note": "Go$10/$15续·Plus$30/$40·5.6",
+        "readme": {
+          "tier": "🥉 **B 级**",
+          "platform": "[**CodingPass**](./docs/coding-plans.md#24-codingpasscodingpassaiclaude-旗舰中心)",
+          "score_cell": "**75 / 3.8★**",
+          "entity": "`NewRate LLC`（美国怀俄明州）",
+          "price": "Go `$10` 首月/续 **`$15`**（年 `$150`）；Plus `$30`/`$40`；Pro `$100`/`$110`",
+          "summary": "**`33` 款 + `Sonnet 5.6`（价卡列 Go，日志仅列 Plus 起）/`Opus 5.6`（Plus）+ `DS 1214`**；Go 次月 `$15`；Plus/Pro 锁价 FAQ 与价卡冲突；无公开 SOC 2 报告"
+        }
       },
       {
         "name": "Standard Compute",
@@ -253,7 +365,15 @@
           10
         ],
         "score_color": "#60a5fa",
-        "note": "$19起 · EU合规ZDR·1×预算"
+        "note": "$19起 · EU合规ZDR·1×预算",
+        "readme": {
+          "tier": "🥉 **B 级**",
+          "platform": "[**Standard Compute**](./docs/coding-plans.md#七海外-ide--agent--多模型扩展订阅29-家并入轨道一)",
+          "score_cell": "**73 / 3.7★**",
+          "entity": "`Standard Compute AS`<br/><sub>挪威奥斯陆·EU GDPR+ZDR</sub>",
+          "price": "Starter **`$19`** / Economy **`$39`** / Standard `$89` / Pro `$249`（`$0.25` 免卡试用）",
+          "summary": "**0% 附加费 + 无 5h/周窗 + 内存 ZDR + EU/US 区域规则**（Enterprise 平台 `$0`）；⚠️ 本质为 **`1×` 算力预算**，靠智能路由切开源省钱（锁定旗舰无杠杆）"
+        }
       },
       {
         "name": "ClinePass（已停售）",
@@ -267,7 +387,15 @@
         ],
         "score_color": "#94a3b8",
         "note": "原 $9.99/月 · 存量至 2027-01-15",
-        "archived": true
+        "archived": true,
+        "readme": {
+          "tier": "⚫ **停售**",
+          "platform": "[**ClinePass**](./docs/coding-plans.md#clinepass-archive)",
+          "score_cell": "原 **72 / 3.6★**",
+          "entity": "`Cline Bot Inc.`",
+          "price": "原 `$9.99/月`",
+          "summary": "已停新购和续费；存量订阅及积分至 `2027-01-15`，届时登录与账户面板也将停用。见[官方时间表](https://docs.cline.bot/joining-replit#timeline)"
+        }
       },
       {
         "name": "CommandCode",
@@ -280,7 +408,15 @@
           6
         ],
         "score_color": "#94a3b8",
-        "note": "$1-$20 · SubQ已止/Terms1:1"
+        "note": "$1-$20 · SubQ已止/Terms1:1",
+        "readme": {
+          "tier": "🥉 **B- 级**",
+          "platform": "[**CommandCode**](./docs/coding-plans.md#25-commandcodecommandcodeai激进低价--充值结转-3563--32--c-级观察)",
+          "score_cell": "**71 / 3.6★**",
+          "entity": "`Langbase, Inc.`<br/><sub>海外创业公司</sub>",
+          "price": "GO `$1` / GOAT `$10` / Pro `$20` / Max `$100–200`",
+          "summary": "**`5.5×–15×` 标称杠杆** + 限免（Crux/Glyph/Flint/Beam）；⚠️ **`SubQ` ZDR 限免已于 `12/17 16:00` 结束**（余 4 款不支持 ZDR）、Go 不含 API、**Terms 仅保 `1:1` 且不结转**"
+        }
       },
       {
         "name": "OMP Pass",
@@ -293,7 +429,15 @@
           5
         ],
         "score_color": "#60a5fa",
-        "note": "$9.89/月(3月付) · 四旗舰/锁CLI/默认训练"
+        "note": "$9.89/月(3月付) · 四旗舰/锁CLI/默认训练",
+        "readme": {
+          "tier": "🥉 **B- 级**",
+          "platform": "[**OMP Pass**](./docs/coding-plans.md#七海外-ide--agent--多模型扩展订阅29-家并入轨道一)",
+          "score_cell": "**71 / 3.6★**",
+          "entity": "`Stencil Labs, Inc.`<br/><sub>美国特拉华·oh-my-pi</sub>",
+          "price": "3 月付折 Core **`$9.89/月`**（`$60`）/ Pro **`$49.89`**（`$350`）/ Max **`$98.99`**（`$1,000`）",
+          "summary": "**`6×–10.1×` 杠杆 + 四旗舰（Opus 5.5/Astra 6.3/Gemini 4 Neon/DS V4.1 Flash）+ Spotlight 省 41% token**；⚠️ **无外部 API（锁死 `omp` CLI）、默认允许代码训练（需手动 Opt-out）**"
+        }
       },
       {
         "name": "Google Antigravity",
@@ -306,7 +450,15 @@
           8
         ],
         "score_color": "#94a3b8",
-        "note": "$0/$19.99 · IDE+CLI"
+        "note": "$0/$19.99 · IDE+CLI",
+        "readme": {
+          "tier": "🥉 **B- 级**",
+          "platform": "[**Google Antigravity**](./docs/coding-plans.md#七海外-ide--agent--多模型扩展订阅29-家并入轨道一)",
+          "score_cell": "**71 / 3.6★**",
+          "entity": "`Google LLC`<br/><sub>美国·官方 IDE+CLI</sub>",
+          "price": "Free `$0` / AI Pro **`$19.99/月`**（年 `$199.99`）/ Ultra `$99.99–$199.99`",
+          "summary": "**Free 档无限 Tab/Command + 周 Agent 额**；Pro/Ultra 享 5h 刷新 + 周上限（Gemini 4 + Claude 5.5）；提供官方网页、App、IDE 与 `agy` CLI 入口，无公开 token 杠杆表与通用外部 API"
+        }
       },
       {
         "name": "NVIDIA NIM",
@@ -319,7 +471,15 @@
           7
         ],
         "score_color": "#94a3b8",
-        "note": "$0 · ~40RPM开源"
+        "note": "$0 · ~40RPM开源",
+        "readme": {
+          "tier": "🥉 **B- 级**",
+          "platform": "[**NVIDIA NIM**](./docs/coding-plans.md#七海外-ide--agent--多模型扩展订阅29-家并入轨道一)",
+          "score_cell": "**71 / 3.6★**",
+          "entity": "`NVIDIA Corp.`<br/><sub>美国芯片原厂</sub>",
+          "price": "Developer Program **`$0`**",
+          "summary": "**零付费 `nvapi-` OpenAI 兼容接口**（社区实测 `~40 RPM`）；仅限非生产原型开发，不含 Claude/GPT"
+        }
       },
       {
         "name": "DevPass (LLM Gateway)",
@@ -332,7 +492,15 @@
           9
         ],
         "score_color": "#60a5fa",
-        "note": "$29/月 · 2×结转50%·限CLI"
+        "note": "$29/月 · 2×结转50%·限CLI",
+        "readme": {
+          "tier": "🥉 **B- 级**",
+          "platform": "[**DevPass (LLM Gateway)**](./docs/coding-plans.md#七海外-ide--agent--多模型扩展订阅29-家并入轨道一)",
+          "score_cell": "**71 / 3.6★**",
+          "entity": "`Polar Lights LLC`<br/><sub>美国特拉华·默认元数据</sub>",
+          "price": "Lite **`$29/月`** / Pro `$79` / Max `$179`",
+          "summary": "**`2×` 额度 + 最高 50% 结转 + 14 天 `<10%` 自助退款** + EU 端点/`No AI training`；⚠️ **限白名单编码工具**（禁自有应用/非编码）、旗舰周限 `10–15%`（`10/15` 曾从 `3×` 缩至 `2×`）"
+        }
       },
       {
         "name": "Warp",
@@ -345,7 +513,15 @@
           9
         ],
         "score_color": "#f59e0b",
-        "note": "$0/$20 · BYOK+ZDR"
+        "note": "$0/$20 · BYOK+ZDR",
+        "readme": {
+          "tier": "🟡 **C+ 级**",
+          "platform": "[**Warp**](./docs/coding-plans.md#七海外-ide--agent--多模型扩展订阅29-家并入轨道一)",
+          "score_cell": "**69 / 3.5★**",
+          "entity": "`Warp Dev, Inc.`<br/><sub>美国·AI 终端·Provider ZDR</sub>",
+          "price": "Free `$0` / Build `$20`（年 `$18`）",
+          "summary": "**2026 Free 档开放个人 BYOK + 自定义端点**且全档含 Provider ZDR；自身无高倍 token 池且 Add-on 规则多变"
+        }
       },
       {
         "name": "NanoGPT Pro",
@@ -358,7 +534,15 @@
           7
         ],
         "score_color": "#fbbf24",
-        "note": "$12/月 · 60M/周·缓存全扣(v1.1)"
+        "note": "$12/月 · 60M/周·缓存全扣(v1.1)",
+        "readme": {
+          "tier": "🟡 **C+ 级**",
+          "platform": "[**NanoGPT Pro**](./docs/coding-plans.md#四海外新兴高性价比-coding--agent-订阅4-家在售--chutes-停售归档)",
+          "score_cell": "**68 / 3.4★**",
+          "entity": "`NanoGPT LLC`<br/><sub>海外商业实体</sub>",
+          "price": "Pro `$12/月`",
+          "summary": "**60M/周**开源池 + 100 图/天；⚠️ 缓存输入全额计入额度、**`18` 款模型按 `2×` 计费**（`12/24` v1.1 复评 `74→68`）"
+        }
       },
       {
         "name": "Poe Subscription",
@@ -371,7 +555,15 @@
           7
         ],
         "score_color": "#f59e0b",
-        "note": "$19.99 · 1×共享API"
+        "note": "$19.99 · 1×共享API",
+        "readme": {
+          "tier": "🟡 **C+ 级**",
+          "platform": "[**Poe Subscription**](./docs/coding-plans.md#七海外-ide--agent--多模型扩展订阅29-家并入轨道一)",
+          "score_cell": "**68 / 3.4★**",
+          "entity": "`Quora, Inc.`<br/><sub>美国商业实体</sub>",
+          "price": "Starter `$49.99/年` / Premium **`$19.99/月`**（660K pts）/ Plus `$49.99`",
+          "summary": "**Web 与 OpenAI/Anthropic 兼容 API 共享积分池**（可接入 Claude Code/Cline）；按官方近似 **`1×`** 计费，无高倍编码杠杆"
+        }
       },
       {
         "name": "CoralBricks",
@@ -384,7 +576,15 @@
           8
         ],
         "score_color": "#fbbf24",
-        "note": "$9.99/月 · 无限开源·限1并发"
+        "note": "$9.99/月 · 无限开源·限1并发",
+        "readme": {
+          "tier": "🟡 **C+ 级**",
+          "platform": "[**CoralBricks**](./docs/coding-plans.md#七海外-ide--agent--多模型扩展订阅29-家并入轨道一)",
+          "score_cell": "**68 / 3.4★**",
+          "entity": "`CoralBricks`<br/><sub>海外推理网关</sub>",
+          "price": "**`$9.99/月`**（无限 Token）",
+          "summary": "**`$9.99` 无限 5 款开源模型** + 默认不训练（控制台可开 ZDR）；⚠️ **严格限制同时仅 `1` 个请求（不可并发）**、`/pricing` 接口 404"
+        }
       },
       {
         "name": "Canopy Wave",
@@ -397,7 +597,15 @@
           10
         ],
         "score_color": "#fbbf24",
-        "note": "$15.99/月 · 50M+无限低速旧开源"
+        "note": "$15.99/月 · 50M+无限低速旧开源",
+        "readme": {
+          "tier": "🟡 **C+ 级**",
+          "platform": "[**Canopy Wave**](./docs/coding-plans.md#七海外-ide--agent--多模型扩展订阅29-家并入轨道一)",
+          "score_cell": "**68 / 3.4★**",
+          "entity": "`Canopy Wave`<br/><sub>SOC 2 II·冰岛/加拿大 ZDR</sub>",
+          "price": "Unlimited 50M **`$15.99/月`** / Coding **`$30/月`**",
+          "summary": "**`$15.99` 含 50M 高速+超额无限低速** + 双 SOC 2+ZDR；⚠️ **包月池仅限旧代 `Kimi K2.6 / MiniMax M3`（Coding 加 `GLM-5.2`）**，不含新旗舰且未列降速并发上限"
+        }
       },
       {
         "name": "Zed Pro",
@@ -410,7 +618,15 @@
           8
         ],
         "score_color": "#f59e0b",
-        "note": "$10/月 · $5(0.5×)/API+10%(v1.1)"
+        "note": "$10/月 · $5(0.5×)/API+10%(v1.1)",
+        "readme": {
+          "tier": "🟡 **C+ 级**",
+          "platform": "[**Zed Pro**](./docs/coding-plans.md#七海外-ide--agent--多模型扩展订阅29-家并入轨道一)",
+          "score_cell": "**67 / 3.4★**",
+          "entity": "`Zed Industries, Inc.`<br/><sub>美国·开源编辑器</sub>",
+          "price": "Personal `$0` / Pro **`$10/月`**",
+          "summary": "试用限 GPT-6 Luna，14 天或 `$5` 先到为止 + 无限编辑预测 + 托管按 **API 原价 `+10%`** 计费 + Personal 无限 BYOK；⚠️ **仅含 `$5`（`0.5×`）托管额**（`12/24` v1.1 复评 `73→67`）"
+        }
       },
       {
         "name": "GreenPT Coding",
@@ -423,7 +639,15 @@
           9
         ],
         "score_color": "#fbbf24",
-        "note": "€60/月 · 2.3kWh/周·3.5×/EU主权"
+        "note": "€60/月 · 2.3kWh/周·3.5×/EU主权",
+        "readme": {
+          "tier": "🟡 **C+ 级**",
+          "platform": "[**GreenPT Coding**](./docs/coding-plans.md#七海外-ide--agent--多模型扩展订阅33-家并入轨道一)",
+          "score_cell": "**68 / 3.4★**",
+          "entity": "`GreenPT`<br/><sub>EU主权·GDPR/ISO 27001</sub>",
+          "price": "Pro Max **`€60/月`**（`2.3 kWh/周`）",
+          "summary": "**EU 托管不训练 + `~3.5×` 等效 + OpenCode 内置 + Mac/Win App**；⚠️ 无试用、Plan Key 仅含 Flash 开源（`glm-5.3-flash` / `ds-v4.1-flash-1214`）且 `kWh` 折算不直观"
+        }
       },
       {
         "name": "Mistral Vibe",
@@ -436,7 +660,15 @@
           9
         ],
         "score_color": "#f59e0b",
-        "note": "$14.99 · 欧洲GDPR"
+        "note": "$14.99 · 欧洲GDPR",
+        "readme": {
+          "tier": "🟡 **C+ 级**",
+          "platform": "[**Mistral Vibe**](./docs/coding-plans.md#七海外-ide--agent--多模型扩展订阅29-家并入轨道一)",
+          "score_cell": "**67 / 3.4★**",
+          "entity": "`Mistral AI`<br/><sub>法国巴黎·GDPR+DPA</sub>",
+          "price": "Free `$0` / Pro **`$14.99/月`**",
+          "summary": "Fair Usage 编码 Agent；付费用户可试用 [Mistral 5 Flash / Nano](https://mistral.ai/news/mistral-5/)，不等于附送 API 余额"
+        }
       },
       {
         "name": "Augment Code",
@@ -449,7 +681,15 @@
           10
         ],
         "score_color": "#fbbf24",
-        "note": "$20/月 · 50席/+40%服务费(v1.1)"
+        "note": "$20/月 · 50席/+40%服务费(v1.1)",
+        "readme": {
+          "tier": "🟡 **C+ 级**",
+          "platform": "[**Augment Code**](./docs/coding-plans.md#七海外-ide--agent--多模型扩展订阅29-家并入轨道一)",
+          "score_cell": "**66 / 3.3★**",
+          "entity": "`Augment, Inc.` *(Harness 旗下)*<br/><sub>美国·SOC 2 + 禁训练</sub>",
+          "price": "Standard **`$20/月`** / Biz `$100`",
+          "summary": "**不按人头收费（最多 50 席共享池！）+ 满分零训练合规**；个人仅 **`1×` 额度**且 LLM 推理**另收 40% 服务费**（`12/24` v1.1 复评 `72→66`）"
+        }
       },
       {
         "name": "Cindy",
@@ -462,7 +702,15 @@
           7
         ],
         "score_color": "#fbbf24",
-        "note": "$20/¥80 · 1:1八折月卡·开源"
+        "note": "$20/¥80 · 1:1八折月卡·开源",
+        "readme": {
+          "tier": "🟡 **C+ 级**",
+          "platform": "[**Cindy**](./docs/coding-plans.md#七海外-ide--agent--多模型扩展订阅29-家并入轨道一)",
+          "score_cell": "**66 / 3.3★**",
+          "entity": "`心动公司 (XD Inc.)`<br/><sub>港股 `02400`·Apache-2.0</sub>",
+          "price": "Free `$0` / Plus **`$20`**（国区 `¥80`）/ Super `$100` / Ultra `$200`",
+          "summary": "开源桌面端 + 微信/飞书/钉钉集成 + `44` 款国产模型；⚠️ **托管为 `1:1` 额度（仅 8 折月付折扣，结转 ≤50%）**、无高倍杠杆且留存 `180` 天元数据"
+        }
       },
       {
         "name": "Fireworks Nexus",
@@ -475,7 +723,15 @@
           10
         ],
         "score_color": "#fbbf24",
-        "note": "$8/月·Team$10 · 全档ZDR/仅Auto"
+        "note": "$8/月·Team$10 · 全档ZDR/仅Auto",
+        "readme": {
+          "tier": "🟡 **C+ 级**",
+          "platform": "[**Fireworks Nexus**](./docs/coding-plans.md#七海外-ide--agent--多模型扩展订阅31-家并入轨道一)",
+          "score_cell": "**66 / 3.3★**",
+          "entity": "`Fireworks AI`<br/><sub>美国·全档 ZDR</sub>",
+          "price": "Pro **`$8/月`** / Team **`$10/席·月`**（≤200 席）",
+          "summary": "**美国大厂背书 + 全档 ZDR + 兼容主流 IDE/CLI**；⚠️ **`Pro/Team` 不可直选开源模型（仅 `Nexus Auto` 路由，复杂轮次需自备 Claude/ChatGPT）**，且未披露精确美元额度表"
+        }
       },
       {
         "name": "Plugsky",
@@ -488,7 +744,15 @@
           9
         ],
         "score_color": "#f59e0b",
-        "note": "$60/月 · 并发矛盾/仅Nemotron(v1.1)"
+        "note": "$60/月 · 并发矛盾/仅Nemotron(v1.1)",
+        "readme": {
+          "tier": "🟡 **C+ 级**",
+          "platform": "[**Plugsky**](./docs/coding-plans.md#七海外-ide--agent--多模型扩展订阅29-家并入轨道一)",
+          "score_cell": "**65 / 3.3★**",
+          "entity": "`Plugsky Inc.`<br/><sub>美国特拉华·禁训练承诺</sub>",
+          "price": "Starter `$20` / Builder **`$60/月`** / Scale `$120`",
+          "summary": "**`$60/$120` 无月度 Token 上限** + 首月 7 折；⚠️ **官网并发/RPM 口径矛盾**（`12/24` v1.1 复评 `68→65`），且底层仅 Nemotron/Mistral"
+        }
       },
       {
         "name": "T3 Chat",
@@ -501,7 +765,15 @@
           6
         ],
         "score_color": "#f59e0b",
-        "note": "$8/月 · 纯Web"
+        "note": "$8/月 · 纯Web",
+        "readme": {
+          "tier": "🟡 **C+ 级**",
+          "platform": "[**T3 Chat**](./docs/coding-plans.md#七海外-ide--agent--多模型扩展订阅29-家并入轨道一)",
+          "score_cell": "**65 / 3.3★**",
+          "entity": "`Ping Labs`<br/><sub>美国·纯 Web 对话</sub>",
+          "price": "Free `$0` / Pro **`$8/月`**",
+          "summary": "全网最低门槛之一（每 4h 补额 + 月限），极速多模型问答；无 API/CLI/IDE 接入"
+        }
       },
       {
         "name": "UplinkSwitch",
@@ -514,7 +786,15 @@
           8
         ],
         "score_color": "#f59e0b",
-        "note": "$10→$20 · 2×/页面矛盾(v1.1)"
+        "note": "$10→$20 · 2×/页面矛盾(v1.1)",
+        "readme": {
+          "tier": "🟡 **C 级**",
+          "platform": "[**UplinkSwitch**](./docs/coding-plans.md#七海外-ide--agent--多模型扩展订阅29-家并入轨道一)",
+          "score_cell": "**64 / 3.2★**",
+          "entity": "`UplinkSwitch`<br/><sub>多模型聚合网关</sub>",
+          "price": "**Plus `$10→$20`** / Pro `$25→$50` / Max `$100→$200`",
+          "summary": "**`2×` 月包 + `575` 聊天模型/ZDR**（[直达购买](https://uplinkswitch.ai/console/billing?buy=plus)）；⚠️ `Claude Degraded (94.2%)`、中文 `/zh` 隐藏折叠入口（`12/24` v1.1 复评 `66→64`）"
+        }
       },
       {
         "name": "Factory Droid",
@@ -527,7 +807,15 @@
           8
         ],
         "score_color": "#f59e0b",
-        "note": "$20/月 · 全链路"
+        "note": "$20/月 · 全链路",
+        "readme": {
+          "tier": "🟡 **C 级**",
+          "platform": "[**Factory Droid**](./docs/coding-plans.md#七海外-ide--agent--多模型扩展订阅29-家并入轨道一)",
+          "score_cell": "**62 / 3.1★**",
+          "entity": "`Factory AI, Inc.`<br/><sub>美国·自主工程 Agent</sub>",
+          "price": "Pro `$20` / Plus `$100` / Max `$200`",
+          "summary": "全链路工程 Agent；公开定价页未写明精确 Token 池与杠杆倍数"
+        }
       },
       {
         "name": "DeepRelay.ai",
@@ -540,7 +828,15 @@
           6
         ],
         "score_color": "#f59e0b",
-        "note": "$0.99/$4.99 · 缓存全扣·12-30×(v1.1重评)"
+        "note": "$0.99/$4.99 · 缓存全扣·12-30×(v1.1重评)",
+        "readme": {
+          "tier": "🟡 **C 级**",
+          "platform": "[**DeepRelay.ai**](./docs/coding-plans.md#七海外-ide--agent--多模型扩展订阅29-家并入轨道一)",
+          "score_cell": "**62 / 3.1★**",
+          "entity": "`Deeprelay, Inc.`<br/><sub>特拉华壳（未披露创始人）</sub>",
+          "price": "Base **`$0.99/月`** / Plus **`$4.99/月`**",
+          "summary": "标称 `500M+50M` / `2.5B+250M` 限额 + 内存 ZDR；⚠️ **缓存输入全额按倍率扣额度**、`GLM 5.4` `12×`/`Kimi K3.1 Pro` `30×`（`12/24` v1.1 复评 `68→62`）"
+        }
       },
       {
         "name": "Flowith",
@@ -553,7 +849,15 @@
           7
         ],
         "score_color": "#f59e0b",
-        "note": "$19 · 口径冲突"
+        "note": "$19 · 口径冲突",
+        "readme": {
+          "tier": "🟡 **C 级**",
+          "platform": "[**Flowith**](./docs/coding-plans.md#七海外-ide--agent--多模型扩展订阅29-家并入轨道一)",
+          "score_cell": "**61 / 3.1★**",
+          "entity": "主体与 ZDR 待核<br/><sub>多模态+编码折扣</sub>",
+          "price": "入门 `$9` / Pro `$19`（正式 `$25`）",
+          "summary": "⚠️ **中英文折扣口径冲突（`-70%` vs `6 折`）且按视频非会员价注水**，切勿盲目年付"
+        }
       },
       {
         "name": "Puter.js",
@@ -566,7 +870,15 @@
           6
         ],
         "score_color": "#f59e0b",
-        "note": "$0 · User-Pays"
+        "note": "$0 · User-Pays",
+        "readme": {
+          "tier": "🟡 **C 级**",
+          "platform": "[**Puter.js**](./docs/coding-plans.md#七海外-ide--agent--多模型扩展订阅29-家并入轨道一)",
+          "score_cell": "**60 / 3.0★**",
+          "entity": "`Puter Technologies Inc.`<br/><sub>海外开源前端云</sub>",
+          "price": "**`$0`（开发者零账单）**",
+          "summary": "**User-Pays 架构**免开发者 Key 接 70+ 厂商/400+ 模型；需终端用户买单且无独立 CLI API Key"
+        }
       },
       {
         "name": "Bolt.new",
@@ -579,7 +891,15 @@
           7
         ],
         "score_color": "#f59e0b",
-        "note": "$0/$25 · 浏览器全栈"
+        "note": "$0/$25 · 浏览器全栈",
+        "readme": {
+          "tier": "🟡 **C 级**",
+          "platform": "[**Bolt.new**](./docs/coding-plans.md#七海外-ide--agent--多模型扩展订阅29-家并入轨道一)",
+          "score_cell": "**60 / 3.0★**",
+          "entity": "`StackBlitz, Inc.`<br/><sub>美国实体</sub>",
+          "price": "Free `$0`（`1M/月`）/ Pro **`$25/月`**（`10M`）/ Teams `$30/人`",
+          "summary": "**浏览器 WebContainers 全栈建站 + 免费 `1M/月`（`300K/日`）**；仅限浏览器全栈，无本地 CLI API"
+        }
       },
       {
         "name": "v0 by Vercel",
@@ -592,7 +912,15 @@
           8
         ],
         "score_color": "#f59e0b",
-        "note": "$0/$30 · 每日+$2"
+        "note": "$0/$30 · 每日+$2",
+        "readme": {
+          "tier": "🟡 **C 级**",
+          "platform": "[**v0 by Vercel**](./docs/coding-plans.md#七海外-ide--agent--多模型扩展订阅29-家并入轨道一)",
+          "score_cell": "**60 / 3.0★**",
+          "entity": "`Vercel Inc.`<br/><sub>美国云大厂</sub>",
+          "price": "Free `$0` / Plus **`$30/人·月`** / Biz `$100/人`",
+          "summary": "**Plus 含 `$30` (`1×`) + 每日登录赠 `$2`**（Biz 默认不训练）；垂直 UI/全栈，无通用 CLI 池"
+        }
       },
       {
         "name": "TokenRouter.io",
@@ -605,7 +933,15 @@
           9
         ],
         "score_color": "#ef4444",
-        "note": "$29/月 · 0 Token纯BYOK(v1.1)"
+        "note": "$29/月 · 0 Token纯BYOK(v1.1)",
+        "readme": {
+          "tier": "⚠️ **避坑**",
+          "platform": "[**TokenRouter.io**](./docs/coding-plans.md#七海外-ide--agent--多模型扩展订阅29-家并入轨道一)",
+          "score_cell": "**58 / 2.9★**",
+          "entity": "`TokenRouter.io`<br/><sub>BYOK 路由网关</sub>",
+          "price": "Free `$0`（1K 次）/ Starter **`$29/月`**（100 万次）/ Team `$99`",
+          "summary": "**零加价 BYOK 路由** + 硬预算熔断 + 默认零留存；⚠️ **不含任何 LLM Token（100% 自付上游 API）**（`12/24` v1.1 复评 `61→58`）"
+        }
       },
       {
         "name": "TRAE Intl",
@@ -618,7 +954,15 @@
           4
         ],
         "score_color": "#ef4444",
-        "note": "$20 · 1×+训练"
+        "note": "$20 · 1×+训练",
+        "readme": {
+          "tier": "⚠️ **避坑**",
+          "platform": "[**TRAE International**](./docs/coding-plans.md#七海外-ide--agent--多模型扩展订阅29-家并入轨道一)",
+          "score_cell": "**58 / 2.9★**",
+          "entity": "`SPRING (SG) PTE. LTD.`<br/><sub>字节新加坡</sub>",
+          "price": "Free `$0` / Pro **`$20/月`**",
+          "summary": "⚠️ **Pro 从 `$10` 涨至 `$20`（仅 `1:1` 用量）**；`2026-05` 隐私政策含 `train and improve`，无企业 ZDR"
+        }
       },
       {
         "name": "FreeMilk",
@@ -631,7 +975,15 @@
           2
         ],
         "score_color": "#ef4444",
-        "note": "$0 · 商业授权训练"
+        "note": "$0 · 商业授权训练",
+        "readme": {
+          "tier": "⚠️ **避坑**",
+          "platform": "[**FreeMilk**](./docs/coding-plans.md#36-freemilkfreemilkai-避坑无-zdr--默认商业授权训练--可构成数据出售--广告追踪55--28)",
+          "score_cell": "**55 / 2.8★**",
+          "entity": "`Milq Inc.`<br/><sub>iOS/Mac 移动端</sub>",
+          "price": "**`$0`（广告赞助）**",
+          "summary": "`00:00 UTC` 日刷额度（含 Opus 5.5 / DS V4.1 Flash）+ 支持 BYOS；⚠️ **无 ZDR：Coding Sessions 默认对外商业授权训练（可构成 Sale）、Opt-out 不溯及既往、内嵌 `trygravity.ai` 广告像素**"
+        }
       },
       {
         "name": "FreeBuff",
@@ -644,7 +996,15 @@
           2
         ],
         "score_color": "#ef4444",
-        "note": "$0/$8 · 广告/人工"
+        "note": "$0/$8 · 广告/人工",
+        "readme": {
+          "tier": "⚠️ **避坑**",
+          "platform": "[**FreeBuff**](./docs/coding-plans.md#35-freebufffreebuffcom-避坑无-zdr--广告画像--人工审查--数据可售卖58--29)",
+          "score_cell": "**54 / 2.7★**",
+          "entity": "`Freebuff, Inc.`<br/><sub>海外 YC 团队</sub>",
+          "price": "Free `$0` / Starter `$8`",
+          "summary": "**30 小时/天**免费层；⚠️ Prompt+击键/焦点用于广告、`GitHub` 含人工审查、VPN 切训练档且数据可售卖"
+        }
       },
       {
         "name": "DeepAI",
@@ -657,7 +1017,15 @@
           2
         ],
         "score_color": "#ef4444",
-        "note": "$9.99 · 售卖数据"
+        "note": "$9.99 · 售卖数据",
+        "readme": {
+          "tier": "⚠️ **避坑**",
+          "platform": "[**DeepAI**](./docs/coding-plans.md#32-deepaideepaicom-避坑数据可售卖给第三方训练-ai--deepai-code-无-api--不退款56--28)",
+          "score_cell": "**50 / 2.5★**",
+          "entity": "`Deep AI, Inc.`<br/><sub>海外老牌实体</sub>",
+          "price": "Pro `$9.99/月`",
+          "summary": "免费可碰旗舰；⚠️ 数据可授权第三方训练 AI 与定向广告/出售、Code 不含 API、严格不退款"
+        }
       },
       {
         "name": "OpenKodo",
@@ -670,7 +1038,15 @@
           3
         ],
         "score_color": "#ef4444",
-        "note": "$4.99-$19.9 · 滑块透明但48h崩11h/避坑"
+        "note": "$4.99-$19.9 · 滑块透明但48h崩11h/避坑",
+        "readme": {
+          "tier": "⚠️ **避坑**",
+          "platform": "[**OpenKodo**](./docs/coding-plans.md#34-openkodoopenkododev-避坑观察恢复评分-42--21)",
+          "score_cell": "**48 / 2.4★**<br/><sub>(12/24 如实重评)</sub>",
+          "entity": "未公开注册实体<br/><sub>疑似华人团队（`@yunna11` 认领）</sub>",
+          "price": "Lite `$4.99` / Go `$9.9` / Pro `$19.9` （`Team $29.9/席`）",
+          "summary": "滑块/单模上限/`15%/30%` 窗透明度改善（`透明 2→8`），但 **`12/22–23` 48h 累计 `11h07m` `503` 故障、晚间实时 TTFT 恶化至 `10.2s`（Max `14.1s`）**、仍无公开法人实体且缺 Amex"
+        }
       },
       {
         "name": "Charm Hyper",
@@ -683,7 +1059,25 @@
           3
         ],
         "score_color": "#ef4444",
-        "note": "$10/周 · 缩水7×"
+        "note": "$10/周 · 缩水7×",
+        "readme": {
+          "tier": "⚠️ **避坑**",
+          "platform": "[**Charm Hyper**](./docs/coding-plans.md#31-charm-hyperhypercharmland--1改版同价缩水-7-倍)",
+          "score_cell": "**33 / 1.7★**",
+          "entity": "`Charmbracelet, Inc.`<br/><sub>海外开源厂商</sub>",
+          "price": "Shred Diet `$10/周`（Free 已下线）",
+          "summary": "**10.16 改版缩水约 7 倍**、**Free 档已下线**、**Shred 档非 ZDR 且 `10/14` 起用于训练**"
+        }
+      }
+    ],
+    "extra_archived_rows": [
+      {
+        "tier": "⚫ **停售**",
+        "platform": "[**Chutes.ai**](./docs/coding-plans.md#四海外新兴高性价比-coding--agent-订阅4-家在售--chutes-停售归档)",
+        "score_cell": "**— / ⚫ 停售**<br/><sub>(原 75·已停月付订阅)</sub>",
+        "entity": "`Chutes Global Corp.`<br/><sub>去中心化算力</sub>",
+        "price": "~~Plus `$10` / Pro `$20`~~ → 纯 PAYG",
+        "summary": "⚫ **已取消全部月付订阅制**：改为纯按 token 付费（无订阅/无最低消费）+ GPU 按秒计费"
       }
     ]
   },
@@ -752,7 +1146,14 @@
           7
         ],
         "score_color": "#38bdf8",
-        "note": "A · ¥118起 / GLM-5.4 1.5× / 谷时半价"
+        "note": "A · ¥118起 / GLM-5.4 1.5× / 谷时半价",
+        "readme": {
+          "platform": "[**智谱 GLM Coding Plan**](./docs/ide-and-domestic.md#22-各-plan旗舰--主力--实惠三层模型额度与限制对照)",
+          "grade": "A",
+          "price": "`Lite ¥118 / Pro ¥538 / Max ¥1,078`（季8年7折）",
+          "summary": "**`GLM-5.4`** 系数 `4.6/1.1/16`（等效 `1.5× GLM-5.3`）；`5.3-Flash` 5 折；非工作日 `14–18点` 半价积分",
+          "ide": "`ZCode` / `AutoClaw`"
+        }
       },
       {
         "name": "阿里云百炼 Token Plan",
@@ -765,7 +1166,14 @@
           9
         ],
         "score_color": "#38bdf8",
-        "note": "A · ¥39起 / Qwen4-Max + 灵码/Qoder"
+        "note": "A · ¥39起 / Qwen4-Max + 灵码/Qoder",
+        "readme": {
+          "platform": "[**阿里云百炼 Token Plan**](./docs/ide-and-domestic.md#22-各-plan旗舰--主力--实惠三层模型额度与限制对照)",
+          "grade": "A",
+          "price": "`Lite ¥39 / Essential ¥79 / Standard ¥139 / Pro ¥312`",
+          "summary": "首发 **`Qwen4-Max`**（系数最高），Pro `6–8` 并发、月 `200,000 Credits`；[可另购用量包](https://help.aliyun.com/zh/model-studio/token-plan-personal-overview) `¥100 / 20,000 Credits`；**须配 `sk-sp-` 专属 Key**",
+          "ide": "**通义灵码 + Qoder (`Quest`)**"
+        }
       },
       {
         "name": "小米 MiMo Token Plan",
@@ -778,7 +1186,14 @@
           6
         ],
         "score_color": "#38bdf8",
-        "note": "A · ¥39起 / 无5h限流 + 耗尽不扣费"
+        "note": "A · ¥39起 / 无5h限流 + 耗尽不扣费",
+        "readme": {
+          "platform": "[**小米 MiMo Token Plan**](./docs/ide-and-domestic.md#22-各-plan旗舰--主力--实惠三层模型额度与限制对照)",
+          "grade": "A",
+          "price": "`Lite ¥39 (41亿) – Max ¥659 (820亿)`（首购/年 88 折）",
+          "summary": "**无 5h 限流**；`ultraspeed`（10× Pro）**限时开放给 Pro/Max**；`0–8点` `0.8×`；**耗尽即停不扣余额**",
+          "ide": "兼容 Claude Code / OpenCode"
+        }
       },
       {
         "name": "华为云码道 CodeArts",
@@ -791,7 +1206,14 @@
           9
         ],
         "score_color": "#38bdf8",
-        "note": "A · ¥0体验(日50) / ¥198旗舰不限次"
+        "note": "A · ¥0体验(日50) / ¥198旗舰不限次",
+        "readme": {
+          "platform": "[**华为云码道 CodeArts**](./docs/ide-and-domestic.md#22-各-plan旗舰--主力--实惠三层模型额度与限制对照)",
+          "grade": "A",
+          "price": "`体验 ¥0 / 轻享 ¥39 / 畅享 ¥98 / 优享 ¥198 / 尊享 ¥898`",
+          "summary": "**体验版每日赠 `50` 积分（1,500/月）**；优享版旗舰不限次 + 25 云端并发；日赠积分当日有效不结转",
+          "ide": "**CodeArts 代码智能体**（鸿蒙/AgentTeam）"
+        }
       },
       {
         "name": "字节·方舟 Agent Plan",
@@ -804,7 +1226,14 @@
           7
         ],
         "score_color": "#38bdf8",
-        "note": "A · ¥40–¥1,000 / 首月¥9.9 / M4 8折"
+        "note": "A · ¥40–¥1,000 / 首月¥9.9 / M4 8折",
+        "readme": {
+          "platform": "[**字节·方舟 Agent Plan**](./docs/ide-and-domestic.md#21-国内-23-家独立-6-维评分总表满分-100--含-ide-配套加分)",
+          "grade": "A",
+          "price": "`Small/Medium/Large/Max ¥40–¥1,000`（首月 `¥9.9/49.9`）",
+          "summary": "4 档 AFP 全模态订阅（含 `DS V4.1 Flash 1214 / M4 / GLM-5.4 / Kimi K3.1 Pro` 15 款）；**M4 至 `12/21` 享 8 折 `1.6 AFP/万Token`**（Small 不含 Kimi K3）",
+          "ide": "**火山方舟 + TRAE CN**"
+        }
       },
       {
         "name": "腾讯云 Token Plan",
@@ -817,7 +1246,14 @@
           10
         ],
         "score_color": "#10b981",
-        "note": "B+ · ¥28起 / WorkBuddy协同 / 限1 Key"
+        "note": "B+ · ¥28起 / WorkBuddy协同 / 限1 Key",
+        "readme": {
+          "platform": "[**腾讯云 Token Plan**](./docs/ide-and-domestic.md#22-各-plan旗舰--主力--实惠三层模型额度与限制对照)",
+          "grade": "B+",
+          "price": "通用 `¥39–¥599` / Hy `¥28–¥468`",
+          "summary": "[个人通用版](https://cloud.tencent.com/document/product/1823/140042)托管 `1214` 3 折、Kimi K2.8 Preview 8 折至 `12/31 12:00`（北京），原厂直供另计；⚠️ **个人版仅限 1 个 API Key**",
+          "ide": "**CodeBuddy + WorkBuddy** 生态协同 (`10/10`)，不等于与 TokenHub 积分互通"
+        }
       },
       {
         "name": "阶跃星辰 Step Plan",
@@ -830,7 +1266,14 @@
           6
         ],
         "score_color": "#10b981",
-        "note": "B+ · ¥99起 / 1元=1M / 高峰2×"
+        "note": "B+ · ¥99起 / 1元=1M / 高峰2×",
+        "readme": {
+          "platform": "[**阶跃星辰 Step Plan**](./docs/ide-and-domestic.md#22-各-plan旗舰--主力--实惠三层模型额度与限制对照)",
+          "grade": "B+",
+          "price": "`Plus ¥99 (1,600M) / Pro ¥199 / Max ¥399` Credit",
+          "summary": "`1元=1M` 月池；**`Step 5` 工作日高峰 `2×`**；原 `Mini` 与 `¥699` 停新购；加油包 `¥49/¥99`",
+          "ide": "StepFun Studio / API"
+        }
       },
       {
         "name": "国家超算互联网 Token Plan",
@@ -843,7 +1286,14 @@
           5
         ],
         "score_color": "#60a5fa",
-        "note": "B+ · 特惠¥30起 / 双协议19款"
+        "note": "B+ · 特惠¥30起 / 双协议19款",
+        "readme": {
+          "platform": "[**国家超算互联网 Token Plan**](./docs/ide-and-domestic.md#21-国内-23-家独立-6-维评分总表满分-100--含-ide-配套加分)",
+          "grade": "B+",
+          "price": "特惠 **`¥30 / ¥110 / ¥265 / ¥764`**（原价 `¥50–¥1,274`）",
+          "summary": "`60K–1,800K Credits/月`（覆盖 GLM / MiniMax / DS / Kimi 等 19 款）；**OpenAI+Anthropic 双协议**，旗舰送 OpenClaw 云端实例",
+          "ide": "SCNet 平台（缺自研 IDE）"
+        }
       },
       {
         "name": "Kimi Code",
@@ -856,7 +1306,14 @@
           7
         ],
         "score_color": "#10b981",
-        "note": "B+ · Plus ¥99起 / 取消周限(Go不含)"
+        "note": "B+ · Plus ¥99起 / 取消周限(Go不含)",
+        "readme": {
+          "platform": "[**Kimi Code（Coding Plan）**](./docs/ide-and-domestic.md#22-各-plan旗舰--主力--实惠三层模型额度与限制对照)",
+          "grade": "B+",
+          "price": "`Plus ¥99 / Pro ¥199 / Max ¥699 / Ultra ¥1,399`",
+          "summary": "**`Go ¥49` 不含 Kimi Code**；`k3.2-flash` 旧 Andante / 新 Plus 起；新旧档均为 **`5h + 共享月池`**；Ultra `28×` Agent 额度与 4 并发",
+          "ide": "原生 **Kimi Code** 工具链"
+        }
       },
       {
         "name": "MiniMax M Plan",
@@ -869,7 +1326,14 @@
           7
         ],
         "score_color": "#10b981",
-        "note": "B+ · ¥49起 / M4+H3+DS Flash真倍率"
+        "note": "B+ · ¥49起 / M4+H3+DS Flash真倍率",
+        "readme": {
+          "platform": "[**MiniMax M Plan**](./docs/ide-and-domestic.md#22-各-plan旗舰--主力--实惠三层模型额度与限制对照)",
+          "grade": "B+",
+          "price": "海外 `$22 / $55 / $132 / $200`（国内 `Go ¥49 / Explore ¥119` · 高档 `🔍 待核`）",
+          "summary": "[海外四档 M4 与 DeepSeek V4.1 Flash 只计周额度](https://platform.minimax.io/docs/m-plan/intro)；[自部署 `1214`](https://x.com/MiniMax_AI/status/2132779897022206190)；Go 不含 H3 视频，Scale 全模型无 `5h` 限",
+          "ide": "**MiniMax Code** 多端"
+        }
       },
       {
         "name": "火山引擎方舟",
@@ -882,7 +1346,14 @@
           9
         ],
         "score_color": "#94a3b8",
-        "note": "B · ¥49(首月¥9.9) / TRAE CN免费档"
+        "note": "B · ¥49(首月¥9.9) / TRAE CN免费档",
+        "readme": {
+          "platform": "[**火山引擎方舟 Coding Plan**](./docs/ide-and-domestic.md#22-各-plan旗舰--主力--实惠三层模型额度与限制对照)",
+          "grade": "B",
+          "price": "`Lite ¥49（首月 ¥9.9）/ Pro ¥200（首月 ¥49.9）`",
+          "summary": "含 Auto 调度；**社区历史实测（非当前保证）：Doubao `1×` · DeepSeek `2×` · GLM/Kimi 旗舰 `5×`**",
+          "ide": "**字节 TRAE CN 有免费档**"
+        }
       },
       {
         "name": "PPIO 派欧云企业版",
@@ -895,7 +1366,14 @@
           6
         ],
         "score_color": "#94a3b8",
-        "note": "B · ¥1,598起 / 区分缓存 / 200席位"
+        "note": "B · ¥1,598起 / 区分缓存 / 200席位",
+        "readme": {
+          "platform": "[**PPIO 派欧云企业版**](./docs/ide-and-domestic.md#22-各-plan旗舰--主力--实惠三层模型额度与限制对照)",
+          "grade": "B",
+          "price": "`Basic ¥1,598 / Pro ¥4,798 / Max ¥13,998/月`",
+          "summary": "**明确区分缓存命中/未命中输入/输出**；16 亿–140 亿 Token、200 席位、3 个月加量包 `¥999–¥15,999`",
+          "ide": "OpenAI 兼容 API（Claude Code/Cline）"
+        }
       },
       {
         "name": "七牛云 Token Plan",
@@ -908,7 +1386,14 @@
           6
         ],
         "score_color": "#94a3b8",
-        "note": "B · ¥1,999起(个人¥79) / 周刷新封顶"
+        "note": "B · ¥1,999起(个人¥79) / 周刷新封顶",
+        "readme": {
+          "platform": "[**七牛云 Token Plan**](./docs/ide-and-domestic.md#22-各-plan旗舰--主力--实惠三层模型额度与限制对照)",
+          "grade": "B",
+          "price": "企业 `S ¥2,999(认证¥1,999) / M ¥4,999 / B ¥9,999/月` · 个人 `¥79/¥99起`",
+          "summary": "单 Key 覆盖 16 款国产模型；**自然周刷新 + 超额自动停服封顶**（留存策略 `🔍 待核`）",
+          "ide": "OpenAI 兼容 API（国内直连）"
+        }
       },
       {
         "name": "优云智算 Coding Plan",
@@ -921,7 +1406,14 @@
           4
         ],
         "score_color": "#60a5fa",
-        "note": "B · ¥49.9起 / 每日0点刷新+按量包"
+        "note": "B · ¥49.9起 / 每日0点刷新+按量包",
+        "readme": {
+          "platform": "[**优云智算 Coding Plan**](./docs/ide-and-domestic.md#21-国内-23-家独立-6-维评分总表满分-100--含-ide-配套加分)",
+          "grade": "B",
+          "price": "畅享包 **`¥49.9 / ¥199 / ¥499`**（按量包 `¥6.9–¥199`）",
+          "summary": "优刻得旗下；**每日 0 点刷新 `700万–7,000万` 积分** + 永久有效按量包；覆盖 9 款（DS 仍为 `1017`、无 M4/GLM-5.4）",
+          "ide": "OpenAI 兼容 + OpenClaw"
+        }
       },
       {
         "name": "天翼云·星辰 TokenHub",
@@ -934,7 +1426,14 @@
           6
         ],
         "score_color": "#94a3b8",
-        "note": "B- · ¥29起 / 禁脚本·倍率待核(v1.1)"
+        "note": "B- · ¥29起 / 禁脚本·倍率待核(v1.1)",
+        "readme": {
+          "platform": "[**天翼云·星辰 TokenHub**](./docs/ide-and-domestic.md#21-国内-23-家独立-6-维评分总表满分-100--含-ide-配套加分)",
+          "grade": "B-",
+          "price": "`¥29 (3K) / ¥89 (10K) / ¥199 (25K) / ¥399 (50K) / ¥699 (100K)`",
+          "summary": "**央企云 `¥29/月` 低门槛**（DS-V4/GLM-5.2/K2.6/M3）；**每百万 Token 积分消耗倍率 `🔍 待核`**，且禁非交互脚本（`12/24` v1.1 复评 `73→70`）",
+          "ide": "**OpenAI + Anthropic 双协议直连**（缺自研 IDE）"
+        }
       },
       {
         "name": "百度千帆 Token Plan",
@@ -947,7 +1446,14 @@
           8
         ],
         "score_color": "#94a3b8",
-        "note": "B- · 原¥40起(首¥4.9) / Comate免费"
+        "note": "B- · 原¥40起(首¥4.9) / Comate免费",
+        "readme": {
+          "platform": "[**百度千帆 Token Plan**](./docs/ide-and-domestic.md#22-各-plan旗舰--主力--实惠三层模型额度与限制对照)",
+          "grade": "B-",
+          "price": "原价 `Mini ¥9.9 / Lite ¥40 / Pro ¥200 / Max ¥600`（双十二首购 `¥19.9–¥299.9` 延至 `12/21`）",
+          "summary": "Token + 积分双轨、无周硬帽；首月大促与常驻原价落差极大",
+          "ide": "**文心快码 Comate（标准免费）**"
+        }
       },
       {
         "name": "摩尔线程 Coding Plan",
@@ -961,7 +1467,14 @@
         ],
         "score_color": "#f59e0b",
         "note": "C+ · ¥120/季 / 仅GLM-4.7(v1.1)",
-        "readme_key": "摩尔线程"
+        "readme_key": "摩尔线程",
+        "readme": {
+          "platform": "[**摩尔线程 AI Coding Plan**](./docs/ide-and-domestic.md#21-国内-23-家独立-6-维评分总表满分-100--含-ide-配套加分)",
+          "grade": "C+",
+          "price": "Free `¥0`（日限 100 名·扩容中）/ Lite **`¥120/季`**（折 `¥40/月`）/ Pro `¥600/季` / Max `¥1,200/季`",
+          "summary": "**国产 GPU 算力 + Lite 标称约 `3×` Claude Pro 用量**（Pro 为 `5×` Lite）；仅 **`GLM-4.7`** 单一旧代际模型且季付锁资金（`12/24` v1.1 复评 `70→67`）",
+          "ide": "Claude Code / Cursor / OpenCode 兼容"
+        }
       },
       {
         "name": "科大讯飞·讯飞星辰",
@@ -974,7 +1487,14 @@
           6
         ],
         "score_color": "#f59e0b",
-        "note": "C+ · ¥199起 / 倍率待核(v1.1)"
+        "note": "C+ · ¥199起 / 倍率待核(v1.1)",
+        "readme": {
+          "platform": "[**科大讯飞·讯飞星辰 Astron**](./docs/ide-and-domestic.md#21-国内-23-家独立-6-维评分总表满分-100--含-ide-配套加分)",
+          "grade": "C+",
+          "price": "高效版 **`¥199/月`** / 速通版 `¥999/月`（首月 `¥699`）",
+          "summary": "`5h 6K / 周 45K / 月 90K` 次；原 `¥19` 无忧版已下线，`M2.5 / Spark-X2-Flash` 公告 `12/16` 下线（`🔍 待核`；`12/24` v1.1 复评 `69→67`）",
+          "ide": "OpenAI/Anthropic 兼容"
+        }
       },
       {
         "name": "魔搭社区 ModelScope",
@@ -987,7 +1507,14 @@
           6
         ],
         "score_color": "#f59e0b",
-        "note": "C+ · ¥0(日200+50魔粒) / 无付费高倍"
+        "note": "C+ · ¥0(日200+50魔粒) / 无付费高倍",
+        "readme": {
+          "platform": "[**魔搭社区 ModelScope（魔粒）**](./docs/ide-and-domestic.md#21-国内-23-家独立-6-维评分总表满分-100--含-ide-配套加分)",
+          "grade": "C+",
+          "price": "**`¥0`**（每日登录 `200` 魔粒 + 绑定阿里云 `+50/日`）",
+          "summary": "纯免费开源模型 API-Inference 通道，**无高倍付费 Coding Plan**；调用留存与商用边界 `🔍 待核`",
+          "ide": "OpenAI 兼容 API（轻量编码/脚本）"
+        }
       },
       {
         "name": "联通云·元景 / 星罗",
@@ -1000,7 +1527,14 @@
           6
         ],
         "score_color": "#f59e0b",
-        "note": "C · ¥15/6M(近1×) / 倍率待核(v1.1)"
+        "note": "C · ¥15/6M(近1×) / 倍率待核(v1.1)",
+        "readme": {
+          "platform": "[**联通云·元景 / 星罗**](./docs/ide-and-domestic.md#21-国内-23-家独立-6-维评分总表满分-100--含-ide-配套加分)",
+          "grade": "C",
+          "price": "Token `¥15/30/45`（6M–18M）；Coding `¥40 (1.8万次) / ¥200 (9万次)`",
+          "summary": "**`¥15/6M` 折合 `¥2.5/1M` 实为近似按量 `~1×`**（非高倍池）；星罗 Coding 倍率与 5h 帽 `🔍 待核`（`12/24` v1.1 复评 `69→63`）",
+          "ide": "OpenAI 兼容 + 星罗 Coding Plan"
+        }
       },
       {
         "name": "商汤·日日新 SenseNova",
@@ -1014,7 +1548,14 @@
         ],
         "score_color": "#f59e0b",
         "note": "C · 公测¥0(仅轻量多模态/未开付费)",
-        "readme_key": "商汤科技"
+        "readme_key": "商汤科技",
+        "readme": {
+          "platform": "[**商汤科技·日日新 SenseNova**](./docs/ide-and-domestic.md#21-国内-23-家独立-6-维评分总表满分-100--含-ide-配套加分)",
+          "grade": "C",
+          "price": "公测 **`Free ¥0/月`**（Lite/Pro 付费档未公布）",
+          "summary": "公测 `¥0` 门槛、最多 `20` API Keys；**无付费高倍池，且当前仅限轻量多模态 `6.8 Flash / U1.6 Lite`**",
+          "ide": "OpenAI 兼容（多模态/轻量编码）"
+        }
       },
       {
         "name": "华为云 MaaS 个人版",
@@ -1027,7 +1568,14 @@
           7
         ],
         "score_color": "#f59e0b",
-        "note": "C · ¥59起 / 缓存1:1扣额(v1.1)"
+        "note": "C · ¥59起 / 缓存1:1扣额(v1.1)",
+        "readme": {
+          "platform": "[**华为云 MaaS 个人版**](./docs/ide-and-domestic.md#22-各-plan旗舰--主力--实惠三层模型额度与限制对照)",
+          "grade": "C",
+          "price": "`Lite ¥59 (50M) / Std ¥149 (130M) / Pro ¥399 / Max ¥799`",
+          "summary": "仅 `GLM-5.3` & `DS-V4.1-Flash-1017`；⚠️ **避坑：通用 Token 不区分输入/输出/缓存命中（缓存 `1:1` 全额扣额）**，每日限量限购（`12/24` v1.1 复评 `68→61`）",
+          "ide": "Claude Code / CodeArts / OpenClaw"
+        }
       },
       {
         "name": "京东云 Token Plan",
@@ -1040,7 +1588,14 @@
           4
         ],
         "score_color": "#ef4444",
-        "note": "避坑 · 无缓存/>64K 4×/单Key(v1.1)"
+        "note": "避坑 · 无缓存/>64K 4×/单Key(v1.1)",
+        "readme": {
+          "platform": "[**京东云 Token Plan**](./docs/ide-and-domestic.md#21-国内-23-家独立-6-维评分总表满分-100--含-ide-配套加分)",
+          "grade": "⚠️ 避坑",
+          "price": "个人 Credits **`¥69–¥999/月`**（`17,250–249,750`）",
+          "summary": "已核实官方 4 档额度（周 `30%` / 5h `10%` · `60 RPM` · 1 个 Key）；⚠️ **不支持缓存命中，且单次输入 `>64K` 全量按 `4×` 系数跳档**（`12/24` v1.1 复评 `68→55`）",
+          "ide": "OpenAI 兼容 API"
+        }
       }
     ]
   }

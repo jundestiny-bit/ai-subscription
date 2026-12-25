@@ -22,7 +22,7 @@
 
 </details>
 
-![海外 44 家在售方案六维评分，ClinePass 仅展示历史分，Chutes.ai 已移出评分](../assets/coding-plan-scores.svg)
+![海外在售方案六维评分，ClinePass 仅展示历史分，Chutes.ai 已移出评分](../assets/coding-plan-scores.svg)
 
 ---
 
@@ -68,12 +68,11 @@
 | Eco | DeepSeek V4.1 Flash Eco | $220 / $290 / **$660** / **$1,110** |
 | 历史活动 | DS V4.1 Flash Off-peak promo（Motion Week，10/20 官宣当周全日谷价，非现行费率；不叠共享额度） | $60 / $80 / $180 / $300 每周等效 |
 
+<details>
+<summary><b>🕒 展开查看：OpenDesign 12/05–12/08 历史旗舰列表、黑五结束记录与口径矛盾留档</b></summary>
+
 **旗舰 22 款（历史）**（「View all 22」口径，12/05 实采）：GPT-6 Astra、Claude Fable 5.2/5.1、Opus 5.5、GPT-6 Sol、GPT-6.1 Terra、**GPT-6.2 Astra / GPT-6.2 Sol**（12/05 新增）、Kimi K3.1 Pro、Muse Ember、Muse Spark 1.3、Gemini 4 Neon/Hydrogen/Argon/Carbon、Kimi K3、Grok 4.7、Gemini 3.8 Flash、Claude Sonnet 5.5、Muse Wonder、GLM-5.3 Flash-X、**Hunyuan 4 Flash**（12/05 新增）。`12/16` [Coding 表](https://go.open-design.ai/)已列 Hunyuan 4 Flash，不重复计入现行旗舰数。
 
-- **HappyWan**（[官网套餐表](https://open-design.ai/pricing/) · [官方发布](https://x.com/OpenDesignHQ/status/2130007234541445196)）：API-only，Plus / Pro / Max / Ultra 可用，Go 不含；公布起价 **$0.05/秒**，未实测账单。
-- **Nano Banana 3 首年活动，另于标准价表**（[活动页](https://banana3.live/)）：新注册 100 张 Lite；年付 Plus `$168` 列模型访问，Pro `$720` 列 7 天 1K 不限量，Max `$1,200` 列 30 天 2K 不限量。普通 Go 资格、截止、续费与实际结账金额未核实。
-
-> [!WARNING]
 > - 旗舰款数在 **18 / 20 / 24** 之间反复（11.25 标准页 20 款、黑五模板 24 条；11.28 回 18 款），但**价格 / 额度 / 并发三轮完全一致**，按款数做决策不可靠。
 > - **[续费价格](https://go.open-design.ai/#faq)**：月付优惠后按原月价续；年付一次收全年，表中月均价不是月扣款。Go / Plus / Pro / Max 次年卡面价分别为 `$120 / $240 / $1,200 / $2,400`；Ultra 次年金额、个别账户资格和实扣待核。`12/06` 旧卡面 `$84/$168/$840/$1,680` 仅作历史记录。
 > - **黑五窗口正式结束（12/05 实采）**：官方 HTML 常量已清空为 `blackFridayEnd=""`（`start=2026-11-21T18:00+08:00` 保留），黑五倒计时已下线；12/06 卡面仍显示 30% 年付折扣及新月订首月 20% off，不能视为黑五延续。
@@ -81,6 +80,11 @@
 >   1. **“闲时半价”与“全天固定费率”直接矛盾**：`corouter` 模型目录页（`deepseek-v4-1-flash`）写明 *“闲时美元单价再降 50%（折后 `$0.033/$0.132`）”*，但官方 [帮助中心 FAQ](https://open-design.ai/zh/help/faq/) 明文规定 *“日常情况下，DeepSeek V4.1 Flash 采用**全天统一固定费率**，不区分高峰与闲时”*，仅「限时谷价」活动周才下调倍率；此外子域还残留黑五 `0天23:59:59` 假倒计时条幅。
 >   2. **`12/08` 历史口径**：`$220` 为 Eco 月等效；当时标准 Flash 为 `$10/5h`、`$30/7d`、`$120/月`，不作 `12/16` 标准 `1214` 活动额度。
 >   3. **结算进位粒度未披露（待核）**：模型页费用计算器展示 6 位小数（`$0.001188`），官网与 FAQ 均未说明真实结算精度，社区用户实测反馈后台仅保留 4 位小数且逢零头向上进一（如 `$0.00015 → $0.0002`）。
+
+</details>
+
+- **HappyWan**（[官网套餐表](https://open-design.ai/pricing/) · [官方发布](https://x.com/OpenDesignHQ/status/2130007234541445196)）：API-only，Plus / Pro / Max / Ultra 可用，Go 不含；公布起价 **$0.05/秒**，未实测账单。
+- **Nano Banana 3 首年活动，另于标准价表**（[活动页](https://banana3.live/)）：新注册 100 张 Lite；年付 Plus `$168` 列模型访问，Pro `$720` 列 7 天 1K 不限量，Max `$1,200` 列 30 天 2K 不限量。普通 Go 资格、截止、续费与实际结账金额未核实。
 
 ---
 
@@ -108,13 +112,19 @@
 
 - **关键额度（Go / Plus / Teams 每人）**：[公开接口](https://opencode.ai/inference/go/v1/models)的 `go.monthly_usage` 显示，[标准 Flash 1214](https://raw.githubusercontent.com/anomalyco/models.dev/dev/providers/opencode-go/models/deepseek-v4.1-flash.toml) 月等效 `$100 / $200 / $105`，[Fast 1214](https://raw.githubusercontent.com/anomalyco/models.dev/dev/providers/opencode-go/models/deepseek-v4.1-flash-fast.toml) 为 `$20 / $80 / $25`。基础 Go 的 5h / 周上限分别为标准 `$20 / $50`、Fast `$4 / $10`，按比例共用，不叠加。Fast 输入、缓存、输出同一时段标价均为标准的 `2×`；相同 token 构成下，按月上限折算，基础 Go 预计消耗比例为标准的 `10×`，非账单实测。
 - **其他模型（Go / Plus）**：GLM-5.4 $15/$60；MiniMax M4 $15/$60；Kimi K3 $15/$60；Kimi K3.1 Pro **$60/$120**（5h 588/1,180）；Qwen4 Max $15/$60；GLM-5.3 **$200/$400**；MiMo-V2.6-Flash 30,100 次 / 5h；LongCat 2.5（已转付费）5h 11,400/45,700、月 $60/$240。
+<details>
+<summary><b>🕒 展开查看：OpenCode Go 12/09–12/16 历史目录快照（30→31 款演进）</b></summary>
+
 - **目录（12/09 官网套餐表 30 款）**：此前 `12/05` 快照为 31 款；现不列 `Hy4 preview` 与 `Hy3`，新增 `SubQ Savant 1.4 Free`（限时、独立每日上限）。`GLM-5.4` 与 `MiniMax M4` 仍标 `New`；Console 免费模型不是通用 API 中转。
 - **目录（12/12 官网套餐表 31 款）**：新增限时 `DeepSeek V4.1 Flash Fast`，Go / Plus 的 5h 估算为 `4,330 / 17,300` 次，单独使用时月等效 `$20 / $80`。与标准版共用套餐额度，未公布截止日。
 - **目录（12/13 英文套餐表 30 款）**：[官网](https://opencode.ai/console/go)不再列 Flash Fast，不据此推断端点停服。Beam、Iceman、SubQ 仍标限时；`∞` 指不占共享用量，另有每日上限。
-- **[个人订阅周期](https://opencode.ai/docs/console/go/#billing-cycles)**：`3 / 6 / 12` 个月总价分别为 Go `$28.50 / $55.50 / $108`、Plus `$114 / $222 / $432`，用量仍按月重置。Teams 仅月付。
-- **Step 5 限时加量**：[Go 套餐表](https://opencode.ai/console/go)显示 Go / Plus 月等效 `$60/$180`，5h 估算 `1,700/5,110` 次，仍扣原共享额度；[活动公告](https://x.com/StepFun_ai/status/2129999710362718286)期限至 `12/22 00:00`（北京），到期后未公布。
+- **Step 5 限时加量（已于 12/22 结束）**：[Go 套餐表](https://opencode.ai/console/go)当时显示 Go / Plus 月等效 `$60/$180`，5h 估算 `1,700/5,110` 次；[活动公告](https://x.com/StepFun_ai/status/2129999710362718286)期限至 `12/22 00:00`（北京），现已回调 `$15/$60`。
 - **目录与免费预览（12/14）**：早间快照 `31` 款，本轮[英文套餐表](https://opencode.ai/console/go)计 `30` 行，差异不作为停服证据。[Console](https://opencode.ai/docs/console/models/#free-models)另列限时 `hy4-flash-free`（供应商零留存、不训练）和 `muse-ember-1.1-free`（限区、有日限、不训练、留存 30 天）。[免费聊天仅限 OpenCode](https://opencode.ai/docs/console/api/inference/#authentication)，其他客户端即使带 Key 也返回 `403`；付费 Go 的客户端范围不同。
 - **目录（12/16）**：[英文套餐表](https://opencode.ai/console/go)共 `31` 行，标准版标 `1214`，5h 估算 `43,300 / 86,700` 次；新增 Muse Ember 1.1 Free，与 SubQ 均限区、限时。Fast 在[接口](https://opencode.ai/inference/go/v1/models)标 `featured: false`，不计入这 31 行。两条付费 Flash 路由均标 `go.zdr: true`、`go.training: false`，仅为接口声明，不外推至其他路由或视作独立审计。
+
+</details>
+
+- **[个人订阅周期](https://opencode.ai/docs/console/go/#billing-cycles)**：`3 / 6 / 12` 个月总价分别为 Go `$28.50 / $55.50 / $108`、Plus `$114 / $222 / $432`，用量仍按月重置。Teams 仅月付。
 - **基础 Go 赠送（12/12 复核）**：[Gift Go](https://opencode.ai/docs/console/go/#gift-go)仅供送给他人，`1 / 3 / 6 / 12` 个月分别 `$10 / $28.50 / $55.50 / $108`（税前），Checkout 一次性预付，不扣工作区余额，赠送方不自动续费；逐步开放，档期依账号与付款记录。接收方不能用 Go Plus、Teams 或发票结算工作区；符合资格的现有 Go 账号排在当前付费周期之后。未领取可全退，30 天未领取自动退；已领取通常不退，以当地规则为准。
 - **查看 Go 用量**：[OpenCode v2.4.6](https://github.com/anomalyco/opencode/releases/tag/v2.4.6)起，TUI / Desktop 可用 `/usage` 查看已连接 Go 的 5h、周、月窗口；Desktop 的 Providers 设置也显示用量。不用发推理请求来查看。
 - ⚠️ 维护者实测：**有人发现缓存命中被人为干预**，重度依赖 Prompt Caching 的实际成本高于宣传价。
@@ -129,9 +139,16 @@
 ### 2.4 CodingPass（codingpass.ai）—「Claude 旗舰中心」
 
 **官网复核 2026-12-23（`72 → 75 / 3.8★` · B 级）** ｜ [定价页](https://codingpass.ai/pricing)主价卡按**「首月优惠 → 次月常规价」**展示：Go 首月 `$10`、次月 **`$15`**（年 `$150`，`4×`）；Plus 首月 `$30`、次月 **`$40`**（年 `$400`，`5×`）；Pro 首月 `$100`、次月 **`$110`**（年 `$1,100`，`4.55×`），较 `12/18` 一度挂出的 `$20/$50/$130` 明显回落。Go 次月价在 FAQ 也为 `$15`；但 FAQ 对 Plus/Pro 仍称连续同档会保留促销价，不能据价卡确认这两档的实扣续费价。严评回调：**`杠杆 25→27`、`透明 12→13`**（`稳定 9 / 覆盖 12 / 生态 11 / 合规 3` 不变），总分 **`75 / 3.8★`**。 [官方日志](https://codingpass.ai/changelog)已公告支持支付宝；付款方式不改变额度或开票主体。
+<details>
+<summary><b>🕒 展开查看：CodingPass 12/07–12/12 历史扩容与对比记录</b></summary>
+
 > **12/09 扩容复核（Go/Plus/Pro 扩至 `15 / 22 / 27` 款）**：[12/08 官方日志](https://codingpass.ai/changelog)新增 **`GLM-5.4` · `MiniMax-M4` · `Qwen4 Max`**；既有 `Qwen3.8 Flash` [改列较低单模型子上限](https://codingpass.ai/zh/usage-limits)。四款按月 / 周 / 5h 分别为 Go **`$24/$24/$4`**、Plus `$75/$75/$12.50`、Pro `$180/$180/$30`；仍扣共享池。`DeepSeek V4.1 Flash 1017` 等七款仍属 Go `$40/月 · $30/周 · $6.66/5h` 组。
 >
 > **12/12 复核（Go / Plus / Pro `15 / 22 / 28` 款）**：[官方日志](https://codingpass.ai/changelog)确认 `gpt-6.3-astra` 开放给 Pro 和团队套餐。个人 Go / Plus 不含；[Pro 月 / 周 / 5h 上限](https://codingpass.ai/usage-limits)为 `$500 / $250 / $83.33`，与其他模型共享，并非额外赠额。
+>
+> **12/07 对比结论（OpenKodo 已因硬限额回滚而不推荐）**：Plus `$30`（`12/26` 后 `$40`）给 `$200` Claude 池，实用量远超被砍至 `$25` 的 OpenKodo Pro；主要短板在并发仅 `2–4` 路（含 Subagent）、`5h 16.7%` 触顶断流（仅能买 Reset Card）及开源按 `1:1` 官价扣费偏贵，主要适合刚需 Gemini 4 / Grok 4.7 / Kimi K3 补全者。
+
+</details>
 
 | 档位 | 活动月付 | 常规月付 | 旗舰主打 | 月 / 周 / 5h 共享额度 | 范围 | 并发 |
 | :--- | ---: | ---: | :--- | ---: | ---: | ---: |
@@ -162,8 +179,6 @@
 > - **主体与审计**：[主体](https://codingpass.ai/about)为美国怀俄明州 `NewRate LLC`；[安全页](https://codingpass.ai/security)未提供 SOC 2 报告。提供美元账单，不等于中国大陆增值税发票。
 > - **默认开启 OpenAI 广告像素回传购买行为**：源码实测嵌入 **`bzrcdn.openai.com/sdk/oaiq.min.js`**，在 EU/EEA/UK/瑞士以外地区**默认开启**；用户购买订阅或充值时，服务端主动向 OpenAI 发送 **套餐类型、消费金额以及邮箱/账户 ID 的 SHA-256 哈希**。
 > - **Go 子上限与并发算 Subagent**：名义 `$60/月` 共享池之内仍受上述单模型上限约束；`2/4/10` 并发配额 **把 Claude Code subagent 与后台调用全部算在内**，撞线直接 `429`。
-
-> **12/07 对比结论（OpenKodo 已因硬限额回滚而不推荐）**：Plus `$30`（`12/26` 后 `$40`）给 `$200` Claude 池，实用量远超被砍至 `$25` 的 OpenKodo Pro；主要短板在并发仅 `2–4` 路（含 Subagent）、`5h 16.7%` 触顶断流（仅能买 Reset Card）及开源按 `1:1` 官价扣费偏贵，主要适合刚需 Gemini 4 / Grok 4.7 / Kimi K3 补全者。
 
 ---
 

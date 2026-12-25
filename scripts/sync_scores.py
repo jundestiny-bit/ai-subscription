@@ -128,6 +128,84 @@ def render_svg(track_cfg: dict, output_path: Path) -> int:
     return n
 
 
+def sync_readme_tables(scores_data: dict, readme_path: Path) -> tuple:
+    """根据唯一评分源 data/scores.json 自动生成并替换 README.md 双轨主榜表格。
+
+    入参:
+        scores_data (dict): 由 load_scores 加载的完整评分字典。
+        readme_path (Path): README.md 文件路径。
+    返回值:
+        tuple: (海外写入行数, 国内写入行数)。
+    """
+    text = readme_path.read_text(encoding="utf-8")
+
+    # 1. 构建海外主榜表格（在售按总分降序 + 停售归档置于末尾）
+    ov_active = sorted(
+        [(idx, it) for idx, it in enumerate(scores_data["overseas"]["items"]) if not it.get("archived")],
+        key=lambda p: (-sum(p[1]["dims"]), p[0]),
+    )
+    ov_archived = [it for it in scores_data["overseas"]["items"] if it.get("archived")]
+
+    ov_lines = [
+        "| 梯队 | 平台 | 6 维评分 | 主体 / 阵营 | 推荐档位 & 价格 | 核心亮点 / 实测扣分项 |",
+        "| :---: | :--- | :---: | :--- | :--- | :--- |",
+    ]
+    for _, it in ov_active:
+        rm = it["readme"]
+        total = sum(it["dims"])
+        stars = ((total + 1) // 2) / 10.0
+        score_cell = re.sub(r"\*\*\d+\s*/\s*[\d.]+★\*\*", f"**{total} / {stars:.1f}★**", rm["score_cell"])
+        ov_lines.append(
+            f"| {rm['tier']} | {rm['platform']} | {score_cell} | {rm['entity']} | {rm['price']} | {rm['summary']} |"
+        )
+    for it in ov_archived:
+        rm = it["readme"]
+        ov_lines.append(
+            f"| {rm['tier']} | {rm['platform']} | {rm['score_cell']} | {rm['entity']} | {rm['price']} | {rm['summary']} |"
+        )
+    for rm in scores_data["overseas"].get("extra_archived_rows", []):
+        ov_lines.append(
+            f"| {rm['tier']} | {rm['platform']} | {rm['score_cell']} | {rm['entity']} | {rm['price']} | {rm['summary']} |"
+        )
+
+    # 2. 构建国内主榜表格（按总分降序）
+    dm_sorted = sorted(
+        enumerate(scores_data["domestic"]["items"]),
+        key=lambda p: (-sum(p[1]["dims"]), p[0]),
+    )
+    dm_lines = [
+        "| 排名 | 平台 | 等级 / 总分 | 主力定价 | 旗舰 / 主力 / 实惠分层与核心机制 | 生态 / IDE 配套 |",
+        "| :---: | :--- | :---: | :--- | :--- | :--- |",
+    ]
+    for rank, (_, it) in enumerate(dm_sorted, 1):
+        rm = it["readme"]
+        total = sum(it["dims"])
+        dm_lines.append(
+            f"| **{rank}** | {rm['platform']} | **{rm['grade']} / {total}** | {rm['price']} | {rm['summary']} | {rm['ide']} |"
+        )
+
+    ov_block = "<!-- BEGIN:OVERSEAS_TABLE -->\n" + "\n".join(ov_lines) + "\n<!-- END:OVERSEAS_TABLE -->"
+    dm_block = "<!-- BEGIN:DOMESTIC_TABLE -->\n" + "\n".join(dm_lines) + "\n<!-- END:DOMESTIC_TABLE -->"
+
+    new_text, n1 = re.subn(
+        r"<!-- BEGIN:OVERSEAS_TABLE -->.*?<!-- END:OVERSEAS_TABLE -->",
+        lambda _: ov_block,
+        text,
+        flags=re.S,
+    )
+    new_text, n2 = re.subn(
+        r"<!-- BEGIN:DOMESTIC_TABLE -->.*?<!-- END:DOMESTIC_TABLE -->",
+        lambda _: dm_block,
+        new_text,
+        flags=re.S,
+    )
+    if n1 != 1 or n2 != 1:
+        raise RuntimeError(f"README.md 表格标记缺失或重复 (overseas={n1}, domestic={n2})")
+
+    readme_path.write_text(new_text, encoding="utf-8")
+    return len(ov_lines) - 2, len(dm_lines) - 2
+
+
 def audit_docs(scores_data: dict, repo_root: Path) -> list:
     """体检仓库 Markdown 文档与唯一评分源的分数及家数一致性。
 
@@ -174,13 +252,16 @@ def main() -> int:
     返回值:
         int: 进程退出码（0 表示全部通过，1 表示存在体检告警）。
     """
-    parser = argparse.ArgumentParser(description="同步 ai-subscription 双轨 SVG 看板并体检文档一致性")
+    parser = argparse.ArgumentParser(description="同步 ai-subscription 双轨 SVG 看板、README 表格并体检一致性")
     parser.add_argument("--render", action="store_true", help="仅重新生成两张 SVG")
+    parser.add_argument("--sync-readme", action="store_true", help="仅重新生成 README.md 双轨主榜表格")
     parser.add_argument("--audit", action="store_true", help="仅执行全仓一致性体检")
     args = parser.parse_args()
 
-    run_render = args.render or not args.audit
-    run_audit = args.audit or not args.render
+    any_flag = args.render or args.sync_readme or args.audit
+    run_render = args.render or not any_flag
+    run_readme = args.sync_readme or not any_flag
+    run_audit = args.audit or not any_flag
 
     repo_root = Path(__file__).resolve().parent.parent
     scores_data = load_scores(repo_root / "data" / "scores.json")
@@ -189,6 +270,10 @@ def main() -> int:
         n_ov = render_svg(scores_data["overseas"], repo_root / "assets" / "coding-plan-scores.svg")
         n_dm = render_svg(scores_data["domestic"], repo_root / "assets" / "domestic-coding-plan-scores.svg")
         print(f"[OK] Rendered SVGs: overseas={n_ov} rows, domestic={n_dm} rows (XML validated)")
+
+    if run_readme:
+        r_ov, r_dm = sync_readme_tables(scores_data, repo_root / "README.md")
+        print(f"[OK] Synced README tables: overseas={r_ov} rows, domestic={r_dm} rows")
 
     if run_audit:
         issues = audit_docs(scores_data, repo_root)
