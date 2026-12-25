@@ -11,6 +11,7 @@
 | 平台 / 模块 | 时间戳 / 来源 | 本轮真实变化 | 影响 |
 | :--- | :--- | :--- | :--- |
 | **早间全网巡检 + `ego-browser`/API 实时核验** | `2026-12-25 10:04` Gemini App + [CommandCode Hy4.1](https://commandcode.ai/models/hy4-1-flash) · [OpenCode API](https://opencode.ai/inference/go/v1/models) · [OpenKodo JSON](https://openkodo.ai/api/public/status) · [CodingPass](https://codingpass.ai/pricing) | ① **无新未收录包月套餐或圣诞专属新折扣**；② **`CommandCode`**：`12/24` 上新 **`Tencent Hy4.1 Flash`**（`$0.07` 入 / `$0.003` 缓存读 / `$0.28` 出，`1.02M` ctx）；③ **`OpenCode Go`**：确认 `jev-1.14` 与 `jev-1.16` 同为 `Go $10 / Plus $40 / Teams $15`（`zdr: true`、`limited_regions: true`、`featured: false`）；④ **`OpenKodo` 仍未恢复**：标准 `9.5s / 234 tok/s`、Max&Ultra `13.3s / 216`、**钱包飙至 `17.3s / 112 tok/s`**、Free `8.6s / 246`，新增 `12/24 21:35–21:38 CST` `Muse Ember 1.1` 短时报错（维持 `48 / 2.4★`）；⑤ **`CodingPass` 双页实查**：EN/ZH 均维持 `Go $10/$15`、`Plus $30/$40`、`Pro $100/$110`（页顶标语与价卡仍冲突） | 同步更新 `README.md`、`docs/coding-plans.md`、`docs/ttft-latency.md` |
+| **仓库轻量化架构重构（方案 A）** | `2026-12-25` `data/scores.json` + `scripts/sync_scores.py` | ① 建立单一评分源 [`data/scores.json`](./data/scores.json) 与零依赖 Python 渲染/体检脚本 [`scripts/sync_scores.py`](./scripts/sync_scores.py)（4 个函数，自动重绘两张 SVG 并校验 `README.md` 分数一致）；② 去除 `README` / `docs` 章节标题动态家数（改稳定语义锚点 `#overseas-plans` / `#domestic-plans` / `#overseas-extended`，保留全部历史兼容锚点）；③ 去重 `coding-plans.md` 与 `deals-and-risks.md` 冗余速报；④ 将 `12/19` 及以前历史日志折叠进 `<details>`；⑤ 清理误提交的 `.DS_Store` 并新增 `.gitignore` | 后续调分/增删只需改 `data/scores.json` + 跑 1 条命令，消除跨文件漏同步 |
 
 ---
 
@@ -84,6 +85,9 @@
 | **午间复核：Perch AI 免费无限 `1214` + `fal` 收购 Stencil Labs** | `2026-12-20 13:15` Gemini App + `ego-browser` 实查 [Perch AI 公告](https://www.perchai.app/announcements) · [Dealroom](https://dealroom.co/news/183124-fal-buys-stencil-labs-to-put-coding-agents-under-its-ai-video-tools/) | ① **`Perch AI`**：`12/19` 公告**全档（含 Starter 免费）无限畅用 `DS V4.1 Flash 1214`**，截止北京 **`12/22 12:59`**（`12/21 23:59 ET`，CLI `/model promo-model`）；Pro/Ultra `2×` 限额（`+$75/$225`）明确至 **`12/31`**；② **`OMP Pass`**：确认 **`fal` 于 `12/17` 收购母公司 `Stencil Labs`**（`omp` CLI 保持独立）；③ 复核 `12/21` 百度千帆双十二与字节方舟 M4 8 折明日截止（未见延期）；④ 排查国内按量线索 `共绩算力`（非固定月包，暂不入主榜） | 同步更新 `README.md`、`deals-and-risks.md`、`coding-plans.md` |
 
 ---
+
+<details>
+<summary><b>📦 展开历史归档：2026-12-01 至 2026-12-19 完整复核日志（已折叠，保留全部原始记录）</b></summary>
 
 <a id="2026-12-19-复核"></a>
 
@@ -396,3 +400,5 @@
 | **DeepAI** | **新增黑五**：码 `BLACKFRIDAY` 30% off，首月 Pro $6.99 / Mega $20.99 / Giga $69.99 | — |
 | **FreeBuff** | 「Unlimited」区确认为 **5 款**：Beam 1.0 / Nemotron 3.5 Lightning / Glyph Cluster / Solar Pro 4 / Solar Mini 4 | 「疑为轮换」待核解除 |
 | **GitHub Copilot** | Fusion 模型费 30% off **延长至 12/31**（原记 11/30） | 决策窗口变宽 |
+
+</details>

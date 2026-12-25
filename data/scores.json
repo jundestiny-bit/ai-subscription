@@ -1,0 +1,1047 @@
+{
+  "meta": {
+    "version": "v1.1",
+    "last_reviewed": "2026-12-25",
+    "overseas_active": 46,
+    "overseas_archived": 3,
+    "domestic_active": 23
+  },
+  "overseas": {
+    "title": "海外 46+3 家 Coding Plan / IDE 订阅六维校准看板（2026-12-24 · v1.1校准）",
+    "subtitle": "总分 100 = 杠杆(35)+透明(18)+稳定(13)+覆盖(12)+生态(10)/限免(≤2)+合规(10) · 12/24 v1.1 复评：NanoGPT 68 / Zed 67 / Augment 66 / Plugsky 65 / UplinkSwitch 64 / DeepRelay 62 / TokenRouter 58 · 新增百炼国际 78 · GreenPT 68",
+    "footer": "注：ClinePass（已停售）仅留历史分；Chutes.ai 移出计分条；OpenKodo 48（12/24重评）；2026-12-24 按 v1.1 细则复评 7 家（维持 OpenCode Go 89·S 级）。",
+    "bar_x": 240,
+    "row_step": 27,
+    "note_dx": 40,
+    "grid_xs": [
+      540,
+      600,
+      660,
+      720,
+      780,
+      840
+    ],
+    "dimensions": [
+      {
+        "label": "杠杆性价比 (35)",
+        "max": 35,
+        "color": "#3b82f6",
+        "legend_x": 0
+      },
+      {
+        "label": "透明度 (18)",
+        "max": 18,
+        "color": "#10b981",
+        "legend_x": 122
+      },
+      {
+        "label": "稳定性 (13)",
+        "max": 13,
+        "color": "#8b5cf6",
+        "legend_x": 224
+      },
+      {
+        "label": "模型覆盖 (12)",
+        "max": 12,
+        "color": "#f59e0b",
+        "legend_x": 326
+      },
+      {
+        "label": "生态(10)+限免(≤2)",
+        "max": 12,
+        "color": "#ec4899",
+        "legend_x": 442
+      },
+      {
+        "label": "主体合规 (10)",
+        "max": 10,
+        "color": "#06b6d4",
+        "legend_x": 598
+      }
+    ],
+    "items": [
+      {
+        "name": "OpenCode Go",
+        "dims": [
+          34,
+          15,
+          11,
+          10,
+          12,
+          7
+        ],
+        "score_color": "#10b981",
+        "note": "$10/月 · 20×杠杆"
+      },
+      {
+        "name": "Vercel Token Pass",
+        "dims": [
+          32,
+          16,
+          10,
+          7,
+          10,
+          10
+        ],
+        "score_color": "#38bdf8",
+        "note": "$5/$20·队 · 20×开源/默认ZDR"
+      },
+      {
+        "name": "OpenDesign",
+        "dims": [
+          31,
+          13,
+          10,
+          11,
+          9,
+          8
+        ],
+        "score_color": "#38bdf8",
+        "note": "$10/月 · 限时14× / Eco 22×"
+      },
+      {
+        "name": "Atlas Cloud",
+        "dims": [
+          27,
+          17,
+          11,
+          10,
+          8,
+          7
+        ],
+        "score_color": "#38bdf8",
+        "note": "$20/月 · 透明倍率"
+      },
+      {
+        "name": "CheapestInference",
+        "dims": [
+          26,
+          16,
+          11,
+          8,
+          9,
+          10
+        ],
+        "score_color": "#38bdf8",
+        "note": "$22/月 · 8h时段无限+SOC2 ZDR"
+      },
+      {
+        "name": "Qoder Intl",
+        "dims": [
+          26,
+          14,
+          11,
+          10,
+          11,
+          7
+        ],
+        "score_color": "#94a3b8",
+        "note": "$10/月 · 日领100Cr"
+      },
+      {
+        "name": "Ollama Cloud",
+        "dims": [
+          25,
+          15,
+          11,
+          8,
+          9,
+          10
+        ],
+        "score_color": "#94a3b8",
+        "note": "$20/月 · 严格ZDR"
+      },
+      {
+        "name": "Kilo Pass",
+        "dims": [
+          27,
+          14,
+          10,
+          11,
+          8,
+          8
+        ],
+        "score_color": "#94a3b8",
+        "note": "$19/月 · 无速限"
+      },
+      {
+        "name": "Alibaba Cloud Intl",
+        "dims": [
+          26,
+          15,
+          11,
+          9,
+          9,
+          8
+        ],
+        "score_color": "#94a3b8",
+        "note": "$6–$43/月 · SG区20-200K Cr"
+      },
+      {
+        "name": "Synthetic",
+        "dims": [
+          26,
+          14,
+          10,
+          10,
+          9,
+          8
+        ],
+        "score_color": "#94a3b8",
+        "note": "$9/$30 · 5×并发"
+      },
+      {
+        "name": "Abacus.AI",
+        "dims": [
+          25,
+          11,
+          11,
+          12,
+          10,
+          7
+        ],
+        "score_color": "#94a3b8",
+        "note": "$10/$20 · 100+模型"
+      },
+      {
+        "name": "OpenScale Unlimited",
+        "dims": [
+          26,
+          15,
+          10,
+          6,
+          9,
+          9
+        ],
+        "score_color": "#60a5fa",
+        "note": "$29/月(非$39) · 无限DS+可选ZDR"
+      },
+      {
+        "name": "Perch AI",
+        "dims": [
+          28,
+          13,
+          9,
+          12,
+          8,
+          5
+        ],
+        "score_color": "#60a5fa",
+        "note": "$10/月 · 最高15×·无外部API"
+      },
+      {
+        "name": "CodingPass",
+        "dims": [
+          27,
+          13,
+          9,
+          12,
+          11,
+          3
+        ],
+        "score_color": "#60a5fa",
+        "note": "Go$10/$15续·Plus$30/$40·5.6"
+      },
+      {
+        "name": "Standard Compute",
+        "dims": [
+          16,
+          14,
+          11,
+          12,
+          10,
+          10
+        ],
+        "score_color": "#60a5fa",
+        "note": "$19起 · EU合规ZDR·1×预算"
+      },
+      {
+        "name": "ClinePass（已停售）",
+        "dims": [
+          25,
+          11,
+          11,
+          9,
+          9,
+          7
+        ],
+        "score_color": "#94a3b8",
+        "note": "原 $9.99/月 · 存量至 2027-01-15",
+        "archived": true
+      },
+      {
+        "name": "CommandCode",
+        "dims": [
+          29,
+          8,
+          7,
+          10,
+          11,
+          6
+        ],
+        "score_color": "#94a3b8",
+        "note": "$1-$20 · SubQ已止/Terms1:1"
+      },
+      {
+        "name": "OMP Pass",
+        "dims": [
+          28,
+          11,
+          10,
+          11,
+          6,
+          5
+        ],
+        "score_color": "#60a5fa",
+        "note": "$9.89/月(3月付) · 四旗舰/锁CLI/默认训练"
+      },
+      {
+        "name": "Google Antigravity",
+        "dims": [
+          23,
+          10,
+          11,
+          10,
+          9,
+          8
+        ],
+        "score_color": "#94a3b8",
+        "note": "$0/$19.99 · IDE+CLI"
+      },
+      {
+        "name": "NVIDIA NIM",
+        "dims": [
+          24,
+          12,
+          10,
+          8,
+          10,
+          7
+        ],
+        "score_color": "#94a3b8",
+        "note": "$0 · ~40RPM开源"
+      },
+      {
+        "name": "DevPass (LLM Gateway)",
+        "dims": [
+          18,
+          16,
+          9,
+          11,
+          8,
+          9
+        ],
+        "score_color": "#60a5fa",
+        "note": "$29/月 · 2×结转50%·限CLI"
+      },
+      {
+        "name": "Warp",
+        "dims": [
+          15,
+          15,
+          10,
+          9,
+          11,
+          9
+        ],
+        "score_color": "#f59e0b",
+        "note": "$0/$20 · BYOK+ZDR"
+      },
+      {
+        "name": "NanoGPT Pro",
+        "dims": [
+          22,
+          10,
+          10,
+          10,
+          9,
+          7
+        ],
+        "score_color": "#fbbf24",
+        "note": "$12/月 · 60M/周·缓存全扣(v1.1)"
+      },
+      {
+        "name": "Poe Subscription",
+        "dims": [
+          14,
+          14,
+          11,
+          12,
+          10,
+          7
+        ],
+        "score_color": "#f59e0b",
+        "note": "$19.99 · 1×共享API"
+      },
+      {
+        "name": "CoralBricks",
+        "dims": [
+          26,
+          11,
+          8,
+          7,
+          8,
+          8
+        ],
+        "score_color": "#fbbf24",
+        "note": "$9.99/月 · 无限开源·限1并发"
+      },
+      {
+        "name": "Canopy Wave",
+        "dims": [
+          23,
+          11,
+          10,
+          6,
+          8,
+          10
+        ],
+        "score_color": "#fbbf24",
+        "note": "$15.99/月 · 50M+无限低速旧开源"
+      },
+      {
+        "name": "Zed Pro",
+        "dims": [
+          10,
+          17,
+          12,
+          10,
+          10,
+          8
+        ],
+        "score_color": "#f59e0b",
+        "note": "$10/月 · $5(0.5×)/API+10%(v1.1)"
+      },
+      {
+        "name": "GreenPT Coding",
+        "dims": [
+          21,
+          13,
+          10,
+          6,
+          9,
+          9
+        ],
+        "score_color": "#fbbf24",
+        "note": "€60/月 · 2.3kWh/周·3.5×/EU主权"
+      },
+      {
+        "name": "Mistral Vibe",
+        "dims": [
+          17,
+          14,
+          11,
+          7,
+          9,
+          9
+        ],
+        "score_color": "#f59e0b",
+        "note": "$14.99 · 欧洲GDPR"
+      },
+      {
+        "name": "Augment Code",
+        "dims": [
+          12,
+          13,
+          11,
+          9,
+          11,
+          10
+        ],
+        "score_color": "#fbbf24",
+        "note": "$20/月 · 50席/+40%服务费(v1.1)"
+      },
+      {
+        "name": "Cindy",
+        "dims": [
+          15,
+          15,
+          11,
+          10,
+          8,
+          7
+        ],
+        "score_color": "#fbbf24",
+        "note": "$20/¥80 · 1:1八折月卡·开源"
+      },
+      {
+        "name": "Fireworks Nexus",
+        "dims": [
+          20,
+          11,
+          10,
+          6,
+          9,
+          10
+        ],
+        "score_color": "#fbbf24",
+        "note": "$8/月·Team$10 · 全档ZDR/仅Auto"
+      },
+      {
+        "name": "Plugsky",
+        "dims": [
+          22,
+          9,
+          10,
+          6,
+          9,
+          9
+        ],
+        "score_color": "#f59e0b",
+        "note": "$60/月 · 并发矛盾/仅Nemotron(v1.1)"
+      },
+      {
+        "name": "T3 Chat",
+        "dims": [
+          21,
+          13,
+          10,
+          10,
+          5,
+          6
+        ],
+        "score_color": "#f59e0b",
+        "note": "$8/月 · 纯Web"
+      },
+      {
+        "name": "UplinkSwitch",
+        "dims": [
+          18,
+          9,
+          9,
+          11,
+          9,
+          8
+        ],
+        "score_color": "#f59e0b",
+        "note": "$10→$20 · 2×/页面矛盾(v1.1)"
+      },
+      {
+        "name": "Factory Droid",
+        "dims": [
+          15,
+          11,
+          10,
+          9,
+          9,
+          8
+        ],
+        "score_color": "#f59e0b",
+        "note": "$20/月 · 全链路"
+      },
+      {
+        "name": "DeepRelay.ai",
+        "dims": [
+          21,
+          10,
+          8,
+          8,
+          9,
+          6
+        ],
+        "score_color": "#f59e0b",
+        "note": "$0.99/$4.99 · 缓存全扣·12-30×(v1.1重评)"
+      },
+      {
+        "name": "Flowith",
+        "dims": [
+          18,
+          8,
+          9,
+          10,
+          9,
+          7
+        ],
+        "score_color": "#f59e0b",
+        "note": "$19 · 口径冲突"
+      },
+      {
+        "name": "Puter.js",
+        "dims": [
+          17,
+          11,
+          9,
+          11,
+          6,
+          6
+        ],
+        "score_color": "#f59e0b",
+        "note": "$0 · User-Pays"
+      },
+      {
+        "name": "Bolt.new",
+        "dims": [
+          16,
+          14,
+          10,
+          7,
+          6,
+          7
+        ],
+        "score_color": "#f59e0b",
+        "note": "$0/$25 · 浏览器全栈"
+      },
+      {
+        "name": "v0 by Vercel",
+        "dims": [
+          16,
+          13,
+          11,
+          6,
+          6,
+          8
+        ],
+        "score_color": "#f59e0b",
+        "note": "$0/$30 · 每日+$2"
+      },
+      {
+        "name": "TokenRouter.io",
+        "dims": [
+          4,
+          16,
+          10,
+          10,
+          9,
+          9
+        ],
+        "score_color": "#ef4444",
+        "note": "$29/月 · 0 Token纯BYOK(v1.1)"
+      },
+      {
+        "name": "TRAE Intl",
+        "dims": [
+          14,
+          13,
+          10,
+          9,
+          8,
+          4
+        ],
+        "score_color": "#ef4444",
+        "note": "$20 · 1×+训练"
+      },
+      {
+        "name": "FreeMilk",
+        "dims": [
+          22,
+          9,
+          8,
+          9,
+          5,
+          2
+        ],
+        "score_color": "#ef4444",
+        "note": "$0 · 商业授权训练"
+      },
+      {
+        "name": "FreeBuff",
+        "dims": [
+          22,
+          9,
+          8,
+          8,
+          5,
+          2
+        ],
+        "score_color": "#ef4444",
+        "note": "$0/$8 · 广告/人工"
+      },
+      {
+        "name": "DeepAI",
+        "dims": [
+          17,
+          10,
+          9,
+          8,
+          4,
+          2
+        ],
+        "score_color": "#ef4444",
+        "note": "$9.99 · 售卖数据"
+      },
+      {
+        "name": "OpenKodo",
+        "dims": [
+          21,
+          8,
+          2,
+          8,
+          6,
+          3
+        ],
+        "score_color": "#ef4444",
+        "note": "$4.99-$19.9 · 滑块透明但48h崩11h/避坑"
+      },
+      {
+        "name": "Charm Hyper",
+        "dims": [
+          7,
+          7,
+          4,
+          7,
+          5,
+          3
+        ],
+        "score_color": "#ef4444",
+        "note": "$10/周 · 缩水7×"
+      }
+    ]
+  },
+  "domestic": {
+    "title": "国内 23 家 Coding Plan / Token Plan 独立六维评分看板（2026-12-24 · v1.1校准）",
+    "subtitle": "总分 100 = 续费杠杆(25) + 模型代际(20) + 限流/缓存透明(20) + 工具兼容(15) + 条款合规(10) + 生态/IDE配套(10) · 12/24 v1.1 复评6家（天翼70/摩尔67/讯飞67/联通63/华为MaaS 61/京东55）",
+    "footer": "注：本图与海外 46+3 榜独立评分，不可跨榜直接对比分值；2026-12-24 按 v1.1 细则复评天翼(70)/摩尔(67)/讯飞(67)/联通(63)/华为MaaS(61)/京东(55)。",
+    "bar_x": 250,
+    "row_step": 28,
+    "note_dx": 38,
+    "grid_xs": [
+      550,
+      610,
+      670,
+      730,
+      790,
+      850
+    ],
+    "dimensions": [
+      {
+        "label": "续费杠杆 (25)",
+        "max": 25,
+        "color": "#3b82f6",
+        "legend_x": 0
+      },
+      {
+        "label": "模型代际 (20)",
+        "max": 20,
+        "color": "#10b981",
+        "legend_x": 115
+      },
+      {
+        "label": "限流/缓存 (20)",
+        "max": 20,
+        "color": "#f59e0b",
+        "legend_x": 230
+      },
+      {
+        "label": "工具兼容 (15)",
+        "max": 15,
+        "color": "#8b5cf6",
+        "legend_x": 345
+      },
+      {
+        "label": "条款合规 (10)",
+        "max": 10,
+        "color": "#06b6d4",
+        "legend_x": 460
+      },
+      {
+        "label": "生态/IDE配套 (10)",
+        "max": 10,
+        "color": "#ec4899",
+        "legend_x": 575
+      }
+    ],
+    "items": [
+      {
+        "name": "智谱 GLM Coding Plan",
+        "dims": [
+          21,
+          18,
+          18,
+          13,
+          8,
+          7
+        ],
+        "score_color": "#38bdf8",
+        "note": "A · ¥118起 / GLM-5.4 1.5× / 谷时半价"
+      },
+      {
+        "name": "阿里云百炼 Token Plan",
+        "dims": [
+          21,
+          18,
+          16,
+          12,
+          8,
+          9
+        ],
+        "score_color": "#38bdf8",
+        "note": "A · ¥39起 / Qwen4-Max + 灵码/Qoder"
+      },
+      {
+        "name": "小米 MiMo Token Plan",
+        "dims": [
+          22,
+          16,
+          19,
+          12,
+          9,
+          6
+        ],
+        "score_color": "#38bdf8",
+        "note": "A · ¥39起 / 无5h限流 + 耗尽不扣费"
+      },
+      {
+        "name": "华为云码道 CodeArts",
+        "dims": [
+          20,
+          17,
+          15,
+          12,
+          9,
+          9
+        ],
+        "score_color": "#38bdf8",
+        "note": "A · ¥0体验(日50) / ¥198旗舰不限次"
+      },
+      {
+        "name": "字节·方舟 Agent Plan",
+        "dims": [
+          20,
+          18,
+          16,
+          13,
+          8,
+          7
+        ],
+        "score_color": "#38bdf8",
+        "note": "A · ¥40–¥1,000 / 首月¥9.9 / M4 8折"
+      },
+      {
+        "name": "腾讯云 Token Plan",
+        "dims": [
+          19,
+          17,
+          15,
+          10,
+          8,
+          10
+        ],
+        "score_color": "#10b981",
+        "note": "B+ · ¥28起 / WorkBuddy协同 / 限1 Key"
+      },
+      {
+        "name": "阶跃星辰 Step Plan",
+        "dims": [
+          21,
+          17,
+          16,
+          12,
+          7,
+          6
+        ],
+        "score_color": "#10b981",
+        "note": "B+ · ¥99起 / 1元=1M / 高峰2×"
+      },
+      {
+        "name": "国家超算互联网 Token Plan",
+        "dims": [
+          19,
+          17,
+          15,
+          14,
+          9,
+          5
+        ],
+        "score_color": "#60a5fa",
+        "note": "B+ · 特惠¥30起 / 双协议19款"
+      },
+      {
+        "name": "Kimi Code",
+        "dims": [
+          18,
+          17,
+          17,
+          12,
+          7,
+          7
+        ],
+        "score_color": "#10b981",
+        "note": "B+ · Plus ¥99起 / 取消周限(Go不含)"
+      },
+      {
+        "name": "MiniMax M Plan",
+        "dims": [
+          19,
+          18,
+          15,
+          12,
+          7,
+          7
+        ],
+        "score_color": "#10b981",
+        "note": "B+ · ¥49起 / M4+H3+DS Flash真倍率"
+      },
+      {
+        "name": "火山引擎方舟",
+        "dims": [
+          19,
+          17,
+          13,
+          12,
+          7,
+          9
+        ],
+        "score_color": "#94a3b8",
+        "note": "B · ¥49(首月¥9.9) / TRAE CN免费档"
+      },
+      {
+        "name": "PPIO 派欧云企业版",
+        "dims": [
+          16,
+          17,
+          16,
+          13,
+          8,
+          6
+        ],
+        "score_color": "#94a3b8",
+        "note": "B · ¥1,598起 / 区分缓存 / 200席位"
+      },
+      {
+        "name": "七牛云 Token Plan",
+        "dims": [
+          15,
+          17,
+          16,
+          12,
+          8,
+          6
+        ],
+        "score_color": "#94a3b8",
+        "note": "B · ¥1,999起(个人¥79) / 周刷新封顶"
+      },
+      {
+        "name": "优云智算 Coding Plan",
+        "dims": [
+          19,
+          14,
+          16,
+          13,
+          8,
+          4
+        ],
+        "score_color": "#60a5fa",
+        "note": "B · ¥49.9起 / 每日0点刷新+按量包"
+      },
+      {
+        "name": "天翼云·星辰 TokenHub",
+        "dims": [
+          17,
+          16,
+          13,
+          10,
+          8,
+          6
+        ],
+        "score_color": "#94a3b8",
+        "note": "B- · ¥29起 / 禁脚本·倍率待核(v1.1)"
+      },
+      {
+        "name": "百度千帆 Token Plan",
+        "dims": [
+          18,
+          15,
+          12,
+          11,
+          6,
+          8
+        ],
+        "score_color": "#94a3b8",
+        "note": "B- · 原¥40起(首¥4.9) / Comate免费"
+      },
+      {
+        "name": "摩尔线程 Coding Plan",
+        "dims": [
+          18,
+          9,
+          14,
+          12,
+          8,
+          6
+        ],
+        "score_color": "#f59e0b",
+        "note": "C+ · ¥120/季 / 仅GLM-4.7(v1.1)",
+        "readme_key": "摩尔线程"
+      },
+      {
+        "name": "科大讯飞·讯飞星辰",
+        "dims": [
+          13,
+          16,
+          12,
+          12,
+          8,
+          6
+        ],
+        "score_color": "#f59e0b",
+        "note": "C+ · ¥199起 / 倍率待核(v1.1)"
+      },
+      {
+        "name": "魔搭社区 ModelScope",
+        "dims": [
+          16,
+          15,
+          11,
+          11,
+          7,
+          6
+        ],
+        "score_color": "#f59e0b",
+        "note": "C+ · ¥0(日200+50魔粒) / 无付费高倍"
+      },
+      {
+        "name": "联通云·元景 / 星罗",
+        "dims": [
+          11,
+          15,
+          11,
+          12,
+          8,
+          6
+        ],
+        "score_color": "#f59e0b",
+        "note": "C · ¥15/6M(近1×) / 倍率待核(v1.1)"
+      },
+      {
+        "name": "商汤·日日新 SenseNova",
+        "dims": [
+          15,
+          11,
+          11,
+          11,
+          8,
+          6
+        ],
+        "score_color": "#f59e0b",
+        "note": "C · 公测¥0(仅轻量多模态/未开付费)",
+        "readme_key": "商汤科技"
+      },
+      {
+        "name": "华为云 MaaS 个人版",
+        "dims": [
+          11,
+          15,
+          8,
+          12,
+          8,
+          7
+        ],
+        "score_color": "#f59e0b",
+        "note": "C · ¥59起 / 缓存1:1扣额(v1.1)"
+      },
+      {
+        "name": "京东云 Token Plan",
+        "dims": [
+          10,
+          15,
+          8,
+          10,
+          8,
+          4
+        ],
+        "score_color": "#ef4444",
+        "note": "避坑 · 无缓存/>64K 4×/单Key(v1.1)"
+      }
+    ]
+  }
+}

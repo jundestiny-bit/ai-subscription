@@ -1,24 +1,22 @@
 <div align="center">
 
-# 💎 第三方订阅制 Coding Plan 详表（44 家在售 + 避坑/停售归档）
+# 💎 海外第三方订阅制 Coding Plan 详表（主推 + 扩展 + 避坑归档）
 
-[![Last Reviewed](https://img.shields.io/badge/数据复核-2026--12--23-2563eb?style=for-the-badge)](../changelog.md#2026-12-23-复核)
+[![Last Reviewed](https://img.shields.io/badge/数据复核-2026--12--25-2563eb?style=for-the-badge)](../changelog.md#2026-12-25-复核)
 [![Scope](https://img.shields.io/badge/分类-高性价比主推%20vs%20避坑警示-ea580c?style=for-the-badge)](#三-避坑--缩水--低性价比警示专区)
 
-[↩ 返回首页](../README.md) · [📊 6 家全量模型对照](./models-matrix.md) · [OpenDesign](#21-opendesignopen-designai设计-agent--编码混合-39) · [OpenCode Go](#22-opencode-console-goopencodeai最透明的额度矩阵-45) · [CodingPass](#24-codingpasscodingpassaiclaude-旗舰中心) · [🆕 海外增补 4 家](#四海外新兴高性价比-coding--agent-订阅4-家在售--chutes-停售归档) · [⚠️ 避坑专区（含 FreeBuff/DeepAI/OpenKodo）](#三-避坑--缩水--低性价比警示专区)
+[↩ 返回首页](../README.md) · [📊 6 家全量模型对照](./models-matrix.md) · [OpenDesign](#21-opendesignopen-designai设计-agent--编码混合-39) · [OpenCode Go](#22-opencode-console-goopencodeai最透明的额度矩阵-45) · [CodingPass](#24-codingpasscodingpassaiclaude-旗舰中心) · [🆕 扩展订阅总表](#overseas-extended) · [⚠️ 避坑专区](#三-避坑--缩水--低性价比警示专区)
 
 </div>
 
 > [!IMPORTANT]
-> **12/22 复核速报**（杠杆 35 + 生态含新模型试用 12；完整变更见 [changelog.md](../changelog.md#2026-12-22-复核)）
-> - **[ClinePass 已停售](#clinepass-archive)**：存量订阅和积分可用至 `2027-01-15`。此前使用 Cline 账户的任务，届时需切换模型提供商。
-> - **第一梯队（S/A/B 领跑）**：`OpenCode Go (89·S)` > `Vercel Token Pass (85·A)` > `OpenDesign (82·A)` > `Atlas Cloud (80)` = `CheapestInference (80)` > `Qoder Intl (79)` > `Ollama Cloud (78)` = `Kilo Pass (78)` > `Synthetic (77)` > `Abacus.AI (76)` > `OpenScale (75)` = `Perch AI (75)` = `CodingPass (75)` > `Standard Compute (73)` > `CommandCode (71)` = `OMP Pass (71)` = `Antigravity (71)` = `NVIDIA NIM (71)` = `DevPass (71)`。
-> - **近期避坑与变动**：**OpenKodo（`48 / 2.4★`）** `12/24` 复评（透明改善 `2→8`），但过去 48h 累计 `11h07m` `503` 故障、实时 TTFT `9.7s` 且仍无实体；**CommandCode** 的 `$1` Go 不含 Provider API；**FreeMilk（`55·⚠️ 避坑`）** 默认商业授权训练 + 广告追踪；**Charm Hyper** Free 档已下线。
+> **单一真相源说明**：本页收录各海外方案的原始计费细则、窗口限制与避坑证据；实时 6 维总分排名与 SVG 看板统一由 [`data/scores.json`](../data/scores.json) 维护，最新变动见 [README 速报](../README.md) 与 [changelog.md](../changelog.md)。
+> - **[ClinePass 已停售](#clinepass-archive)**：存量订阅与积分可用至 `2027-01-15`。
 
 <details>
 <summary><b>🔎 展开查看：计量口径、OpenKodo 03:05Z 差异与评分说明</b></summary>
 
-- 本页「订阅制」指按月/年付费换取固定额度池（美元 / credits / 小时），区别于按 token 后付费。外部星级（\*）来自 [AIPlanHub](https://github.com/HsMirage/AIPlanHub)，综合得分按本库 [6 维度评分体系](../README.md#-轨道一海外-44-家在售-coding-plan-3-家停售--避坑) 独立评定。
+- 本页「订阅制」指按月/年付费换取固定额度池（美元 / credits / 小时），区别于按 token 后付费。外部星级（\*）来自 [AIPlanHub](https://github.com/HsMirage/AIPlanHub)，综合得分按本库 [6 维度评分体系](../README.md#overseas-plans) 独立评定。
 - **OpenKodo 03:05Z 口径差异**：`ai_event` 于 `12/03 02:44Z/03:05Z` 读取接口为 `32` 款（14 chat + 18 video），官网 `/models` 为 `36` 行（官网多出 `glm-5.2` 与 3 款 `MiniMax`），仅记录差异不推断下线；`Max $99` 仅官网列出。
 - **OpenDesign Go 窗口**：站内与 API 共用额度，受 `5h` 与 `7d` 双窗口限制。`1214` 的[限时倍率与帮助页旧口径](#21-opendesignopen-designai设计-agent--编码混合-39)分开看。
 
@@ -488,6 +486,7 @@
 
 ---
 
+<a id="overseas-extended"></a>
 <a id="七海外-ide--agent--多模型扩展订阅33-家并入轨道一"></a>
 <a id="七海外-ide--agent--多模型扩展订阅32-家并入轨道一"></a>
 <a id="七海外-ide--agent--多模型扩展订阅31-家并入轨道一"></a>
@@ -499,7 +498,7 @@
 <a id="七海外-ide--agent--多模型扩展订阅16-家并入轨道一"></a>
 <a id="七海外-ide--agent--多模型扩展订阅10-家并入轨道一--2026-12-13"></a>
 
-## 七、海外 IDE / Agent / 多模型扩展订阅（33 家在售 + 1 家停售归档）
+## 七、海外 IDE / Agent / 多模型扩展订阅（并入轨道一）
 
 > 按海外 6 维体系评判（未核实字段均标注「待核」）。已排除：**GitHub Models**（2026-07-30 退役并入 Copilot/Foundry）、**Roo Code Ext**（2026-05-15 退役，Roomote `$49+`）、**Supermaven**（2025-11 退役）、**OpenHands Cloud / Cerebras Code / SiliconCloud / Traycer AI**（纯 PAYG 为主）、**Perplexity Pro/Max**（API 独立按量）、**Requesty / Portkey / Helicone / Glama**（网关附加费 + PAYG）、**Featherless**（`$25` Chat 严禁编码 Agent，Developer `$50+` 为纯按量）、**Awan LLM**（仅 Llama 3/3.1 8B–70B）、**Helmcode**（`€399/月` 起高客单企业向）、**Standard Thinking**（`standardthinking.ai` `$149/7天`·`$549/30天` 高客单团队向）、**Giotto.ai**（`49.90 CHF/月` 仅自研单 GPU 模型 `Giotto 1`）、**Vora Compute**（`voracompute.com` 检索有 `€9.90/月` Launch Offer + 内存 ZDR，但官网实测多次连接超时 `🔍 待核`）、**Yolo-Auto**（`yolo-auto.com/pricing` `$19–$99/月` 仅 `Qwen3.8-27B`，官网实查全档 `Purchases paused` 暂停新购）、**DeepSeek V4 Hub (`deepseekv4pro.com`)**（仿官方域名第三方套壳，主体/ZDR/倍率全空白警示）、**Lovable**（非开发者编程杠杆低）、**Blackbox AI**（额度口径不透明）、**Replit / Devin**（高客单云环境/ACU）。
 

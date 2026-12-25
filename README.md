@@ -8,7 +8,7 @@
 [![Dual Track](https://img.shields.io/badge/双轨独立评分-海外46%2B3%20%7C%20国内23家-10b981?style=for-the-badge)](#-双轨评判体系说明为什么国内外不混评)
 [![Avoid Pitfalls](https://img.shields.io/badge/避坑专栏-缩水与暗倍率预警-dc2626?style=for-the-badge)](./docs/coding-plans.md#三-避坑--缩水--低性价比警示专区)
 
-[🌍 海外 46+3 家榜](#-轨道一海外-46-家在售-coding-plan-3-家停售--避坑) · [🇨🇳 国内 23 家榜](#-轨道二国内-23-家-coding-plan--token-plan含-ide-配套加分) · [⚖️ 双轨标准](#-双轨评判体系说明为什么国内外不混评) · [📊 6 家模型矩阵](./docs/models-matrix.md) · [⚡ TTFT 延迟预览](./docs/ttft-latency.md) · [🛡️ 活动与避坑](./docs/deals-and-risks.md) · [📝 变更记录](./changelog.md)
+[🌍 海外 Coding Plan 榜](#overseas-plans) · [🇨🇳 国内 Coding / Token Plan 榜](#domestic-plans) · [⚖️ 双轨标准](#-双轨评判体系说明为什么国内外不混评) · [📊 6 家模型矩阵](./docs/models-matrix.md) · [⚡ TTFT 延迟预览](./docs/ttft-latency.md) · [🛡️ 活动与避坑](./docs/deals-and-risks.md) · [📝 变更记录](./changelog.md)
 
 </div>
 
@@ -49,6 +49,7 @@
 
 ---
 
+<a id="overseas-plans"></a>
 <a id="-轨道一海外-46-家在售-coding-plan-3-家停售--避坑"></a>
 <a id="-轨道一海外-45-家在售-coding-plan-3-家停售--避坑"></a>
 <a id="-轨道一海外-44-家在售-coding-plan-3-家停售--避坑"></a>
@@ -56,9 +57,9 @@
 <a id="-轨道一海外-42-家在售-coding-plan-3-家停售--避坑"></a>
 <a id="-轨道一海外-41-家在售-coding-plan-3-家停售--避坑"></a>
 
-## 🌍 轨道一：海外 46 家在售 Coding Plan（+ 3 家停售 / 避坑）
+## 🌍 轨道一：海外 Coding Plan 榜（在售 + 停售 / 避坑）
 
-![海外 46 家在售方案六维评分，ClinePass 仅展示历史分，Chutes.ai 已移出评分](./assets/coding-plan-scores.svg)
+![海外在售方案六维评分，ClinePass 仅展示历史分，Chutes.ai 已移出评分](./assets/coding-plan-scores.svg)
 
 <details>
 <summary><b>📐 展开查看：海外 6 维度客观评分体系（满分 100 分，折算 1★–5★）</b></summary>
@@ -184,9 +185,12 @@ flowchart LR
 
 ---
 
-## 🇨🇳 轨道二：国内 23 家 Coding Plan / Token Plan（含 IDE 配套加分）
+<a id="domestic-plans"></a>
+<a id="-轨道二国内-23-家-coding-plan--token-plan含-ide-配套加分"></a>
 
-![国内 23 家 Coding Plan 独立 6 维评分对比](./assets/domestic-coding-plan-scores.svg)
+## 🇨🇳 轨道二：国内 Coding Plan / Token Plan 榜（含 IDE 配套加分）
+
+![国内 Coding Plan 独立 6 维评分对比](./assets/domestic-coding-plan-scores.svg)
 
 <details>
 <summary><b>📐 展开查看：国内专属 6 维度评分体系（满分 100 分，含自研 IDE 配套加分）</b></summary>
@@ -274,8 +278,8 @@ flowchart LR
 
 | 文档 | 内容说明 | 适合场景 |
 | :--- | :--- | :--- |
-| **[docs/coding-plans.md](./docs/coding-plans.md)** | **海外 44 家在售 Coding Plan + 避坑/停售全量详表** | 查海外具体档位价格、5h/周/月上限、暗倍率预警、隐私条款陷阱与黑箱避坑 |
-| **[docs/ide-and-domestic.md](./docs/ide-and-domestic.md)** | **🇨🇳 国内 23 家独立 6 维体系 + 三层模型限制 + 国际 IDE 工具** | 查智谱 / 百炼 / 小米 MiMo / 方舟 Agent / 华为云码道 / 超算互联网 / 腾讯云 / 阶跃 / Kimi / MiniMax / 火山 / PPIO / 七牛 / 优云智算 / 天翼云 / 百度 / 摩尔线程 / 联通 / 讯飞 / 华为 MaaS / 京东云 / 魔搭 / 商汤 |
+| **[docs/coding-plans.md](./docs/coding-plans.md)** | **海外在售 Coding Plan + 避坑/停售全量详表** | 查海外具体档位价格、5h/周/月上限、暗倍率预警、隐私条款陷阱与黑箱避坑 |
+| **[docs/ide-and-domestic.md](./docs/ide-and-domestic.md)** | **🇨🇳 国内独立 6 维体系 + 三层模型限制 + 国际 IDE 工具** | 查智谱 / 百炼 / 小米 MiMo / 方舟 Agent / 华为云码道 / 超算互联网 / 腾讯云 / 阶跃 / Kimi / MiniMax / 火山 / PPIO / 七牛 / 优云智算 / 天翼云 / 百度 / 摩尔线程 / 联通 / 讯飞 / 华为 MaaS / 京东云 / 魔搭 / 商汤 |
 | **[docs/models-matrix.md](./docs/models-matrix.md)** | **海外主流 6 家全量模型价目与热门模型横向对照** | 一页对比 OpenDesign / OpenCode Go / CodingPass / Atlas Cloud / OpenKodo / Ollama Cloud 模型额度与倍率 |
 | **[docs/deals-and-risks.md](./docs/deals-and-risks.md)** | **活动时间线 · 选型矩阵 · 话术避坑 · 待核清单 · 历史缩水记录** | 盯紧截止日期、年付前查平台缩水黑历史、识别虚假黑五话术 |
 | **[openkodo-models.md](./openkodo-models.md)** | **附录：OpenKodo 全量模型价目与暗倍率对照表** | 查 OpenKodo 逐模型基准价、`credit_multiplier` 暗倍率与有效单价 |
@@ -285,6 +289,7 @@ flowchart LR
 
 ## 🔄 维护与口径说明
 
+- **单一评分源与一键自检**：双轨 6 维原始分统一维护在 [`data/scores.json`](./data/scores.json)，运行 `python3 scripts/sync_scores.py` 可自动重绘两张 SVG 看板并校验文档一致性（零第三方依赖）。
 - **聚焦范围**：本仓库聚焦**高性价比订阅制 Coding Plan / Token Plan、AI 编程工具/IDE 订阅及配套活动/避坑**；国内外实行**双轨独立评分**，不跨轨道混淆分值。
 - **严谨口径**：严格区分「官方确认」与「待核 / 社区实测」；遇到页面 JS 空壳（如 OpenKodo、Charm Hyper）以官方公开接口与前端源码为准；历史缩水记录独立留档，年付前务必先查。
 - **上游来源**：核心数据提取自 [jundestiny-bit/ai_event](https://github.com/jundestiny-bit/ai_event) 并于 `2026-12-09` 完成官方条款/计费页与接口实时复核，`2026-12-16` 补核[模型版本、套餐权益与共享额度](./changelog.md#2026-12-16-复核)，外部评分参考 [AIPlanHub](https://github.com/HsMirage/AIPlanHub)。

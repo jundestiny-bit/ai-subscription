@@ -261,24 +261,24 @@
   <rect x="588" y="787" width="60" height="15" fill="#06b6d4" rx="2"/>
   <text x="658" y="799" fill="#fbbf24" font-size="13" font-weight="700">68</text>
   <text x="688" y="799" fill="#94a3b8" font-size="11.5">$15.99/月 · 50M+无限低速旧开源</text>
-  <text x="28" y="826" fill="#e2e8f0" font-size="12.5" font-weight="600">27. Zed Pro</text>
-  <rect x="240" y="814" width="60" height="15" fill="#3b82f6" rx="2"/>
-  <rect x="300" y="814" width="102" height="15" fill="#10b981" rx="2"/>
-  <rect x="402" y="814" width="72" height="15" fill="#8b5cf6" rx="2"/>
-  <rect x="474" y="814" width="60" height="15" fill="#f59e0b" rx="2"/>
-  <rect x="534" y="814" width="60" height="15" fill="#ec4899" rx="2"/>
-  <rect x="594" y="814" width="48" height="15" fill="#06b6d4" rx="2"/>
-  <text x="652" y="826" fill="#f59e0b" font-size="13" font-weight="700">67</text>
-  <text x="682" y="826" fill="#94a3b8" font-size="11.5">$10/月 · $5(0.5×)/API+10%(v1.1)</text>
-  <text x="28" y="853" fill="#e2e8f0" font-size="12.5" font-weight="600">28. GreenPT Coding</text>
-  <rect x="240" y="841" width="126" height="15" fill="#3b82f6" rx="2"/>
-  <rect x="366" y="841" width="78" height="15" fill="#10b981" rx="2"/>
-  <rect x="444" y="841" width="60" height="15" fill="#8b5cf6" rx="2"/>
-  <rect x="504" y="841" width="36" height="15" fill="#f59e0b" rx="2"/>
-  <rect x="540" y="841" width="54" height="15" fill="#ec4899" rx="2"/>
-  <rect x="594" y="841" width="54" height="15" fill="#06b6d4" rx="2"/>
-  <text x="658" y="853" fill="#fbbf24" font-size="13" font-weight="700">68</text>
-  <text x="688" y="853" fill="#94a3b8" font-size="11.5">€60/月 · 2.3kWh/周·3.5×/EU主权</text>
+  <text x="28" y="826" fill="#e2e8f0" font-size="12.5" font-weight="600">27. GreenPT Coding</text>
+  <rect x="240" y="814" width="126" height="15" fill="#3b82f6" rx="2"/>
+  <rect x="366" y="814" width="78" height="15" fill="#10b981" rx="2"/>
+  <rect x="444" y="814" width="60" height="15" fill="#8b5cf6" rx="2"/>
+  <rect x="504" y="814" width="36" height="15" fill="#f59e0b" rx="2"/>
+  <rect x="540" y="814" width="54" height="15" fill="#ec4899" rx="2"/>
+  <rect x="594" y="814" width="54" height="15" fill="#06b6d4" rx="2"/>
+  <text x="658" y="826" fill="#fbbf24" font-size="13" font-weight="700">68</text>
+  <text x="688" y="826" fill="#94a3b8" font-size="11.5">€60/月 · 2.3kWh/周·3.5×/EU主权</text>
+  <text x="28" y="853" fill="#e2e8f0" font-size="12.5" font-weight="600">28. Zed Pro</text>
+  <rect x="240" y="841" width="60" height="15" fill="#3b82f6" rx="2"/>
+  <rect x="300" y="841" width="102" height="15" fill="#10b981" rx="2"/>
+  <rect x="402" y="841" width="72" height="15" fill="#8b5cf6" rx="2"/>
+  <rect x="474" y="841" width="60" height="15" fill="#f59e0b" rx="2"/>
+  <rect x="534" y="841" width="60" height="15" fill="#ec4899" rx="2"/>
+  <rect x="594" y="841" width="48" height="15" fill="#06b6d4" rx="2"/>
+  <text x="652" y="853" fill="#f59e0b" font-size="13" font-weight="700">67</text>
+  <text x="682" y="853" fill="#94a3b8" font-size="11.5">$10/月 · $5(0.5×)/API+10%(v1.1)</text>
   <text x="28" y="880" fill="#e2e8f0" font-size="12.5" font-weight="600">29. Mistral Vibe</text>
   <rect x="240" y="868" width="102" height="15" fill="#3b82f6" rx="2"/>
   <rect x="342" y="868" width="84" height="15" fill="#10b981" rx="2"/>
