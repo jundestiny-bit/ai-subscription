@@ -661,14 +661,14 @@
           9
         ],
         "score_color": "#f59e0b",
-        "note": "$14.99 · 欧洲GDPR",
+        "note": "$14.99/Max$74.99 · 欧洲GDPR",
         "readme": {
           "tier": "🟡 **C+ 级**",
           "platform": "[**Mistral Vibe**](./docs/coding-plans.md#七海外-ide--agent--多模型扩展订阅29-家并入轨道一)",
           "score_cell": "**67 / 3.4★**",
           "entity": "`Mistral AI`<br/><sub>法国巴黎·GDPR+DPA</sub>",
-          "price": "Free `$0` / Pro **`$14.99/月`**",
-          "summary": "Fair Usage 编码 Agent；付费用户可试用 [Mistral 5 Flash / Nano](https://mistral.ai/news/mistral-5/)，不等于附送 API 余额"
+          "price": "Free `$0` / Pro **`$14.99`** / Max **`$74.99`**",
+          "summary": "Fair Usage 编码 Agent（**Max 含 `5× Pro` 用量+高峰优先**）；付费用户可试用 [Mistral 5 Flash / Nano](https://mistral.ai/news/mistral-5/)，无 API 余额"
         }
       },
       {
@@ -1040,14 +1040,14 @@
           3
         ],
         "score_color": "#ef4444",
-        "note": "$4.99-$19.9 · 滑块透明/12-26回落5.8s/无实体",
+        "note": "$4.99-$19.9 · 滑块透明/12-26回落3.5s/无实体",
         "readme": {
           "tier": "⚠️ **避坑**",
           "platform": "[**OpenKodo**](./docs/coding-plans.md#34-openkodoopenkododev-避坑观察恢复评分-42--21)",
           "score_cell": "**48 / 2.4★**<br/><sub>(12/24 如实重评)</sub>",
           "entity": "未公开注册实体<br/><sub>疑似华人团队（`@yunna11` 认领）</sub>",
           "price": "Lite `$4.99` / Go `$9.9` / Pro `$19.9` （`Team $29.9/席`）",
-          "summary": "滑块/单模上限/`15%/30%` 窗透明度改善（`透明 2→8`），`12/26 01:09` 延迟回落至钱包 **`1.9s`** / Free `2.6s` / 标准 `5.8s`（Max `11.1s`）；但历史 **`12/22–23` 48h 故障 `11h+`**、`12/25` 仍局部降级 `6m`、无公开法人实体且缺 Amex"
+          "summary": "滑块/单模上限/`15%/30%` 窗透明度改善（`透明 2→8`），`12/26 09:24` 回落至标准/Max **`3.5s`**（Free `1.8s` / 钱包 `5.4s`）；但历史 **`12/22–23` 48h 故障 `11h+`**、无公开法人实体且缺 Amex"
         }
       },
       {
