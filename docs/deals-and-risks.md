@@ -14,7 +14,7 @@
 > - **[ClinePass 已停售](./coding-plans.md#clinepass-archive)**：现有订阅和积分至 `2027-01-15`，请提前切换模型提供商或按需申请退款。
 > - ⚠️ **避坑与计费提示**：完整最新 6 维排名见 [README.md](../README.md#overseas-plans) 与 [`data/scores.json`](../data/scores.json)；重点警示：`CommandCode` Terms 只保 `1:1`/不结转；`TRAE Intl / FreeMilk / FreeBuff / DeepAI / OpenKodo / Charm Hyper / TokenRouter` 入海外避坑；`京东云` 入国内避坑；`GPT-6.3 Astra` 在 **Copilot** 按原厂标价计费、在 **Grok Build** 扣 `Other Models` 预付点数池。
 > - 🧰 **客户端更新**：**OpenCode v2.6.6（12/20）** 更新桌面会话侧栏、模型目录与终端/SDK；官方未宣布 Go 价格、额度或重置变化，不把客户端发布当作订阅扩容证据。
-> - 🟢 **即将到期或生效（北京）**：**`12/27 00:00` 智谱 ZCode 圣诞 `GLM-5.4` 1 亿 Token 二轮（用至 `12/28 09:00`）** · **`12/30 00:00` 腾讯云 `hy3` 下线（个人自动切 `hy4-flash`）** · `12/31` 千帆 `Mini ¥4.9`、腾讯云托管 `1214` 3 折（12:00）、Perch AI `2×` 与 TeleAI `¥9.9/¥19.9` 截止 · **`2027-01-01 00:00` 百炼国际版新客 `$3/$5`** · `2027-01-03` Vercel `$10` 节日组合截止 · `2027-01-05 08:00` CommandCode `crux` 限免 · **`2027-01-14` 千帆新客 5 折** · **`2027-01-31` 智谱 `5.3-Flash` 5 折**。
+> - 🟢 **即将到期或生效（北京）**：**`12/27 00:00` 智谱 ZCode 圣诞 `GLM-5.4` 1 亿 Token 二轮（用至 `12/28 09:00`）** · **`12/30 00:00` 腾讯云 `hy3` 下线（个人自动切 `hy4-flash`）** · `12/31` 千帆 `Mini ¥4.9`、腾讯云托管 `1214` 3 折（12:00）、Perch AI `2×` 与 TeleAI `¥9.9/¥19.9` 截止 · **`2027-01-01 00:00` 百炼国际版新客 `$3/$5`** · `2027-01-04 15:59` Vercel `$10` 节日组合截止 · `2027-01-05 08:00` CommandCode `crux` 限免 · **`2027-01-14` 千帆新客 5 折** · **`2027-01-31` 智谱 `5.3-Flash` 5 折**。
 > - **已结束（北京）**：`12/18` CodingPass 早鸟结束 · `12/21` 千帆双十二与方舟 M4 8 折 · `12/22 12:59` Perch AI 无限 `1214` · **`12/24 00:00` 腾讯 QClaw 停服**（迁移 `WorkBuddy` 至 `2027-03-24`）。
 
 <details>
@@ -33,16 +33,21 @@
 
 <a id="vercel-token-pass-budget"></a>
 
-### Vercel：只用 DeepSeek 1214，需要为 Pro 多付钱吗？
+### Vercel Token Pass：$5 和 $20 分别能用多少？
 
-不需要。Hobby 团队可以单买 Token Pass。下表假定**完整账期、团队只使用 1214**，金额指模型按标价计量的用量，并非充值余额。
+Hobby 团队可单买，不必为 1214 升级 Pro。下表为完整账期**只使用该模型时的标价等值**，不是钱包余额或固定 token 数；两档都是按团队共享一个月池。
 
-| 选择 | 每队月费 | 1214 标价等效上限 | 短时上限 |
-| :--- | :--- | :--- | :--- |
-| Token Pass | $5 | $50 / 账期 | $10 / 固定 5 小时（$50 × 20%；无有效窗口时由首个请求启动） |
-| Token Pass Plus | $20 | $100 / 账期 | 无 5 小时窗口，仍受月池限制 |
+| 模型（共 9 个 ID，含别名） | Token Pass $5/月 | $5 档单用 5h 上限 | Plus $20/月 |
+| :--- | ---: | ---: | ---: |
+| GLM 5.3 | $100 | $20 | $200 |
+| GLM 5.4 | $75 | $15 | $150 |
+| DeepSeek V4.1 Flash（默认 / 1017 / 1214） | $50 | $10 | $100 |
+| GLM 5.3 Flash、Kimi K3、Kimi K3.1 Pro、Amazon Ergo 1.0 | 各 $25 | 各 $5 | 各 $50 |
 
-- **模型共用一个池**：在基础档，用掉一半额度跑 1214，另一半就只剩最多 $25 的 1214，而非另有一整份 GLM 额度。宣传中的 $100 / $200 是全池单用 GLM 5.3 的等效值。账期中途开通时，首笔费用与当期额度均按剩余天数折算；未用额度不结转。[官方模型表](https://vercel.com/docs/ai-gateway/token-pass#plans-and-multipliers) · [计费规则](https://vercel.com/docs/ai-gateway/token-pass/credits-and-billing)
+- **不能叠加**：例如 $5 档用 $25 的 DeepSeek 后已扣半池，单用 GLM 5.4 最多再用 $37.50，且仍受短窗余量限制。基础档固定 5h 窗为月池 20%，无有效窗口时由首个合资格请求启动；Plus 无 5h 窗。首笔费用与当期额度按剩余天数折算，未用额度不结转。DeepSeek 按错峰价全天扣，$100/$200 高峰等值是用原厂高峰价重估同一用量，不另送额度。[官方模型与等值表](https://vercel.com/docs/ai-gateway/token-pass#plans-and-multipliers) · [计费规则](https://vercel.com/docs/ai-gateway/token-pass/credits-and-billing)
+- **GLM 5.4 用量估算**：[12/24 官宣](https://vercel.com/changelog/glm-5-4-from-z-ai-is-now-available-on-vercel-token-pass)与[计量表](https://vercel.com/docs/ai-gateway/token-pass#list-price)列每百万 tokens 输入 / 缓存读 / 输出为 `$1.20 / $0.22 / $4.00`。以 95% 输入、输入中 90% 缓存命中、5% 输出估算，不另计缓存写入，`$502.10/1B` 标价用量；$5 / $20 档单用理论约 `149M / 299M` tokens（零命中约 `56M / 112M`），$5 档单窗约 `29.9M`（零命中 `11.2M`）。
+- **Kimi K3.2 Flash 不在 Pass**：[Gateway 上线](https://vercel.com/changelog/kimi-k3-2-flash-now-available-on-ai-gateway)与 [Pass 名单](https://vercel.com/docs/ai-gateway/token-pass#featured-models-and-providers)是两回事。普通凭证从 AI Gateway 余额扣，不享 Pass ZDR；别把它和入选的 Kimi K3 / K3.1 Pro 混用。
+
 - **预算硬上限**：标准密钥耗尽套餐或遇到故障可能回退到按量付费，备用服务商也不保证默认 ZDR。若必须停在套餐内，应使用仅限 Token Pass 的密钥；短窗耗尽返回 `429`，月池耗尽返回 `403`，不自动切换供应商。[路由与密钥说明](https://vercel.com/docs/ai-gateway/token-pass/models-and-routing#token-pass-api-keys)
 - **节日组合是两项订阅**：符合资格的新 Pro + Token Pass 团队首月 $10，保留两项则此后每月 $25（Pro $20 + 基础 Pass $5），另计适用税费、额外席位及超额用量。Pro 的 $20 基础设施额度不能支付 AI Gateway；组合不叠加第二份模型池。已付费 Pro 团队、已有 Pass 的 Hobby 团队不适用；每位用户限一次，截止北京时间 **2027-01-04 15:59**。[活动公告](https://vercel.com/changelog/holiday-bundle-10-for-pro-and-token-pass) · [资格与续费细则](https://vercel.com/docs/plans/pro-plan/holiday-bundle)
 

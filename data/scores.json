@@ -92,14 +92,14 @@
           10
         ],
         "score_color": "#38bdf8",
-        "note": "$5/$20·队 · 20×开源/默认ZDR",
+        "note": "$5/$20·队 · GLM 5.4 $75/$150 · Pass ZDR",
         "readme": {
           "tier": "🥈 **A 级** *(空降#2)*",
-          "platform": "[**Vercel Token Pass**](./docs/coding-plans.md#七海外-ide--agent--多模型扩展订阅30-家并入轨道一)",
+          "platform": "[**Vercel Token Pass**](./docs/deals-and-risks.md#vercel-token-pass-budget)",
           "score_cell": "**85 / 4.3★**",
           "entity": "`Vercel Inc.`<br/><sub>Token Pass 承接请求默认 ZDR</sub>",
           "price": "**`$5/队·月`**（Hobby/Pro）/ Plus **`$20/队·月`**",
-          "summary": "**`$5` 档 `GLM 5.3` `20×`（`$100`）· `DS 1214/1017` `10×`（`$50`）· Plus 无 5h 窗** + **满分默认 ZDR（免 `$0.10/1K` 费）+ 硬封顶 Scoped Key**；⚠️ 仅 `8` 款开源（无闭源旗舰）且单上游 `Wafer`"
+          "summary": "**`$5` 档 `GLM 5.3 $100` / `GLM 5.4 $75` / `DS Flash $50`** 单用月等值并共享；基础档固定 `5h` 窗 `20%`，Plus 无此窗。实际承接默认 ZDR，Scoped Key 硬封顶；仅 `9` 个模型 ID（含别名），当前单上游 `Wafer`"
         }
       },
       {
@@ -310,7 +310,7 @@
           "score_cell": "**75 / 3.8★**",
           "entity": "`OpenScale`<br/><sub>YC S22·印尼/海外</sub>",
           "price": "**Lite `$29/月`**（首周 `$6`）/ Plus `$59` / Pro `$119`",
-          "summary": "**实查官网 Lite 为 `$29`（非 `$39`）**：无限 `DS V4.1 Flash`（无 5h/周帽）+ **Private+ZDR 零存储**；仅单模型且 Lite 限 `2` 并发 Agent"
+          "summary": "**Lite `$29`（首周 `$6`）**：无限 `DS V4.1 Flash Standard`（无 5h/周帽）；`Fast` 是独立按量。Private + ZDR 须启用，Lite 限 `2` 并发 Agent"
         }
       },
       {
@@ -1043,11 +1043,11 @@
         "note": "$4.99-$19.9 · 滑块透明/12-26回落3.5s/无实体",
         "readme": {
           "tier": "⚠️ **避坑**",
-          "platform": "[**OpenKodo**](./docs/coding-plans.md#34-openkodoopenkododev-避坑观察恢复评分-42--21)",
+          "platform": "[**OpenKodo**](./docs/coding-plans.md#openkodo-2026-12-26)",
           "score_cell": "**48 / 2.4★**<br/><sub>(12/24 如实重评)</sub>",
           "entity": "未公开注册实体<br/><sub>疑似华人团队（`@yunna11` 认领）</sub>",
           "price": "Lite `$4.99` / Go `$9.9` / Pro `$19.9` （`Team $29.9/席`）",
-          "summary": "滑块/单模上限/`15%/30%` 窗透明度改善（`透明 2→8`），`12/26 09:24` 回落至标准/Max **`3.5s`**（Free `1.8s` / 钱包 `5.4s`）；但历史 **`12/22–23` 48h 故障 `11h+`**、无公开法人实体且缺 Amex"
+          "summary": "`15%/30%` 固定窗口；新旧 Eco 单用上限分列、同池。并发价页 `3/6/12` 与 FAQ `5/15/30` 冲突；`12/26 09:24` 标准/Max 回落至 **`3.5s`**（公开中位数），仍有历史故障、无公开法人实体且缺 Amex"
         }
       },
       {

@@ -17,6 +17,22 @@
 
 </div>
 
+<a id="openkodo-2026-12-26-allowances"></a>
+
+### 12/26 公开价目页增量（非下方历史接口快照）
+
+[官方价目表](https://openkodo.ai/pricing)按完整账期**单用**一个 ID 显示标价用量；全档各自一个共享池，不相加。以下 5h / 7d 按 [FAQ](https://openkodo.ai/docs/faq)的月上限 `15% / 30%` 折算，窗口从账期开始按固定区块计，不按邮件任意 7 天统计。
+
+| ID | Lite 月等值 | Go 月 / 5h / 固定 7d | Pro 月等值 |
+| :--- | ---: | ---: | ---: |
+| `deepseek-v4.1-flash-1214`（标准） | $60 | $120 / $18 / $36 | $250 |
+| `deepseek-v4.1-flash-economy-1214`（新版 Economy） | — | $40 / $6 / $12 | $80 |
+| `deepseek-v4.1-flash-economy`（旧 Eco） | — | $20 / $3 / $6 | $40 |
+| `tencent/hy4.1-flash`（与 `hy4-flash` 共用） | $5 | $10 / $1.50 / $3 | $20 |
+
+- [12/25 Economy 公告](https://x.com/OpenKodo/status/2136344825796674045)的翻倍指新版 ID；钱包促销是另一种扣费，不增加订阅池。[Hy4.1 公告](https://x.com/OpenKodo/status/2136318289496449366)确认与原 Hy4 Flash 共用。用尽固定窗口通常返回 `429`；若打开 Wallet Overflow，可能转按量，实际扣费以账户为准。
+- **并发、区域及周重置**详见[当前套餐说明](./docs/coding-plans.md#openkodo-2026-12-26)。下方历史实测留存，不代表当前套餐或账户权益。
+
 > **12/16 晚间复核[公开接口](https://api.openkodo.dev/api/public/plans)：`46 → 45` 款**（`18` 聊天 + `3` 图像 + `24` 视频）。`GLM-5.3 FlashX` 与 `muse-ember-1.1` 均已从公开接口移除。`plans` 仅列 Lite / Go / Pro；[官方公告](https://openkodo.ai/announcements/plan-upgrade-2026-12)确认 Max / Ultra 停止公开新购，现有有效订户可正常续订，含到期后 7 天续订宽限。
 >
 > **12/16 新规窗口**：[官方计费](https://openkodo.ai/docs/billing)列 Lite / Go / Pro 月上限 `$60 / $120 / $250`，5h 为 `15%`（`$9 / $18 / $37.50`），7 天为 `30%`（`$18 / $36 / $75`）。`1017` 与 `1214` 共用，不能叠加。

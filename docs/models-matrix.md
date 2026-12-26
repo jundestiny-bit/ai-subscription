@@ -135,7 +135,7 @@
 >
 > **12/16 目录差异**：[Go 接口](https://opencode.ai/inference/go/v1/models)共 `38` 条，其中 `32` 条为聊天模型。与套餐表相比，额外的 `deepseek-v4.1-flash-fast` 标 `featured: false`。标准 / Fast 同为 `1214`，单用月等效（Go / Plus / Teams 每人）分别为 `$100 / $200 / $105` 和 `$20 / $80 / $25`。[共享比例与窗口](./coding-plans.md#22-opencode-console-goopencodeai最透明的额度矩阵-45)不能相加，未验证账号实扣。
 >
-> [Console 免费目录](https://opencode.ai/docs/console/models/#free-models)另列 `hy4-flash-free` 与 [Flash 1214 Free](https://raw.githubusercontent.com/anomalyco/models.dev/dev/providers/opencode/models/deepseek-v4.1-flash-free.toml)（200K 上下文 / 32K 输出）；两者均标供应商零留存、不训练，与表内同名付费 Go 路由不同。[免费聊天只支持 OpenCode](https://opencode.ai/docs/console/api/inference/#authentication)，不另计入上表。
+> **12/24 免费入口更新**：[Console 免费目录](https://opencode.ai/docs/console/models/#free-models)将 Hy4.1 Flash Free 列为 `opencode/hy4-flash-free`（[目录源码](https://raw.githubusercontent.com/anomalyco/models.dev/dev/providers/opencode/models/hy4-flash-free.toml)说明 ID 保持不变），与 [Flash 1214 Free](https://raw.githubusercontent.com/anomalyco/models.dev/dev/providers/opencode/models/deepseek-v4.1-flash-free.toml)（200K 上下文 / 32K 输出）均为限时免费，文档列供应商零留存、不训练。[免费聊天只支持 OpenCode](https://opencode.ai/docs/console/api/inference/#authentication)，不算 Go 新额度，也不外推至付费同名路由。
 ---
 
 <a id="2-codingpass28-款全量额度与-5h-上限表"></a>
