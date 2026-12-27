@@ -4,6 +4,16 @@
 
 ---
 
+<a id="2026-12-27-复核"></a>
+
+## 2026-12-27 复核
+
+| 平台 / 模块 | 时间戳 / 来源 | 本轮真实变化 | 影响 |
+| :--- | :--- | :--- | :--- |
+| **早间巡检 + `Important` 精简 + `CodingPass` 辟谣 + 新增 `RouterPlus DeepSeek Pass (79 / 4.0★)`** | `2026-12-27 09:50` Gemini App + `ego-browser`/API 实查 [CodingPass EN](https://codingpass.ai/pricing)/[ZH](https://codingpass.ai/zh/pricing) · [OpenKodo JSON](https://openkodo.ai/api/public/status) · [RouterPlus](https://routerplus.com/deepseek-pass/) · [Terms](https://app.routerplus.com/pass/terms) | ① **精简 `README.md` `> [!IMPORTANT]`** 至 4 条核心速报（长日期清单下沉 `deals-and-risks.md`）；② **新增收录 `RouterPlus DeepSeek Pass`（`32+16+9+4+9+9 = 79 / 4.0★`·B+ 级）**：`EVO HQ Inc`（特拉华·YC，ZDR），`Pass $5`（`$125` 峰值额/`5` 并发/`60 RPM`/`6M TPM`）· `Plus $10`（`$260`/`10` 并发/`120 RPM`/`12M TPM`）· `Max $50`（`$1,500`/`20` 并发/`300 RPM`/`30M TPM`），**无 5h/周窗**（首购 24h 限 `20%`）、真实缓存价（`$0.006/M`），仅单模型 **`DS V4.1 Flash 1214`**，折自家超低 PAYG（`$0.04/$0.0008/$0.16`）约 **`3.33×–4.0×`**，新上线无 SLA、默认开 PAYG 扣预付余额；③ **`CodingPass` 双页实测辟谣**：EN/ZH 实时仍为 `Go $10/$15`、`Plus $30/$40`、`Pro $100/$110`（`18/27/33` 模型），未如旧缓存摘要所示涨价；④ **`OpenKodo` 实时状态**：标准 `3.6s` / 总网关 `3.7s` / Max `3.5s` / 钱包 `5.5s` / **Free 飙升至 `12.6s`**（`272 tok/s`），无新增故障；⑤ **`SubQ Savant`**：免费试用已于 `12/24` 结束，`1.4/1.5` 转付费（Go `$30`），Subquadratic API 5 折将于 **`2026-12-28 15:59 CST`** 到期 | 按 SSOT 流程改 `data/scores.json` 并运行 `python3 scripts/sync_scores.py` 自动重绘两张 SVG 与 3 张主表（海外扩至 **`48+3` 家**），同步更新 `docs/coding-plans.md`、`docs/ttft-latency.md`、`docs/ide-and-domestic.md`、`docs/deals-and-risks.md` |
+
+---
+
 <a id="2026-12-26-复核"></a>
 
 ## 2026-12-26 复核
