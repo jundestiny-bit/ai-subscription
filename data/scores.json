@@ -1,14 +1,14 @@
 {
   "meta": {
     "version": "v1.1",
-    "last_reviewed": "2026-12-27",
-    "overseas_active": 49,
+    "last_reviewed": "2026-12-28",
+    "overseas_active": 50,
     "overseas_archived": 3,
     "domestic_active": 23
   },
   "overseas": {
-    "title": "海外 49+3 家 Coding Plan / IDE 订阅六维校准看板（2026-12-27 · v1.1校准）",
-    "subtitle": "总分 100 = 杠杆(35)+透明(18)+稳定(13)+覆盖(12)+生态(10)/限免(≤2)+合规(10) · 12/24 v1.1 复评：NanoGPT 68 / Zed 67 / Augment 66 / Plugsky 65 / UplinkSwitch 64 / DeepRelay 62 / TokenRouter 58 · 新增百炼国际 78 · GreenPT 68 · Oathbreaker 62 · RouterPlus 79 · Regolo.AI 73",
+    "title": "海外 50+3 家 Coding Plan / IDE 订阅六维校准看板（2026-12-28 · v1.1校准）",
+    "subtitle": "总分 100 = 杠杆(35)+透明(18)+稳定(13)+覆盖(12)+生态(10)/限免(≤2)+合规(10) · 12/24 v1.1 复评：NanoGPT 68 / Zed 67 / Augment 66 / Plugsky 65 / UplinkSwitch 64 / DeepRelay 62 / TokenRouter 58 · 新增百炼国际 78 · GreenPT 68 · Oathbreaker 62 · RouterPlus 79 · Regolo.AI 73 · PGSGrove 81",
     "footer": "注：ClinePass（已停售）仅留历史分；Chutes.ai 移出计分条；OpenKodo 48（12/24重评）；2026-12-24 按 v1.1 细则复评 7 家（维持 OpenCode Go 89·S 级）。",
     "bar_x": 240,
     "row_step": 27,
@@ -121,6 +121,27 @@
           "entity": "`Powerformer, Inc.`<br/><sub>上海 VC 背书</sub>",
           "price": "Go `$10/月`（年付 `$7/月`）",
           "summary": "[月等效](https://open-design.ai/zh/pricing/)：Flash `1214` 限时 `$140`、Eco `$220`；不限人数。⚠️ 谷价活动周 `$71.43` 是共享额度折算，不另赠；帮助页仍列旧倍率；[额度耗尽后可能扣已有 Wallet](https://open-design.ai/help/billing/#when-do-credit-limits-reset)"
+        }
+      },
+      {
+        "name": "PGSGrove",
+        "dims": [
+          30,
+          16,
+          9,
+          8,
+          10,
+          8
+        ],
+        "score_color": "#38bdf8",
+        "note": "$3.99/$12.95/$24.95 · 10天结转+Flash保底",
+        "readme": {
+          "tier": "🥈 **A- 级** *(新收录)*",
+          "platform": "[**PGSGrove**](./docs/coding-plans.md#overseas-extended)",
+          "score_cell": "**81 / 4.1★**",
+          "entity": "`Phoenix Grove Systems LLC`<br/><sub>美国马萨诸塞 · 不卖数据/不训练</sub>",
+          "price": "Taster **`$3.99`** / Basic **`$12.95`**（`2.7B`）/ Pro **`$24.95`**（`5.2B`）",
+          "summary": "**31 款开源全不锁档 + 最多 `10` 天结转银行 + 超额每日 Flash 保底（`14M–270M/天`）+ `6–16` 并发**（含 `DS 1214` `0.16×`、`GLM-5.4`、`MiMo V2.6 Pro`）；⚠️ Flash 数基于半价促销（无截止日，恢复后约减半），非全站 ZDR"
         }
       },
       {
@@ -353,7 +374,7 @@
           "score_cell": "**75 / 3.8★**",
           "entity": "运营主体未披露<br/><sub>Web / Desktop / CLI</sub>",
           "price": "Free `$0` / **Pro `$10/月`**（原 `$20`）/ Ultra `$30/月`",
-          "summary": "**Pro 最高 `$150/月`（`15×`）+ `12/21` 首日上 `Claude Opus/Sonnet 5.6` + `DS 4.1 Flash 1214`**（另售 `$14.99/3d · $29.99/7d · $99.99/30d` Unlimited Pass）；⚠️ 无外部 API、**`Opus 5.6` / `Fable 5.2` 留 30 天+人工审查**"
+          "summary": "**Pro 最高 `$150/月`（`15×`）+ `12/28` 官方永久升级：Pro/Ultra `DS 4.1 Flash 1214` 双倍月额永久生效、`Muse Glimmer 1.5` 免费不限量** + `Claude Opus/Sonnet 5.6`；⚠️ 无外部 API、**`Opus 5.6` / `Fable 5.2` 留 30 天+人工审查**"
         }
       },
       {
@@ -1083,14 +1104,14 @@
           3
         ],
         "score_color": "#ef4444",
-        "note": "$4.99-$19.9 · 滑块透明/12-27 Max降至110t/s/无实体",
+        "note": "$4.99-$19.9 · 滑块透明/12-28 Max飙8.3s/无实体",
         "readme": {
           "tier": "⚠️ **避坑**",
           "platform": "[**OpenKodo**](./docs/coding-plans.md#openkodo-2026-12-26)",
           "score_cell": "**48 / 2.4★**<br/><sub>(12/24 如实重评)</sub>",
           "entity": "未公开注册实体<br/><sub>疑似华人团队（`@yunna11` 认领）</sub>",
           "price": "Lite `$4.99` / Go `$9.9` / Pro `$19.9` （`Team $29.9/席`）",
-          "summary": "`15%/30%` 固定窗口；新旧 Eco 单用上限分列、同池。并发价页 `3/6/12` 与 FAQ `5/15/30` 冲突；`12/27 20:55` Free 回落 **`1.4s`** / 钱包 **`2.8s`** / 标准 `4.1s` / **Max `3.7s`（`110 tok/s` 骤降）**，仍有历史故障、无公开法人实体且缺 Amex"
+          "summary": "`15%/30%` 固定窗口；新旧 Eco 单用上限分列、同池。并发价页 `3/6/12` 与 FAQ `5/15/30` 冲突；`12/28 17:51` **Max 飙至 `8.3s`** / 标准 `5.0s` / Free `4.9s` / **钱包 `77 tok/s`**（`4.3s`），仍有历史故障、无公开法人实体且缺 Amex"
         }
       },
       {
@@ -1151,7 +1172,7 @@
   "domestic": {
     "title": "国内 23 家 Coding Plan / Token Plan 独立六维评分看板（2026-12-24 · v1.1校准）",
     "subtitle": "总分 100 = 续费杠杆(25) + 模型代际(20) + 限流/缓存透明(20) + 工具兼容(15) + 条款合规(10) + 生态/IDE配套(10) · 12/24 v1.1 复评6家（天翼70/摩尔67/讯飞67/联通63/华为MaaS 61/京东55）",
-    "footer": "注：本图与海外 49+3 榜独立评分，不可跨榜直接对比分值；2026-12-24 按 v1.1 细则复评天翼(70)/摩尔(67)/讯飞(67)/联通(63)/华为MaaS(61)/京东(55)。",
+    "footer": "注：本图与海外 50+3 榜独立评分，不可跨榜直接对比分值；2026-12-24 按 v1.1 细则复评天翼(70)/摩尔(67)/讯飞(67)/联通(63)/华为MaaS(61)/京东(55)。",
     "bar_x": 250,
     "row_step": 28,
     "note_dx": 38,

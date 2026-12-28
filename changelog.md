@@ -4,6 +4,16 @@
 
 ---
 
+<a id="2026-12-28-复核"></a>
+
+## 2026-12-28 复核
+
+| 平台 / 模块 | 时间戳 / 来源 | 本轮真实变化 | 影响 |
+| :--- | :--- | :--- | :--- |
+| **增量巡检 + 新增 `PGSGrove (81 / 4.1★)` + `Perch AI` 永久升级 + `OpenKodo 12/28`** | `2026-12-28 17:50` Gemini App + `ego-browser`/API 实查 [PGSGrove](https://api.pgsgrove.com/plan/) · [Usage Rates](https://api.pgsgrove.com/docs/usage-rates) · [Privacy v2.3](https://home.pgsgrove.com/privacy-policy) · [OpenKodo JSON](https://openkodo.ai/api/public/status) · [OpenCode API](https://opencode.ai/inference/go/v1/models) | ① **新增收录 `Phoenix Grove Systems (PGSGrove)`（`30+16+9+8+10+8 = 81 / 4.1★`·A- 级）**：美国马萨诸塞 LLC，**31 款开源全不锁档 + 最多 `10` 天 Rollover Bank + 超额每日 Flash 保底（`14M–270M/天`）+ `6–16` 并发**；`Taster $3.99`（`670M`）/ `Basic $12.95`（`2.7B`）/ `Pro $24.95`（`5.2B`）/ `Elite $50` / `Ultra $99` / `Canopy $195`（注：Flash 数字基于半价促销，无截止日；非全站 ZDR）；② **`Perch AI` 永久升级**：官方 subreddit 宣布 `Muse Glimmer 1.5` 付费免费不限量、Pro/Ultra **`DS 4.1 Flash 1214` 双倍月额改为永久生效**；③ **`OpenKodo 17:51 CST`**：**Max&Ultra 飙至 `8.3s / 194 tok/s`**、**钱包 TPS 跌至 `77 tok/s`**（`4.3s`）、标准 `5.0s / 223`、总网关 `5.1s / 222`、Free `4.9s / 158`（无新故障）；④ **`OpenCode Go` 实时 API**：`SubQ` 5 折 `15:59` 到期后 API 未变（仍 `42` 项，`1.4/1.5` 仍 `$30`）；⑤ **已到期窗口归档**：`12/28 07:45` OpenDesign 年终 4 折 · `09:00` 智谱 ZCode 圣诞二轮 · `15:59` SubQ API 5 折 | 按 SSOT 流程改 `data/scores.json` 并运行 `python3 scripts/sync_scores.py` 自动重绘两张 SVG 与 3 张主表（海外扩至 **`50+3` 家**），同步更新 `docs/coding-plans.md`、`docs/ttft-latency.md`、`docs/ide-and-domestic.md`、`docs/deals-and-risks.md` |
+
+---
+
 <a id="2026-12-27-复核"></a>
 
 ## 2026-12-27 复核
