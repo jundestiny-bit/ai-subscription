@@ -3,9 +3,9 @@
 # ⚡ 全量订阅 TTFT（首字延迟）与速度反馈速览
 
 [![Last Reviewed](https://img.shields.io/badge/复核时间-2026--12--18%2018%3A45-2563eb?style=for-the-badge)](../changelog.md#2026-12-18-复核)
-[![Scope](https://img.shields.io/badge/覆盖范围-全量%2053%20海外%20%2B%2023%20国内（含避坑%2F停售）-059669?style=for-the-badge)](#一海外双轨收录全量53-家)
+[![Scope](https://img.shields.io/badge/覆盖范围-全量%2054%20海外%20%2B%2023%20国内（含避坑%2F停售）-059669?style=for-the-badge)](#一海外双轨收录全量54-家)
 
-[↩ 返回首页](../README.md) · [🌍 海外 53 家](#一海外双轨收录全量53-家) · [🇨🇳 国内 23+1 家](#二国内双轨收录全量231-家) · [📏 按量对照](#三按量-api-对照基准禁止直接套用订阅池)
+[↩ 返回首页](../README.md) · [🌍 海外 54 家](#一海外双轨收录全量54-家) · [🇨🇳 国内 23+1 家](#二国内双轨收录全量231-家) · [📏 按量对照](#三按量-api-对照基准禁止直接套用订阅池)
 
 </div>
 
@@ -17,15 +17,16 @@
 
 ---
 
-## 一、海外双轨收录全量（53 家 = 50 在售 + 3 停售/归档）
+## 一、海外双轨收录全量（54 家 = 51 在售 + 3 停售/归档）
 
-### 1.1 有公开 TTFT / TPS / 排队定量或定性反馈（14 家）
+### 1.1 有公开 TTFT / TPS / 排队定量或定性反馈（15 家）
 
 | 平台 | 口径属性 | TTFT（首字延迟） | 统计维度 / 地区 / 时段 | TPS（生成速度） | 排队 / 故障 / 稳定性反馈 |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **[OpenCode Go](./coding-plans.md)** | 订阅通道 | Status 标称 `3.2s`；[Issue `#57403`](https://github.com/anomalyco/opencode/issues/57403) 实测 **`P50 = 6.7s` / `P95 = 51.8s`**（尾延迟可达 5 分钟）；`#57055` `401k` 热缓存 `4.1s–236.1s` | 社区用户日志（30 分钟 128 reqs），`deepseek-v4.1-flash` (`1017`) | 较官方 / CommandCode 慢约 `30%`（`v2.3.0` 起改为自首字起算） | 高峰/长上下文排队明显，约 `30%` 请求首字前卡 `~110s` 报 `unexpected EOF`，偶发 `503 / CF 524` |
 | **[OpenDesign](./coding-plans.md)** | 订阅/网关实测 | 7 天多网关横评区间 **`1.95s – 12.8s`**（阅微堂摘要未拆出 OpenDesign 单行数值） | 阅微堂 7 天实测（2026-11-13），DeepSeek 套餐线路对比 | 中位 **`55 – 184 tok/s`** | 评测明确提示“快的线路反而不稳”（官方博客 `0.7s` 仅作概念示例，非 SLA） |
-| **[OpenKodo](./coding-plans.md#openkodo-2026-12-26)** | 订阅通道（官方状态页） | **`api/public/status`（`12/29 09:57 CST`）**：**Max&Ultra 飙至 `10.8s`** / 标准 **`8.0s`** / 总网关 **`7.8s`** / Free **`2.2s`** / **钱包 `0.9s`** | 官网实时 API 中位数（不分地区、无 P95/均值） | 钱包 **`286 tok/s`** · 标准 **`267`** · Max **`257`** · 免费 **`144`** | **`Dec 25 12:09–12:15 UTC`（`6m`）** 局部路由降级；**`Dec 23`（`8h40m`）** `31+` 模型 `503`；**`Dec 22–23`（`2h27m`）** 旗舰 `503` |
+| **[OpenKodo](./coding-plans.md#openkodo-2026-12-26)** | 订阅通道（官方状态页） | **`api/public/status`（`12/29 13:53 CST`）**：**Max&Ultra `8.7s`** / **Free `7.8s`** / 总网关 **`5.8s`** / 标准 **`5.7s`** / 钱包 **`3.2s`** | 官网实时 API 中位数（不分地区、无 P95/均值） | 标准 **`273 tok/s`** · 免费 **`267`** · Max **`260`** · 钱包 **`220`** | **`Dec 25 12:09–12:15 UTC`（`6m`）** 局部路由降级；**`Dec 23`（`8h40m`）** `31+` 模型 `503`；**`Dec 22–23`（`2h27m`）** 旗舰 `503` |
+| **[Malibu Unlimited](./coding-plans.md#overseas-extended)** | 订阅通道（官方参考自测） | **`p50 = 2.28s` / `p95 = 3.55s`**（非实时，仅作参考） | [官网 `/unlimited`](https://malibu.tech/unlimited/) `12/17` 实测（`40` 次流式请求，`DS V4.1 Flash 1214`） | 中位 **`241 tok/s`** | `pre-1.0`；超 `8M` 加权单位/24h 降慢车道（`200k–400k units/hr`，可重试 `429`） |
 | **[CommandCode](./coding-plans.md#25-commandcodecommandcodeai激进低价--充值结转-3563--32--c-级观察)** | 订阅通道（官方自报+社区） | [官方 06/25 公告](https://commandcode.ai/blog/usage-limits-doubled-and-models-run-5x-to-8x-faster)自报扩容后 **`P50 = 965ms`**（原 `5s`）；但[社区反馈](./coding-plans.md#L182)下午延迟可达 **`10–40s`** | 官方公告为半年前自报，无近期第三方独立复测 | 公告称多数模型提速 `5×–8×` | 下午高峰卡顿反馈多，且存在缓存失效暴扣与 `/internal/usage` 统计不同步问题 |
 | **[CheapestInference](./coding-plans.md)** | 订阅（第三方参考点） | **`1400 ms` (`1.4s`)**（Tokenmeter 标 `unconfirmed`） | Tokenmeter 常规负载参考点（2026-12-08，`Kimi K3.1 Pro`），非实时基准/SLA | **`88 tok/s`**（参考） | 参考可用率 `99.5%` |
 | **[CoralBricks](./coding-plans.md#七海外-ide--agent--多模型扩展订阅29-家并入轨道一)** | 网关实测（第三方） | [TrustedRouter](https://trustedrouter.com/leaderboard) **`1,277 ms` (`1.28s`)**（**仅 `1` 样本，证据极弱**；官方案例 `Gemma 4` 语音 `<80ms` 非通用订阅） | TrustedRouter（12/17 样本，可用率 `99.80%`） | **`28 tok/s`**（1 样本） | `$9.99` 套餐严格限制同时仅 `1` 并发请求 |
