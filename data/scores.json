@@ -1,14 +1,14 @@
 {
   "meta": {
     "version": "v1.1",
-    "last_reviewed": "2026-12-29",
+    "last_reviewed": "2026-12-30",
     "overseas_active": 51,
     "overseas_archived": 3,
     "domestic_active": 23
   },
   "overseas": {
-    "title": "海外 51+3 家 Coding Plan / IDE 订阅六维校准看板（2026-12-29 · v1.1校准）",
-    "subtitle": "总分 100 = 杠杆(35)+透明(18)+稳定(13)+覆盖(12)+生态(10)/限免(≤2)+合规(10) · 12/24 v1.1 复评：NanoGPT 68 / Zed 67 / Augment 66 / Plugsky 65 / UplinkSwitch 64 / DeepRelay 62 / TokenRouter 58 · 新增百炼国际 78 · GreenPT 68 · Oathbreaker 62 · RouterPlus 79 · Regolo.AI 73 · PGSGrove 81 · Malibu 73",
+    "title": "海外 51+3 家 Coding Plan / IDE 订阅六维校准看板（2026-12-30 · v1.1校准）",
+    "subtitle": "总分 100 = 杠杆(35)+透明(18)+稳定(13)+覆盖(12)+生态(10)/限免(≤2)+合规(10) · 12/30 复评：CoralBricks 68→75 · 新增百炼国际 78 · GreenPT 68 · Oathbreaker 62 · RouterPlus 79 · Regolo.AI 73 · PGSGrove 81 · Malibu 73",
     "footer": "注：ClinePass（已停售）仅留历史分；Chutes.ai 移出计分条；OpenKodo 48（12/24重评）；2026-12-24 按 v1.1 细则复评 7 家（维持 OpenCode Go 89·S 级）。",
     "bar_x": 240,
     "row_step": 27,
@@ -378,6 +378,27 @@
         }
       },
       {
+        "name": "CoralBricks",
+        "dims": [
+          26,
+          14,
+          9,
+          7,
+          10,
+          9
+        ],
+        "score_color": "#60a5fa",
+        "note": "$9.99/月 · 1并发封顶26/三协议/Org ZDR",
+        "readme": {
+          "tier": "🥉 **B 级** *(12/30 复评)*",
+          "platform": "[**CoralBricks**](./docs/coding-plans.md#七海外-ide--agent--多模型扩展订阅29-家并入轨道一)",
+          "score_cell": "**75 / 3.8★**<br/><sub>(原 68→75)</sub>",
+          "entity": "`Coral Bricks AI Inc.`<br/><sub>SOC 2 观测期 · Org ZDR</sub>",
+          "price": "**`$9.99/月`**（学生大使 `$8.99` / 无限 Token）",
+          "summary": "**`$9.99` 无限 `8` 款开源（含 `DS 1214` / `Abliterated` / `Ergo 1.0` / `Qwen4 35B` + TTS/ASR）+ 三协议（OpenAI+Responses+Anthropic）+ 30m 零写入费缓存 + 无条件不训练 & Org ZDR**（`GLM 5.4` 仅 PAYG/Flex）；⚠️ **严格限 `1` 并发（杠杆封顶 `26`）**"
+        }
+      },
+      {
         "name": "CodingPass",
         "dims": [
           27,
@@ -649,27 +670,6 @@
           "entity": "`Quora, Inc.`<br/><sub>美国商业实体</sub>",
           "price": "Starter `$49.99/年` / Premium **`$19.99/月`**（660K pts）/ Plus `$49.99`",
           "summary": "**Web 与 OpenAI/Anthropic 兼容 API 共享积分池**（可接入 Claude Code/Cline）；按官方近似 **`1×`** 计费，无高倍编码杠杆"
-        }
-      },
-      {
-        "name": "CoralBricks",
-        "dims": [
-          26,
-          11,
-          8,
-          7,
-          8,
-          8
-        ],
-        "score_color": "#fbbf24",
-        "note": "$9.99/月 · 无限开源·限1并发",
-        "readme": {
-          "tier": "🟡 **C+ 级**",
-          "platform": "[**CoralBricks**](./docs/coding-plans.md#七海外-ide--agent--多模型扩展订阅29-家并入轨道一)",
-          "score_cell": "**68 / 3.4★**",
-          "entity": "`CoralBricks`<br/><sub>海外推理网关</sub>",
-          "price": "**`$9.99/月`**（无限 Token）",
-          "summary": "**`$9.99` 无限 5 款开源模型** + 默认不训练（控制台可开 ZDR）；⚠️ **严格限制同时仅 `1` 个请求（不可并发）**、`/pricing` 接口 404"
         }
       },
       {

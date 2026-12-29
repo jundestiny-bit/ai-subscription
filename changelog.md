@@ -4,6 +4,16 @@
 
 ---
 
+<a id="2026-12-30-复核"></a>
+
+## 2026-12-30 复核
+
+| 平台 / 模块 | 时间戳 / 来源 | 本轮真实变化 | 影响 |
+| :--- | :--- | :--- | :--- |
+| **专项复核并重评 `CoralBricks`（`68 → 75 / 3.8★` · B 级）** | `2026-12-30 00:15` Gemini App + `ego-browser` 实查 [Subscriptions](https://www.coralbricks.ai/subscriptions) · [Trust](https://www.coralbricks.ai/trust) · [Privacy](https://www.coralbricks.ai/privacy) · [Models](https://www.coralbricks.ai/models) | ① **实查法人主体**：**`Coral Bricks AI Inc.`**（`/privacy` `2026-12-09` 更新），**SOC 2 Type II 观测期**、**无条件不训练**、**生产验证级 Org ZDR**（`No content + no metadata`）、GDPR/UK GDPR+DPA/SCCs、CCPA、72h 泄露通知；② **模型与协议**：`$9.99/月` 订阅内扩至 **`8` 款开源**（含 `DS V4.1 Flash` / `Abliterated` / `Ergo 1.0` / `Qwen4 35B A3B` + `Abliterated` + TTS/ASR）+ `Clef 2`（**核实澄清：`GLM 5.4` & `Abliterated` 仅在 PAYG/Flex，不在包月卡内**）；原生支持**三协议**（OpenAI Chat + Responses 异步 + Anthropic）+ CORS 直连 + 30m 零写入费缓存；③ **活动**：圣诞 PAYG 充值翻倍至 **`2027-01-10`**（精确 `$9.99→$19.98` / `$24.99→$49.98`）；学生大使推 5 人订阅降至 **`$8.99/月`**；④ **严格 `v1.1` 重评**：`26+14+9+7+10+9 = 75`（`杠杆 26` 严守 1 并发无限封顶、`透明 11→14`、`稳定 8→9`、`覆盖 7`、`生态 8→10`、`合规 8→9`） | 按 SSOT 流程改 `data/scores.json` 并运行 `python3 scripts/sync_scores.py`（自动重排主榜与重绘 SVG），同步更新 `README.md`、`docs/coding-plans.md`、`docs/deals-and-risks.md` |
+
+---
+
 <a id="2026-12-29-复核"></a>
 
 ## 2026-12-29 复核

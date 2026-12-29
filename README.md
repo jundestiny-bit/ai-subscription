@@ -4,7 +4,7 @@
 
 **双轨独立追踪「海外 Coding Plan（51+3 家）」与「国内 Coding Plan / Token Plan（23 家）」真实定价、6 维客观评分与避坑红黑榜**
 
-[![Last Reviewed](https://img.shields.io/badge/数据复核-2026--12--29-2563eb?style=for-the-badge)](./changelog.md#2026-12-29-复核)
+[![Last Reviewed](https://img.shields.io/badge/数据复核-2026--12--30-2563eb?style=for-the-badge)](./changelog.md#2026-12-30-复核)
 [![Dual Track](https://img.shields.io/badge/双轨独立评分-海外51%2B3%20%7C%20国内23家-10b981?style=for-the-badge)](#-双轨评判体系说明为什么国内外不混评)
 [![Avoid Pitfalls](https://img.shields.io/badge/避坑专栏-缩水与暗倍率预警-dc2626?style=for-the-badge)](./docs/coding-plans.md#三-避坑--缩水--低性价比警示专区)
 
@@ -13,11 +13,11 @@
 </div>
 
 > [!IMPORTANT]
-> **2026-12-29 午后速报**（明细见 [changelog.md](./changelog.md#2026-12-29-复核) · 完整时间线见 [deals-and-risks.md](./docs/deals-and-risks.md)）
-> - 🌍 **海外 Top 5（51+3 家）**：`OpenCode Go (89·S)` *(`SubQ` 翻倍 `$60`)* > `Vercel Token Pass (85·A)` > `OpenDesign (82·A)` > `PGSGrove (81·A-)` > `Atlas (80)` = `CheapestInference (80)`；`12/29` 午后新收录 **[Malibu Unlimited (`73·3.7★`)](./docs/coding-plans.md#overseas-extended)**（`$29/月` · `$1` 试用 · `DS 1214` 无限）。
-> - 🇨🇳 **国内 Top 5（23 家）**：`智谱 GLM (85)` > `阿里云百炼 (84)` = `小米 MiMo (84)` > `方舟 Agent Plan (82)` = `华为云码道 (82)` *(`12/30` 智能体个人版)*；`Kimi K3.2 Flash` 原厂 API 已上线。
-> - ⚠️ **重点预警**：**`Mistral Vibe` 披露 `11/03–04` 沙盒入侵** · **`RouterPlus` 全三档（`$5/$10/$50`）暂停新购** · `ClinePass` 已停售 · **[OpenKodo (48)](./docs/coding-plans.md#openkodo-2026-12-26)** `18:58` **Free `15.1s` / Max `11.4s`**（标准 `7.2s` / 钱包 `4.3s`）。
-> - 🟢 **近期窗口**：**`12/30` 腾讯云 `hy3` 下线 & 华为云智能体个人版上线** · `12/31` 千帆/腾讯/TeleAI/Jev 年底截止 · `01/01` 百炼新客 5 折 · 其余见 [活动时间线](./docs/deals-and-risks.md#1-订阅制活动时间线)。
+> **2026-12-30 速报**（明细见 [changelog.md](./changelog.md#2026-12-30-复核) · 完整时间线见 [deals-and-risks.md](./docs/deals-and-risks.md)）
+> - 🌍 **海外 Top 5（51+3 家）**：`OpenCode Go (89·S)` > `Vercel Token Pass (85·A)` > `OpenDesign (82·A)` > `PGSGrove (81·A-)` > `Atlas (80)` = `CheapestInference (80)`；`12/30` 复评 **[CoralBricks (`68→75 / 3.8★`)](./docs/coding-plans.md#七海外-ide--agent--多模型扩展订阅29-家并入轨道一)**（`8` 款开源+三协议+Org ZDR，`GLM 5.4` 仅 PAYG）。
+> - 🇨🇳 **国内 Top 5（23 家）**：`智谱 GLM (85)` > `阿里云百炼 (84)` = `小米 MiMo (84)` > `方舟 Agent Plan (82)` = `华为云码道 (82)` *(`12/30` 上线智能体个人版)*。
+> - ⚠️ **重点预警**：**`Mistral Vibe` 披露 `11/03–04` 沙盒入侵** · **`RouterPlus` 全三档暂停新购** · `ClinePass` 已停售 · **[OpenKodo (48)](./docs/coding-plans.md#openkodo-2026-12-26)** `12/29` 晚 `Free 15.1s / Max 11.4s`。
+> - 🟢 **近期窗口**：**`12/30` 腾讯云 `hy3` 下线 & 华为云智能体个人版上线** · `12/31` 千帆/腾讯/TeleAI/Jev 年底截止 · `01/01` 百炼新客 5 折 · **`01/10` CoralBricks PAYG 充值翻倍** · 其余见 [活动时间线](./docs/deals-and-risks.md#1-订阅制活动时间线)。
 
 ---
 
@@ -81,6 +81,7 @@
 | 🥉 **B 级** | [**Abacus.AI**](./docs/coding-plans.md#七海外-ide--agent--多模型扩展订阅29-家并入轨道一) | **76 / 3.8★** | `Abacus.AI`<br/><sub>美国旧金山</sub> | Basic `$10`（首 `$7`）/ Pro `$20` | **100+ 旗舰+图像视频+CodeLLM IDE/CLI**；Credits 扣减黑箱且无对外通用 API |
 | 🥉 **B 级** | [**OpenScale Unlimited**](./docs/coding-plans.md#七海外-ide--agent--多模型扩展订阅29-家并入轨道一) | **75 / 3.8★** | `OpenScale`<br/><sub>YC S22·印尼/海外</sub> | **Lite `$29/月`**（首周 `$6`）/ Plus `$59` / Pro `$119` | **Lite `$29`（首周 `$6`）**：无限 `DS V4.1 Flash Standard`（无 5h/周帽）；`Fast` 是独立按量。Private + ZDR 须启用，Lite 限 `2` 并发 Agent |
 | 🥉 **B 级** | [**Perch AI**](./docs/coding-plans.md#七海外-ide--agent--多模型扩展订阅29-家并入轨道一) | **75 / 3.8★** | 运营主体未披露<br/><sub>Web / Desktop / CLI</sub> | Free `$0` / **Pro `$10/月`**（原 `$20`）/ Ultra `$30/月` | **Pro 最高 `$150/月`（`15×`）+ `12/28` 官方永久升级：Pro/Ultra `DS 4.1 Flash 1214` 双倍月额永久生效、`Muse Glimmer 1.5` 免费不限量** + `Claude Opus/Sonnet 5.6`；⚠️ 无外部 API、**`Opus 5.6` / `Fable 5.2` 留 30 天+人工审查** |
+| 🥉 **B 级** *(12/30 复评)* | [**CoralBricks**](./docs/coding-plans.md#七海外-ide--agent--多模型扩展订阅29-家并入轨道一) | **75 / 3.8★**<br/><sub>(原 68→75)</sub> | `Coral Bricks AI Inc.`<br/><sub>SOC 2 观测期 · Org ZDR</sub> | **`$9.99/月`**（学生大使 `$8.99` / 无限 Token） | **`$9.99` 无限 `8` 款开源（含 `DS 1214` / `Abliterated` / `Ergo 1.0` / `Qwen4 35B` + TTS/ASR）+ 三协议（OpenAI+Responses+Anthropic）+ 30m 零写入费缓存 + 无条件不训练 & Org ZDR**（`GLM 5.4` 仅 PAYG/Flex）；⚠️ **严格限 `1` 并发（杠杆封顶 `26`）** |
 | 🥉 **B 级** | [**CodingPass**](./docs/coding-plans.md#24-codingpasscodingpassaiclaude-旗舰中心) | **75 / 3.8★** | `NewRate LLC`（美国怀俄明州） | Go `$10` 首月/续 **`$15`**（年 `$150`）；Plus `$30`/`$40`；Pro `$100`/`$110` | **`33` 款 + `Sonnet 5.6`（价卡列 Go，日志仅列 Plus 起）/`Opus 5.6`（Plus）+ `DS 1214`**；Go 次月 `$15`；Plus/Pro 锁价 FAQ 与价卡冲突；无公开 SOC 2 报告 |
 | 🥉 **B 级** *(待直连复核)* | [**Regolo.AI**](./docs/coding-plans.md#overseas-extended) | **73 / 3.7★** | `Seeweb`（意大利·EU 主权绿电）<br/><sub>架构级 ZDR · GDPR/AI Act</sub> | Core **`€39/月`**（`600M` / 日 `20M`）/ Boost **`€89/月`**（`1.5B` / 日 `50M`） | **意大利自有绿电机房 + 架构级 ZDR + 固定 Token 包**（`~€0.065/M`，含 `GLM-5.3/5.2`、`Qwen3.8-27B`、`Gemma 4`；摘要见前 3 月 3 折）；⚠️ 本机 `ego-browser` 直连报 `ERR_CONNECTION_CLOSED`，缓存/并发待复核且无闭源旗舰 |
 | 🥉 **B 级** *(新收录)* | [**Malibu Unlimited**](./docs/coding-plans.md#overseas-extended) | **73 / 3.7★** | 新加坡运营（未披露法人实体）<br/><sub>`pre-1.0` · 标准路由非 TEE</sub> | **`$29/月`**（年 `$290` / **`$1` 1 天试用**，最多 5 席叠加） | **单模型 `DS V4.1 Flash 1214` 无月顶/无 5h 周锁**：`8M` 加权全速单位/24h（`~294M/天`，超额降慢车道 `200k–400k/hr`）、`5` 并发、三协议兼容、支持支付宝/微信/Crypto + 日送 `250` 次免费模型；⚠️ **未披露法人实体、`pre-1.0`、`-tee` 隐私隔离须另走 PAYG** |
@@ -93,7 +94,6 @@
 | 🟡 **C+ 级** | [**Warp**](./docs/coding-plans.md#七海外-ide--agent--多模型扩展订阅29-家并入轨道一) | **69 / 3.5★** | `Warp Dev, Inc.`<br/><sub>美国·AI 终端·Provider ZDR</sub> | Free `$0` / Build `$20`（年 `$18`） | **2026 Free 档开放个人 BYOK + 自定义端点**且全档含 Provider ZDR；自身无高倍 token 池且 Add-on 规则多变 |
 | 🟡 **C+ 级** | [**NanoGPT Pro**](./docs/coding-plans.md#四海外新兴高性价比-coding--agent-订阅4-家在售--chutes-停售归档) | **68 / 3.4★** | `NanoGPT LLC`<br/><sub>海外商业实体</sub> | Pro `$12/月` | **60M/周**开源池 + 100 图/天；⚠️ 缓存输入全额计入额度、**`18` 款模型按 `2×` 计费**（`12/24` v1.1 复评 `74→68`） |
 | 🟡 **C+ 级** | [**Poe Subscription**](./docs/coding-plans.md#七海外-ide--agent--多模型扩展订阅29-家并入轨道一) | **68 / 3.4★** | `Quora, Inc.`<br/><sub>美国商业实体</sub> | Starter `$49.99/年` / Premium **`$19.99/月`**（660K pts）/ Plus `$49.99` | **Web 与 OpenAI/Anthropic 兼容 API 共享积分池**（可接入 Claude Code/Cline）；按官方近似 **`1×`** 计费，无高倍编码杠杆 |
-| 🟡 **C+ 级** | [**CoralBricks**](./docs/coding-plans.md#七海外-ide--agent--多模型扩展订阅29-家并入轨道一) | **68 / 3.4★** | `CoralBricks`<br/><sub>海外推理网关</sub> | **`$9.99/月`**（无限 Token） | **`$9.99` 无限 5 款开源模型** + 默认不训练（控制台可开 ZDR）；⚠️ **严格限制同时仅 `1` 个请求（不可并发）**、`/pricing` 接口 404 |
 | 🟡 **C+ 级** | [**Canopy Wave**](./docs/coding-plans.md#七海外-ide--agent--多模型扩展订阅29-家并入轨道一) | **68 / 3.4★** | `Canopy Wave`<br/><sub>SOC 2 II·冰岛/加拿大 ZDR</sub> | Unlimited 50M **`$15.99/月`** / Coding **`$30/月`** | **`$15.99` 含 50M 高速+超额无限低速** + 双 SOC 2+ZDR；⚠️ **包月池仅限旧代 `Kimi K2.6 / MiniMax M3`（Coding 加 `GLM-5.2`）**，不含新旗舰且未列降速并发上限 |
 | 🟡 **C+ 级** | [**GreenPT Coding**](./docs/coding-plans.md#七海外-ide--agent--多模型扩展订阅33-家并入轨道一) | **68 / 3.4★** | `GreenPT`<br/><sub>EU主权·GDPR/ISO 27001</sub> | Pro Max **`€60/月`**（`2.3 kWh/周`） | **EU 托管不训练 + `~3.5×` 等效 + OpenCode 内置 + Mac/Win App**；⚠️ 无试用、Plan Key 仅含 Flash 开源（`glm-5.3-flash` / `ds-v4.1-flash-1214`）且 `kWh` 折算不直观 |
 | 🟡 **C+ 级** | [**Zed Pro**](./docs/coding-plans.md#七海外-ide--agent--多模型扩展订阅29-家并入轨道一) | **67 / 3.4★** | `Zed Industries, Inc.`<br/><sub>美国·开源编辑器</sub> | Personal `$0` / Pro **`$10/月`** | 试用限 GPT-6 Luna，14 天或 `$5` 先到为止 + 无限编辑预测 + 托管按 **API 原价 `+10%`** 计费 + Personal 无限 BYOK；⚠️ **仅含 `$5`（`0.5×`）托管额**（`12/24` v1.1 复评 `73→67`） |
