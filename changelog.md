@@ -4,6 +4,16 @@
 
 ---
 
+<a id="2026-12-29-复核"></a>
+
+## 2026-12-29 复核
+
+| 平台 / 模块 | 时间戳 / 来源 | 本轮真实变化 | 影响 |
+| :--- | :--- | :--- | :--- |
+| **早间全网巡检 + `OpenCode SubQ 2×` + `RouterPlus` 限购 + `Mistral` 安全事件 + `Kimi K3.2 Flash` API 上线** | `2026-12-29 10:40` Gemini App + `ego-browser`/API 实查 [OpenCode API](https://opencode.ai/inference/go/v1/models) · [OpenKodo JSON](https://openkodo.ai/api/public/status) · [OpenDesign](https://open-design.ai/zh/pricing/) · [CodingPass](https://codingpass.ai/pricing) · [Kimi 文档](https://platform.kimi.com/docs/guide/kimi-k3-2-flash-quickstart) · [Mistral 报道](https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html) | ① **`OpenCode Go` 实时 API**：**`subq-savant-1.4 / 1.5` 月额翻倍**（Go `$30→$60` / Plus `$120→$240` / Teams `$35→$65`，`zdr: false` 不变）；`12/28 UTC` 曾现多段上游故障（PayG/Free 最长 `7h25m`），已恢复（`1.6s · 239 tok/s`）；② **`RouterPlus DeepSeek Pass`**：`12/28` 起扩容**暂停 `$5/$10` 新购**（开放候补，存量续费正常），目前仅开放 `$50/月` Pass Max；③ **`Mistral Vibe` 重大安全事件**：披露 `2026-11-03 ~ 11-04` 创建的云端沙盒遭入侵，可能暴露 GitHub 源码/文件/密钥（官方称已控制下线，建议轮换凭据）；④ **`Kimi K3.2 Flash` 原厂 API 上线（`12/28`）**：`platform.kimi.com` / `api.moonshot.cn/v1`，统一价 **`¥2.00 / ¥0.04 / ¥2.00 / ¥8.00`** 每 MTok，强制思考 5 档（默认 `max`）；⑤ **`OpenDesign` 实时**：年终 4 折仍在滚动倒计时；`Kimi K3.2 Flash` Go `$80→$100` / Plus `$105→$130`，**新增 `Kimi K3.2 Flash Eco`**（Go `$140` / Plus `$190`）；⑥ **`OpenKodo 09:57 CST`**：**Max `10.8s / 257 tok/s`、标准 `8.0s / 267`、总网关 `7.8s / 267`、钱包 `0.9s / 286`、Free `2.2s / 144`**；⑦ **`12/30` 节点**：腾讯云 `hy3` 按期下线；华为云智能体个人版上线（免费/`¥39`/`¥98`/`¥198`/`¥898`）；⑧ **待核**：`HIPS` 首页改写 `"Anyone can sign up."` 但子页仍留邀请制文案 | 按 SSOT 流程改 `data/scores.json` 并运行 `python3 scripts/sync_scores.py`（保留分值不变，仅更新文案/预警/延迟/日志），同步 `README.md`、`docs/coding-plans.md`、`docs/ttft-latency.md`、`docs/deals-and-risks.md` |
+
+---
+
 <a id="2026-12-28-复核"></a>
 
 ## 2026-12-28 复核
