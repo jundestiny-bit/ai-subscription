@@ -266,6 +266,22 @@ def audit_docs(scores_data: dict, repo_root: Path) -> list:
                 if not alt_pat.search(readme_text):
                     issues.append(f"README.md 未找到 {track_key} 厂商 `{short}` 的当前分 `{total}`")
 
+    # 检查跨文件海外家数是否与 meta 一致（防止旧家数残留）
+    ov_a, ov_b = meta["overseas_active"], meta["overseas_archived"]
+    ov_total = ov_a + ov_b
+    for rel in ("README.md", "docs/ide-and-domestic.md", "docs/ttft-latency.md"):
+        doc_path = repo_root / rel
+        if not doc_path.exists():
+            continue
+        doc_text = doc_path.read_text(encoding="utf-8")
+        for m in re.finditer(r"海外\s*(?:Coding Plan（)?(\d+)(?:\+|%2B)(\d+)", doc_text):
+            if (int(m.group(1)), int(m.group(2))) != (ov_a, ov_b):
+                issues.append(f"{rel} 存在过期海外家数 `{m.group(0)}`（应为 `{ov_a}+{ov_b}`）")
+        if rel == "docs/ttft-latency.md":
+            for m in re.finditer(r"海外\s*(\d+)\s*家", doc_text):
+                if int(m.group(1)) != ov_total:
+                    issues.append(f"{rel} 存在过期海外总家数 `{m.group(0)}`（应为 `海外 {ov_total} 家`）")
+
     # 检查 .DS_Store 是否残留
     if (repo_root / ".DS_Store").exists():
         issues.append("根目录存在多余的 .DS_Store 文件")
