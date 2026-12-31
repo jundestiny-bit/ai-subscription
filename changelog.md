@@ -4,6 +4,16 @@
 
 ---
 
+<a id="2026-12-31-复核"></a>
+
+## 2026-12-31 复核
+
+| 平台 / 模块 | 时间戳 / 来源 | 本轮真实变化 | 影响 |
+| :--- | :--- | :--- | :--- |
+| **跨年早间巡检 + `OpenCode Go 40 项` + `OpenKodo 10:30` + 百炼延期线索** | `2026-12-31 10:30` API + `ego-browser` 实查 [OpenCode API](https://opencode.ai/inference/go/v1/models) · [OpenKodo JSON](https://openkodo.ai/api/public/status) · [RouterPlus](https://routerplus.com/deepseek-pass/) · [CodingPass](https://codingpass.ai/pricing) *(注：Gemini App 返回 exit 13 无空闲会话槽)* | ① **`OpenCode Go` 实时 API**：目录由 **`42 → 40` 项**（`subq-savant-1.4/1.5` 仍 `$60/$240/$65`，`jev-1.16` 仍 `$10/$40/$15`）；② **`OpenKodo 10:30 CST`**：**标准 `9.0s / 267`**、总网关 `7.3s / 269`、Max `6.3s / 219`、Free `2.8s / 198`、**钱包 `0.6s / 276`**（无新故障）；③ **`RouterPlus` & `CodingPass` 实测**：RouterPlus 全三档仍暂停新购无 ETA（对比页更新日为 `Dec 30`）；CodingPass EN 仍为 `Go $10/$15`、`Plus $30/$40`、`Pro $100/$110`；④ **百炼延期线索（待核）**：搜索摘要称「AI 焕新季 / 云聚 AI」新客 5 折（Lite `¥19.5` / Essential `¥39.5`）或随元旦延至 `2027-03-31`，待控制台直连复核 | 按 SSOT 流程改 `data/scores.json` 并运行 `python3 scripts/sync_scores.py`，同步 `README.md`、`docs/ttft-latency.md` |
+
+---
+
 <a id="2026-12-30-复核"></a>
 
 ## 2026-12-30 复核
