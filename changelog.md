@@ -4,6 +4,16 @@
 
 ---
 
+<a id="2027-01-01-复核"></a>
+
+## 2027-01-01 复核
+
+| 平台 / 模块 | 时间戳 / 来源 | 本轮真实变化 | 影响 |
+| :--- | :--- | :--- | :--- |
+| **元旦全网巡检 + `RouterPlus` 放号倒计时 + `Jev 1.16` 恢复 `2×` + `OpenKodo 17:52` + 腾讯云延期与下线确认** | `2027-01-01 17:54` Gemini App + `ego-browser` / API 实查 [RouterPlus](https://routerplus.com/deepseek-pass/) · [OpenCode API](https://opencode.ai/inference/go/v1/models) · [OpenKodo JSON](https://openkodo.ai/api/public/status) · [百炼个人版](https://help.aliyun.com/zh/model-studio/token-plan-personal-overview) · [腾讯 `130060`](https://cloud.tencent.com/document/product/1823/130060) / [`140042`](https://cloud.tencent.com/document/product/1823/140042) · [千帆文档](https://cloud.baidu.com/doc/qianfan/s/Dmrabu8b6) · [jia.je](https://jia.je/kb/en/software/coding_plan.html) · [ssdnodes](https://www.ssdnodes.com/learn/lang/zh-hans/minimax-m-plan-china-vs-global-pricing) | ① **`RouterPlus DeepSeek Pass`**：`ego-browser` 实测挂出 **`5,000 new RouterPlus Pass seats open in 05:05:44`**（约今晚 **`23:00 CST`** 放号，全三档 `$5/$10/$50`，Max 极少）；条款微调为 `buying or upgrading` 首 24h 限 `20%`；② **`OpenCode Go` API**：目录保持 **`40` 项**；**`jev-1.16` 5 折到期**（`multipliers` 自 `2027-01-01` 生效 `factor: 2`，输入 `$0.021→$0.042/M`）；③ **`OpenKodo 17:52 CST`**：**标准回落 `5.3s / 280`**、总网关 `5.0s / 276`、Max `3.5s / 247`、Free `3.8s / 269`、**钱包 `0.6s / 257`**（无新故障，今日 API 可用率 `99.55%`）；④ **`腾讯云 Token Plan`**：`130060` 确认 **`2027-01-07` 下线 `Kimi K2.7 Code`**；`140042` 确认 **`1214`/`1017` 3 折及多款折扣延至 `2027-01-08 12:00`**、`Hy4` 5 折延至 **`2027-03-31`**；⑤ **元旦节点到期**：百炼国内/国际新客 5 折（`01/01 00:00`）、千帆 `Mini ¥4.9`（`12/31 23:59`）、方舟 `ds-v4.1-flash-economy` 5 折（第三方库载 `12/30 23:59`）均已过截止日未见延期（千帆新客 5 折仍至 `01/14 23:59`）；⑥ **其他**：第三方汇总列出 `MiniMax M Plan` 大陆站 `Build ¥469 / Scale ¥1,299`（计费周期待官方核实）；**未检出新增未收录月付订阅** | 按 SSOT 流程改 `data/scores.json` 并运行 `python3 scripts/sync_scores.py`（不调分、家数保持 `52+3` / `23`），同步 `README.md`、`docs/ttft-latency.md`、`docs/deals-and-risks.md` |
+
+---
+
 <a id="2026-12-31-复核"></a>
 
 ## 2026-12-31 复核

@@ -2,7 +2,7 @@
 
 # 🛡️ 订阅制活动时间线、选型指南与避坑档案
 
-[![Last Reviewed](https://img.shields.io/badge/数据复核-2026--12--22-2563eb?style=for-the-badge)](../changelog.md#2026-12-22-复核)
+[![Last Reviewed](https://img.shields.io/badge/数据复核-2027--01--01-2563eb?style=for-the-badge)](../changelog.md#2027-01-01-复核)
 [![Focus](https://img.shields.io/badge/专题-活动窗口%20%2F%20话术避坑%20%2F%20历史缩水-dc2626?style=for-the-badge)](#3-易误读话术避坑表)
 
 [↩ 返回首页](../README.md) · [1. 活动时间线](#1-订阅制活动时间线) · [2. 横向选型](#2-按预算--场景横向选型) · [3. 话术避坑](#3-易误读话术避坑表) · [4. 待核清单](#4-订阅制待核清单) · [5. 历史缩水](#5-历史缩水与变更记录年付前必查)
@@ -10,11 +10,11 @@
 </div>
 
 > [!IMPORTANT]
-> **12 月窗口与风控速报（截至 2026-12-22）**
+> **12 月 / 1 月窗口与风控速报（截至 2027-01-01）**
 > - **[ClinePass 已停售](./coding-plans.md#clinepass-archive)**：现有订阅和积分至 `2027-01-15`，请提前切换模型提供商或按需申请退款。
 > - ⚠️ **避坑与计费提示**：完整最新 6 维排名见 [README.md](../README.md#overseas-plans) 与 [`data/scores.json`](../data/scores.json)；重点警示：`CommandCode` Terms 只保 `1:1`/不结转；`TRAE Intl / FreeMilk / FreeBuff / DeepAI / OpenKodo / Charm Hyper / TokenRouter` 入海外避坑；`京东云` 入国内避坑；`GPT-6.3 Astra` 在 **Copilot** 按原厂标价计费、在 **Grok Build** 扣 `Other Models` 预付点数池。
 > - 🧰 **客户端更新**：**OpenCode v2.6.6（12/20）** 更新桌面会话侧栏、模型目录与终端/SDK；官方未宣布 Go 价格、额度或重置变化，不把客户端发布当作订阅扩容证据。
-> - 🟢 **即将到期或生效（北京）**：`12/31 23:59` 千帆 `Mini ¥4.9` & 企业赠积分、WorkBuddy `Hy4 flash` 限免、OpenCode `Jev 1.16` 5 折、Vercel `raven-1` 与 TeleAI `¥9.9/¥19.9` 止 · **`2027-01-01 00:00` 百炼国内/国际新客 5 折止（已辟谣 `03/31` 为轻量服务器活动）** · `2027-01-03 16:00` UplinkSwitch 新年充值 `+10%`（横幅写 `Jan 2`） · `2027-01-04 15:59` Vercel `$10` 节日组合止 · **`2027-01-04` GreenPT 弃用 6 个旧模型 ID** · `2027-01-05` CommandCode `crux` 限免（`08:00`）/ 方舟 `GLM-5.3` 停服（`14:00`） · `01/06 14:00` 方舟 `K2.8 Preview`/`DS V4 Flash` 停服 · `01/07` 腾讯云下线预告（含 `Kimi K2.7 Code`，待核 `K3`/`MiMo`） · **`01/10` CoralBricks PAYG 充值翻倍（`$9.99→$19.98`/`$24.99→$49.98`）** · **`2027-01-14` 千帆新客 5 折/首续 6 折** · **`2027-01-31` 智谱 `5.3-Flash` 5 折 & WorkBuddy `Hy4.1 flash` 限免**。
+> - 🟢 **即将到期或生效（北京）**：**已过截止日（未见延期）**：`12/30` 方舟 `ds-v4.1-flash-economy` 5 折、`12/31` 千帆 `Mini ¥4.9` & 企业赠积分 / OpenCode `Jev 1.16` 5 折（API 已生效 `2×`）、`01/01 00:00` 百炼国内/国际新客 5 折 · **进行中**：`2027-01-01 ~23:00` RouterPlus 放号 `5,000` 新席（Max 极少） · `2027-01-03 16:00` UplinkSwitch 新年充值 `+10%`（横幅写 `Jan 2`） · `2027-01-04 15:59` Vercel `$10` 节日组合止 · **`2027-01-04` GreenPT 弃用 6 个旧模型 ID** · `2027-01-05` CommandCode `crux` 限免（`08:00`）/ 方舟 `GLM-5.3` 停服（`14:00`） · `01/06 14:00` 方舟 `K2.8 Preview`/`DS V4 Flash` 停服 · **`01/07` 腾讯云下线 `Kimi K2.7 Code`** · **`01/08 12:00` 腾讯云 `1214`/`1017` 3 折及多款折扣止** · **`01/10` CoralBricks PAYG 充值翻倍** · **`2027-01-14` 千帆新客 5 折/首续 6 折** · **`2027-01-31` 智谱 `5.3-Flash` 5 折 & WorkBuddy `Hy4.1 flash` 限免** · **`2027-03-31` 腾讯云 `Hy4` 5 折**。
 > - **永久升级 / 已结束（北京）**：**Perch AI** `DS 1214` 双倍与 `Muse Glimmer 1.5` 无限改为永久生效；已结束：`12/18` CodingPass 早鸟 · `12/21` 千帆双十二与方舟 M4 8 折 · `12/22 12:59` Perch AI 无限 `1214` · **`12/24 00:00` 腾讯 QClaw 停服** · **`12/28 07:45` OpenDesign 年终 4 折 · `09:00` ZCode 圣诞二轮 · `15:59` SubQ API 5 折**。
 
 <details>
@@ -85,7 +85,7 @@ Hobby 团队可单买，不必为 1214 升级 Pro。下表为完整账期**只�
 | **12/24 00:00（北京）** | **腾讯 QClaw 正式停服** | 按期停服，本地备份与一键迁移 `WorkBuddy`（领 `1,000` 积分）开放至 **`2027-03-24 00:00`** |
 | **12/30 00:00（北京）** | **腾讯云 TokenHub / Token Plan · `hy3` 下线** | [公告 `2602`](https://cloud.tencent.com/announce/detail/2602)：下线 5 款旧混元模型，其中 **`hy3` 对 Token Plan 个人版自动切至 `hy4-flash`**（按新模型计费），其余 4 款不自动切换 |
 | **12/18（已提前结束）** | **CodingPass 早鸟价** | [官方 changelog](https://codingpass.ai/changelog)：早鸟提前一周终止（老订户仍锁价）；当日快照（非现价）：新购 Go 首月 `$10`、次月起 `$20`（年 `$200`）；Plus 限时 `$30`（Regular 牌价 `$50`）、Pro 限时 `$100`（Regular `$130`）；同日 `DS V4.1 Flash` 全档升级 `1214` |
-| **至 12/31 12:00（北京）** | **腾讯云个人通用 Token Plan** | [活动二 / 三](https://cloud.tencent.com/document/product/1823/140042)：`12/14` 起 Kimi K2.8 Preview 8 折，`12/15` 起托管 `deepseek-v4.1-flash-1214` 3 折。不含[原厂直供](https://cloud.tencent.com/document/product/1823/133811) `deepseek/deepseek-flash` |
+| **至 2027/01/08 12:00（北京）** | **腾讯云个人通用 / Hy Token Plan** | [活动一~三](https://cloud.tencent.com/document/product/1823/140042)（`12/31 16:58` 更新）：**`1214` / `1017` 3 折与多款折扣（`GLM-5.3/5.3-Flash` 4 折、`GLM-5.4` 6.5 折、`K3.1 Pro`/`Step 5` 5.5 折、`Hy4.1 flash` 8.8 折）延至 `01/08 12:00`**；**`Hy4` 5 折延至 `2027-03-31 23:59:59`**；`Kimi K2.7 Code` 确认 **`2027-01-07` 下线** |
 | **限时（按量+赠金）** | **FPT Token Factory（日本节点）** | [DS V4.1 Flash 1214 页面](https://factory.fpt.ai/models/deepseek-v4.1-flash-1214)：Starter Plan 绑卡充 `$5` 赠 `$20` Credits；`1214` 限时 5 折（输入 `$0.14/M`·输出 `$0.60/M`·缓存 `$0.0015/M`），非固定月付订阅 |
 | **12/31** | **GitHub Copilot / 腾讯云** | **Copilot Fusion 模型费用 30% off** 结束；**腾讯云 TokenHub 旗舰 Hy4 按量 5 折**（23:59:59 北京）结束 |
 | **至 12/31** | **ChatGPT Business** | [官方额度说明](https://help.openai.com/en/articles/12003714-chatgpt-business-models-and-limits)：支持模型的 Work / Codex Fast 暂按 Standard 速率扣随席额度或工作区点数，适用 Standard / Premium 席位；另有新工作区每周随席额度翻倍，仅限 11/23–12/07 创建的工作区，Standard 的 5h 限制仍在，已有或重新激活工作区续费不触发翻倍 |
