@@ -4,6 +4,16 @@
 
 ---
 
+<a id="2027-01-02-复核"></a>
+
+## 2027-01-02 复核
+
+| 平台 / 模块 | 时间戳 / 来源 | 本轮真实变化 | 影响 |
+| :--- | :--- | :--- | :--- |
+| **凌晨增量巡检 + 新增 `HIPS (68 / 3.4★)` + `RouterPlus $5` 开购 + `OpenKodo 22:09` 新故障 + `MiniMax` 大陆 `Build ¥469` 官方归档** | `2027-01-02 00:16` Gemini App + `ego-browser` / API 实查 [HIPS Pricing](https://hips.com/pricing) · [Coding](https://hips.com/coding) · [Privacy v1.28](https://hips.com/legal/privacy) · [RouterPlus](https://routerplus.com/deepseek-pass/) · [OpenKodo JSON](https://openkodo.ai/api/public/status) · [OpenCode API](https://opencode.ai/inference/go/v1/models) · [MiniMax 归档](https://platform.minimax.cn/docs/m-plan/monthly-offer) | ① **新增收录 `HIPS`（严格 `v1.1`：`14+16+9+11+10+8 = 68 / 3.4★`·C+ 级）**：已取消邀请制（`"Anyone can sign up."`），爱尔兰实体 **`HIPS Payment Group Limited`**（CRO `639131`，EU GDPR）；`PAYG $0` / `Pro $20`（含 `$25`、`1.25×`）/ `Business $200`（含 `$250`），**赠额按周发放当周过期不结转**；`33` 款 Chat（含 Opus/Sonnet 5.5、Gemini Carbon/Neon、DS 1214、GLM-5.4）+ `46` 图/音/Embedding + 三协议 + `hi` CLI 启动 15 Agent + 透明缓存单价；扣分：仅 `1.25×`、无 SLA、非全模型 ZDR、Funvibe 默认训练需关、人脸核验；② **`RouterPlus DeepSeek Pass`**：`ego-browser` 实测放号后 **`$5` 档已开放新购（`Get RouterPlus Pass`）**，**`$10/$50` 仍暂停/候补**；③ **`OpenKodo 00:15 CST`**：**`2027-01-01 22:09 CST`（`14:09Z`）新增一次局部路由降级**；实时指标标准 `5.5s / 283`、总网关 `5.0s / 277`、Max `2.3s / 225`、Free `4.4s / 259`、钱包 `0.6s / 242`；④ **`MiniMax M Plan`**：官方归档页确认大陆站原价 `Go ¥49 / Explore ¥119 / Build ¥469`（`Scale` 人民币仍待核）；⑤ **`OpenCode Go`**：API 仍 `40` 项无变动（DeepSeek ZDR 文档确认续签至 `2027-01-31`）；**无问芯穹 / OpenRouter** 仍无公开月付 Coding Plan | 按 SSOT 流程改 `data/scores.json` 并运行 `python3 scripts/sync_scores.py` 自动重绘两张 SVG 与 3 张主表（海外扩至 **`53+3` 家**），同步更新 `README.md`、`docs/coding-plans.md`、`docs/ttft-latency.md`、`docs/ide-and-domestic.md`、`docs/deals-and-risks.md` |
+
+---
+
 <a id="2027-01-01-复核"></a>
 
 ## 2027-01-01 复核

@@ -1,14 +1,14 @@
 {
   "meta": {
     "version": "v1.1",
-    "last_reviewed": "2027-01-01",
-    "overseas_active": 52,
+    "last_reviewed": "2027-01-02",
+    "overseas_active": 53,
     "overseas_archived": 3,
     "domestic_active": 23
   },
   "overseas": {
-    "title": "海外 52+3 家 Coding Plan / IDE 订阅六维校准看板（2027-01-01 · v1.1校准）",
-    "subtitle": "总分 100 = 杠杆(35)+透明(18)+稳定(13)+覆盖(12)+生态(10)/限免(≤2)+合规(10) · 12/30 复评：CoralBricks 68→75 · 新增 EastRouter 58(避坑) · 百炼国际 78 · GreenPT 68 · Oathbreaker 62 · RouterPlus 79 · Regolo.AI 73 · PGSGrove 81 · Malibu 73",
+    "title": "海外 53+3 家 Coding Plan / IDE 订阅六维校准看板（2027-01-02 · v1.1校准）",
+    "subtitle": "总分 100 = 杠杆(35)+透明(18)+稳定(13)+覆盖(12)+生态(10)/限免(≤2)+合规(10) · 01/02 新增 HIPS 68 · 12/30 复评：CoralBricks 68→75 · EastRouter 58(避坑) · PGSGrove 81 · RouterPlus 79 · Malibu 73",
     "footer": "注：ClinePass（已停售）仅留历史分；Chutes.ai 移出计分条；OpenKodo 48（12/24重评）；2026-12-24 按 v1.1 细则复评 7 家（维持 OpenCode Go 89·S 级）。",
     "bar_x": 240,
     "row_step": 27,
@@ -203,8 +203,8 @@
           "platform": "[**RouterPlus DeepSeek Pass**](./docs/coding-plans.md#overseas-extended)",
           "score_cell": "**79 / 4.0★**",
           "entity": "`EVO HQ Inc`（特拉华·YC）<br/><sub>默认 ZDR · 不存正文</sub>",
-          "price": "Pass **`$5/月`** / Plus **`$10`** / Max **`$50`**（*`01/01` 倒计时放号 5,000 席*）",
-          "summary": "**无 5h/周窗**（首购或升级 24h 限 `20%`）、`5/10/20` 并发、`60–300 RPM`、`6M–30M TPM` + 真实缓存价（`$0.006/M`）+ **峰值 `25×–30×`**（折自家 PAYG 约 `3.3×–4.0×`）；⚠️ **`01/01 17:54 CST` 实测挂出 `5,000` 新席倒计时（`05:05:44`，约今晚 `23:00 CST` 开闸，Max 极少）**、仅单模型 `DS 1214`、无 SLA"
+          "price": "Pass **`$5/月`**（*已开购*）/ Plus **`$10`** / Max **`$50`**（*候补*）",
+          "summary": "**无 5h/周窗**（首购或升级 24h 限 `20%`）、`5/10/20` 并发、`60–300 RPM`、`6M–30M TPM` + 真实缓存价（`$0.006/M`）+ **峰值 `25×–30×`**（折自家 PAYG 约 `3.3×–4.0×`）；⚠️ **`01/02 00:15 CST` 实测：`$5` 档已开放新购（`Get RouterPlus Pass`），`$10/$50` 仍暂停/候补**、仅单模型 `DS 1214`、无 SLA"
         },
         "readme_key": "RouterPlus DeepSeek Pass"
       },
@@ -694,6 +694,27 @@
         }
       },
       {
+        "name": "HIPS",
+        "dims": [
+          14,
+          16,
+          9,
+          11,
+          10,
+          8
+        ],
+        "score_color": "#fbbf24",
+        "note": "$20/$200 · 1.25×周刷/33模型/EU合规",
+        "readme": {
+          "tier": "🟡 **C+ 级** *(新收录)*",
+          "platform": "[**HIPS**](./docs/coding-plans.md#overseas-extended)",
+          "score_cell": "**68 / 3.4★**",
+          "entity": "`HIPS Payment Group Ltd.`<br/><sub>爱尔兰 CRO 639131 · EU GDPR</sub>",
+          "price": "PAYG `$0` / Pro **`$20/月`**（含 `$25`）/ Biz **`$200`**（含 `$250`）",
+          "summary": "**已取消邀请制开放注册**；`33` 款 Chat（含 Opus/Sonnet 5.5、Gemini Carbon/Neon、DS 1214、GLM-5.4）+ `hi` CLI 启动 15 Agent + 三协议 + 缓存分列；⚠️ **仅 `1.25×` 且赠额按周过期不结转**、无 SLA、非全模型 ZDR（Funvibe 默认训练需关）"
+        }
+      },
+      {
         "name": "Zed Pro",
         "dims": [
           10,
@@ -1146,14 +1167,14 @@
           3
         ],
         "score_color": "#ef4444",
-        "note": "$4.99-$19.9 · 滑块透明/01-01标准5.3s/无实体",
+        "note": "$4.99-$19.9 · 滑块透明/01-02标准5.5s+22:09降级",
         "readme": {
           "tier": "⚠️ **避坑**",
           "platform": "[**OpenKodo**](./docs/coding-plans.md#openkodo-2026-12-26)",
           "score_cell": "**48 / 2.4★**<br/><sub>(12/24 如实重评)</sub>",
           "entity": "未公开注册实体<br/><sub>疑似华人团队（`@yunna11` 认领）</sub>",
           "price": "Lite `$4.99` / Go `$9.9` / Pro `$19.9` （`Team $29.9/席`）",
-          "summary": "`15%/30%` 固定窗口；新旧 Eco 单用上限分列、同池。并发价页 `3/6/12` 与 FAQ `5/15/30` 冲突；`01/01 17:52` **标准回落 `5.3s`** / Max `3.5s` / Free `3.8s` / **钱包 `0.6s`**，仍有历史故障、无公开法人实体且缺 Amex"
+          "summary": "`15%/30%` 固定窗口；新旧 Eco 单用上限分列、同池。并发价页 `3/6/12` 与 FAQ `5/15/30` 冲突；`01/02 00:15` 标准 `5.5s` / Max `2.3s` / Free `4.4s` / **钱包 `0.6s`**；⚠️ **`01/01 22:09 CST` 新增一次局部路由降级**、无公开法人实体且缺 Amex"
         }
       },
       {
@@ -1214,7 +1235,7 @@
   "domestic": {
     "title": "国内 23 家 Coding Plan / Token Plan 独立六维评分看板（2026-12-24 · v1.1校准）",
     "subtitle": "总分 100 = 续费杠杆(25) + 模型代际(20) + 限流/缓存透明(20) + 工具兼容(15) + 条款合规(10) + 生态/IDE配套(10) · 12/24 v1.1 复评6家（天翼70/摩尔67/讯飞67/联通63/华为MaaS 61/京东55）",
-    "footer": "注：本图与海外 52+3 榜独立评分，不可跨榜直接对比分值；2026-12-24 按 v1.1 细则复评天翼(70)/摩尔(67)/讯飞(67)/联通(63)/华为MaaS(61)/京东(55)。",
+    "footer": "注：本图与海外 53+3 榜独立评分，不可跨榜直接对比分值；2026-12-24 按 v1.1 细则复评天翼(70)/摩尔(67)/讯飞(67)/联通(63)/华为MaaS(61)/京东(55)。",
     "bar_x": 250,
     "row_step": 28,
     "note_dx": 38,
@@ -1496,13 +1517,13 @@
         "readme": {
           "platform": "[**MiniMax M Plan**](./docs/ide-and-domestic.md#22-各-plan旗舰--主力--实惠三层模型额度与限制对照)",
           "grade": "B+",
-          "price": "海外 `$22 / $55 / $132 / $200`（国内 `Go ¥49 / Explore ¥119` · 高档 `🔍 待核`）",
+          "price": "海外 `$22 / $55 / $132 / $200`（国内 `Go ¥49 / Explore ¥119 / Build ¥469` · `Scale` 待核）",
           "summary": "[海外四档 M4 与 DeepSeek V4.1 Flash 只计周额度](https://platform.minimax.io/docs/m-plan/intro)；[自部署 `1214`](https://x.com/MiniMax_AI/status/2132779897022206190)；Go 不含 H3 视频，Scale 全模型无 `5h` 限",
           "ide": "**MiniMax Code** 多端"
         },
         "domestic_detail": {
           "platform": "**MiniMax M Plan**",
-          "summary": "[海外四档 M Plan](https://platform.minimax.io/docs/m-plan/intro) `Go $22`–`Scale $200`：M4 / DeepSeek V4.1 Flash 仅计周额度；Scale 全模型无 `5h` 限；国内 `Go ¥49 / Explore ¥119`（`Build / Scale` 人民币 `🔍 待核`）；配 `MiniMax Code` 多端"
+          "summary": "[海外四档 M Plan](https://platform.minimax.io/docs/m-plan/intro) `Go $22`–`Scale $200`：M4 / DeepSeek V4.1 Flash 仅计周额度；Scale 全模型无 `5h` 限；国内 `Go ¥49 / Explore ¥119 / Build ¥469`（官方归档确认原价，`Scale` 人民币 `🔍 待核`）；配 `MiniMax Code` 多端"
         }
       },
       {

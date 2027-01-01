@@ -5,7 +5,7 @@
 [![Last Reviewed](https://img.shields.io/badge/复核时间-2026--12--18%2018%3A45-2563eb?style=for-the-badge)](../changelog.md#2026-12-18-复核)
 [![Scope](https://img.shields.io/badge/覆盖范围-全量%2055%20海外%20%2B%2023%20国内（含避坑%2F停售）-059669?style=for-the-badge)](#一海外双轨收录全量55-家)
 
-[↩ 返回首页](../README.md) · [🌍 海外 55 家](#一海外双轨收录全量55-家) · [🇨🇳 国内 23+1 家](#二国内双轨收录全量231-家) · [📏 按量对照](#三按量-api-对照基准禁止直接套用订阅池)
+[↩ 返回首页](../README.md) · [🌍 海外 56 家](#一海外双轨收录全量56-家) · [🇨🇳 国内 23+1 家](#二国内双轨收录全量231-家) · [📏 按量对照](#三按量-api-对照基准禁止直接套用订阅池)
 
 </div>
 
@@ -17,7 +17,7 @@
 
 ---
 
-## 一、海外双轨收录全量（55 家 = 52 在售 + 3 停售/归档）
+## 一、海外双轨收录全量（56 家 = 53 在售 + 3 停售/归档）
 
 ### 1.1 有公开 TTFT / TPS / 排队定量或定性反馈（15 家）
 
@@ -25,7 +25,7 @@
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **[OpenCode Go](./coding-plans.md)** | 订阅通道 | Status 标称 `3.2s`；[Issue `#57403`](https://github.com/anomalyco/opencode/issues/57403) 实测 **`P50 = 6.7s` / `P95 = 51.8s`**（尾延迟可达 5 分钟）；`#57055` `401k` 热缓存 `4.1s–236.1s` | 社区用户日志（30 分钟 128 reqs），`deepseek-v4.1-flash` (`1017`) | 较官方 / CommandCode 慢约 `30%`（`v2.3.0` 起改为自首字起算） | 高峰/长上下文排队明显，约 `30%` 请求首字前卡 `~110s` 报 `unexpected EOF`，偶发 `503 / CF 524` |
 | **[OpenDesign](./coding-plans.md)** | 订阅/网关实测 | 7 天多网关横评区间 **`1.95s – 12.8s`**（阅微堂摘要未拆出 OpenDesign 单行数值） | 阅微堂 7 天实测（2026-11-13），DeepSeek 套餐线路对比 | 中位 **`55 – 184 tok/s`** | 评测明确提示“快的线路反而不稳”（官方博客 `0.7s` 仅作概念示例，非 SLA） |
-| **[OpenKodo](./coding-plans.md#openkodo-2026-12-26)** | 订阅通道（官方状态页） | **`api/public/status`（`01/01 17:52 CST`）**：**标准回落 `5.3s`** / 总网关 **`5.0s`** / Max&Ultra **`3.5s`** / Free **`3.8s`** / **钱包 `0.6s`** | 官网实时 API 中位数（不分地区、无 P95/均值） | 标准 **`280 tok/s`** · 总网关 **`276`** · 免费 **`269`** · 钱包 **`257`** · Max **`247`** | **`Dec 25 12:09–12:15 UTC`（`6m`）** 局部路由降级；**`Dec 23`（`8h40m`）** `31+` 模型 `503`；**`Dec 22–23`（`2h27m`）** 旗舰 `503` |
+| **[OpenKodo](./coding-plans.md#openkodo-2026-12-26)** | 订阅通道（官方状态页） | **`api/public/status`（`01/02 00:15 CST`）**：标准 **`5.5s`** / 总网关 **`5.0s`** / Max&Ultra **`2.3s`** / Free **`4.4s`** / **钱包 `0.6s`** | 官网实时 API 中位数（不分地区、无 P95/均值） | 标准 **`283 tok/s`** · 总网关 **`277`** · 免费 **`259`** · 钱包 **`242`** · Max **`225`** | **`Jan 01 14:09 UTC`（`22:09 CST`）新增局部路由降级**；**`Dec 25`（`6m`）** 降级；**`Dec 23`（`8h40m`）** `31+` 模型 `503` |
 | **[Malibu Unlimited](./coding-plans.md#overseas-extended)** | 订阅通道（官方参考自测） | **`p50 = 2.28s` / `p95 = 3.55s`**（非实时，仅作参考） | [官网 `/unlimited`](https://malibu.tech/unlimited/) `12/17` 实测（`40` 次流式请求，`DS V4.1 Flash 1214`） | 中位 **`241 tok/s`** | `pre-1.0`；超 `8M` 加权单位/24h 降慢车道（`200k–400k units/hr`，可重试 `429`） |
 | **[CommandCode](./coding-plans.md#25-commandcodecommandcodeai激进低价--充值结转-3563--32--c-级观察)** | 订阅通道（官方自报+社区） | [官方 06/25 公告](https://commandcode.ai/blog/usage-limits-doubled-and-models-run-5x-to-8x-faster)自报扩容后 **`P50 = 965ms`**（原 `5s`）；但[社区反馈](./coding-plans.md#L182)下午延迟可达 **`10–40s`** | 官方公告为半年前自报，无近期第三方独立复测 | 公告称多数模型提速 `5×–8×` | 下午高峰卡顿反馈多，且存在缓存失效暴扣与 `/internal/usage` 统计不同步问题 |
 | **[CheapestInference](./coding-plans.md)** | 订阅（第三方参考点） | **`1400 ms` (`1.4s`)**（Tokenmeter 标 `unconfirmed`） | Tokenmeter 常规负载参考点（2026-12-08，`Kimi K3.1 Pro`），非实时基准/SLA | **`88 tok/s`**（参考） | 参考可用率 `99.5%` |
@@ -39,14 +39,14 @@
 | **[NVIDIA NIM](./coding-plans.md#七海外-ide--agent--多模型扩展订阅29-家并入轨道一)** | 官方调优约束目标 | **`🔍 无公开实测 TTFT`**（调优约束目标 `mean TTFT ≤ 10s`） | [NVIDIA 开发者博客](https://developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models/)（2026-12-04） | 未披露免费 `~40 RPM` 实测 TPS | 仅限非生产原型 |
 | **[Qoder Intl](./coding-plans.md)** | 订阅通道 | **`🔍 无公开 TTFT`** | — | 未见公开实测 | 官方论坛见个别账号（2026-11-19）全模型长期卡队列（疑似风控） |
 
-### 1.2 暂无公开 TTFT 实测的海外平台（40 家）
+### 1.2 暂无公开 TTFT 实测的海外平台（41 家）
 
 | 状态 | 平台列表 | 核查说明 |
 | :--- | :--- | :--- |
 | **方法学限制（非流式）** | **Mistral Vibe** | AIMultiple 横评（2026-12-11）指出其 CLI 一次性输出整段回复，无流式首字 TTFT 可测 |
 | **声明记录日志但未公开** | **CodingPass** | 官网 `about` 页注明记录 `latency` 日志，但未对外公开聚合延迟页 |
 | **纯路由（取决于上游）** | **TokenRouter.io** | 仅 BYOK 零加价路由网关，不含模型推理，延迟完全取决于所接上游 |
-| **在售无公开 TTFT（31 家）** | **PGSGrove** *(有 `status.pgsgrove.com`，无量化 TTFT)* · **RouterPlus DeepSeek Pass** · **Regolo.AI** · **Alibaba Cloud Intl** · **GreenPT Coding** · **Oathbreaker AI** · **Vercel Token Pass** · **Fireworks Nexus** · **Atlas Cloud** · **Kilo Pass** · **Abacus.AI** · **Perch AI** · **NanoGPT Pro** · **Zed Pro** · **Standard Compute** · **Augment Code** · **OMP Pass** *(官网宣称自建 DS `400+ tok/s`，无独立 TTFT)* · **DevPass (LLM Gateway)** · **Warp** · **Poe Subscription** · **DeepRelay.ai** · **Plugsky** · **Cindy** · **UplinkSwitch** · **T3 Chat** · **Factory Droid** · **Flowith** · **Puter.js** · **Bolt.new** · **v0 by Vercel** · **TRAE International** | 全网公开检索均未见针对上述订阅池的可验证定量 TTFT / TPS 实测，统一标 **`🔍 无公开 TTFT`** |
+| **在售无公开 TTFT（32 家）** | **HIPS** · **PGSGrove** *(有 `status.pgsgrove.com`，无量化 TTFT)* · **RouterPlus DeepSeek Pass** · **Regolo.AI** · **Alibaba Cloud Intl** · **GreenPT Coding** · **Oathbreaker AI** · **Vercel Token Pass** · **Fireworks Nexus** · **Atlas Cloud** · **Kilo Pass** · **Abacus.AI** · **Perch AI** · **NanoGPT Pro** · **Zed Pro** · **Standard Compute** · **Augment Code** · **OMP Pass** *(官网宣称自建 DS `400+ tok/s`，无独立 TTFT)* · **DevPass (LLM Gateway)** · **Warp** · **Poe Subscription** · **DeepRelay.ai** · **Plugsky** · **Cindy** · **UplinkSwitch** · **T3 Chat** · **Factory Droid** · **Flowith** · **Puter.js** · **Bolt.new** · **v0 by Vercel** · **TRAE International** | 全网公开检索均未见针对上述订阅池的可验证定量 TTFT / TPS 实测，统一标 **`🔍 无公开 TTFT`** |
 | **⚠️ 避坑 / ⚫ 停售（6 家）** | **EastRouter** *(⚠️)* · **FreeMilk** *(⚠️)* · **FreeBuff** *(⚠️)* · **DeepAI** *(⚠️)* · **Charm Hyper** *(⚠️)* · **ClinePass** *(⚫ 停售)* | 公开检索无可靠量化 TTFT 数据（`ClinePass` 已于 `12/16` 停售新购） |
 
 ---

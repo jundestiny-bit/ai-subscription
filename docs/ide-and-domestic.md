@@ -45,7 +45,7 @@
 
 > [!NOTE]
 > **为什么国内与海外拆分为双轨独立评判体系？**
-> 海外 `52+3` 家涵盖 `$8–$30/月` 有效美元杠杆、ZDR 隐私、缓存计费与团队席位；国内大厂、运营商云与独立模型厂已全面转向 **Token Plan（积分 / Credits / Credit 月池）+ 多模型聚合路由 + 峰谷时段倍率 + 缓存折扣差异 + 自研 IDE 生态协同（WorkBuddy / CodeBuddy / Qoder / CodeArts / Trae / Comate）**，直接塞入海外榜单会失真。
+> 海外 `53+3` 家涵盖 `$8–$30/月` 有效美元杠杆、ZDR 隐私、缓存计费与团队席位；国内大厂、运营商云与独立模型厂已全面转向 **Token Plan（积分 / Credits / Credit 月池）+ 多模型聚合路由 + 峰谷时段倍率 + 缓存折扣差异 + 自研 IDE 生态协同（WorkBuddy / CodeBuddy / Qoder / CodeArts / Trae / Comate）**，直接塞入海外榜单会失真。
 
 ![国内 23 家 Coding Plan 独立 6 维评分对比](../assets/domestic-coding-plan-scores.svg)
 
@@ -68,7 +68,7 @@
 | **7** | **阶跃星辰 Step Plan** | **B+** | **79** | 21 | 17 | 16 | 12 | 7 | 6 | `1元 = 1M Credit` 月池：`Plus ¥99 (1,600M)` · **`Pro ¥199`（公开页可点订阅/结算库存待核）** · `Max ¥399 (20,000M)`；三档新增 **`DeepSeek V4.1 Flash`**（**`10%` 月额度上限**，高峰 `2×`）；原 `Mini` 与 `¥699` 停新购 |
 | **8** | **[国家超算互联网 Token Plan](https://www.scnet.cn)** | **B+** | **79** | 19 | 17 | 15 | 14 | 9 | 5 | 4 档月池（原价 `¥50 / ¥185 / ¥440 / ¥1,274`，活动特惠 **`¥30 / ¥110 / ¥265 / ¥764/月`**，`60K–1,800K Credits`）；覆盖 GLM / MiniMax / DS / Kimi 等 19 款国产模型，**OpenAI+Anthropic 双协议**，旗舰送 OpenClaw 云端实例 |
 | **9** | **Kimi Code（Coding Plan）** | **B+** | **78** | 18 | 17 | 17 | 12 | 7 | 7 | `Go ¥49`（**不含 Kimi Code**）· **`Plus ¥99`**（年 `¥948`，国际 `~$19`）· `Pro ¥199` · `Max ¥699` · `Ultra ¥1,399`（`28×` Agent、4 并发）；取消周限改 `5h + 共享月池`；配原生 Kimi Code 工具 |
-| **10** | **MiniMax M Plan** | **B+** | **78** | 19 | 18 | 15 | 12 | 7 | 7 | [海外四档 M Plan](https://platform.minimax.io/docs/m-plan/intro) `Go $22`–`Scale $200`：M4 / DeepSeek V4.1 Flash 仅计周额度；Scale 全模型无 `5h` 限；国内 `Go ¥49 / Explore ¥119`（`Build / Scale` 人民币 `🔍 待核`）；配 `MiniMax Code` 多端 |
+| **10** | **MiniMax M Plan** | **B+** | **78** | 19 | 18 | 15 | 12 | 7 | 7 | [海外四档 M Plan](https://platform.minimax.io/docs/m-plan/intro) `Go $22`–`Scale $200`：M4 / DeepSeek V4.1 Flash 仅计周额度；Scale 全模型无 `5h` 限；国内 `Go ¥49 / Explore ¥119 / Build ¥469`（官方归档确认原价，`Scale` 人民币 `🔍 待核`）；配 `MiniMax Code` 多端 |
 | **11** | **火山引擎方舟 Coding Plan** | **B** | **77** | 19 | 17 | 13 | 12 | 7 | 9 | `Lite ¥49`（首月 `¥9.9`，`5h 1,200 / 月 18K` 次）· `Pro ¥200`（首月 `¥49.9`，`5h 6K / 周 45K / 月 90K` 次）；**第三方倍率为历史实测，现行活动见下表**；配 **字节 TRAE CN（有免费档，另有付费档）** 强生态加分 |
 | **12** | **[PPIO 派欧云企业版](https://ppio.com/token-plan)** | **B** | **76** | 16 | 17 | 16 | 13 | 8 | 6 | **Enterprise Basic `¥1,598/月`**（16 亿 Token/50 RPM/200 席位）· **Pro `¥4,798/月`**（48 亿）· **Max `¥13,998/月`**（140 亿）；3 个月加量包 `¥999 / ¥4,999 / ¥15,999`；**明确区分缓存命中、未命中输入与输出** |
 | **13** | **[七牛云 Token Plan](https://www.qiniu.com/ai/tokenplan)** | **B** | **74** | 15 | 17 | 16 | 12 | 8 | 6 | **Enterprise S 原价 `¥2,999/月`（企业认证 `¥1,999/月`·10.7 亿积分）** · **M `¥4,999/月`** · **B `¥9,999/月`**；个人低价档 **`79 元 Coding Plan` / `OPC 菁英 99 元起`**；自然周刷新+超额停服封顶（留存策略 `🔍 待核`） |

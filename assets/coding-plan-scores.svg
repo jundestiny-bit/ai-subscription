@@ -1,9 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 1638" width="100%" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'PingFang SC', 'Microsoft YaHei', sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 1665" width="100%" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'PingFang SC', 'Microsoft YaHei', sans-serif">
   <defs><linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#0f172a"/><stop offset="100%" stop-color="#1e293b"/></linearGradient></defs>
-  <rect width="1280" height="1638" rx="14" fill="url(#bgGrad)"/>
-  <rect x="1" y="1" width="1278" height="1636" rx="13" fill="none" stroke="#334155" stroke-width="1.5"/>
-  <text x="28" y="36" fill="#f8fafc" font-size="19" font-weight="700">海外 52+3 家 Coding Plan / IDE 订阅六维校准看板（2027-01-01 · v1.1校准）</text>
-  <text x="28" y="57" fill="#94a3b8" font-size="12">总分 100 = 杠杆(35)+透明(18)+稳定(13)+覆盖(12)+生态(10)/限免(≤2)+合规(10) · 12/30 复评：CoralBricks 68→75 · 新增 EastRouter 58(避坑) · 百炼国际 78 · GreenPT 68 · Oathbreaker 62 · RouterPlus 79 · Regolo.AI 73 · PGSGrove 81 · Malibu 73</text>
+  <rect width="1280" height="1665" rx="14" fill="url(#bgGrad)"/>
+  <rect x="1" y="1" width="1278" height="1663" rx="13" fill="none" stroke="#334155" stroke-width="1.5"/>
+  <text x="28" y="36" fill="#f8fafc" font-size="19" font-weight="700">海外 53+3 家 Coding Plan / IDE 订阅六维校准看板（2027-01-02 · v1.1校准）</text>
+  <text x="28" y="57" fill="#94a3b8" font-size="12">总分 100 = 杠杆(35)+透明(18)+稳定(13)+覆盖(12)+生态(10)/限免(≤2)+合规(10) · 01/02 新增 HIPS 68 · 12/30 复评：CoralBricks 68→75 · EastRouter 58(避坑) · PGSGrove 81 · RouterPlus 79 · Malibu 73</text>
   <g transform="translate(28, 72)" font-size="11.5" fill="#cbd5e1">
     <rect x="0" y="0" width="11" height="11" rx="2" fill="#3b82f6"/><text x="16" y="10">杠杆性价比 (35)</text>
     <rect x="122" y="0" width="11" height="11" rx="2" fill="#10b981"/><text x="138" y="10">透明度 (18)</text>
@@ -13,18 +13,18 @@
     <rect x="598" y="0" width="11" height="11" rx="2" fill="#06b6d4"/><text x="614" y="10">主体合规 (10)</text>
   </g>
 
-  <line x1="540" y1="100" x2="540" y2="1566" stroke="#334155" stroke-width="1" stroke-dasharray="3,3"/>
-  <text x="540" y="1582" fill="#64748b" font-size="11" text-anchor="middle">50</text>
-  <line x1="600" y1="100" x2="600" y2="1566" stroke="#334155" stroke-width="1" stroke-dasharray="3,3"/>
-  <text x="600" y="1582" fill="#64748b" font-size="11" text-anchor="middle">60</text>
-  <line x1="660" y1="100" x2="660" y2="1566" stroke="#334155" stroke-width="1" stroke-dasharray="3,3"/>
-  <text x="660" y="1582" fill="#64748b" font-size="11" text-anchor="middle">70</text>
-  <line x1="720" y1="100" x2="720" y2="1566" stroke="#334155" stroke-width="1" stroke-dasharray="3,3"/>
-  <text x="720" y="1582" fill="#64748b" font-size="11" text-anchor="middle">80</text>
-  <line x1="780" y1="100" x2="780" y2="1566" stroke="#334155" stroke-width="1" stroke-dasharray="3,3"/>
-  <text x="780" y="1582" fill="#64748b" font-size="11" text-anchor="middle">90</text>
-  <line x1="840" y1="100" x2="840" y2="1566" stroke="#334155" stroke-width="1" stroke-dasharray="3,3"/>
-  <text x="840" y="1582" fill="#64748b" font-size="11" text-anchor="middle">100</text>
+  <line x1="540" y1="100" x2="540" y2="1593" stroke="#334155" stroke-width="1" stroke-dasharray="3,3"/>
+  <text x="540" y="1609" fill="#64748b" font-size="11" text-anchor="middle">50</text>
+  <line x1="600" y1="100" x2="600" y2="1593" stroke="#334155" stroke-width="1" stroke-dasharray="3,3"/>
+  <text x="600" y="1609" fill="#64748b" font-size="11" text-anchor="middle">60</text>
+  <line x1="660" y1="100" x2="660" y2="1593" stroke="#334155" stroke-width="1" stroke-dasharray="3,3"/>
+  <text x="660" y="1609" fill="#64748b" font-size="11" text-anchor="middle">70</text>
+  <line x1="720" y1="100" x2="720" y2="1593" stroke="#334155" stroke-width="1" stroke-dasharray="3,3"/>
+  <text x="720" y="1609" fill="#64748b" font-size="11" text-anchor="middle">80</text>
+  <line x1="780" y1="100" x2="780" y2="1593" stroke="#334155" stroke-width="1" stroke-dasharray="3,3"/>
+  <text x="780" y="1609" fill="#64748b" font-size="11" text-anchor="middle">90</text>
+  <line x1="840" y1="100" x2="840" y2="1593" stroke="#334155" stroke-width="1" stroke-dasharray="3,3"/>
+  <text x="840" y="1609" fill="#64748b" font-size="11" text-anchor="middle">100</text>
   <text x="28" y="124" fill="#e2e8f0" font-size="12.5" font-weight="600">01. OpenCode Go</text>
   <rect x="240" y="112" width="204" height="15" fill="#3b82f6" rx="2"/>
   <rect x="444" y="112" width="90" height="15" fill="#10b981" rx="2"/>
@@ -297,221 +297,230 @@
   <rect x="588" y="895" width="60" height="15" fill="#06b6d4" rx="2"/>
   <text x="658" y="907" fill="#fbbf24" font-size="13" font-weight="700">68</text>
   <text x="688" y="907" fill="#94a3b8" font-size="11.5">$15.99/月 · 50M+无限低速旧开源</text>
-  <text x="28" y="934" fill="#e2e8f0" font-size="12.5" font-weight="600">31. GreenPT Coding</text>
-  <rect x="240" y="922" width="126" height="15" fill="#3b82f6" rx="2"/>
-  <rect x="366" y="922" width="78" height="15" fill="#10b981" rx="2"/>
-  <rect x="444" y="922" width="60" height="15" fill="#8b5cf6" rx="2"/>
-  <rect x="504" y="922" width="36" height="15" fill="#f59e0b" rx="2"/>
-  <rect x="540" y="922" width="54" height="15" fill="#ec4899" rx="2"/>
-  <rect x="594" y="922" width="54" height="15" fill="#06b6d4" rx="2"/>
+  <text x="28" y="934" fill="#e2e8f0" font-size="12.5" font-weight="600">31. HIPS</text>
+  <rect x="240" y="922" width="84" height="15" fill="#3b82f6" rx="2"/>
+  <rect x="324" y="922" width="96" height="15" fill="#10b981" rx="2"/>
+  <rect x="420" y="922" width="54" height="15" fill="#8b5cf6" rx="2"/>
+  <rect x="474" y="922" width="66" height="15" fill="#f59e0b" rx="2"/>
+  <rect x="540" y="922" width="60" height="15" fill="#ec4899" rx="2"/>
+  <rect x="600" y="922" width="48" height="15" fill="#06b6d4" rx="2"/>
   <text x="658" y="934" fill="#fbbf24" font-size="13" font-weight="700">68</text>
-  <text x="688" y="934" fill="#94a3b8" font-size="11.5">€60/月 · 2.3kWh/周·3.5×/EU主权</text>
-  <text x="28" y="961" fill="#e2e8f0" font-size="12.5" font-weight="600">32. Zed Pro</text>
-  <rect x="240" y="949" width="60" height="15" fill="#3b82f6" rx="2"/>
-  <rect x="300" y="949" width="102" height="15" fill="#10b981" rx="2"/>
-  <rect x="402" y="949" width="72" height="15" fill="#8b5cf6" rx="2"/>
-  <rect x="474" y="949" width="60" height="15" fill="#f59e0b" rx="2"/>
-  <rect x="534" y="949" width="60" height="15" fill="#ec4899" rx="2"/>
-  <rect x="594" y="949" width="48" height="15" fill="#06b6d4" rx="2"/>
-  <text x="652" y="961" fill="#f59e0b" font-size="13" font-weight="700">67</text>
-  <text x="682" y="961" fill="#94a3b8" font-size="11.5">$10/月 · $5(0.5×)/API+10%(v1.1)</text>
-  <text x="28" y="988" fill="#e2e8f0" font-size="12.5" font-weight="600">33. Mistral Vibe</text>
-  <rect x="240" y="976" width="102" height="15" fill="#3b82f6" rx="2"/>
-  <rect x="342" y="976" width="84" height="15" fill="#10b981" rx="2"/>
-  <rect x="426" y="976" width="66" height="15" fill="#8b5cf6" rx="2"/>
-  <rect x="492" y="976" width="42" height="15" fill="#f59e0b" rx="2"/>
-  <rect x="534" y="976" width="54" height="15" fill="#ec4899" rx="2"/>
-  <rect x="588" y="976" width="54" height="15" fill="#06b6d4" rx="2"/>
+  <text x="688" y="934" fill="#94a3b8" font-size="11.5">$20/$200 · 1.25×周刷/33模型/EU合规</text>
+  <text x="28" y="961" fill="#e2e8f0" font-size="12.5" font-weight="600">32. GreenPT Coding</text>
+  <rect x="240" y="949" width="126" height="15" fill="#3b82f6" rx="2"/>
+  <rect x="366" y="949" width="78" height="15" fill="#10b981" rx="2"/>
+  <rect x="444" y="949" width="60" height="15" fill="#8b5cf6" rx="2"/>
+  <rect x="504" y="949" width="36" height="15" fill="#f59e0b" rx="2"/>
+  <rect x="540" y="949" width="54" height="15" fill="#ec4899" rx="2"/>
+  <rect x="594" y="949" width="54" height="15" fill="#06b6d4" rx="2"/>
+  <text x="658" y="961" fill="#fbbf24" font-size="13" font-weight="700">68</text>
+  <text x="688" y="961" fill="#94a3b8" font-size="11.5">€60/月 · 2.3kWh/周·3.5×/EU主权</text>
+  <text x="28" y="988" fill="#e2e8f0" font-size="12.5" font-weight="600">33. Zed Pro</text>
+  <rect x="240" y="976" width="60" height="15" fill="#3b82f6" rx="2"/>
+  <rect x="300" y="976" width="102" height="15" fill="#10b981" rx="2"/>
+  <rect x="402" y="976" width="72" height="15" fill="#8b5cf6" rx="2"/>
+  <rect x="474" y="976" width="60" height="15" fill="#f59e0b" rx="2"/>
+  <rect x="534" y="976" width="60" height="15" fill="#ec4899" rx="2"/>
+  <rect x="594" y="976" width="48" height="15" fill="#06b6d4" rx="2"/>
   <text x="652" y="988" fill="#f59e0b" font-size="13" font-weight="700">67</text>
-  <text x="682" y="988" fill="#94a3b8" font-size="11.5">$14.99/Max$74.99 · 欧洲GDPR</text>
-  <text x="28" y="1015" fill="#e2e8f0" font-size="12.5" font-weight="600">34. Augment Code</text>
-  <rect x="240" y="1003" width="72" height="15" fill="#3b82f6" rx="2"/>
-  <rect x="312" y="1003" width="78" height="15" fill="#10b981" rx="2"/>
-  <rect x="390" y="1003" width="66" height="15" fill="#8b5cf6" rx="2"/>
-  <rect x="456" y="1003" width="54" height="15" fill="#f59e0b" rx="2"/>
-  <rect x="510" y="1003" width="66" height="15" fill="#ec4899" rx="2"/>
-  <rect x="576" y="1003" width="60" height="15" fill="#06b6d4" rx="2"/>
-  <text x="646" y="1015" fill="#fbbf24" font-size="13" font-weight="700">66</text>
-  <text x="676" y="1015" fill="#94a3b8" font-size="11.5">$20/月 · 50席/+40%服务费(v1.1)</text>
-  <text x="28" y="1042" fill="#e2e8f0" font-size="12.5" font-weight="600">35. Cindy</text>
-  <rect x="240" y="1030" width="90" height="15" fill="#3b82f6" rx="2"/>
-  <rect x="330" y="1030" width="90" height="15" fill="#10b981" rx="2"/>
-  <rect x="420" y="1030" width="66" height="15" fill="#8b5cf6" rx="2"/>
-  <rect x="486" y="1030" width="60" height="15" fill="#f59e0b" rx="2"/>
-  <rect x="546" y="1030" width="48" height="15" fill="#ec4899" rx="2"/>
-  <rect x="594" y="1030" width="42" height="15" fill="#06b6d4" rx="2"/>
+  <text x="682" y="988" fill="#94a3b8" font-size="11.5">$10/月 · $5(0.5×)/API+10%(v1.1)</text>
+  <text x="28" y="1015" fill="#e2e8f0" font-size="12.5" font-weight="600">34. Mistral Vibe</text>
+  <rect x="240" y="1003" width="102" height="15" fill="#3b82f6" rx="2"/>
+  <rect x="342" y="1003" width="84" height="15" fill="#10b981" rx="2"/>
+  <rect x="426" y="1003" width="66" height="15" fill="#8b5cf6" rx="2"/>
+  <rect x="492" y="1003" width="42" height="15" fill="#f59e0b" rx="2"/>
+  <rect x="534" y="1003" width="54" height="15" fill="#ec4899" rx="2"/>
+  <rect x="588" y="1003" width="54" height="15" fill="#06b6d4" rx="2"/>
+  <text x="652" y="1015" fill="#f59e0b" font-size="13" font-weight="700">67</text>
+  <text x="682" y="1015" fill="#94a3b8" font-size="11.5">$14.99/Max$74.99 · 欧洲GDPR</text>
+  <text x="28" y="1042" fill="#e2e8f0" font-size="12.5" font-weight="600">35. Augment Code</text>
+  <rect x="240" y="1030" width="72" height="15" fill="#3b82f6" rx="2"/>
+  <rect x="312" y="1030" width="78" height="15" fill="#10b981" rx="2"/>
+  <rect x="390" y="1030" width="66" height="15" fill="#8b5cf6" rx="2"/>
+  <rect x="456" y="1030" width="54" height="15" fill="#f59e0b" rx="2"/>
+  <rect x="510" y="1030" width="66" height="15" fill="#ec4899" rx="2"/>
+  <rect x="576" y="1030" width="60" height="15" fill="#06b6d4" rx="2"/>
   <text x="646" y="1042" fill="#fbbf24" font-size="13" font-weight="700">66</text>
-  <text x="676" y="1042" fill="#94a3b8" font-size="11.5">$20/¥80 · 1:1八折月卡·开源</text>
-  <text x="28" y="1069" fill="#e2e8f0" font-size="12.5" font-weight="600">36. Fireworks Nexus</text>
-  <rect x="240" y="1057" width="120" height="15" fill="#3b82f6" rx="2"/>
-  <rect x="360" y="1057" width="66" height="15" fill="#10b981" rx="2"/>
-  <rect x="426" y="1057" width="60" height="15" fill="#8b5cf6" rx="2"/>
-  <rect x="486" y="1057" width="36" height="15" fill="#f59e0b" rx="2"/>
-  <rect x="522" y="1057" width="54" height="15" fill="#ec4899" rx="2"/>
-  <rect x="576" y="1057" width="60" height="15" fill="#06b6d4" rx="2"/>
+  <text x="676" y="1042" fill="#94a3b8" font-size="11.5">$20/月 · 50席/+40%服务费(v1.1)</text>
+  <text x="28" y="1069" fill="#e2e8f0" font-size="12.5" font-weight="600">36. Cindy</text>
+  <rect x="240" y="1057" width="90" height="15" fill="#3b82f6" rx="2"/>
+  <rect x="330" y="1057" width="90" height="15" fill="#10b981" rx="2"/>
+  <rect x="420" y="1057" width="66" height="15" fill="#8b5cf6" rx="2"/>
+  <rect x="486" y="1057" width="60" height="15" fill="#f59e0b" rx="2"/>
+  <rect x="546" y="1057" width="48" height="15" fill="#ec4899" rx="2"/>
+  <rect x="594" y="1057" width="42" height="15" fill="#06b6d4" rx="2"/>
   <text x="646" y="1069" fill="#fbbf24" font-size="13" font-weight="700">66</text>
-  <text x="676" y="1069" fill="#94a3b8" font-size="11.5">$8/月·Team$10 · 全档ZDR/仅Auto</text>
-  <text x="28" y="1096" fill="#e2e8f0" font-size="12.5" font-weight="600">37. Plugsky</text>
-  <rect x="240" y="1084" width="132" height="15" fill="#3b82f6" rx="2"/>
-  <rect x="372" y="1084" width="54" height="15" fill="#10b981" rx="2"/>
+  <text x="676" y="1069" fill="#94a3b8" font-size="11.5">$20/¥80 · 1:1八折月卡·开源</text>
+  <text x="28" y="1096" fill="#e2e8f0" font-size="12.5" font-weight="600">37. Fireworks Nexus</text>
+  <rect x="240" y="1084" width="120" height="15" fill="#3b82f6" rx="2"/>
+  <rect x="360" y="1084" width="66" height="15" fill="#10b981" rx="2"/>
   <rect x="426" y="1084" width="60" height="15" fill="#8b5cf6" rx="2"/>
   <rect x="486" y="1084" width="36" height="15" fill="#f59e0b" rx="2"/>
   <rect x="522" y="1084" width="54" height="15" fill="#ec4899" rx="2"/>
-  <rect x="576" y="1084" width="54" height="15" fill="#06b6d4" rx="2"/>
-  <text x="640" y="1096" fill="#f59e0b" font-size="13" font-weight="700">65</text>
-  <text x="670" y="1096" fill="#94a3b8" font-size="11.5">$60/月 · 并发矛盾/仅Nemotron(v1.1)</text>
-  <text x="28" y="1123" fill="#e2e8f0" font-size="12.5" font-weight="600">38. T3 Chat</text>
-  <rect x="240" y="1111" width="126" height="15" fill="#3b82f6" rx="2"/>
-  <rect x="366" y="1111" width="78" height="15" fill="#10b981" rx="2"/>
-  <rect x="444" y="1111" width="60" height="15" fill="#8b5cf6" rx="2"/>
-  <rect x="504" y="1111" width="60" height="15" fill="#f59e0b" rx="2"/>
-  <rect x="564" y="1111" width="30" height="15" fill="#ec4899" rx="2"/>
-  <rect x="594" y="1111" width="36" height="15" fill="#06b6d4" rx="2"/>
+  <rect x="576" y="1084" width="60" height="15" fill="#06b6d4" rx="2"/>
+  <text x="646" y="1096" fill="#fbbf24" font-size="13" font-weight="700">66</text>
+  <text x="676" y="1096" fill="#94a3b8" font-size="11.5">$8/月·Team$10 · 全档ZDR/仅Auto</text>
+  <text x="28" y="1123" fill="#e2e8f0" font-size="12.5" font-weight="600">38. Plugsky</text>
+  <rect x="240" y="1111" width="132" height="15" fill="#3b82f6" rx="2"/>
+  <rect x="372" y="1111" width="54" height="15" fill="#10b981" rx="2"/>
+  <rect x="426" y="1111" width="60" height="15" fill="#8b5cf6" rx="2"/>
+  <rect x="486" y="1111" width="36" height="15" fill="#f59e0b" rx="2"/>
+  <rect x="522" y="1111" width="54" height="15" fill="#ec4899" rx="2"/>
+  <rect x="576" y="1111" width="54" height="15" fill="#06b6d4" rx="2"/>
   <text x="640" y="1123" fill="#f59e0b" font-size="13" font-weight="700">65</text>
-  <text x="670" y="1123" fill="#94a3b8" font-size="11.5">$8/月 · 纯Web</text>
-  <text x="28" y="1150" fill="#e2e8f0" font-size="12.5" font-weight="600">39. UplinkSwitch</text>
-  <rect x="240" y="1138" width="108" height="15" fill="#3b82f6" rx="2"/>
-  <rect x="348" y="1138" width="54" height="15" fill="#10b981" rx="2"/>
-  <rect x="402" y="1138" width="54" height="15" fill="#8b5cf6" rx="2"/>
-  <rect x="456" y="1138" width="66" height="15" fill="#f59e0b" rx="2"/>
-  <rect x="522" y="1138" width="54" height="15" fill="#ec4899" rx="2"/>
-  <rect x="576" y="1138" width="48" height="15" fill="#06b6d4" rx="2"/>
-  <text x="634" y="1150" fill="#f59e0b" font-size="13" font-weight="700">64</text>
-  <text x="664" y="1150" fill="#94a3b8" font-size="11.5">$10→$20 · 2×/页面矛盾(v1.1)</text>
-  <text x="28" y="1177" fill="#e2e8f0" font-size="12.5" font-weight="600">40. Factory Droid</text>
-  <rect x="240" y="1165" width="90" height="15" fill="#3b82f6" rx="2"/>
-  <rect x="330" y="1165" width="66" height="15" fill="#10b981" rx="2"/>
-  <rect x="396" y="1165" width="60" height="15" fill="#8b5cf6" rx="2"/>
-  <rect x="456" y="1165" width="54" height="15" fill="#f59e0b" rx="2"/>
-  <rect x="510" y="1165" width="54" height="15" fill="#ec4899" rx="2"/>
-  <rect x="564" y="1165" width="48" height="15" fill="#06b6d4" rx="2"/>
-  <text x="622" y="1177" fill="#f59e0b" font-size="13" font-weight="700">62</text>
-  <text x="652" y="1177" fill="#94a3b8" font-size="11.5">$20/月 · 全链路</text>
-  <text x="28" y="1204" fill="#e2e8f0" font-size="12.5" font-weight="600">41. DeepRelay.ai</text>
-  <rect x="240" y="1192" width="126" height="15" fill="#3b82f6" rx="2"/>
-  <rect x="366" y="1192" width="60" height="15" fill="#10b981" rx="2"/>
-  <rect x="426" y="1192" width="48" height="15" fill="#8b5cf6" rx="2"/>
-  <rect x="474" y="1192" width="48" height="15" fill="#f59e0b" rx="2"/>
-  <rect x="522" y="1192" width="54" height="15" fill="#ec4899" rx="2"/>
-  <rect x="576" y="1192" width="36" height="15" fill="#06b6d4" rx="2"/>
+  <text x="670" y="1123" fill="#94a3b8" font-size="11.5">$60/月 · 并发矛盾/仅Nemotron(v1.1)</text>
+  <text x="28" y="1150" fill="#e2e8f0" font-size="12.5" font-weight="600">39. T3 Chat</text>
+  <rect x="240" y="1138" width="126" height="15" fill="#3b82f6" rx="2"/>
+  <rect x="366" y="1138" width="78" height="15" fill="#10b981" rx="2"/>
+  <rect x="444" y="1138" width="60" height="15" fill="#8b5cf6" rx="2"/>
+  <rect x="504" y="1138" width="60" height="15" fill="#f59e0b" rx="2"/>
+  <rect x="564" y="1138" width="30" height="15" fill="#ec4899" rx="2"/>
+  <rect x="594" y="1138" width="36" height="15" fill="#06b6d4" rx="2"/>
+  <text x="640" y="1150" fill="#f59e0b" font-size="13" font-weight="700">65</text>
+  <text x="670" y="1150" fill="#94a3b8" font-size="11.5">$8/月 · 纯Web</text>
+  <text x="28" y="1177" fill="#e2e8f0" font-size="12.5" font-weight="600">40. UplinkSwitch</text>
+  <rect x="240" y="1165" width="108" height="15" fill="#3b82f6" rx="2"/>
+  <rect x="348" y="1165" width="54" height="15" fill="#10b981" rx="2"/>
+  <rect x="402" y="1165" width="54" height="15" fill="#8b5cf6" rx="2"/>
+  <rect x="456" y="1165" width="66" height="15" fill="#f59e0b" rx="2"/>
+  <rect x="522" y="1165" width="54" height="15" fill="#ec4899" rx="2"/>
+  <rect x="576" y="1165" width="48" height="15" fill="#06b6d4" rx="2"/>
+  <text x="634" y="1177" fill="#f59e0b" font-size="13" font-weight="700">64</text>
+  <text x="664" y="1177" fill="#94a3b8" font-size="11.5">$10→$20 · 2×/页面矛盾(v1.1)</text>
+  <text x="28" y="1204" fill="#e2e8f0" font-size="12.5" font-weight="600">41. Factory Droid</text>
+  <rect x="240" y="1192" width="90" height="15" fill="#3b82f6" rx="2"/>
+  <rect x="330" y="1192" width="66" height="15" fill="#10b981" rx="2"/>
+  <rect x="396" y="1192" width="60" height="15" fill="#8b5cf6" rx="2"/>
+  <rect x="456" y="1192" width="54" height="15" fill="#f59e0b" rx="2"/>
+  <rect x="510" y="1192" width="54" height="15" fill="#ec4899" rx="2"/>
+  <rect x="564" y="1192" width="48" height="15" fill="#06b6d4" rx="2"/>
   <text x="622" y="1204" fill="#f59e0b" font-size="13" font-weight="700">62</text>
-  <text x="652" y="1204" fill="#94a3b8" font-size="11.5">$0.99/$4.99 · 缓存全扣·12-30×(v1.1重评)</text>
-  <text x="28" y="1231" fill="#e2e8f0" font-size="12.5" font-weight="600">42. Oathbreaker AI</text>
-  <rect x="240" y="1219" width="102" height="15" fill="#3b82f6" rx="2"/>
-  <rect x="342" y="1219" width="90" height="15" fill="#10b981" rx="2"/>
-  <rect x="432" y="1219" width="54" height="15" fill="#8b5cf6" rx="2"/>
-  <rect x="486" y="1219" width="42" height="15" fill="#f59e0b" rx="2"/>
-  <rect x="528" y="1219" width="54" height="15" fill="#ec4899" rx="2"/>
-  <rect x="582" y="1219" width="30" height="15" fill="#06b6d4" rx="2"/>
+  <text x="652" y="1204" fill="#94a3b8" font-size="11.5">$20/月 · 全链路</text>
+  <text x="28" y="1231" fill="#e2e8f0" font-size="12.5" font-weight="600">42. DeepRelay.ai</text>
+  <rect x="240" y="1219" width="126" height="15" fill="#3b82f6" rx="2"/>
+  <rect x="366" y="1219" width="60" height="15" fill="#10b981" rx="2"/>
+  <rect x="426" y="1219" width="48" height="15" fill="#8b5cf6" rx="2"/>
+  <rect x="474" y="1219" width="48" height="15" fill="#f59e0b" rx="2"/>
+  <rect x="522" y="1219" width="54" height="15" fill="#ec4899" rx="2"/>
+  <rect x="576" y="1219" width="36" height="15" fill="#06b6d4" rx="2"/>
   <text x="622" y="1231" fill="#f59e0b" font-size="13" font-weight="700">62</text>
-  <text x="652" y="1231" fill="#94a3b8" font-size="11.5">$20/$100/$200 · 去审查7.5折/日送$1 DS1214</text>
-  <text x="28" y="1258" fill="#e2e8f0" font-size="12.5" font-weight="600">43. Flowith</text>
-  <rect x="240" y="1246" width="108" height="15" fill="#3b82f6" rx="2"/>
-  <rect x="348" y="1246" width="48" height="15" fill="#10b981" rx="2"/>
-  <rect x="396" y="1246" width="54" height="15" fill="#8b5cf6" rx="2"/>
-  <rect x="450" y="1246" width="60" height="15" fill="#f59e0b" rx="2"/>
-  <rect x="510" y="1246" width="54" height="15" fill="#ec4899" rx="2"/>
-  <rect x="564" y="1246" width="42" height="15" fill="#06b6d4" rx="2"/>
-  <text x="616" y="1258" fill="#f59e0b" font-size="13" font-weight="700">61</text>
-  <text x="646" y="1258" fill="#94a3b8" font-size="11.5">$19 · 口径冲突</text>
-  <text x="28" y="1285" fill="#e2e8f0" font-size="12.5" font-weight="600">44. Puter.js</text>
-  <rect x="240" y="1273" width="102" height="15" fill="#3b82f6" rx="2"/>
-  <rect x="342" y="1273" width="66" height="15" fill="#10b981" rx="2"/>
-  <rect x="408" y="1273" width="54" height="15" fill="#8b5cf6" rx="2"/>
-  <rect x="462" y="1273" width="66" height="15" fill="#f59e0b" rx="2"/>
-  <rect x="528" y="1273" width="36" height="15" fill="#ec4899" rx="2"/>
-  <rect x="564" y="1273" width="36" height="15" fill="#06b6d4" rx="2"/>
-  <text x="610" y="1285" fill="#f59e0b" font-size="13" font-weight="700">60</text>
-  <text x="640" y="1285" fill="#94a3b8" font-size="11.5">$0 · User-Pays</text>
-  <text x="28" y="1312" fill="#e2e8f0" font-size="12.5" font-weight="600">45. Bolt.new</text>
-  <rect x="240" y="1300" width="96" height="15" fill="#3b82f6" rx="2"/>
-  <rect x="336" y="1300" width="84" height="15" fill="#10b981" rx="2"/>
-  <rect x="420" y="1300" width="60" height="15" fill="#8b5cf6" rx="2"/>
-  <rect x="480" y="1300" width="42" height="15" fill="#f59e0b" rx="2"/>
-  <rect x="522" y="1300" width="36" height="15" fill="#ec4899" rx="2"/>
-  <rect x="558" y="1300" width="42" height="15" fill="#06b6d4" rx="2"/>
+  <text x="652" y="1231" fill="#94a3b8" font-size="11.5">$0.99/$4.99 · 缓存全扣·12-30×(v1.1重评)</text>
+  <text x="28" y="1258" fill="#e2e8f0" font-size="12.5" font-weight="600">43. Oathbreaker AI</text>
+  <rect x="240" y="1246" width="102" height="15" fill="#3b82f6" rx="2"/>
+  <rect x="342" y="1246" width="90" height="15" fill="#10b981" rx="2"/>
+  <rect x="432" y="1246" width="54" height="15" fill="#8b5cf6" rx="2"/>
+  <rect x="486" y="1246" width="42" height="15" fill="#f59e0b" rx="2"/>
+  <rect x="528" y="1246" width="54" height="15" fill="#ec4899" rx="2"/>
+  <rect x="582" y="1246" width="30" height="15" fill="#06b6d4" rx="2"/>
+  <text x="622" y="1258" fill="#f59e0b" font-size="13" font-weight="700">62</text>
+  <text x="652" y="1258" fill="#94a3b8" font-size="11.5">$20/$100/$200 · 去审查7.5折/日送$1 DS1214</text>
+  <text x="28" y="1285" fill="#e2e8f0" font-size="12.5" font-weight="600">44. Flowith</text>
+  <rect x="240" y="1273" width="108" height="15" fill="#3b82f6" rx="2"/>
+  <rect x="348" y="1273" width="48" height="15" fill="#10b981" rx="2"/>
+  <rect x="396" y="1273" width="54" height="15" fill="#8b5cf6" rx="2"/>
+  <rect x="450" y="1273" width="60" height="15" fill="#f59e0b" rx="2"/>
+  <rect x="510" y="1273" width="54" height="15" fill="#ec4899" rx="2"/>
+  <rect x="564" y="1273" width="42" height="15" fill="#06b6d4" rx="2"/>
+  <text x="616" y="1285" fill="#f59e0b" font-size="13" font-weight="700">61</text>
+  <text x="646" y="1285" fill="#94a3b8" font-size="11.5">$19 · 口径冲突</text>
+  <text x="28" y="1312" fill="#e2e8f0" font-size="12.5" font-weight="600">45. Puter.js</text>
+  <rect x="240" y="1300" width="102" height="15" fill="#3b82f6" rx="2"/>
+  <rect x="342" y="1300" width="66" height="15" fill="#10b981" rx="2"/>
+  <rect x="408" y="1300" width="54" height="15" fill="#8b5cf6" rx="2"/>
+  <rect x="462" y="1300" width="66" height="15" fill="#f59e0b" rx="2"/>
+  <rect x="528" y="1300" width="36" height="15" fill="#ec4899" rx="2"/>
+  <rect x="564" y="1300" width="36" height="15" fill="#06b6d4" rx="2"/>
   <text x="610" y="1312" fill="#f59e0b" font-size="13" font-weight="700">60</text>
-  <text x="640" y="1312" fill="#94a3b8" font-size="11.5">$0/$25 · 浏览器全栈</text>
-  <text x="28" y="1339" fill="#e2e8f0" font-size="12.5" font-weight="600">46. v0 by Vercel</text>
+  <text x="640" y="1312" fill="#94a3b8" font-size="11.5">$0 · User-Pays</text>
+  <text x="28" y="1339" fill="#e2e8f0" font-size="12.5" font-weight="600">46. Bolt.new</text>
   <rect x="240" y="1327" width="96" height="15" fill="#3b82f6" rx="2"/>
-  <rect x="336" y="1327" width="78" height="15" fill="#10b981" rx="2"/>
-  <rect x="414" y="1327" width="66" height="15" fill="#8b5cf6" rx="2"/>
-  <rect x="480" y="1327" width="36" height="15" fill="#f59e0b" rx="2"/>
-  <rect x="516" y="1327" width="36" height="15" fill="#ec4899" rx="2"/>
-  <rect x="552" y="1327" width="48" height="15" fill="#06b6d4" rx="2"/>
+  <rect x="336" y="1327" width="84" height="15" fill="#10b981" rx="2"/>
+  <rect x="420" y="1327" width="60" height="15" fill="#8b5cf6" rx="2"/>
+  <rect x="480" y="1327" width="42" height="15" fill="#f59e0b" rx="2"/>
+  <rect x="522" y="1327" width="36" height="15" fill="#ec4899" rx="2"/>
+  <rect x="558" y="1327" width="42" height="15" fill="#06b6d4" rx="2"/>
   <text x="610" y="1339" fill="#f59e0b" font-size="13" font-weight="700">60</text>
-  <text x="640" y="1339" fill="#94a3b8" font-size="11.5">$0/$30 · 每日+$2</text>
-  <text x="28" y="1366" fill="#e2e8f0" font-size="12.5" font-weight="600">47. EastRouter</text>
-  <rect x="240" y="1354" width="150" height="15" fill="#3b82f6" rx="2"/>
-  <rect x="390" y="1354" width="42" height="15" fill="#10b981" rx="2"/>
-  <rect x="432" y="1354" width="42" height="15" fill="#8b5cf6" rx="2"/>
-  <rect x="474" y="1354" width="42" height="15" fill="#f59e0b" rx="2"/>
-  <rect x="516" y="1354" width="54" height="15" fill="#ec4899" rx="2"/>
-  <rect x="570" y="1354" width="18" height="15" fill="#06b6d4" rx="2"/>
-  <text x="598" y="1366" fill="#ef4444" font-size="13" font-weight="700">58</text>
-  <text x="628" y="1366" fill="#94a3b8" font-size="11.5">$20/$99/$200 · /privacy 404/强插广告/$4999买断</text>
-  <text x="28" y="1393" fill="#e2e8f0" font-size="12.5" font-weight="600">48. TokenRouter.io</text>
-  <rect x="240" y="1381" width="24" height="15" fill="#3b82f6" rx="2"/>
-  <rect x="264" y="1381" width="96" height="15" fill="#10b981" rx="2"/>
-  <rect x="360" y="1381" width="60" height="15" fill="#8b5cf6" rx="2"/>
-  <rect x="420" y="1381" width="60" height="15" fill="#f59e0b" rx="2"/>
-  <rect x="480" y="1381" width="54" height="15" fill="#ec4899" rx="2"/>
-  <rect x="534" y="1381" width="54" height="15" fill="#06b6d4" rx="2"/>
+  <text x="640" y="1339" fill="#94a3b8" font-size="11.5">$0/$25 · 浏览器全栈</text>
+  <text x="28" y="1366" fill="#e2e8f0" font-size="12.5" font-weight="600">47. v0 by Vercel</text>
+  <rect x="240" y="1354" width="96" height="15" fill="#3b82f6" rx="2"/>
+  <rect x="336" y="1354" width="78" height="15" fill="#10b981" rx="2"/>
+  <rect x="414" y="1354" width="66" height="15" fill="#8b5cf6" rx="2"/>
+  <rect x="480" y="1354" width="36" height="15" fill="#f59e0b" rx="2"/>
+  <rect x="516" y="1354" width="36" height="15" fill="#ec4899" rx="2"/>
+  <rect x="552" y="1354" width="48" height="15" fill="#06b6d4" rx="2"/>
+  <text x="610" y="1366" fill="#f59e0b" font-size="13" font-weight="700">60</text>
+  <text x="640" y="1366" fill="#94a3b8" font-size="11.5">$0/$30 · 每日+$2</text>
+  <text x="28" y="1393" fill="#e2e8f0" font-size="12.5" font-weight="600">48. EastRouter</text>
+  <rect x="240" y="1381" width="150" height="15" fill="#3b82f6" rx="2"/>
+  <rect x="390" y="1381" width="42" height="15" fill="#10b981" rx="2"/>
+  <rect x="432" y="1381" width="42" height="15" fill="#8b5cf6" rx="2"/>
+  <rect x="474" y="1381" width="42" height="15" fill="#f59e0b" rx="2"/>
+  <rect x="516" y="1381" width="54" height="15" fill="#ec4899" rx="2"/>
+  <rect x="570" y="1381" width="18" height="15" fill="#06b6d4" rx="2"/>
   <text x="598" y="1393" fill="#ef4444" font-size="13" font-weight="700">58</text>
-  <text x="628" y="1393" fill="#94a3b8" font-size="11.5">$29/月 · 0 Token纯BYOK(v1.1)</text>
-  <text x="28" y="1420" fill="#e2e8f0" font-size="12.5" font-weight="600">49. TRAE Intl</text>
-  <rect x="240" y="1408" width="84" height="15" fill="#3b82f6" rx="2"/>
-  <rect x="324" y="1408" width="78" height="15" fill="#10b981" rx="2"/>
-  <rect x="402" y="1408" width="60" height="15" fill="#8b5cf6" rx="2"/>
-  <rect x="462" y="1408" width="54" height="15" fill="#f59e0b" rx="2"/>
-  <rect x="516" y="1408" width="48" height="15" fill="#ec4899" rx="2"/>
-  <rect x="564" y="1408" width="24" height="15" fill="#06b6d4" rx="2"/>
+  <text x="628" y="1393" fill="#94a3b8" font-size="11.5">$20/$99/$200 · /privacy 404/强插广告/$4999买断</text>
+  <text x="28" y="1420" fill="#e2e8f0" font-size="12.5" font-weight="600">49. TokenRouter.io</text>
+  <rect x="240" y="1408" width="24" height="15" fill="#3b82f6" rx="2"/>
+  <rect x="264" y="1408" width="96" height="15" fill="#10b981" rx="2"/>
+  <rect x="360" y="1408" width="60" height="15" fill="#8b5cf6" rx="2"/>
+  <rect x="420" y="1408" width="60" height="15" fill="#f59e0b" rx="2"/>
+  <rect x="480" y="1408" width="54" height="15" fill="#ec4899" rx="2"/>
+  <rect x="534" y="1408" width="54" height="15" fill="#06b6d4" rx="2"/>
   <text x="598" y="1420" fill="#ef4444" font-size="13" font-weight="700">58</text>
-  <text x="628" y="1420" fill="#94a3b8" font-size="11.5">$20 · 1×+训练</text>
-  <text x="28" y="1447" fill="#e2e8f0" font-size="12.5" font-weight="600">50. FreeMilk</text>
-  <rect x="240" y="1435" width="132" height="15" fill="#3b82f6" rx="2"/>
-  <rect x="372" y="1435" width="54" height="15" fill="#10b981" rx="2"/>
-  <rect x="426" y="1435" width="48" height="15" fill="#8b5cf6" rx="2"/>
-  <rect x="474" y="1435" width="54" height="15" fill="#f59e0b" rx="2"/>
-  <rect x="528" y="1435" width="30" height="15" fill="#ec4899" rx="2"/>
-  <rect x="558" y="1435" width="12" height="15" fill="#06b6d4" rx="2"/>
-  <text x="580" y="1447" fill="#ef4444" font-size="13" font-weight="700">55</text>
-  <text x="610" y="1447" fill="#94a3b8" font-size="11.5">$0 · 商业授权训练</text>
-  <text x="28" y="1474" fill="#e2e8f0" font-size="12.5" font-weight="600">51. FreeBuff</text>
+  <text x="628" y="1420" fill="#94a3b8" font-size="11.5">$29/月 · 0 Token纯BYOK(v1.1)</text>
+  <text x="28" y="1447" fill="#e2e8f0" font-size="12.5" font-weight="600">50. TRAE Intl</text>
+  <rect x="240" y="1435" width="84" height="15" fill="#3b82f6" rx="2"/>
+  <rect x="324" y="1435" width="78" height="15" fill="#10b981" rx="2"/>
+  <rect x="402" y="1435" width="60" height="15" fill="#8b5cf6" rx="2"/>
+  <rect x="462" y="1435" width="54" height="15" fill="#f59e0b" rx="2"/>
+  <rect x="516" y="1435" width="48" height="15" fill="#ec4899" rx="2"/>
+  <rect x="564" y="1435" width="24" height="15" fill="#06b6d4" rx="2"/>
+  <text x="598" y="1447" fill="#ef4444" font-size="13" font-weight="700">58</text>
+  <text x="628" y="1447" fill="#94a3b8" font-size="11.5">$20 · 1×+训练</text>
+  <text x="28" y="1474" fill="#e2e8f0" font-size="12.5" font-weight="600">51. FreeMilk</text>
   <rect x="240" y="1462" width="132" height="15" fill="#3b82f6" rx="2"/>
   <rect x="372" y="1462" width="54" height="15" fill="#10b981" rx="2"/>
   <rect x="426" y="1462" width="48" height="15" fill="#8b5cf6" rx="2"/>
-  <rect x="474" y="1462" width="48" height="15" fill="#f59e0b" rx="2"/>
-  <rect x="522" y="1462" width="30" height="15" fill="#ec4899" rx="2"/>
-  <rect x="552" y="1462" width="12" height="15" fill="#06b6d4" rx="2"/>
-  <text x="574" y="1474" fill="#ef4444" font-size="13" font-weight="700">54</text>
-  <text x="604" y="1474" fill="#94a3b8" font-size="11.5">$0/$8 · 广告/人工</text>
-  <text x="28" y="1501" fill="#e2e8f0" font-size="12.5" font-weight="600">52. DeepAI</text>
-  <rect x="240" y="1489" width="102" height="15" fill="#3b82f6" rx="2"/>
-  <rect x="342" y="1489" width="60" height="15" fill="#10b981" rx="2"/>
-  <rect x="402" y="1489" width="54" height="15" fill="#8b5cf6" rx="2"/>
-  <rect x="456" y="1489" width="48" height="15" fill="#f59e0b" rx="2"/>
-  <rect x="504" y="1489" width="24" height="15" fill="#ec4899" rx="2"/>
-  <rect x="528" y="1489" width="12" height="15" fill="#06b6d4" rx="2"/>
-  <text x="550" y="1501" fill="#ef4444" font-size="13" font-weight="700">50</text>
-  <text x="580" y="1501" fill="#94a3b8" font-size="11.5">$9.99 · 售卖数据</text>
-  <text x="28" y="1528" fill="#e2e8f0" font-size="12.5" font-weight="600">53. OpenKodo</text>
-  <rect x="240" y="1516" width="126" height="15" fill="#3b82f6" rx="2"/>
-  <rect x="366" y="1516" width="48" height="15" fill="#10b981" rx="2"/>
-  <rect x="414" y="1516" width="12" height="15" fill="#8b5cf6" rx="2"/>
-  <rect x="426" y="1516" width="48" height="15" fill="#f59e0b" rx="2"/>
-  <rect x="474" y="1516" width="36" height="15" fill="#ec4899" rx="2"/>
-  <rect x="510" y="1516" width="18" height="15" fill="#06b6d4" rx="2"/>
-  <text x="538" y="1528" fill="#ef4444" font-size="13" font-weight="700">48</text>
-  <text x="568" y="1528" fill="#94a3b8" font-size="11.5">$4.99-$19.9 · 滑块透明/01-01标准5.3s/无实体</text>
-  <text x="28" y="1555" fill="#e2e8f0" font-size="12.5" font-weight="600">54. Charm Hyper</text>
-  <rect x="240" y="1543" width="42" height="15" fill="#3b82f6" rx="2"/>
-  <rect x="282" y="1543" width="42" height="15" fill="#10b981" rx="2"/>
-  <rect x="324" y="1543" width="24" height="15" fill="#8b5cf6" rx="2"/>
-  <rect x="348" y="1543" width="42" height="15" fill="#f59e0b" rx="2"/>
-  <rect x="390" y="1543" width="30" height="15" fill="#ec4899" rx="2"/>
-  <rect x="420" y="1543" width="18" height="15" fill="#06b6d4" rx="2"/>
-  <text x="448" y="1555" fill="#ef4444" font-size="13" font-weight="700">33</text>
-  <text x="478" y="1555" fill="#94a3b8" font-size="11.5">$10/周 · 缩水7×</text>
-  <text x="28" y="1618" fill="#64748b" font-size="11">注：ClinePass（已停售）仅留历史分；Chutes.ai 移出计分条；OpenKodo 48（12/24重评）；2026-12-24 按 v1.1 细则复评 7 家（维持 OpenCode Go 89·S 级）。</text>
+  <rect x="474" y="1462" width="54" height="15" fill="#f59e0b" rx="2"/>
+  <rect x="528" y="1462" width="30" height="15" fill="#ec4899" rx="2"/>
+  <rect x="558" y="1462" width="12" height="15" fill="#06b6d4" rx="2"/>
+  <text x="580" y="1474" fill="#ef4444" font-size="13" font-weight="700">55</text>
+  <text x="610" y="1474" fill="#94a3b8" font-size="11.5">$0 · 商业授权训练</text>
+  <text x="28" y="1501" fill="#e2e8f0" font-size="12.5" font-weight="600">52. FreeBuff</text>
+  <rect x="240" y="1489" width="132" height="15" fill="#3b82f6" rx="2"/>
+  <rect x="372" y="1489" width="54" height="15" fill="#10b981" rx="2"/>
+  <rect x="426" y="1489" width="48" height="15" fill="#8b5cf6" rx="2"/>
+  <rect x="474" y="1489" width="48" height="15" fill="#f59e0b" rx="2"/>
+  <rect x="522" y="1489" width="30" height="15" fill="#ec4899" rx="2"/>
+  <rect x="552" y="1489" width="12" height="15" fill="#06b6d4" rx="2"/>
+  <text x="574" y="1501" fill="#ef4444" font-size="13" font-weight="700">54</text>
+  <text x="604" y="1501" fill="#94a3b8" font-size="11.5">$0/$8 · 广告/人工</text>
+  <text x="28" y="1528" fill="#e2e8f0" font-size="12.5" font-weight="600">53. DeepAI</text>
+  <rect x="240" y="1516" width="102" height="15" fill="#3b82f6" rx="2"/>
+  <rect x="342" y="1516" width="60" height="15" fill="#10b981" rx="2"/>
+  <rect x="402" y="1516" width="54" height="15" fill="#8b5cf6" rx="2"/>
+  <rect x="456" y="1516" width="48" height="15" fill="#f59e0b" rx="2"/>
+  <rect x="504" y="1516" width="24" height="15" fill="#ec4899" rx="2"/>
+  <rect x="528" y="1516" width="12" height="15" fill="#06b6d4" rx="2"/>
+  <text x="550" y="1528" fill="#ef4444" font-size="13" font-weight="700">50</text>
+  <text x="580" y="1528" fill="#94a3b8" font-size="11.5">$9.99 · 售卖数据</text>
+  <text x="28" y="1555" fill="#e2e8f0" font-size="12.5" font-weight="600">54. OpenKodo</text>
+  <rect x="240" y="1543" width="126" height="15" fill="#3b82f6" rx="2"/>
+  <rect x="366" y="1543" width="48" height="15" fill="#10b981" rx="2"/>
+  <rect x="414" y="1543" width="12" height="15" fill="#8b5cf6" rx="2"/>
+  <rect x="426" y="1543" width="48" height="15" fill="#f59e0b" rx="2"/>
+  <rect x="474" y="1543" width="36" height="15" fill="#ec4899" rx="2"/>
+  <rect x="510" y="1543" width="18" height="15" fill="#06b6d4" rx="2"/>
+  <text x="538" y="1555" fill="#ef4444" font-size="13" font-weight="700">48</text>
+  <text x="568" y="1555" fill="#94a3b8" font-size="11.5">$4.99-$19.9 · 滑块透明/01-02标准5.5s+22:09降级</text>
+  <text x="28" y="1582" fill="#e2e8f0" font-size="12.5" font-weight="600">55. Charm Hyper</text>
+  <rect x="240" y="1570" width="42" height="15" fill="#3b82f6" rx="2"/>
+  <rect x="282" y="1570" width="42" height="15" fill="#10b981" rx="2"/>
+  <rect x="324" y="1570" width="24" height="15" fill="#8b5cf6" rx="2"/>
+  <rect x="348" y="1570" width="42" height="15" fill="#f59e0b" rx="2"/>
+  <rect x="390" y="1570" width="30" height="15" fill="#ec4899" rx="2"/>
+  <rect x="420" y="1570" width="18" height="15" fill="#06b6d4" rx="2"/>
+  <text x="448" y="1582" fill="#ef4444" font-size="13" font-weight="700">33</text>
+  <text x="478" y="1582" fill="#94a3b8" font-size="11.5">$10/周 · 缩水7×</text>
+  <text x="28" y="1645" fill="#64748b" font-size="11">注：ClinePass（已停售）仅留历史分；Chutes.ai 移出计分条；OpenKodo 48（12/24重评）；2026-12-24 按 v1.1 细则复评 7 家（维持 OpenCode Go 89·S 级）。</text>
 </svg>
