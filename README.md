@@ -6,9 +6,12 @@
 
 [![Last Reviewed](https://img.shields.io/badge/数据复核-2027--01--02-2563eb?style=for-the-badge)](./changelog.md#2027-01-02-复核)
 [![Dual Track](https://img.shields.io/badge/双轨独立评分-海外54%2B3%20%7C%20国内23家-10b981?style=for-the-badge)](#-双轨评判体系说明为什么国内外不混评)
+[![Five Dollar Picks](https://img.shields.io/badge/%F0%9F%92%B5%20%245%20%E8%B6%85%E5%80%BC%E4%B8%93%E5%8C%BA-7%E6%AC%BE%E7%9C%9F%E4%BD%8E%E4%BB%B7%E8%BE%A3%E8%AF%84-f59e0b?style=for-the-badge)](./docs/deals-and-risks.md#five-dollar-picks)
 [![Avoid Pitfalls](https://img.shields.io/badge/避坑专栏-缩水与暗倍率预警-dc2626?style=for-the-badge)](./docs/coding-plans.md#三-避坑--缩水--低性价比警示专区)
 
-[🌍 海外 Coding Plan 榜](#overseas-plans) · [🇨🇳 国内 Coding / Token Plan 榜](#domestic-plans) · [⚖️ 双轨标准](#-双轨评判体系说明为什么国内外不混评) · [📊 6 家模型矩阵](./docs/models-matrix.md) · [⚡ TTFT 延迟预览](./docs/ttft-latency.md) · [🛡️ 活动与避坑](./docs/deals-and-risks.md) · [📝 变更记录](./changelog.md)
+[💵 **$5 超值专区**](./docs/deals-and-risks.md#five-dollar-picks) · [🌍 海外 Coding Plan 榜](#overseas-plans) · [🇨🇳 国内 Coding / Token Plan 榜](#domestic-plans) · [⚖️ 双轨标准](#-双轨评判体系说明为什么国内外不混评) · [📊 6 家模型矩阵](./docs/models-matrix.md) · [⚡ TTFT 延迟预览](./docs/ttft-latency.md) · [🛡️ 活动与避坑](./docs/deals-and-risks.md) · [📝 变更记录](./changelog.md)
+
+[![超性价比 $5 订阅专区入口](./assets/five-dollar-banner.svg)](./docs/deals-and-risks.md#five-dollar-picks)
 
 </div>
 
