@@ -2,13 +2,13 @@
   "meta": {
     "version": "v1.1",
     "last_reviewed": "2027-01-02",
-    "overseas_active": 53,
+    "overseas_active": 54,
     "overseas_archived": 3,
     "domestic_active": 23
   },
   "overseas": {
-    "title": "海外 53+3 家 Coding Plan / IDE 订阅六维校准看板（2027-01-02 · v1.1校准）",
-    "subtitle": "总分 100 = 杠杆(35)+透明(18)+稳定(13)+覆盖(12)+生态(10)/限免(≤2)+合规(10) · 01/02 新增 HIPS 68 · 12/30 复评：CoralBricks 68→75 · EastRouter 58(避坑) · PGSGrove 81 · RouterPlus 79 · Malibu 73",
+    "title": "海外 54+3 家 Coding Plan / IDE 订阅六维校准看板（2027-01-02 · v1.1校准）",
+    "subtitle": "总分 100 = 杠杆(35)+透明(18)+稳定(13)+覆盖(12)+生态(10)/限免(≤2)+合规(10) · 01/02 新增 Relace Scrips 80(限1张) · HIPS 68 · RouterPlus 79 · PGSGrove 81 · Malibu 73",
     "footer": "注：ClinePass（已停售）仅留历史分；Chutes.ai 移出计分条；OpenKodo 48（12/24重评）；2026-12-24 按 v1.1 细则复评 7 家（维持 OpenCode Go 89·S 级）。",
     "bar_x": 240,
     "row_step": 27,
@@ -184,6 +184,27 @@
           "entity": "`Cheapestinference Lab, Co.`<br/><sub>美国旧金山·SOC 2+ISO 27001</sub>",
           "price": "Core **`$22–$26/月`** / Frontier `$71–$80` / Flagship `$199–$220`",
           "summary": "**按每日固定 8h 时段无限 Token + 锁价只降不涨 + 自有集群内存 ZDR**（OpenAI+Anthropic 双协议）；⚠️ 非 24h 全天覆盖（3 块全买才 24/7）且单 Key 限 `1` 并发"
+        }
+      },
+      {
+        "name": "Relace Scrips",
+        "dims": [
+          32,
+          16,
+          10,
+          4,
+          9,
+          9
+        ],
+        "score_color": "#38bdf8",
+        "note": "$5→$125 · 限1张/30天/25×峰值/ZDR",
+        "readme": {
+          "tier": "🥈 **A- 级** *(新收录·限1张)*",
+          "platform": "[**Relace Scrips**](./docs/coding-plans.md#overseas-extended)",
+          "score_cell": "**80 / 4.0★**",
+          "entity": "`Squack, Inc.`（Relace）<br/><sub>美国 · 独立 ZDR Policy</sub>",
+          "price": "**`$5` / 张**（`$125` 算力 · *一次性 30 天作废，每组织限 1*）",
+          "summary": "**`25×` 峰值杠杆**（`DS 1214` 折自家 PAYG 仍 `8.33×`）+ **无 5h/周窗**（`5M TPM`）+ 双协议 + **真实缓存价 `$0.006/M`** + **独立 ZDR Policy**（KV 仅易失内存）+ OpenRouter 同款背书；⚠️ **一次性限 1 张非续费月卡、先到先得、仅单模型 `DS 1214`**"
         }
       },
       {
@@ -1235,7 +1256,7 @@
   "domestic": {
     "title": "国内 23 家 Coding Plan / Token Plan 独立六维评分看板（2026-12-24 · v1.1校准）",
     "subtitle": "总分 100 = 续费杠杆(25) + 模型代际(20) + 限流/缓存透明(20) + 工具兼容(15) + 条款合规(10) + 生态/IDE配套(10) · 12/24 v1.1 复评6家（天翼70/摩尔67/讯飞67/联通63/华为MaaS 61/京东55）",
-    "footer": "注：本图与海外 53+3 榜独立评分，不可跨榜直接对比分值；2026-12-24 按 v1.1 细则复评天翼(70)/摩尔(67)/讯飞(67)/联通(63)/华为MaaS(61)/京东(55)。",
+    "footer": "注：本图与海外 54+3 榜独立评分，不可跨榜直接对比分值；2026-12-24 按 v1.1 细则复评天翼(70)/摩尔(67)/讯飞(67)/联通(63)/华为MaaS(61)/京东(55)。",
     "bar_x": 250,
     "row_step": 28,
     "note_dx": 38,
