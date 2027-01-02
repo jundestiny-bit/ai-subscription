@@ -3,7 +3,7 @@
   <rect width="1280" height="1692" rx="14" fill="url(#bgGrad)"/>
   <rect x="1" y="1" width="1278" height="1690" rx="13" fill="none" stroke="#334155" stroke-width="1.5"/>
   <text x="28" y="36" fill="#f8fafc" font-size="19" font-weight="700">海外 54+3 家 Coding Plan / IDE 订阅六维校准看板（2027-01-02 · v1.1校准）</text>
-  <text x="28" y="57" fill="#94a3b8" font-size="12">总分 100 = 杠杆(35)+透明(18)+稳定(13)+覆盖(12)+生态(10)/限免(≤2)+合规(10) · 01/02 新增 Relace Scrips 80(限1张) · HIPS 68 · RouterPlus 79 · PGSGrove 81 · Malibu 73</text>
+  <text x="28" y="57" fill="#94a3b8" font-size="12">总分 100 = 杠杆(35)+透明(18)+稳定(13)+覆盖(12)+生态(10)/限免(≤2)+合规(10) · 01/02 新增 Relace Scrips 80(限1张) · HIPS 68 · OpenKodo 48→54(公开新加坡实体)</text>
   <g transform="translate(28, 72)" font-size="11.5" fill="#cbd5e1">
     <rect x="0" y="0" width="11" height="11" rx="2" fill="#3b82f6"/><text x="16" y="10">杠杆性价比 (35)</text>
     <rect x="122" y="0" width="11" height="11" rx="2" fill="#10b981"/><text x="138" y="10">透明度 (18)</text>
@@ -495,33 +495,33 @@
   <rect x="558" y="1489" width="12" height="15" fill="#06b6d4" rx="2"/>
   <text x="580" y="1501" fill="#ef4444" font-size="13" font-weight="700">55</text>
   <text x="610" y="1501" fill="#94a3b8" font-size="11.5">$0 · 商业授权训练</text>
-  <text x="28" y="1528" fill="#e2e8f0" font-size="12.5" font-weight="600">53. FreeBuff</text>
-  <rect x="240" y="1516" width="132" height="15" fill="#3b82f6" rx="2"/>
-  <rect x="372" y="1516" width="54" height="15" fill="#10b981" rx="2"/>
-  <rect x="426" y="1516" width="48" height="15" fill="#8b5cf6" rx="2"/>
-  <rect x="474" y="1516" width="48" height="15" fill="#f59e0b" rx="2"/>
-  <rect x="522" y="1516" width="30" height="15" fill="#ec4899" rx="2"/>
-  <rect x="552" y="1516" width="12" height="15" fill="#06b6d4" rx="2"/>
+  <text x="28" y="1528" fill="#e2e8f0" font-size="12.5" font-weight="600">53. OpenKodo</text>
+  <rect x="240" y="1516" width="126" height="15" fill="#3b82f6" rx="2"/>
+  <rect x="366" y="1516" width="60" height="15" fill="#10b981" rx="2"/>
+  <rect x="426" y="1516" width="12" height="15" fill="#8b5cf6" rx="2"/>
+  <rect x="438" y="1516" width="48" height="15" fill="#f59e0b" rx="2"/>
+  <rect x="486" y="1516" width="36" height="15" fill="#ec4899" rx="2"/>
+  <rect x="522" y="1516" width="42" height="15" fill="#06b6d4" rx="2"/>
   <text x="574" y="1528" fill="#ef4444" font-size="13" font-weight="700">54</text>
-  <text x="604" y="1528" fill="#94a3b8" font-size="11.5">$0/$8 · 广告/人工</text>
-  <text x="28" y="1555" fill="#e2e8f0" font-size="12.5" font-weight="600">54. DeepAI</text>
-  <rect x="240" y="1543" width="102" height="15" fill="#3b82f6" rx="2"/>
-  <rect x="342" y="1543" width="60" height="15" fill="#10b981" rx="2"/>
-  <rect x="402" y="1543" width="54" height="15" fill="#8b5cf6" rx="2"/>
-  <rect x="456" y="1543" width="48" height="15" fill="#f59e0b" rx="2"/>
-  <rect x="504" y="1543" width="24" height="15" fill="#ec4899" rx="2"/>
-  <rect x="528" y="1543" width="12" height="15" fill="#06b6d4" rx="2"/>
-  <text x="550" y="1555" fill="#ef4444" font-size="13" font-weight="700">50</text>
-  <text x="580" y="1555" fill="#94a3b8" font-size="11.5">$9.99 · 售卖数据</text>
-  <text x="28" y="1582" fill="#e2e8f0" font-size="12.5" font-weight="600">55. OpenKodo</text>
-  <rect x="240" y="1570" width="126" height="15" fill="#3b82f6" rx="2"/>
-  <rect x="366" y="1570" width="48" height="15" fill="#10b981" rx="2"/>
-  <rect x="414" y="1570" width="12" height="15" fill="#8b5cf6" rx="2"/>
-  <rect x="426" y="1570" width="48" height="15" fill="#f59e0b" rx="2"/>
-  <rect x="474" y="1570" width="36" height="15" fill="#ec4899" rx="2"/>
-  <rect x="510" y="1570" width="18" height="15" fill="#06b6d4" rx="2"/>
-  <text x="538" y="1582" fill="#ef4444" font-size="13" font-weight="700">48</text>
-  <text x="568" y="1582" fill="#94a3b8" font-size="11.5">$4.99-$19.9 · 滑块透明/01-02标准5.3s+Free1.0s</text>
+  <text x="604" y="1528" fill="#94a3b8" font-size="11.5">$4.9-$19.9 · 新加坡实体/平台ZDR/10%-25%窗/稳2分</text>
+  <text x="28" y="1555" fill="#e2e8f0" font-size="12.5" font-weight="600">54. FreeBuff</text>
+  <rect x="240" y="1543" width="132" height="15" fill="#3b82f6" rx="2"/>
+  <rect x="372" y="1543" width="54" height="15" fill="#10b981" rx="2"/>
+  <rect x="426" y="1543" width="48" height="15" fill="#8b5cf6" rx="2"/>
+  <rect x="474" y="1543" width="48" height="15" fill="#f59e0b" rx="2"/>
+  <rect x="522" y="1543" width="30" height="15" fill="#ec4899" rx="2"/>
+  <rect x="552" y="1543" width="12" height="15" fill="#06b6d4" rx="2"/>
+  <text x="574" y="1555" fill="#ef4444" font-size="13" font-weight="700">54</text>
+  <text x="604" y="1555" fill="#94a3b8" font-size="11.5">$0/$8 · 广告/人工</text>
+  <text x="28" y="1582" fill="#e2e8f0" font-size="12.5" font-weight="600">55. DeepAI</text>
+  <rect x="240" y="1570" width="102" height="15" fill="#3b82f6" rx="2"/>
+  <rect x="342" y="1570" width="60" height="15" fill="#10b981" rx="2"/>
+  <rect x="402" y="1570" width="54" height="15" fill="#8b5cf6" rx="2"/>
+  <rect x="456" y="1570" width="48" height="15" fill="#f59e0b" rx="2"/>
+  <rect x="504" y="1570" width="24" height="15" fill="#ec4899" rx="2"/>
+  <rect x="528" y="1570" width="12" height="15" fill="#06b6d4" rx="2"/>
+  <text x="550" y="1582" fill="#ef4444" font-size="13" font-weight="700">50</text>
+  <text x="580" y="1582" fill="#94a3b8" font-size="11.5">$9.99 · 售卖数据</text>
   <text x="28" y="1609" fill="#e2e8f0" font-size="12.5" font-weight="600">56. Charm Hyper</text>
   <rect x="240" y="1597" width="42" height="15" fill="#3b82f6" rx="2"/>
   <rect x="282" y="1597" width="42" height="15" fill="#10b981" rx="2"/>
@@ -531,5 +531,5 @@
   <rect x="420" y="1597" width="18" height="15" fill="#06b6d4" rx="2"/>
   <text x="448" y="1609" fill="#ef4444" font-size="13" font-weight="700">33</text>
   <text x="478" y="1609" fill="#94a3b8" font-size="11.5">$10/周 · 缩水7×</text>
-  <text x="28" y="1672" fill="#64748b" font-size="11">注：ClinePass（已停售）仅留历史分；Chutes.ai 移出计分条；OpenKodo 48（12/24重评）；2026-12-24 按 v1.1 细则复评 7 家（维持 OpenCode Go 89·S 级）。</text>
+  <text x="28" y="1672" fill="#64748b" font-size="11">注：ClinePass（已停售）仅留历史分；Chutes.ai 移出计分条；OpenKodo 54（01/02 公开新加坡实体 GRAEVO 重评，稳定性仍 2/13）；维持 OpenCode Go 89·S 级。</text>
 </svg>
